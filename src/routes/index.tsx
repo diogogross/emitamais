@@ -1146,11 +1146,11 @@ function Index() {
               },
               {
                 q: "Quanto custa o EmitaGo e como funciona o pré-pago?",
-                a: "O EmitaGo funciona no modelo pré-pago: cada CNPJ ativo custa R$ 60,00 por mês de uso. Você paga somente pelos CNPJs contratados no mês de uso, sem contratos ou fidelidade.",
+                a: "O EmitaGo funciona no modelo pré-pago: R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. Sem fidelidade ou cartão de crédito.",
               },
               {
                 q: "Posso gerenciar vários CNPJs no mesmo painel?",
-                a: "Sim. Você pode gerenciar múltiplos CNPJs no mesmo painel. Cada CNPJ ativo é cobrado individualmente por R$ 60,00 em cada mês de uso. CNPJs cadastrados não estão automaticamente incluídos no pagamento. O pagamento contempla apenas os CNPJs contratados.",
+                a: "Sim. Você pode gerenciar múltiplos CNPJs no mesmo painel. O valor por CNPJ ativo é de R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. O pagamento é antecipado e contempla somente os CNPJs contratados.",
               },
               {
                 q: "Preciso pagar nos meses em que não emitir notas?",
