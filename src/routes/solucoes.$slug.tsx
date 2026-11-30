@@ -124,13 +124,13 @@ const landingVisuals: Record<string, { image: string; alt: string; eyebrow: stri
     image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
     alt: "Equipe de profissionais trabalhando em conjunto em um escritório",
     eyebrow: "NFS-e • Nota fiscal de serviço",
-    headline: "Emita notas de serviço com atenção ao município e ao padrão fiscal",
-    description: "A emissão de NFS-e depende do município, do enquadramento e do padrão de integração aplicável. O EmitaGo reúne cadastro de tomadores e serviços e integração com mais de 1.600 municípios atendidos, conforme cobertura. Confirme a disponibilidade para sua operação antes de contratar.",
-    points: ["Cadastro de tomadores e serviços", "Dados da prestação organizados para a emissão", "Consulta prévia da cobertura municipal e do padrão aplicável", "Histórico de documentos para consulta e organização"],
+    headline: "Sua emissão de NFS-e organizada, do cadastro à consulta",
+    description: "Emita nota fiscal de serviço online e mantenha tomadores, serviços e documentos organizados. O EmitaGo possui integração com mais de 1.600 municípios, conforme a cobertura disponível. Como cada cidade e enquadramento pode exigir um padrão específico, consulte a equipe para confirmar o atendimento antes de contratar.",
+    points: ["Cadastro de clientes, tomadores e serviços", "Dados da prestação reunidos para preencher a NFS-e", "Integração com mais de 1.600 municípios, conforme cobertura", "Histórico de notas para consulta e organização contábil", "Verificação prévia do município e do padrão de emissão aplicável"],
     useCases: [
-      { title: "Prestadores de serviços", text: "Organize a emissão das notas referentes aos serviços prestados e os dados de cada tomador." },
-      { title: "Empresas do Simples Nacional", text: "Confira a exigência do padrão nacional vigente e valide se o fluxo integrado atende ao seu enquadramento." },
-      { title: "Escritórios contábeis", text: "Centralize a consulta da rotina de NFS-e dos clientes, respeitando as particularidades de cada município." }
+      { title: "Prestadores de serviços", text: "Organize a emissão recorrente de notas e mantenha os dados dos tomadores acessíveis." },
+      { title: "Empresas e profissionais", text: "Centralize a rotina fiscal de consultorias, tecnologia, clínicas, agências e outros serviços." },
+      { title: "Escritórios contábeis", text: "Acompanhe a rotina de NFS-e de diferentes clientes em um painel, respeitando a cobertura de cada município." }
     ]
   },
   cte: {
@@ -194,7 +194,7 @@ function SolutionPage() {
   const visual = landingVisuals[page.slug];
   const sectionCopy: Record<string, { benefitsEyebrow: string; benefitsTitle: string; benefitsIntro: string; stepsTitle: string; stepsIntro: string; audienceTitle: string }> = {
     nfe: { benefitsEyebrow: "Emissão de nota de produto", benefitsTitle: "Recursos para a rotina de NF-e da empresa", benefitsIntro: "Da conferência dos itens à autorização da SEFAZ, mantenha os dados da venda e os arquivos fiscais organizados.", stepsTitle: "Etapas para emitir uma NF-e", stepsIntro: "Confira os dados comerciais e tributários antes de assinar e transmitir o documento.", audienceTitle: "Quem emite NF-e modelo 55?" },
-    nfse: { benefitsEyebrow: "Emissão de nota de serviço", benefitsTitle: "O que avaliar na emissão de NFS-e", benefitsIntro: "Município, enquadramento e padrão nacional ou municipal influenciam o fluxo. Valide a cobertura antes de iniciar.", stepsTitle: "Etapas para emitir uma NFS-e", stepsIntro: "Os campos e a transmissão variam conforme o município e o padrão fiscal aplicável.", audienceTitle: "Quem precisa emitir NFS-e?" },
+    nfse: { benefitsEyebrow: "Emissor de NFS-e online", benefitsTitle: "Mais organização para a rotina de notas de serviço", benefitsIntro: "Reúna cadastros e informações da prestação em um fluxo online. A disponibilidade de emissão é confirmada conforme município, enquadramento e padrão integrado.", stepsTitle: "Como emitir nota fiscal de serviço pelo EmitaGo", stepsIntro: "Antes da primeira emissão, confirme a cobertura municipal e configure os dados fiscais com apoio da contabilidade.", audienceTitle: "Para quem é o emissor de NFS-e?" },
     cte: { benefitsEyebrow: "Documentos fiscais de transporte", benefitsTitle: "Recursos para a rotina de CT-e e CT-e OS", benefitsIntro: "Organize os dados da prestação, acompanhe a autorização e conecte o conhecimento à documentação da viagem quando necessário.", stepsTitle: "Etapas para emitir CT-e", stepsIntro: "Revise participantes, percurso, valores e tributação antes de transmitir o conhecimento à SEFAZ.", audienceTitle: "Quem utiliza CT-e e CT-e OS?" },
     "cte-os": { benefitsEyebrow: "CT-e OS modelo 67", benefitsTitle: "Recursos para a emissão de CT-e OS", benefitsIntro: "O modelo 67 atende hipóteses específicas. Confirme enquadramento, credenciamento e disponibilidade para sua operação.", stepsTitle: "Etapas para emitir CT-e OS", stepsIntro: "Revise os requisitos estaduais, os dados da prestação e a autorização da SEFAZ antes de considerar o documento emitido.", audienceTitle: "Quem utiliza CT-e OS modelo 67?" },
     ciot: { benefitsEyebrow: "Registro da operação de transporte", benefitsTitle: "Organize a rotina de CIOT", benefitsIntro: "A responsabilidade pela geração depende do tipo de operação e de quem efetivamente realiza o transporte. Consulte as regras e confirme o fluxo disponível.", stepsTitle: "Etapas para registrar o CIOT", stepsIntro: "O registro deve ocorrer antes do início da operação, conforme as regras vigentes e os canais autorizados.", audienceTitle: "Quem precisa organizar o CIOT?" },
@@ -233,6 +233,11 @@ function SolutionPage() {
                   Começar agora <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link to="/" hash="planos" className="inline-flex items-center rounded-full border border-border bg-background/70 px-6 py-3.5 font-semibold transition hover:bg-muted">Ver condições</Link>
+                {page.slug === "nfse" && (
+                  <a href="https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20confirmar%20se%20o%20EmitaGo%20atende%20meu%20munic%C3%ADpio%20para%20emitir%20NFS-e." target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-full border border-primary/30 bg-primary/5 px-6 py-3.5 font-semibold text-primary transition hover:bg-primary/10">
+                    Consultar meu município
+                  </a>
+                )}
               </div>
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">Consulte a configuração fiscal e a disponibilidade da operação para o seu CNPJ antes de emitir.</p>
             </div>
