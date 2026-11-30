@@ -252,7 +252,8 @@ function SolutionPage() {
             <div className="rounded-2xl border border-border/70 bg-card p-6">
               <p className="text-xs font-semibold uppercase tracking-wider text-primary">Preço transparente</p>
               <p className="mt-3 text-3xl font-bold">R$ 60,00</p>
-              <p className="mt-1 text-sm text-muted-foreground">por CNPJ ativo em cada mês de uso</p>
+              <p className="mt-1 text-sm text-muted-foreground">por CNPJ/mês para até 5 CNPJs</p>
+              <p className="mt-2 text-sm font-semibold text-foreground">R$ 40,00 por CNPJ/mês acima de 5 CNPJs</p>
             </div>
             <div className="rounded-2xl border border-border/70 bg-card p-6">
               <p className="text-xs font-semibold uppercase tracking-wider text-primary">Modelo pré-pago</p>
@@ -389,7 +390,7 @@ function SolutionPage() {
             <div className="grid items-center gap-8 md:grid-cols-[1fr_auto]">
               <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-background/60">EmitaGo • Emissão fiscal online</p>
                 <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold md:text-4xl">Organize sua emissão fiscal sem complicar a rotina.</h2>
-                <p className="mt-4 max-w-2xl text-sm leading-relaxed text-background/70">R$ 60,00 por CNPJ ativo em cada mês de uso. Sem fidelidade e sem cobrança pelo uso nos meses em que você não ativar o CNPJ.</p>
+                <p className="mt-4 max-w-2xl text-sm leading-relaxed text-background/70">R$ 60,00 por CNPJ/mês para até 5 CNPJs ou R$ 40,00 por CNPJ/mês acima de 5. Pré-pago, sem fidelidade e sem cobrança nos meses sem ativação.</p>
               </div>
               <Link to="/" hash="planos" className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-4 font-semibold text-foreground transition hover:opacity-90">Conhecer o EmitaGo <ArrowRight className="h-4 w-4" /></Link>
             </div>
