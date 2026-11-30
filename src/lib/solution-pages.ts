@@ -233,7 +233,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "O EmitaGo emite NFS-e em qualquer município?", answer: "O EmitaGo possui integração com mais de 1.600 municípios, mas a disponibilidade depende da cidade, do padrão de integração e das regras aplicáveis. Consulte a equipe para confirmar seu município." }
     ],
     relatedSlugs: ["nfe-passo-a-passo", "nfse-servicos", "nfce-varejo", "cte-transporte"]
-  },,
+  },
 
   {
     slug: "cte-os",
