@@ -70,12 +70,12 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "Emissor de NF-e e NFS-e Online | EmitaGo"
+        title: "Emissor de Notas Fiscais Online: NF-e, NFS-e e CT-e | EmitaGo"
       },
       {
         name: "description",
         content:
-          "Emita NF-e, NFC-e, NFS-e, CT-e, CT-e OS e MDF-e online, com recursos relacionados ao CIOT. Planos pré-pagos por CNPJ ativo, sem fidelidade.",
+          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Sistema pré-pago: R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade.",
       },
       {
         name: "robots",
@@ -95,7 +95,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Emita NF-e, NFC-e, NFS-e e documentos de transporte online. Planos pré-pagos de R$ 60,00 por CNPJ ativo em cada mês de uso, sem fidelidade.",
+          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Pague R$ 60 por CNPJ/mês até 5 CNPJs ou R$ 40 acima de 5, no modelo pré-pago e sem fidelidade.",
       },
       { name: "twitter:card", content: "summary_large_image" },
       {
@@ -105,7 +105,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:description",
         content:
-          "Emita NF-e, NFC-e, NFS-e e documentos de transporte online. Pague R$ 60,00 por CNPJ ativo em cada mês de uso, sem fidelidade.",
+          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Planos pré-pagos de R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade.",
       },
     ],
     links: [
@@ -161,7 +161,7 @@ export const Route = createFileRoute("/")({
             price: 60.00,
             priceCurrency: "BRL",
             url: "https://www.emitago.com.br/#planos",
-            description: "Sistema pré-pago: R$ 60,00 por CNPJ ativo em cada mês de uso. Sem contratos, sem fidelidade e sem necessidade de cartão de crédito.",
+            description: "Pré-pago por CNPJ: R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. Sem contratos, fidelidade ou cartão de crédito.",
           },
           provider: {
             "@type": "Organization",
@@ -178,7 +178,7 @@ export const Route = createFileRoute("/")({
           "@id": "https://www.emitago.com.br/#produto",
           name: "EmitaGo — Sistema Emissor de Notas Fiscais",
           url: "https://www.emitago.com.br/",
-          description: "Sistema fiscal online com suporte a múltiplos CNPJs no mesmo painel. Preços pré-pagos por CNPJ/mês: R$ 60,00 por CNPJ ativo em cada mês de uso.",
+          description: "Sistema fiscal online para múltiplos CNPJs. Pré-pago: R$ 60,00 por CNPJ/mês até 5 CNPJs e R$ 40,00 acima de 5, sem fidelidade.",
           image: "https://www.emitago.com.br/og-emita.png",
           category: "Software de emissão fiscal",
           brand: {
@@ -190,7 +190,7 @@ export const Route = createFileRoute("/")({
             url: "https://www.emitago.com.br/#planos",
             price: 60.00,
             priceCurrency: "BRL",
-            description: "R$ 60,00 por CNPJ ativo em cada mês de uso, no modelo pré-pago e sem fidelidade.",
+            description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5; pré-pago e sem fidelidade.",
           },
         }),
       },
@@ -250,7 +250,7 @@ export const Route = createFileRoute("/")({
               name: "Quanto custa o EmitaGo e como funciona o pré-pago?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "O EmitaGo funciona no modelo pré-pago: cada CNPJ ativo custa R$ 60,00 por mês de uso. Você paga somente pelos CNPJs contratados no mês de uso, sem contratos ou fidelidade.",
+                text: "O EmitaGo funciona no modelo pré-pago: R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. Sem fidelidade ou cartão de crédito.",
               },
             },
             {
@@ -258,7 +258,7 @@ export const Route = createFileRoute("/")({
               name: "Posso gerenciar vários CNPJs no mesmo painel?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Sim. Você pode gerenciar múltiplos CNPJs no mesmo painel. Cada CNPJ ativo é cobrado individualmente por R$ 60,00 em cada mês de uso. CNPJs cadastrados não estão automaticamente incluídos no pagamento. O pagamento contempla apenas os CNPJs contratados.",
+                text: "Sim. Você pode gerenciar múltiplos CNPJs no mesmo painel. O valor por CNPJ ativo é de R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. O pagamento é antecipado e contempla somente os CNPJs contratados.",
               },
             },
             {
@@ -982,7 +982,8 @@ function Index() {
               <span className="mt-2 block">Sem contratos, sem fidelidade e sem necessidade de cartão de crédito. O pagamento antecipado libera o mês de uso de cada CNPJ; você ativa somente os CNPJs que precisar.</span>
               <span className="mt-4 block font-semibold text-foreground">VALORES POR CNPJ:</span>
               <ul className="mt-2 space-y-2">
-                <li>R$ 60,00 por CNPJ ativo em cada mês de uso.</li>
+                <li>R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs.</li>
+                 <li>R$ 40,00 por CNPJ ativo/mês para empresas com mais de 5 CNPJs.</li>
               </ul>
               <span className="mt-3 block">Cada CNPJ ativo é cobrado individualmente. O pagamento contempla apenas os CNPJs contratados.</span>
             </div>
@@ -1146,11 +1147,11 @@ function Index() {
               },
               {
                 q: "Quanto custa o EmitaGo e como funciona o pré-pago?",
-                a: "O EmitaGo funciona no modelo pré-pago: cada CNPJ ativo custa R$ 60,00 por mês de uso. Você paga somente pelos CNPJs contratados no mês de uso, sem contratos ou fidelidade.",
+                a: "O EmitaGo funciona no modelo pré-pago: R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. Sem fidelidade ou cartão de crédito.",
               },
               {
                 q: "Posso gerenciar vários CNPJs no mesmo painel?",
-                a: "Sim. Você pode gerenciar múltiplos CNPJs no mesmo painel. Cada CNPJ ativo é cobrado individualmente por R$ 60,00 em cada mês de uso. CNPJs cadastrados não estão automaticamente incluídos no pagamento. O pagamento contempla apenas os CNPJs contratados.",
+                a: "Sim. Você pode gerenciar múltiplos CNPJs no mesmo painel. O valor por CNPJ ativo é de R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. O pagamento é antecipado e contempla somente os CNPJs contratados.",
               },
               {
                 q: "Preciso pagar nos meses em que não emitir notas?",
