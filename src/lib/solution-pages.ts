@@ -116,7 +116,7 @@ export const solutionPages: SolutionPage[] = [
     slug: "nfpe",
     title: "NFPe — Nota Fiscal do Produtor Rural",
     seoTitle: "NFP-e online: nota fiscal do produtor rural | EmitaGo",
-    description: "Emissor de NFP-e para produtor rural, conforme operação e regras estaduais. R$ 60,00 por CNPJ ativo em cada mês de uso.",
+    description: "Emissor de NFP-e para produtor rural, conforme operação e regras estaduais. Pré-pago: R$ 60,00 por CNPJ/mês até 5 CNPJs e R$ 40,00 acima de 5.",
     h1: "NFPe online para o produtor rural",
     intro: "Centralize a emissão e a organização dos documentos fiscais da produção rural, com acesso online e rotina simplificada.",
     benefits: ["Emissão online de NFPe", "Cadastro de produtos e operações", "Organização dos documentos fiscais", "Acesso por navegador", "Histórico para consulta"],
@@ -184,7 +184,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "CIOT substitui CT-e ou MDF-e?", answer: "Não. O CT-e documenta a prestação de transporte, o MDF-e reúne documentos da viagem e o CIOT identifica o registro da operação perante a ANTT." },
       { question: "Quando o CIOT é obrigatório?", answer: "A partir de 18 de setembro de 2026, o registro por CIOT é obrigatório para operações de transporte rodoviário remunerado de cargas, observadas as exceções previstas na regulamentação. A obrigação depende da natureza da operação, não apenas da emissão de CT-e ou MDF-e." },
       { question: "Quem deve gerar o CIOT?", answer: "Quando há contratação de TAC ou TAC equiparado, o contratante ou subcontratante responsável deve gerar o CIOT por meio de Instituição de Pagamento autorizada. Quando uma ETC realiza diretamente o transporte sem TAC ou TAC equiparado, ela responde pelo registro e pode usar integração à ANTT ou Instituição de Pagamento, conforme as regras vigentes." },
-      { question: "O EmitaGo oferece recursos relacionados ao CIOT?", answer: "Sim. Consulte a equipe para confirmar a disponibilidade dos recursos de CIOT conforme sua operação. O plano principal de R$ 60,00 por CNPJ ativo em cada mês de uso, inclui emissão ilimitada de CT-e e MDF-e durante o mês pago." },
+      { question: "O EmitaGo oferece recursos relacionados ao CIOT?", answer: "Sim. Consulte a equipe para confirmar a disponibilidade dos recursos de CIOT conforme sua operação. O plano pré-pago custa R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5, com emissão ilimitada de CT-e e MDF-e durante o mês pago." },
       { question: "A calculadora da ANTT gera o CIOT?", answer: "Não. A calculadora apoia a conferência do piso mínimo de frete. O registro e a geração do CIOT são procedimentos distintos e devem seguir os canais e requisitos autorizados pela ANTT." },
       { question: "A geração do CIOT tem custo?", answer: "O cadastramento da operação e a geração e recebimento do CIOT devem ser gratuitos. O valor mensal do EmitaGo é pelo acesso e uso da plataforma fiscal por CNPJ ativo; não é uma taxa oficial da ANTT nem uma cobrança por CIOT gerado." },
       { question: "Quando devo gerar o CIOT?", answer: "O CIOT deve ser gerado antes do início da operação de transporte, conforme a regulamentação aplicável. Confira os dados do contratante, transportador, veículo, carga, origem, destino e valores antes de registrar a operação." }
@@ -205,7 +205,7 @@ export const solutionPages: SolutionPage[] = [
       "Documentos de transporte como CT-e, CT-e OS e MDF-e, além de recursos relacionados ao CIOT",
       "Acesso pelo navegador em computador, tablet e celular compatíveis",
       "Gestão de múltiplos CNPJs no mesmo painel, com cobrança individual por CNPJ ativo",
-      "Modelo pré-pago: R$ 60,00 por CNPJ ativo em cada mês de uso, com emissão ilimitada no mês pago"
+      "Modelo pré-pago: R$ 60,00 por CNPJ/mês até 5 CNPJs e R$ 40,00 acima de 5, com emissão ilimitada no mês pago"
     ],
     audience: [
       "Comércio, lojas e distribuidores",
