@@ -39,7 +39,8 @@ import {
 
 
 // Fotografias reais da Pexels (licença gratuita), escolhidas para cada mensagem da Hero.
-const heroPerson = "https://images.pexels.com/photos/12903176/pexels-photo-12903176.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
+import heroSlide1 from "@/hero-slide1.webp";
+const heroPerson = heroSlide1;
 const heroPerson2 = "https://images.pexels.com/photos/21405528/pexels-photo-21405528.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
 const truckHero = "https://images.pexels.com/photos/15595843/pexels-photo-15595843.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
 const heroServicos = "https://images.pexels.com/photos/10318045/pexels-photo-10318045.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
@@ -75,7 +76,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Sistema pré-pago: R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade e sem taxa de implementação.",
+          "Emita NF-e, NFC-e, NFS-e, CT-e e MDF-e online. R$ 60/CNPJ até 5; R$ 40 acima de 5. Pré-pago, sem fidelidade.",
       },
       {
         name: "robots",
@@ -111,7 +112,7 @@ export const Route = createFileRoute("/")({
     links: [
       { rel: "canonical", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/" },
-      { rel: "preload", as: "image", href: heroPerson, imageSrcSet: `${heroPerson.replace("w=1280", "w=640")} 640w, ${heroPerson} 1280w`, imageSizes: "100vw", fetchpriority: "high" },
+      { rel: "preload", as: "image", href: heroPerson, imageSizes: "100vw", fetchpriority: "high" },
     ],
     scripts: [
       {
@@ -226,7 +227,7 @@ export const Route = createFileRoute("/")({
               name: "O EmitaGo funciona para qualquer segmento?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "O EmitaGo oferece soluções para comércio, serviços, indústria, transporte e produtor rural. A disponibilidade de cada documento e recurso depende da operação, da configuração fiscal e das integrações aplicáveis; confirme os requisitos da sua empresa com a equipe.",
+                text: "Sim. Atendemos comércio, serviços, indústria, transporte e produtor rural, com os principais documentos fiscais em um único sistema.",
               },
             },
             {
@@ -234,7 +235,7 @@ export const Route = createFileRoute("/")({
               name: "Quais documentos fiscais o EmitaGo emite?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "O EmitaGo oferece emissão de NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e. Também disponibiliza recursos relacionados ao CIOT, conforme a operação e a integração disponível.",
+                text: "NFe, NFCe, NFSe, CTe, CTeOS, MDFe, NFPe e CIOT, conforme a operação e a integração fiscal disponível.",
               },
             },
             {
@@ -1125,7 +1126,7 @@ function Index() {
           <div className="text-center max-w-2xl mx-auto">
             <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Perguntas frequentes</div>
             <h2 className="font-display text-4xl md:text-5xl font-bold text-slate-950">
-              Tudo o que você precisa <span className="gradient-text">saber.</span>
+              Dúvidas sobre o <span className="gradient-text">emissor de notas fiscais EmitaGo.</span>
             </h2>
             <p className="mt-4 text-slate-600 text-lg">
               Respostas rápidas sobre o EmitaGo e o Certificado Digital.
@@ -1278,7 +1279,8 @@ function Index() {
             <ul className="mt-4 space-y-2.5 text-sm text-white/70">
               <li><Link to="/termos" className="hover:text-white transition">Termos de uso</Link></li>
               <li><Link to="/privacidade" className="hover:text-white transition">Política de privacidade</Link></li>
-              <li><button onClick={openCookiePreferences} className="hover:text-white transition">Cookies e LGPD</button></li>
+              <li><Link to="/privacidade" className="hover:text-white transition">Cookies e LGPD</Link></li>
+              <li><button onClick={openCookiePreferences} className="hover:text-white transition">Preferências de cookies</button></li>
             </ul>
           </div>
         </div>
@@ -1407,7 +1409,7 @@ function HeroFullBleed({
       {/* The image remains inside the slide on every viewport. On mobile it stays in the visual composition instead of entering normal flow. */}
       <img
         src={image}
-        srcSet={`${image.replace("w=1280", "w=640")} 640w, ${image} 1280w`}
+        srcSet={image.includes("images.pexels.com") ? `${image.replace("w=1280", "w=640")} 640w, ${image} 1280w` : undefined}
         sizes="100vw"
         alt={alt}
         {...(eager
