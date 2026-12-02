@@ -14,6 +14,10 @@ const pricingFaq = [
     question: "Preciso pagar nos meses em que não emitir notas?",
     answer: "O modelo é pré-pago. Você paga antecipadamente pelo mês em que precisar usar cada CNPJ. Nos meses em que não precisar emitir, não é necessário pagar pelo uso daquele CNPJ, conforme as condições comerciais contratadas.",
   },
+  {
+    question: "Há taxa de implementação?",
+    answer: "Não cobramos taxa de implementação. O plano é pré-pago por CNPJ ativo e mês de uso, com os valores informados na página de planos.",
+  },
 ];
 
 export const Route = createFileRoute("/solucoes/$slug")({
@@ -75,7 +79,7 @@ export const Route = createFileRoute("/solucoes/$slug")({
                   "@type": "Offer",
                   price: 60.00,
             priceCurrency: "BRL",
-                  description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs; R$ 40,00 por CNPJ/mês acima de 5 CNPJs. Emissão ilimitada no mês pago, sem fidelidade.",
+                  description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs; R$ 40,00 por CNPJ/mês acima de 5 CNPJs. Emissão ilimitada no mês pago, sem fidelidade e sem taxa de implementação.",
                   url: `${BASE_URL}/#planos`,
                 },
                 url

@@ -75,7 +75,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Sistema pré-pago: R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade.",
+          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Sistema pré-pago: R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade e sem taxa de implementação.",
       },
       {
         name: "robots",
@@ -95,7 +95,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Pague R$ 60 por CNPJ/mês até 5 CNPJs ou R$ 40 acima de 5, no modelo pré-pago e sem fidelidade.",
+          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Pague R$ 60 por CNPJ/mês até 5 CNPJs ou R$ 40 acima de 5, no modelo pré-pago, sem fidelidade e sem taxa de implementação.",
       },
       { name: "twitter:card", content: "summary_large_image" },
       {
@@ -105,7 +105,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:description",
         content:
-          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Planos pré-pagos de R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade.",
+          "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Planos pré-pagos de R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade e sem taxa de implementação.",
       },
     ],
     links: [
@@ -161,7 +161,7 @@ export const Route = createFileRoute("/")({
             price: 60.00,
             priceCurrency: "BRL",
             url: "https://www.emitago.com.br/#planos",
-            description: "Pré-pago por CNPJ: R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. Sem contratos, fidelidade ou cartão de crédito.",
+            description: "Pré-pago por CNPJ: R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. Sem contratos, fidelidade, cartão de crédito ou taxa de implementação.",
           },
           provider: {
             "@type": "Organization",
@@ -178,7 +178,7 @@ export const Route = createFileRoute("/")({
           "@id": "https://www.emitago.com.br/#produto",
           name: "EmitaGo — Sistema Emissor de Notas Fiscais",
           url: "https://www.emitago.com.br/",
-          description: "Sistema fiscal online para múltiplos CNPJs. Pré-pago: R$ 60,00 por CNPJ/mês até 5 CNPJs e R$ 40,00 acima de 5, sem fidelidade.",
+          description: "Sistema fiscal online para múltiplos CNPJs. Pré-pago: R$ 60,00 por CNPJ/mês até 5 CNPJs e R$ 40,00 acima de 5, sem fidelidade e sem taxa de implementação.",
           image: "https://www.emitago.com.br/og-emita.png",
           category: "Software de emissão fiscal",
           brand: {
@@ -190,7 +190,7 @@ export const Route = createFileRoute("/")({
             url: "https://www.emitago.com.br/#planos",
             price: 60.00,
             priceCurrency: "BRL",
-            description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5; pré-pago e sem fidelidade.",
+            description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5; pré-pago, sem fidelidade e sem taxa de implementação.",
           },
         }),
       },
@@ -318,6 +318,7 @@ const planPerks = [
   "Gerenciamento de múltiplos CNPJs no mesmo painel, com cobrança individual por CNPJ ativo",
   "Modelo pré-pago: pague apenas pelos meses em que precisar emitir",
   "Sem fidelidade e sem multa por cancelamento",
+  "Sem taxa de implementação",
   "PDV online integrado",
   "Atualizações fiscais e suporte conforme as condições do plano",
 ];
@@ -957,7 +958,7 @@ function Index() {
             Preços que <span className="gradient-text">cabem no seu bolso.</span>
           </h2>
           <p className="mt-4 text-muted-foreground text-lg">
-            Comece pequeno, escale sem trocar de sistema. Sem taxa de setup.
+            Comece pequeno, escale sem trocar de sistema. Sem taxa de implementação.
           </p>
         </div>
 

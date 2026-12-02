@@ -260,8 +260,8 @@ export const transportBlogPosts: BlogPost[] = [
 {
   "slug": "cte-subcontratacao-cbs-2027-o-que-muda",
   "category": "Transporte",
-  "title": "CT-e de subcontratação em 2027: CBS, crédito e o que muda para transportadoras",
-  "excerpt": "Entenda como a entrada da CBS em 2027 afeta a documentação do frete subcontratado, a análise de crédito da contratante e a emissão do CT-e.",
+  "title": "Contra CT-e (CT-e de subcontratação) em 2027: CBS e crédito para transportadoras",
+  "excerpt": "Entenda o que é Contra CT-e, quando ele se relaciona à subcontratação de frete e quais cuidados de documentação e CBS as transportadoras devem observar em 2027.",
   "date": "27 Nov 2026",
   "updatedAt": "27 Nov 2026",
   "readMin": 8,
@@ -286,7 +286,7 @@ export const transportBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "O CT-e da transportadora principal documenta a prestação assumida perante o cliente. Quando a subcontratada emite CT-e próprio, ele documenta a prestação entre B e A, com os dados e referências exigidos pela legislação e pelo leiaute aplicável."
+      "text": "O CT-e da transportadora principal documenta a prestação assumida perante o cliente. Quando a subcontratada emite CT-e próprio, ele documenta a prestação entre B e A, com os dados e referências exigidos pela legislação e pelo leiaute aplicável. No uso comercial, esse documento é frequentemente chamado de Contra CT-e; o termo técnico é CT-e de subcontratação. A obrigação ou dispensa de emissão depende da legislação estadual e da operação concreta."
     },
     {
       "type": "heading",
@@ -336,7 +336,7 @@ export const transportBlogPosts: BlogPost[] = [
     },
     {
       "type": "heading",
-      "text": "Emita CT-e de subcontratação com EmitaGo"
+      "text": "Contra CT-e: emissão do CT-e de subcontratação com EmitaGo"
     },
     {
       "type": "paragraph",
