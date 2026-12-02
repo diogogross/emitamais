@@ -495,7 +495,7 @@ function Index() {
         <div className="text-center mb-6 px-6">
           <div className="text-xs uppercase tracking-[0.3em] text-accent mb-2">Segmentos atendidos</div>
           <h2 className="font-display text-2xl md:text-3xl font-bold">
-            Soluções para diferentes <span className="gradient-text">tipos de negócio</span>
+            Emissor de notas fiscais online para <span className="gradient-text">diferentes tipos de negócio</span>
           </h2>
         </div>
         <div className="relative">
