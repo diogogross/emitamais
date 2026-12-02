@@ -136,6 +136,16 @@ export const Route = createFileRoute("/")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "EmitaGo",
+          url: "https://www.emitago.com.br/",
+          logo: "https://www.emitago.com.br/logo%20transparente%20letra%20braca.png",
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
           "@type": "SoftwareApplication",
           name: "EmitaGo",
           applicationCategory: "BusinessApplication",
@@ -156,14 +166,24 @@ export const Route = createFileRoute("/")({
             "PDV online",
             "Acesso pelo celular, tablet e computador",
           ],
-          offers: {
-            "@type": "Offer",
-            name: "Plano EmitaGo",
-            price: 60.00,
-            priceCurrency: "BRL",
-            url: "https://www.emitago.com.br/#planos",
-            description: "Pré-pago por CNPJ: R$ 60,00/mês para até 5 CNPJs e R$ 40,00/mês acima de 5. Sem contratos, fidelidade, cartão de crédito ou taxa de implementação.",
-          },
+          offers: [
+            {
+              "@type": "Offer",
+              name: "Plano por CNPJ — até 5 CNPJs",
+              price: 60.00,
+              priceCurrency: "BRL",
+              url: "https://www.emitago.com.br/#planos",
+              description: "R$ 60,00 por CNPJ/mês para contratação de até 5 CNPJs. Modelo pré-pago, sem fidelidade.",
+            },
+            {
+              "@type": "Offer",
+              name: "Plano por CNPJ — acima de 5 CNPJs",
+              price: 40.00,
+              priceCurrency: "BRL",
+              url: "https://www.emitago.com.br/#planos",
+              description: "R$ 40,00 por CNPJ/mês na contratação de mais de 5 CNPJs. Modelo pré-pago, sem fidelidade.",
+            },
+          ],
           provider: {
             "@type": "Organization",
             name: "EmitaGo",
@@ -186,13 +206,24 @@ export const Route = createFileRoute("/")({
             "@type": "Brand",
             name: "EmitaGo",
           },
-          offers: {
-            "@type": "Offer",
-            url: "https://www.emitago.com.br/#planos",
-            price: 60.00,
-            priceCurrency: "BRL",
-            description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5; pré-pago, sem fidelidade e sem taxa de implementação.",
-          },
+          offers: [
+            {
+              "@type": "Offer",
+              name: "Plano por CNPJ — até 5 CNPJs",
+              price: 60.00,
+              priceCurrency: "BRL",
+              url: "https://www.emitago.com.br/#planos",
+              description: "R$ 60,00 por CNPJ/mês para contratação de até 5 CNPJs. Modelo pré-pago, sem fidelidade.",
+            },
+            {
+              "@type": "Offer",
+              name: "Plano por CNPJ — acima de 5 CNPJs",
+              price: 40.00,
+              priceCurrency: "BRL",
+              url: "https://www.emitago.com.br/#planos",
+              description: "R$ 40,00 por CNPJ/mês na contratação de mais de 5 CNPJs. Modelo pré-pago, sem fidelidade.",
+            },
+          ],
         }),
       },
       {
