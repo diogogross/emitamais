@@ -61,15 +61,15 @@ export const solutionPages: SolutionPage[] = [
     slug: "pdv-smart-pos",
     title: "PDV com NFC-e e Smart POS",
     seoTitle: "PDV com NFC-e e Smart POS Android | EmitaGo",
-    description: "PDV online com emissão de NFC-e e Smart POS Android compatível. R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs, pré-pago e sem fidelidade.",
+    description: "PDV online com emissão de NFC-e e Smart POS Android compatível. R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs, pré-pago, sem fidelidade e sem taxa de implementação.",
     h1: "PDV com NFC-e e Smart POS para o seu comércio",
-    intro: "Organize as vendas do balcão e a emissão fiscal em um único fluxo. Conheça os recursos de PDV do EmitaGo e confirme a compatibilidade do seu equipamento Smart POS antes de contratar.",
+    intro: "Organize as vendas do balcão e a emissão fiscal em um único fluxo. Conheça os recursos de PDV do EmitaGo e confirme a compatibilidade do seu equipamento Smart POS antes de contratar. Não cobramos taxa de implementação.",
     benefits: [
       "PDV online integrado à rotina de emissão de NFC-e",
       "Fluxo de vendas e documentos fiscais centralizados",
       "Acesso em dispositivos e Smart POS Android compatíveis",
       "Gestão de produtos e informações fiscais conforme os recursos disponíveis",
-      "Preço pré-pago por CNPJ ativo, sem fidelidade"
+      "Preço pré-pago por CNPJ ativo, sem fidelidade e sem taxa de implementação"
     ],
     audience: [
       "Lojas e varejistas",
@@ -87,7 +87,8 @@ export const solutionPages: SolutionPage[] = [
     faq: [
       { question: "O EmitaGo funciona em qualquer Smart POS?", answer: "A compatibilidade depende do equipamento, do sistema operacional e da configuração da operação. Confirme o modelo com a equipe antes de contratar." },
       { question: "O PDV permite emitir NFC-e?", answer: "O EmitaGo oferece recursos de PDV integrados à emissão de NFC-e, conforme a configuração fiscal e a disponibilidade da integração." },
-      { question: "Quanto custa o PDV com NFC-e?", answer: "O preço é R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês para empresas com mais de 5 CNPJs. O mês de uso é pré-pago, sem fidelidade; consulte as condições vigentes." }
+      { question: "Quanto custa o PDV com NFC-e?", answer: "O preço é R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês para empresas com mais de 5 CNPJs. O mês de uso é pré-pago, sem fidelidade; consulte as condições vigentes. Não cobramos taxa de implementação." },
+      { question: "Há taxa de implementação para usar o PDV ou Smart POS?", answer: "Não cobramos taxa de implementação. Antes de contratar, confirme com a equipe a compatibilidade do modelo Smart POS e a configuração necessária para sua operação." }
     ],
     relatedSlugs: ["nfce-varejo", "nfe-passo-a-passo"]
   },
@@ -135,9 +136,9 @@ export const solutionPages: SolutionPage[] = [
     slug: "cte",
     title: "CTe e CTeOS — Documentos de Transporte",
     seoTitle: "Emissor de CT-e Online para Transportadoras | EmitaGo",
-    description: "Emita CT-e e CT-e OS online para transportadoras. Integre a rotina com MDF-e e CIOT, com emissão ilimitada no mês ativo do CNPJ.",
+    description: "Emita CT-e e CT-e OS online para transportadoras. Integre a rotina com MDF-e e CIOT, com emissão ilimitada no mês ativo do CNPJ e sem taxa de implementação.",
     h1: "Emissor de CT-e online para transportadoras",
-    intro: "Centralize a emissão de CT-e e CT-e OS, organize os dados da prestação e conecte a rotina com MDF-e e CIOT. No EmitaGo, CT-e e MDF-e têm emissão ilimitada no mês ativo do CNPJ, e a plataforma também oferece recursos relacionados ao CIOT.",
+    intro: "Centralize a emissão de CT-e e CT-e OS, organize os dados da prestação e conecte a rotina com MDF-e e CIOT. No EmitaGo, CT-e e MDF-e têm emissão ilimitada no mês ativo do CNPJ, e a plataforma também oferece recursos relacionados ao CIOT. Não cobramos taxa de implementação.",
     benefits: ["Emissão online de CT-e e CT-e OS", "CT-e e MDF-e ilimitados no mês ativo do CNPJ", "Cadastro de tomadores e participantes da prestação", "Integração operacional com MDF-e e rotinas de CIOT", "Calculadora da ANTT disponível no sistema", "Organização de documentos fiscais e acesso online para a equipe"],
     audience: ["Transportadoras e ETCs", "Transportadores de cargas", "Operadores logísticos", "Empresas que realizam transporte rodoviário remunerado"],
     steps: ["Cadastre a transportadora, os participantes e os dados necessários.", "Configure os dados fiscais e o certificado digital.", "Informe remetente, destinatário, tomador, percurso e valores.", "Revise a tributação e transmita o CT-e à SEFAZ.", "Acompanhe a autorização e organize a vinculação ao MDF-e quando aplicável."],
@@ -147,7 +148,8 @@ export const solutionPages: SolutionPage[] = [
       { question: "O CT-e é ilimitado no EmitaGo?", answer: "Sim. A emissão de CT-e e MDF-e é ilimitada durante o mês em que o CNPJ estiver ativo no EmitaGo." },
       { question: "O EmitaGo também oferece CIOT?", answer: "Sim. O EmitaGo também oferece recursos relacionados ao CIOT. Consulte a equipe para conhecer a disponibilidade para sua operação." },
       { question: "O sistema possui calculadora da ANTT?", answer: "Sim. O EmitaGo disponibiliza uma calculadora da ANTT para apoiar a conferência do piso mínimo de frete. A calculadora não substitui o registro do CIOT nem a consulta às regras oficiais." },
-      { question: "Quanto custa o EmitaGo para transportadoras?", answer: "O plano custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs, com pagamento antecipado. Inclui emissão ilimitada de CT-e e MDF-e durante o mês pago. O EmitaGo também oferece recursos relacionados ao CIOT." }
+      { question: "Quanto custa o EmitaGo para transportadoras?", answer: "O plano custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs, com pagamento antecipado. Inclui emissão ilimitada de CT-e e MDF-e durante o mês pago. O EmitaGo também oferece recursos relacionados ao CIOT. Não cobramos taxa de implementação." },
+      { question: "Há taxa de implementação para começar?", answer: "Não. A contratação do EmitaGo não tem taxa de implementação. O plano é pré-pago por CNPJ ativo e mês de uso." }
     ],
     relatedSlugs: ["ciot-para-todos-2026-o-que-mudou", "como-emitir-cte-transportadora-passo-a-passo", "mdfe-como-emitir-e-encerrar-manifesto", "calculadora-antt-piso-minimo-frete-como-calcular", "manifesto-de-carga-o-que-e-para-que-serve", "como-emitir-manifesto-de-carga-online", "manifesto-de-carga-encerramento-e-consulta", "emissor-de-manifesto-de-carga-para-transportadora", "cte-transporte", "cte-os-modelo-67", "mdfe-frota"]
   },

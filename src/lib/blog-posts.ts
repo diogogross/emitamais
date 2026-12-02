@@ -1,5 +1,6 @@
 import { transportBlogPosts } from "./transport-blog-posts";
 import { sefazStatusBlogPosts } from "./sefaz-status-blog-post";
+import { smartPosBlogPosts } from "./smart-pos-blog-post";
 
 export type BlogSection =
   | { type: "paragraph"; text: string }
@@ -25,6 +26,7 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   ...transportBlogPosts,
   ...sefazStatusBlogPosts,
+  ...smartPosBlogPosts,
 {
   "slug": "simples-nacional-2027-resolucao-cgsn-196",
   "category": "Notas Fiscais",

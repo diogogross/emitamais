@@ -238,7 +238,9 @@ function ArticlePage() {
   // Connect informational searches to the matching commercial solution without
   // forcing unrelated certificate or general-interest articles into a sales path.
   const slug = post.slug.toLowerCase();
-  const solutionCta = slug.includes("sefaz-fora-do-ar")
+  const solutionCta = slug.includes("smart-pos")
+    ? { href: "/solucoes/pdv-smart-pos", label: "Conheça o PDV com NFC-e e Smart POS", description: "Veja os recursos de PDV e NFC-e do EmitaGo e confirme a compatibilidade do seu equipamento Smart POS antes de contratar." }
+    : slug.includes("sefaz-fora-do-ar")
     ? { href: "/solucoes/sistema-notas-fiscais", label: "Conheça o emissor de notas fiscais EmitaGo", description: "Organize a emissão de NF-e, NFC-e, NFS-e e documentos de transporte em uma plataforma online. Consulte a cobertura e os recursos para sua operação." }
     : slug.includes("contra-nota")
     ? { href: "/solucoes/nfe", label: "Conheça o emissor de NF-e", description: "Veja como emitir NF-e de entrada e organizar os documentos fiscais da sua empresa." }
