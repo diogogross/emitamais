@@ -9,7 +9,7 @@ export const smartPosBlogPosts: BlogPost[] = [
     date: "02 Dec 2026",
     updatedAt: "02 Dec 2026",
     readMin: 6,
-    image: "/images/blog/nfce-ibs-cbs-varejo.svg",
+    image: "/images/blog/ibs-nfce-varejo.svg",
     author: "Equipe EmitaGo",
     content: [
       {
