@@ -45,6 +45,9 @@ const RELATED_POST_SLUGS: Record<string, string[]> = {
   "danfe-nfe-o-que-e-para-que-serve-e-como-consultar": ["xml-nfe-o-que-e-como-baixar-e-guardar", "rejeicao-nfe-como-identificar-e-corrigir", "cfop-na-nfe-o-que-e-como-escolher"],
   
 
+  "sefaz-fora-do-ar-o-que-fazer": ["sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho", "organizar-emissao-notas-fiscais-evitar-atrasos", "nfe-passo-a-passo"],
+  "sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho": ["sefaz-fora-do-ar-o-que-fazer", "organizar-emissao-notas-fiscais-evitar-atrasos", "nfe-passo-a-passo"],
+  "organizar-emissao-notas-fiscais-evitar-atrasos": ["sefaz-fora-do-ar-o-que-fazer", "sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho", "como-emitir-nfe-passo-a-passo-2027"],
   "rejeicao-nfe-como-identificar-e-corrigir": ["nfe-passo-a-passo", "cancelamento-nfe", "carta-correcao-eletronica"],
   "xml-nfe-o-que-e-como-baixar-e-guardar": ["danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "nfe-passo-a-passo", "manifestacao-destinatario"],
   "cfop-na-nfe-o-que-e-como-escolher": ["nota-fiscal-devolucao-como-emitir-nfe", "nfe-passo-a-passo", "como-emitir-nota-fiscal-simples-nacional-2027"],
