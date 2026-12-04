@@ -162,6 +162,26 @@ export const sefazStatusBlogPosts: BlogPost[] = [
       },
       {
         type: "heading",
+        text: "Organize a emissão depois que o serviço voltar"
+      },
+      {
+        type: "paragraph",
+        text: "Quando a autorização normalizar, retome as emissões consultando primeiro os documentos que ficaram sem resposta. Confira recibos e protocolos, trate rejeições individualmente e evite gerar novas notas para operações que já tenham documento autorizado. Uma fila de pendências e um histórico acessível ajudam a equipe a retomar o faturamento com mais segurança."
+      },
+      {
+        type: "paragraph",
+        text: "Se sua empresa busca centralizar a rotina de documentos fiscais, conheça o [EmitaGo — sistema online para emissão de notas fiscais](https://www.emitago.com.br/solucoes/sistema-notas-fiscais). A plataforma reúne soluções para NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e, conforme os recursos disponíveis para cada operação. O EmitaGo não elimina a dependência da SEFAZ ou da prefeitura e não promete autorização durante uma indisponibilidade; ele pode ajudar a organizar a emissão, consultar retornos e acompanhar a rotina fiscal."
+      },
+      {
+        type: "heading",
+        text: "Conteúdos relacionados"
+      },
+      {
+        type: "paragraph",
+        text: "Leia também: [SEFAZ instável: como emitir nota fiscal e evitar retrabalho](https://www.emitago.com.br/blog/sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho) e [como organizar a emissão de notas fiscais e evitar atrasos](https://www.emitago.com.br/blog/organizar-emissao-notas-fiscais-evitar-atrasos)."
+      },
+      {
+        type: "heading",
         text: "Perguntas frequentes"
       },
       {
