@@ -1,0 +1,71 @@
+import type { BlogPost } from "./blog-posts";
+
+export const sefazSupportBlogPosts: BlogPost[] = [
+  {
+    slug: "sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho",
+    category: "Notas Fiscais",
+    title: "SEFAZ instável: como emitir nota fiscal e evitar retrabalho",
+    excerpt: "A autorização está lenta ou sem resposta? Veja como conferir a transmissão, consultar o status e organizar a emissão sem criar notas duplicadas.",
+    date: "4 Dec 2026",
+    updatedAt: "4 Dec 2026",
+    readMin: 7,
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "Quando a SEFAZ apresenta lentidão, a rotina de faturamento pode ficar parada: a nota demora para transmitir, o retorno não chega ou o sistema informa tempo esgotado. Nessa situação, o mais importante é descobrir se o documento foi recebido antes de repetir a emissão." },
+      { type: "paragraph", text: "A instabilidade do autorizador não significa necessariamente que a nota foi rejeitada. Em alguns casos, a solicitação pode ter sido processada, mas a resposta não retornou ao emissor. Por isso, siga uma sequência de conferência e mantenha o registro de cada tentativa." },
+      { type: "heading", text: "1. Confirme qual serviço está instável" },
+      { type: "paragraph", text: "Consulte o painel oficial do documento que está emitindo e verifique o autorizador da sua UF. NF-e, NFC-e e CT-e podem utilizar serviços diferentes; NFS-e pode depender do ambiente nacional ou da prefeitura. Um painel normal não descarta falhas locais ou em outro serviço." },
+      { type: "heading", text: "2. Confira o status antes de transmitir novamente" },
+      { type: "list", items: ["Guarde o horário e a mensagem completa apresentada pelo emissor.", "Se houver recibo, protocolo ou identificador de lote, use-o para consultar o processamento.", "Verifique se o documento consta como autorizado, rejeitado ou ainda pendente.", "Só faça nova tentativa conforme o status e a orientação do sistema; não crie outra nota para substituir uma transmissão sem resposta."] },
+      { type: "paragraph", text: "Esse cuidado ajuda a evitar duplicidade e divergências entre o faturamento, o XML e os controles internos. Se o sistema não permitir consultar a tentativa, acione o suporte com os dados técnicos, sem enviar senha ou chave privada do certificado." },
+      { type: "heading", text: "3. Diferencie falha de conexão, rejeição e indisponibilidade" },
+      { type: "list", items: ["Indisponibilidade: o serviço autorizador pode estar fora ou respondendo lentamente.", "Timeout: o emissor não recebeu resposta dentro do tempo esperado; não confirma sozinho que a solicitação falhou.", "Rejeição: a SEFAZ retornou uma regra ou dado que precisa ser corrigido.", "Falha local: internet, certificado, configuração fiscal ou comunicação do próprio emissor podem impedir a transmissão."] },
+      { type: "heading", text: "4. Quando usar contingência?" },
+      { type: "paragraph", text: "A contingência só deve ser utilizada quando estiver prevista para o modelo de documento e para a situação, com os requisitos e prazos aplicáveis. Não é uma solução genérica para qualquer erro. Consulte a documentação oficial, a orientação da sua UF ou município e a contabilidade antes de alterar o modo de emissão." },
+      { type: "heading", text: "Como um emissor online pode ajudar na retomada" },
+      { type: "paragraph", text: "Um sistema emissor organiza os dados fiscais, prepara e transmite documentos, registra retornos e facilita a consulta do histórico. Isso pode reduzir tarefas manuais e tornar a retomada mais organizada quando o autorizador volta a responder. Porém, nenhum emissor garante autorização durante uma indisponibilidade do órgão fiscal." },
+      { type: "paragraph", text: "No EmitaGo, a proposta é reunir a rotina de emissão de NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e em uma plataforma online, conforme a cobertura e os recursos disponíveis para cada operação. Conheça o [EmitaGo](https://www.emitago.com.br/solucoes/sistema-notas-fiscais) e avalie se ele atende ao fluxo fiscal da sua empresa." },
+      { type: "heading", text: "Checklist rápido para a equipe fiscal" },
+      { type: "list", items: ["Consultar o painel oficial do documento e autorizador correto.", "Registrar mensagem, horário e identificador da tentativa.", "Consultar a situação antes de reenviar.", "Não duplicar documentos autorizados.", "Acionar suporte com informações técnicas, sem compartilhar credenciais.", "Retomar a emissão seguindo o status confirmado e os procedimentos fiscais."] },
+      { type: "heading", text: "Leia também" },
+      { type: "paragraph", text: "Veja também nosso guia [SEFAZ fora do ar: como consultar a instabilidade e o que fazer](https://www.emitago.com.br/blog/sefaz-fora-do-ar-o-que-fazer) e o artigo [como organizar a emissão de notas para evitar atrasos](https://www.emitago.com.br/blog/organizar-emissao-notas-fiscais-evitar-atrasos)." },
+      { type: "heading", text: "Fontes oficiais" },
+      { type: "source", label: "Portal Nacional da NF-e — disponibilidade dos serviços", href: "https://www.nfe.fazenda.gov.br/portal/disponibilidade.aspx" },
+      { type: "source", label: "Portal Nacional do CT-e — disponibilidade dos serviços", href: "https://www.cte.fazenda.gov.br/portal/disponibilidade.aspx" },
+      { type: "source", label: "Portal Nacional da NFS-e", href: "https://www.gov.br/nfse/pt-br" }
+    ]
+  },
+  {
+    slug: "organizar-emissao-notas-fiscais-evitar-atrasos",
+    category: "Notas Fiscais",
+    title: "Como organizar a emissão de notas fiscais e evitar atrasos no faturamento",
+    excerpt: "Monte um fluxo simples para conferir cadastros, certificado, documentos pendentes e status de autorização, reduzindo retrabalho na rotina fiscal.",
+    date: "4 Dec 2026",
+    updatedAt: "4 Dec 2026",
+    readMin: 8,
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "Atrasos na emissão de notas fiscais nem sempre são causados pela SEFAZ. Cadastros incompletos, certificado vencido, falta de conferência dos pedidos e documentos sem acompanhamento também podem travar o faturamento." },
+      { type: "paragraph", text: "Uma rotina fiscal organizada não elimina rejeições ou instabilidades externas, mas ajuda a identificar problemas mais cedo, distribuir responsabilidades e retomar as operações com menos retrabalho." },
+      { type: "heading", text: "1. Padronize os dados antes de emitir" },
+      { type: "list", items: ["Mantenha os dados de clientes e fornecedores atualizados.", "Revise produtos, serviços, NCM, CFOP, unidade e tributação com apoio da contabilidade.", "Defina responsáveis por conferir pedidos e informações fiscais.", "Evite copiar dados antigos sem validar se continuam corretos para a operação."] },
+      { type: "heading", text: "2. Acompanhe o certificado digital" },
+      { type: "paragraph", text: "Registre a validade do certificado e planeje a renovação com antecedência. Confira também se ele está instalado ou conectado corretamente e se a pessoa responsável tem acesso autorizado. Nunca compartilhe senha ou chave privada por canais inseguros." },
+      { type: "heading", text: "3. Crie uma fila de documentos pendentes" },
+      { type: "paragraph", text: "Separe documentos em preparação, enviados aguardando retorno, autorizados e rejeitados. Essa classificação evita que uma nota sem resposta seja tratada como rejeitada ou que um documento autorizado seja emitido novamente." },
+      { type: "heading", text: "4. Tenha um procedimento para instabilidade" },
+      { type: "list", items: ["Consulte os painéis oficiais do documento e do autorizador.", "Registre horário, mensagem e número de recibo ou protocolo.", "Consulte a situação da tentativa antes de reenviar.", "Use contingência somente quando prevista e conforme as regras aplicáveis.", "Comunique vendas, expedição e financeiro sobre o status real do documento."] },
+      { type: "heading", text: "5. Faça uma conferência diária" },
+      { type: "paragraph", text: "No início ou no fim do expediente, confira documentos pendentes, rejeições que precisam de correção, notas autorizadas ainda não organizadas e certificados próximos do vencimento. Uma lista curta e recorrente costuma ser mais eficiente do que resolver tudo apenas quando o problema aparece." },
+      { type: "heading", text: "6. Centralize a rotina em um emissor" },
+      { type: "paragraph", text: "Um emissor online pode facilitar o acesso da equipe, concentrar a preparação dos documentos e manter o histórico das operações em um ambiente. Avalie se o sistema atende aos documentos que sua empresa utiliza, aos perfis de acesso e às necessidades de consulta e armazenamento." },
+      { type: "paragraph", text: "O EmitaGo oferece soluções para NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e. Conheça o [sistema EmitaGo](https://www.emitago.com.br/solucoes/sistema-notas-fiscais) e verifique os recursos adequados à sua empresa. O sistema não substitui a autorização da SEFAZ ou da prefeitura; ele ajuda a organizar o processo de emissão e acompanhamento." },
+      { type: "heading", text: "Checklist semanal de prevenção" },
+      { type: "list", items: ["Cadastros e parâmetros fiscais revisados.", "Certificado digital válido e acessível.", "Documentos pendentes conferidos.", "Rejeições tratadas e registradas.", "XMLs e protocolos organizados conforme a política da empresa.", "Equipe orientada sobre quem acionar em caso de falha."] },
+      { type: "heading", text: "Conteúdos relacionados" },
+      { type: "paragraph", text: "Se a emissão estiver travada, leia [SEFAZ instável: como emitir nota fiscal e evitar retrabalho](https://www.emitago.com.br/blog/sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho) e nosso guia [SEFAZ fora do ar: o que fazer](https://www.emitago.com.br/blog/sefaz-fora-do-ar-o-que-fazer)." }
+    ]
+  }
+];
