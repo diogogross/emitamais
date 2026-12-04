@@ -2,6 +2,7 @@ import { transportBlogPosts } from "./transport-blog-posts";
 import { sefazStatusBlogPosts } from "./sefaz-status-blog-post";
 import { smartPosBlogPosts } from "./smart-pos-blog-post";
 import { contraCteBlogPosts } from "./contra-cte-blog-posts";
+import { sefazSupportBlogPosts } from "./sefaz-support-blog-posts";
 
 export type BlogSection =
   | { type: "paragraph"; text: string }
@@ -29,6 +30,7 @@ export const blogPosts: BlogPost[] = [
   ...sefazStatusBlogPosts,
   ...smartPosBlogPosts,
   ...contraCteBlogPosts,
+  ...sefazSupportBlogPosts,
 {
   "slug": "simples-nacional-2027-resolucao-cgsn-196",
   "category": "Notas Fiscais",
