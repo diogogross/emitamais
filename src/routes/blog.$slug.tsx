@@ -85,6 +85,12 @@ const RELATED_POST_SLUGS: Record<string, string[]> = {
   "como-emitir-cte-subcontratacao-transportadora-2027": ["cte-subcontratacao-cbs-2027-o-que-muda", "subcontratada-ct-e-cbs-credito-2027", "cte-transporte"],
   "ibs-cbs-ct-e-subcontratacao-valor-liquido-2027": ["cte-subcontratacao-cbs-2027-o-que-muda", "subcontratada-ct-e-cbs-credito-2027", "ibs-cbs-cte-transporte-frete-2027"],
   "checklist-transportadora-subcontratacao-cbs-2027": ["cte-subcontratacao-cbs-2027-o-que-muda", "como-emitir-cte-subcontratacao-transportadora-2027", "cte-transporte"],
+  "contra-cte-o-que-e-quem-emite": ["contra-cte-quando-emitir-como-funciona", "cte-subcontratacao-redespacho-agenciamento-diferencas", "cte-normal-vs-contra-cte-diferenca"],
+  "contra-cte-quando-emitir-como-funciona": ["contra-cte-o-que-e-quem-emite", "cte-normal-vs-contra-cte-diferenca", "cte-subcontratacao-redespacho-agenciamento-diferencas"],
+  "cte-subcontratacao-redespacho-agenciamento-diferencas": ["contra-cte-o-que-e-quem-emite", "contra-cte-quando-emitir-como-funciona", "cte-normal-vs-contra-cte-diferenca"],
+  "reforma-tributaria-cte-subcontratacao-ibs-cbs": ["cte-ibs-cbs-2027-transportadoras", "contra-cte-quando-emitir-como-funciona", "cte-normal-vs-contra-cte-diferenca"],
+  "cte-normal-vs-contra-cte-diferenca": ["contra-cte-o-que-e-quem-emite", "contra-cte-quando-emitir-como-funciona", "cte-subcontratacao-redespacho-agenciamento-diferencas"],
+
 };
 
 const MONTHS: Record<string, number> = {
