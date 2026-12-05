@@ -34,8 +34,8 @@ export const blogPosts: BlogPost[] = [
 {
   "slug": "simples-nacional-2027-resolucao-cgsn-196",
   "category": "Notas Fiscais",
-  "title": "Simples Nacional 2027: mudanças da Resolução CGSN 196",
-  "excerpt": "Veja as novas regras para IBS e CBS, apuração por competência, receitas de contratos públicos, regime de caixa em 2026 e prazo da Defis 2027.",
+  "title": "Resolução CGSN 196/2026: o que muda no Simples em 2027 | EmitaGo",
+  "excerpt": "Resolução CGSN 196/2026: veja o que muda no Simples Nacional em 2027 — IBS, CBS, apuração por competência e prazo da Defis.",
   "date": "25 Nov 2026",
   "updatedAt": "25 Nov 2026",
   "readMin": 9,

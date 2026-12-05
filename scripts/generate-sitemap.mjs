@@ -8,6 +8,8 @@ const BLOG_SOURCE = path.join(ROOT, "src/lib/blog-posts.ts");
 const TRANSPORT_BLOG_SOURCE = path.join(ROOT, "src/lib/transport-blog-posts.ts");
 const CONTRA_CTE_BLOG_SOURCE = path.join(ROOT, "src/lib/contra-cte-blog-posts.ts");
 const SEFAZ_SUPPORT_BLOG_SOURCE = path.join(ROOT, "src/lib/sefaz-support-blog-posts.ts");
+const SEFAZ_STATUS_BLOG_SOURCE = path.join(ROOT, "src/lib/sefaz-status-blog-post.ts");
+const SMART_POS_BLOG_SOURCE = path.join(ROOT, "src/lib/smart-pos-blog-post.ts");
 const SITEMAP_PATH = path.join(ROOT, "public/sitemap.xml");
 const SITE_URL = "https://www.emitago.com.br";
 const SITEMAP_NAMESPACE = "http://www.sitemaps.org/schemas/sitemap/0.9";
@@ -151,11 +153,13 @@ function escapeXml(value) {
     .replaceAll("'", "&apos;");
 }
 
-const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSource, existingSitemap] = await Promise.all([
+const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSource, sefazStatusBlogSource, smartPosBlogSource, existingSitemap] = await Promise.all([
   readFile(BLOG_SOURCE, "utf8"),
   readFile(TRANSPORT_BLOG_SOURCE, "utf8"),
   readFile(CONTRA_CTE_BLOG_SOURCE, "utf8"),
   readFile(SEFAZ_SUPPORT_BLOG_SOURCE, "utf8"),
+  readFile(SEFAZ_STATUS_BLOG_SOURCE, "utf8"),
+  readFile(SMART_POS_BLOG_SOURCE, "utf8"),
   readFile(SITEMAP_PATH, "utf8"),
 ]);
 
@@ -164,6 +168,8 @@ const posts = [
   ...extractBlogPosts(transportBlogSource, TRANSPORT_BLOG_SOURCE, "transportBlogPosts"),
   ...extractBlogPosts(contraCteBlogSource, CONTRA_CTE_BLOG_SOURCE, "contraCteBlogPosts"),
   ...extractBlogPosts(sefazSupportBlogSource, SEFAZ_SUPPORT_BLOG_SOURCE, "sefazSupportBlogPosts"),
+  ...extractBlogPosts(sefazStatusBlogSource, SEFAZ_STATUS_BLOG_SOURCE, "sefazStatusBlogPosts"),
+  ...extractBlogPosts(smartPosBlogSource, SMART_POS_BLOG_SOURCE, "smartPosBlogPosts"),
 ];
 const staticUrls = readExistingStaticUrls(existingSitemap);
 const blogUrls = posts.map((post) => ({
