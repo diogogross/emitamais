@@ -38,14 +38,6 @@ import {
 } from "lucide-react";
 
 
-// Fotografias reais da Pexels (licença gratuita), escolhidas para cada mensagem da Hero.
-import heroSlide1 from "@/hero-slide1.webp";
-const heroPerson = heroSlide1;
-const heroPerson2 = "https://images.pexels.com/photos/21405528/pexels-photo-21405528.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
-const truckHero = "https://images.pexels.com/photos/15595843/pexels-photo-15595843.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
-const heroServicos = "https://images.pexels.com/photos/10318045/pexels-photo-10318045.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
-const heroMaquininha = "https://images.pexels.com/photos/8834118/pexels-photo-8834118.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
-const heroProduto = "https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
 
 
 
@@ -119,7 +111,7 @@ export const Route = createFileRoute("/")({
       { rel: "canonical", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "x-default", href: "https://www.emitago.com.br/" },
-      { rel: "preload", as: "image", href: heroPerson, imageSizes: "100vw", fetchpriority: "high" },
+      { rel: "preload", as: "image", href: "/images/hero-dashboard-desktop.jpg", imageSizes: "100vw", fetchpriority: "high" },
     ],
     scripts: [
       {
@@ -458,8 +450,7 @@ function Index() {
       </header>
 
       <main id="main-content">
-      {/* HERO SLIDER */}
-      <HeroSlider />
+      <HeroFixo />
 
 
       {/* CLIENTES marquee */}
@@ -1304,308 +1295,93 @@ function Index() {
   );
 }
 
-const HERO_SLIDE_COUNT = 6;
-
-function HeroSlider() {
-  const [i, setI] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const go = (n: number) => setI((n + HERO_SLIDE_COUNT) % HERO_SLIDE_COUNT);
-
-  useEffect(() => {
-    if (paused) return;
-    const t = setInterval(() => setI((v) => (v + 1) % HERO_SLIDE_COUNT), 6000);
-    return () => clearInterval(t);
-  }, [paused]);
-
+function HeroFixo() {
   return (
-    <section
-      className="relative w-full"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-    >
-      <div className="relative overflow-hidden">
-        {/* Top gradient for menu legibility */}
-        <div
-          className="pointer-events-none absolute inset-x-0 top-0 h-40 md:h-48 z-30"
-          style={{
-            background:
-              "linear-gradient(180deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.45) 55%, rgba(0,0,0,0) 100%)",
-          }}
-          aria-hidden="true"
-        />
-
-        {/* Slide (vertical transition via key change) */}
-        <div key={i} className="hero-slide-vertical">
-          {i === 0 ? <HeroSlide1 /> : i === 1 ? <HeroSlide2 /> : i === 2 ? <HeroSlide3 /> : i === 3 ? <HeroSlide4 /> : i === 4 ? <HeroSlide5 /> : <HeroSlide6 />}
-        </div>
-
-        {/* Controles do carrossel: dots + pausa acessível */}
-        <div className="absolute right-4 md:right-6 top-1/2 -translate-y-1/2 flex flex-col items-center justify-center gap-3 z-30">
-          <button
-            type="button"
-            onClick={() => setPaused((value) => !value)}
-            aria-label={paused ? "Continuar apresentação automática" : "Pausar apresentação automática"}
-            className="grid place-items-center w-9 h-9 rounded-full bg-black/35 backdrop-blur border border-white/15 text-white text-xs font-semibold hover:bg-black/55 transition"
-          >
-            {paused ? "▶" : "Ⅱ"}
-          </button>
-          <div className="flex flex-col items-center justify-center gap-2">
-            {Array.from({ length: HERO_SLIDE_COUNT }).map((_, idx) => (
-              <button
-                key={idx}
-                type="button"
-                onClick={() => setI(idx)}
-                aria-label={`Ir para slide ${idx + 1}`}
-                aria-current={idx === i ? "true" : undefined}
-                className={`w-6 rounded-full transition-all ${
-                  idx === i ? "h-10 bg-primary-glow" : "h-6 bg-white/40 hover:bg-white/60"
-                }`}
-              />
-            ))}
-          </div>
-        </div>
-
-      </div>
-
-    </section>
-
-  );
-}
-
-function HeroFullBleed({
-  image,
-  alt,
-  eyebrow,
-  title,
-  titleAccent,
-  description,
-  ctaLabel,
-  ctaHref,
-  ctaTo,
-  secondaryLabel,
-  secondaryHref,
-  stats,
-  eager = false,
-  imagePosition = "center",
-}: {
-  image: string;
-  alt: string;
-  eyebrow: string;
-  title: string;
-  titleAccent: string;
-  description: string;
-  ctaLabel: string;
-  ctaHref?: string;
-  ctaTo?: string;
-  secondaryLabel: string;
-  secondaryHref: string;
-  stats: [string, string][];
-  eager?: boolean;
-  imagePosition?: string;
-}) {
-  const CtaEl: any = "a";
-  const isExternalCta = (ctaHref || WHATSAPP_URL).startsWith("http");
-  const ctaProps: any = {
-    href: ctaHref || WHATSAPP_URL,
-    ...(isExternalCta ? { target: "_blank", rel: "noopener noreferrer" } : {}),
-  };
-  return (
-    <div className="relative overflow-hidden h-[560px] md:h-[600px] animate-fade-in bg-[oklch(0.16_0.08_295)]">
-      {/* The image remains inside the slide on every viewport. On mobile it stays in the visual composition instead of entering normal flow. */}
-      <img
-        src={image}
-        srcSet={image.includes("images.pexels.com") ? `${image.replace("w=1280", "w=640")} 640w, ${image} 1280w` : undefined}
-        sizes="100vw"
-        alt={alt}
-        {...(eager
-          ? { fetchPriority: "high" as const, decoding: "async" as const }
-          : { loading: "lazy" as const, decoding: "async" as const })}
-        width={1920}
-        height={1088}
-        className="absolute inset-0 w-full h-full object-cover"
-        style={{ objectPosition: imagePosition, filter: "brightness(1.12) saturate(1.06)" }}
-      />
-      <div
-        className="absolute inset-0"
-        style={{
-          background:
-            "linear-gradient(90deg, rgba(13,8,25,0.94) 0%, rgba(13,8,25,0.84) 29%, rgba(13,8,25,0.58) 48%, rgba(13,8,25,0.14) 72%, rgba(13,8,25,0) 100%), linear-gradient(0deg, rgba(13,8,25,0.20) 0%, transparent 34%)",
-        }}
-        aria-hidden="true"
-      />
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-14 pt-28 pb-8 md:py-14 flex flex-col justify-start md:justify-end h-[560px] md:h-[600px] md:max-w-none">
-        <div className="md:max-w-3xl">
-          <div className="mb-3 text-[11px] md:text-sm uppercase tracking-[0.20em] md:tracking-[0.24em] font-semibold text-white/80">
-            {eyebrow}
-          </div>
-          <h1 className="font-display text-[2rem] md:text-5xl lg:text-6xl font-bold leading-[1.04] text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.65)] max-w-[22rem] md:max-w-none">
-            {title} <span className="gradient-text">{titleAccent}</span>
-          </h1>
-          <p className="mt-4 text-sm md:text-base text-white/90 max-w-xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.7)]">
-            {description}
-          </p>
-          <div className="mt-5 md:mt-6 flex flex-wrap items-center gap-3 md:gap-4">
-            <CtaEl
-              {...ctaProps}
-              className="group inline-flex items-center gap-2 rounded-full px-5 md:px-6 py-3 text-sm font-semibold text-accent-foreground transition hover:scale-[1.02]"
-              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
-            >
-              {ctaLabel}
-              <ArrowUpRight className="w-4 h-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </CtaEl>
-            <a href={secondaryHref} className="inline-flex items-center gap-2 text-sm font-medium text-white/95 hover:text-white">
-              {secondaryLabel} <ArrowRight className="w-4 h-4" />
-            </a>
-          </div>
-          <div className="mt-5 md:mt-6 hidden sm:flex flex-wrap gap-5 md:gap-7 text-sm">
-            {stats.map(([n, l]) => (
-              <div key={l}>
-                <div className="font-display text-xl md:text-2xl font-bold gradient-text">{n}</div>
-                <div className="text-[10px] md:text-xs uppercase tracking-widest text-white/75 mt-1">{l}</div>
+    <>
+      <section className="relative w-full" aria-label="EmitaGo — emissor de notas fiscais online">
+        <div className="mx-auto w-full max-w-7xl px-5 md:px-6 pt-28 md:pt-36 pb-10 md:pb-14">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <div>
+              <div className="mb-4 text-[11px] md:text-sm uppercase tracking-[0.24em] font-semibold text-white/70">
+                Emissor fiscal online
               </div>
-            ))}
+              <h1 className="font-display text-4xl md:text-5xl lg:text-[3.4rem] font-bold leading-[1.05] text-white">
+                Emissor de NF-e online <span className="gradient-text">a partir de R$ 60/CNPJ</span>
+              </h1>
+              <p className="mt-5 text-base md:text-lg text-white/85 max-w-xl">
+                NF-e, NFS-e, NFC-e, CT-e, MDF-e, CIOT e contra-CT-e em um só painel. Funciona no
+                computador, no celular e na máquina de cartão como PDV. Pré-pago, sem fidelidade.
+              </p>
+              <div className="mt-7 flex flex-wrap items-center gap-3 md:gap-4">
+                <Link
+                  to="/planos"
+                  className="group inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold text-accent-foreground transition hover:scale-[1.02]"
+                  style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+                >
+                  Começar agora
+                  <ArrowUpRight className="w-4 h-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </Link>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  Falar no WhatsApp
+                </a>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="glass-card p-2 glow-ring">
+                <img
+                  src="/images/hero-dashboard-desktop.jpg"
+                  alt="Painel do sistema EmitaGo no computador"
+                  decoding="async"
+                  width={665}
+                  height={629}
+                  className="hidden md:block w-full rounded-xl"
+                />
+                <img
+                  src="/images/hero-dashboard-mobile.jpg"
+                  alt="Painel do sistema EmitaGo no celular"
+                  decoding="async"
+                  width={752}
+                  height={1388}
+                  className="md:hidden w-full max-w-[320px] mx-auto rounded-xl max-h-[430px] object-cover object-top"
+                />
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+
+      {/* BENEFÍCIOS */}
+      <section className="relative w-full border-y border-white/10 bg-black/20" aria-label="Benefícios do EmitaGo">
+        <div className="mx-auto w-full max-w-7xl px-5 md:px-6 py-6 md:py-8">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
+            {[
+              { icon: Briefcase, title: "Vários CNPJs em um só painel", desc: "Gerencie múltiplos CNPJs no mesmo painel." },
+              { icon: Zap, title: "Emissão ilimitada no mês pago", desc: "Emissão ilimitada de notas no mês pago para cada CNPJ ativo." },
+              { icon: Headphones, title: "Suporte humano das 07h às 00h", desc: "Atendimento humano, sem chatbot." },
+              { icon: ShieldCheck, title: "Pré-pago, sem fidelidade", desc: "Pague apenas pelos meses em que precisar emitir." },
+            ].map(({ icon: Icon, title, desc }) => (
+              <li key={title} className="flex items-start gap-3">
+                <span
+                  className="shrink-0 w-10 h-10 rounded-xl grid place-items-center"
+                  style={{ background: "var(--gradient-primary)" }}
+                >
+                  <Icon className="w-5 h-5 text-white" />
+                </span>
+                <span>
+                  <span className="block font-semibold text-white">{title}</span>
+                  <span className="block text-sm text-white/70 mt-0.5">{desc}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </>
   );
 }
-
-function HeroSlide1() {
-  return (
-    <HeroFullBleed
-      image={heroPerson}
-      alt="Empresário trabalhando em notebook em ambiente profissional iluminado"
-      eyebrow="Plataforma completa de emissão fiscal"
-      title="Emissor de NF-e online"
-      titleAccent="a partir de R$ 60/CNPJ"
-      description="Emita NF-e para produtos, NFC-e para o varejo e NFS-e para serviços, além de documentos de transporte, em um único sistema online. Integração com mais de 1.600 municípios para NFS-e. Sistema pré-pago, com valores por CNPJ conforme a quantidade contratada."
-      ctaLabel="Conferir planos"
-      ctaHref="#planos"
-      secondaryLabel="Ver o produto"
-      secondaryHref="#produto"
-      stats={[
-        ["+1.600", "municípios NFSe"],
-        ["7", "documentos fiscais"],
-        ["Online", "emissão fiscal"],
-      ]}
-      eager
-      imagePosition="50% 35%"
-    />
-  );
-}
-
-function HeroSlide2() {
-  return (
-    <HeroFullBleed
-      image={heroPerson2}
-      alt="Profissional realizando atendimento online em escritório iluminado"
-      eyebrow="Certificado Digital A1 CPF e CNPJ"
-      title="Seu certificado digital"
-      titleAccent="por apenas R$ 129,90."
-      description="Emissão A1 CPF ou CNPJ 100% online por videoconferência, sem token, sem cartão e sem leitora. Pronto em minutos."
-      ctaLabel="Emitir por R$ 129,90"
-      ctaHref={WHATSAPP_URL}
-      secondaryLabel="Ver todos os modelos"
-      secondaryHref="/certificado-digital"
-      stats={[
-        ["R$ 129,90", "A1 CPF ou CNPJ"],
-        ["100%", "online"],
-        ["Minutos", "para receber"],
-      ]}
-    />
-  );
-}
-
-function HeroSlide3() {
-  return (
-    <HeroFullBleed
-      image={truckHero}
-      alt="Caminhão de carga trafegando por rodovia durante o dia"
-      eyebrow="Documentos de transporte"
-      title="Sua transportadora"
-      titleAccent="sem nota travada."
-      description="Emita CT-e e MDF-e ilimitados no mês ativo do CNPJ, consulte a calculadora da ANTT e utilize os recursos de CIOT com custo adicional. Tudo em um único sistema para sua operação de cargas."
-      ctaLabel="Começar agora"
-      ctaHref={WHATSAPP_URL}
-      secondaryLabel="Ver documentos"
-      secondaryHref="#documentos"
-      stats={[
-        ["CTe", "conhecimento de transporte"],
-        ["MDFe", "manifesto eletrônico"],
-        ["CIOT", "custo adicional"],
-      ]}
-    />
-  );
-}
-
-function HeroSlide4() {
-  return (
-    <HeroFullBleed
-      image={heroServicos}
-      alt="Profissional realizando atendimento de beleza em salão"
-      eyebrow="Nota Fiscal de Serviços"
-      title="NFSe integrada com"
-      titleAccent="+1.600 municípios."
-      description="Emita nota de serviço da sua cidade em segundos. Integração direta com a prefeitura, sem precisar acessar portal externo."
-      ctaLabel="Emitir NFSe agora"
-      ctaHref={WHATSAPP_URL}
-      secondaryLabel="Ver documentos"
-      secondaryHref="#documentos"
-      stats={[
-        ["+1.600", "municípios integrados"],
-        ["100%", "online"],
-        ["1 clique", "envio à prefeitura"],
-      ]}
-    />
-  );
-}
-
-function HeroSlide5() {
-  return (
-    <HeroFullBleed
-      image={heroMaquininha}
-      alt="Cliente realizando pagamento com cartão em um pequeno comércio"
-      eyebrow="Cupom fiscal na maquininha"
-      title="NFCe direto da"
-      titleAccent="sua maquininha."
-      description="Venda, receba e emita o cupom fiscal na mesma tela, com PDV integrado para Smart POS Android."
-      ctaLabel="Testar na maquininha"
-      ctaHref={WHATSAPP_URL}
-      secondaryLabel="Ver documentos"
-      secondaryHref="#documentos"
-      stats={[
-        ["Android", "smart POS"],
-        ["Pix", "cartão e boleto"],
-        ["WhatsApp", "envio automático"],
-      ]}
-    />
-  );
-}
-
-function HeroSlide6() {
-  return (
-    <HeroFullBleed
-      image={heroProduto}
-      alt="Equipe conferindo mercadorias em um centro de distribuição"
-      eyebrow="Nota Fiscal de Produto"
-      title="NFe autorizada em"
-      titleAccent="segundos."
-      description="Emissão de Nota Fiscal Eletrônica para venda de produtos, com envio direto à SEFAZ, XML pronto para a contabilidade e DANFE em PDF."
-      ctaLabel="Emitir NFe agora"
-      ctaHref={WHATSAPP_URL}
-      secondaryLabel="Ver documentos"
-      secondaryHref="#documentos"
-      stats={[
-        ["Autorização", "fluxo online"],
-        ["XML", "para contabilidade"],
-        ["DANFE", "em PDF"],
-      ]}
-    />
-  );
-}
-
-
-
-
-
