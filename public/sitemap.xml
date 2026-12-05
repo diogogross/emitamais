@@ -4,6 +4,9 @@
     <loc>https://www.emitago.com.br/</loc>
   </url>
   <url>
+    <loc>https://www.emitago.com.br/para-contadores</loc>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/solucoes/sistema-notas-fiscais</loc>
   </url>
   <url>
@@ -34,6 +37,9 @@
   </url>
   <url>
     <loc>https://www.emitago.com.br/solucoes/cte</loc>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/solucoes/cte-os</loc>
   </url>
   <url>
     <loc>https://www.emitago.com.br/solucoes/mdfe</loc>
@@ -94,7 +100,7 @@
   </url>
   <url>
     <loc>https://www.emitago.com.br/blog/nfe-passo-a-passo</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://www.emitago.com.br/blog/nfce-varejo</loc>
@@ -164,10 +170,11 @@
   </url>
   <url>
     <loc>https://www.emitago.com.br/blog/mei-nota-fiscal-pessoa-fisica-2027</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://www.emitago.com.br/blog/como-emitir-nfe-passo-a-passo-2027</loc>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://www.emitago.com.br/blog/emissao-nfse-empresas-padrao-nacional</loc>
@@ -240,6 +247,18 @@
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
+    <loc>https://www.emitago.com.br/blog/como-emitir-nota-fiscal-simples-nacional-2027</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-rs-2027</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/contra-nota-produtor-rural-rs-como-emitir</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/ciot-para-todos-2026-o-que-mudou</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
@@ -275,15 +294,59 @@
     <loc>https://www.emitago.com.br/blog/cte-os-modelo-67</loc>
   </url>
   <url>
-    <loc>https://www.emitago.com.br/blog/como-emitir-nota-fiscal-simples-nacional-2027</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://www.emitago.com.br/blog/cte-subcontratacao-cbs-2027-o-que-muda</loc>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
-    <loc>https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-rs-2027</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://www.emitago.com.br/blog/subcontratada-ct-e-cbs-credito-2027</loc>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
-    <loc>https://www.emitago.com.br/blog/contra-nota-produtor-rural-rs-como-emitir</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://www.emitago.com.br/blog/como-emitir-cte-subcontratacao-transportadora-2027</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/ibs-cbs-ct-e-subcontratacao-valor-liquido-2027</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/checklist-transportadora-subcontratacao-cbs-2027</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/contra-cte-o-que-e-quem-emite</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/contra-cte-quando-emitir-como-funciona</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/cte-subcontratacao-redespacho-agenciamento-diferencas</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/reforma-tributaria-cte-subcontratacao-ibs-cbs</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/cte-normal-vs-contra-cte-diferenca</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/organizar-emissao-notas-fiscais-evitar-atrasos</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/sefaz-fora-do-ar-o-que-fazer</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/como-emitir-nfce-na-smart-pos</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

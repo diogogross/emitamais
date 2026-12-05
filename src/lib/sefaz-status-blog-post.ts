@@ -4,8 +4,8 @@ export const sefazStatusBlogPosts: BlogPost[] = [
   {
     slug: "sefaz-fora-do-ar-o-que-fazer",
     category: "Notas Fiscais",
-    title: "SEFAZ está fora do ar? Como consultar a instabilidade e o que fazer",
-    excerpt: "Não consegue emitir nota fiscal? Aprenda a verificar se a falha está na SEFAZ, no emissor ou na sua conexão e veja como agir sem gerar documentos duplicados.",
+    title: "SEFAZ fora do ar? O que fazer e como consultar | EmitaGo",
+    excerpt: "SEFAZ fora do ar e você não consegue emitir nota? Veja como consultar a instabilidade, o que fazer e como emitir sem duplicar documentos.",
     date: "30 Nov 2026",
     updatedAt: "4 Dec 2026",
     readMin: 8,

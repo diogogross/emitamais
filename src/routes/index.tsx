@@ -71,12 +71,12 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "Emissor de Notas Fiscais Online: NF-e, NFS-e e CT-e | EmitaGo"
+        title: "Emissor de NF-e Online a partir de R$ 60/CNPJ | EmitaGo"
       },
       {
         name: "description",
         content:
-          "Emita NF-e, NFC-e, NFS-e, CT-e e MDF-e online. R$ 60/CNPJ até 5; R$ 40 acima de 5. Pré-pago, sem fidelidade.",
+          "Emita NF-e, NFC-e, NFS-e, CT-e e MDF-e online por R$ 60/CNPJ/mês até 5 CNPJs. Pré-pago, sem fidelidade e emissão ilimitada no mês pago.",
       },
       {
         name: "robots",
@@ -1300,6 +1300,7 @@ function Index() {
               <li><a href="#documentos" className="hover:text-white transition">Documentos fiscais</a></li>
               <li><a href="/solucoes/sistema-notas-fiscais" className="hover:text-white transition">Sistema de notas fiscais</a></li>
               <li><a href="#planos" className="hover:text-white transition">Planos</a></li>
+              <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
               <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
               <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
             </ul>
@@ -1503,8 +1504,8 @@ function HeroSlide1() {
       image={heroPerson}
       alt="Empresário trabalhando em notebook em ambiente profissional iluminado"
       eyebrow="Plataforma completa de emissão fiscal"
-      title="Sistema de notas fiscais online"
-      titleAccent="para sua empresa."
+      title="Emissor de NF-e online"
+      titleAccent="a partir de R$ 60/CNPJ"
       description="Emita NF-e para produtos, NFC-e para o varejo e NFS-e para serviços, além de documentos de transporte, em um único sistema online. Integração com mais de 1.600 municípios para NFS-e. Sistema pré-pago, com valores por CNPJ conforme a quantidade contratada."
       ctaLabel="Conferir planos"
       ctaHref="#planos"
