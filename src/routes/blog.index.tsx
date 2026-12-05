@@ -11,9 +11,7 @@ import {
 } from "lucide-react";
 import { blogPosts } from "@/lib/blog-posts";
 
-const blogCoverImage = blogPosts[0].image.startsWith("http")
-  ? blogPosts[0].image
-  : `https://www.emitago.com.br${blogPosts[0].image.startsWith("/") ? "" : "/"}${blogPosts[0].image}`;
+const blogCoverImage = "https://www.emitago.com.br/og-emita.png";
 
 export const Route = createFileRoute("/blog/")({
   head: () => ({
@@ -32,14 +30,20 @@ export const Route = createFileRoute("/blog/")({
       { property: "og:title", content: "Blog Fiscal — NFe, NFCe, CTe, MDFe e Certificado Digital A1" },
       { property: "og:description", content: "Artigos sobre Reforma Tributária 2027, IBS, CBS, NF-e, NFC-e, NFS-e, CT-e, MDF-e e Certificado Digital A1 para empresas e profissionais." },
       { property: "og:image", content: blogCoverImage },
-      { property: "og:image:alt", content: blogPosts[0].title },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "675" },
+      { property: "og:image:alt", content: "Blog Fiscal EmitaGo" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Blog Fiscal — EmitaGo" },
       { name: "twitter:description", content: "Guias sobre IBS, CBS, Reforma Tributária 2027, NF-e, NFC-e, NFS-e, CT-e e MDF-e." },
       { name: "twitter:image", content: blogCoverImage },
-      { name: "twitter:image:alt", content: blogPosts[0].title },
+      { name: "twitter:image:alt", content: "Blog Fiscal EmitaGo" },
     ],
-    links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog" }],
+    links: [
+      { rel: "canonical", href: "https://www.emitago.com.br/blog" },
+      { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/blog" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://www.emitago.com.br/blog" },
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -297,7 +301,7 @@ function CategoryRow({
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src={p.image}
-                  alt={p.title}
+                  alt={p.imageAlt ?? p.title}
                   loading="lazy" decoding="async"
                   className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />

@@ -14,11 +14,8 @@ import indexCss from "../index.css?url";
 
 import { FloatingActions } from "../components/FloatingActions";
 import brandMark from "@/assets/emita-mark.svg";
-import ogImage from "@/assets/hero-person.webp";
 
-const absoluteOgImage = ogImage.startsWith("http")
-  ? ogImage
-  : `https://www.emitago.com.br${ogImage.startsWith("/") ? "" : "/"}${ogImage}`;
+const absoluteOgImage = "https://www.emitago.com.br/og-emita.png";
 
 function NotFoundComponent() {
   return (
@@ -42,7 +39,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -104,6 +101,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Emissor de Notas Fiscais Online com preço por CNPJ | EmitaGo" },
       { name: "twitter:description", content: "NFe, NFCe, NFSe, CTe, MDFe e CIOT online. Certificado Digital A1 CPF/CNPJ com emissão online." },
       { property: "og:image", content: absoluteOgImage },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "675" },
       { property: "og:image:alt", content: "EmitaGo — emissor de notas fiscais online" },
       { name: "twitter:image", content: absoluteOgImage },
       { name: "twitter:image:alt", content: "EmitaGo — emissor de notas fiscais online" },

@@ -174,7 +174,9 @@ const posts = [
 const staticUrls = readExistingStaticUrls(existingSitemap);
 const blogUrls = posts.map((post) => ({
   location: `${SITE_URL}/blog/${post.slug}`,
-  lastmod: post.modifiedDate,
+  // Toda URL de artigo passa a ter lastmod: data de atualização quando houver,
+  // senão a data de publicação (evita URLs sem lastmod no sitemap).
+  lastmod: post.modifiedDate ?? post.publishedDate,
 }));
 
 const allUrls = [...staticUrls, ...blogUrls];

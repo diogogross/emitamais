@@ -39,13 +39,21 @@ export const Route = createFileRoute("/certificado-digital")({
         content:
           "A1 CPF ou CNPJ com 12 meses de validade. Emitido em minutos por videochamada. Sem token, sem cartório.",
       },
+      { property: "og:image", content: "https://www.emitago.com.br/og-emita.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "675" },
+      { property: "og:image:alt", content: "EmitaGo — Certificado Digital A1 para CPF e CNPJ" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Certificado Digital A1 CPF/CNPJ por R$ 129,90" },
       { name: "twitter:description", content: "Emissão 100% online por videoconferência. 12 meses de validade." },
       { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
       { name: "twitter:image:alt", content: "EmitaGo — Certificado Digital A1 para CPF e CNPJ" },
     ],
-    links: [{ rel: "canonical", href: "https://www.emitago.com.br/certificado-digital" }],
+    links: [
+      { rel: "canonical", href: "https://www.emitago.com.br/certificado-digital" },
+      { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/certificado-digital" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://www.emitago.com.br/certificado-digital" },
+    ],
     scripts: [
       {
         type: "application/ld+json",

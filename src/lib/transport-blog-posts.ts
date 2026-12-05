@@ -13,6 +13,9 @@ export const transportBlogPosts: BlogPost[] = [
     updatedAt: "21 Nov 2026",
     readMin: 9,
     image: mdfeFrotaImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Frota de caminhões em uma estrada",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O CIOT ganhou ainda mais importância na rotina do transporte rodoviário de cargas em 2026. A ANTT ampliou o registro das operações remuneradas e publicou orientações específicas para geração, retificação, cancelamento e encerramento. Por isso, transportadoras, embarcadores e contratantes precisam revisar seus processos antes de iniciar cada viagem." },
@@ -63,6 +66,9 @@ export const transportBlogPosts: BlogPost[] = [
     updatedAt: "18 Nov 2026",
     readMin: 7,
     image: cteTransporteImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão de transporte rodoviário em uma estrada",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O Conhecimento de Transporte Eletrônico (CT-e) registra prestações de serviço de transporte de cargas. Para emitir corretamente, a transportadora precisa reunir os dados dos participantes, da carga, do percurso, dos valores e da tributação antes de transmitir o documento à SEFAZ." },
@@ -91,6 +97,9 @@ export const transportBlogPosts: BlogPost[] = [
     updatedAt: "18 Nov 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 798,
+    imageAlt: "Frota de caminhões em pátio de transportadora",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O Manifesto Eletrônico de Documentos Fiscais (MDF-e), conhecido no dia a dia como manifesto de carga ou simplesmente manifesto, organiza informações dos documentos fiscais vinculados a uma viagem. A emissão correta depende do tipo de operação, dos documentos que acompanham a carga e dos dados de veículo, condutor e percurso." },
@@ -117,6 +126,9 @@ export const transportBlogPosts: BlogPost[] = [
     updatedAt: "18 Nov 2026",
     readMin: 6,
     image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Interior da cabine de um caminhão em uma estrada",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A conferência do piso mínimo de frete faz parte da preparação de determinadas operações de transporte rodoviário remunerado de cargas. A calculadora da ANTT ajuda a estimar o valor mínimo conforme os parâmetros oficiais, mas o resultado depende dos dados informados e da tabela vigente." },
@@ -138,7 +150,7 @@ export const transportBlogPosts: BlogPost[] = [
     slug: "manifesto-de-carga-o-que-e-para-que-serve", category: "Transporte",
     title: "Manifesto de carga: o que é, para que serve e quando emitir",
     excerpt: "Entenda o que é o manifesto de carga, sua relação com MDF-e, CT-e, NF-e e CIOT e quais informações devem acompanhar a viagem.",
-    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 7, image: "https://images.unsplash.com/photo-1605902711622-cfb43c4437d1?auto=format&fit=crop&w=1200&q=80", author: "Equipe EmitaGo",
+    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 7, image: mdfeFrotaImage, imageWidth: 1200, imageHeight: 800, imageAlt: "Frota de caminhões em pátio de transportadora", author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "Manifesto de carga é o nome usado no dia a dia por transportadoras e motoristas para falar do Manifesto Eletrônico de Documentos Fiscais (MDF-e). Esse documento fiscal eletrônico reúne informações dos documentos fiscais vinculados a uma viagem e dados do transporte, conforme o tipo de operação e as regras aplicáveis." },
       { type: "heading", text: "Manifesto de carga e MDF-e são a mesma coisa?" },
@@ -158,8 +170,9 @@ export const transportBlogPosts: BlogPost[] = [
   {
     slug: "como-emitir-manifesto-de-carga-online", category: "Transporte",
     title: "Como emitir manifesto de carga online: passo a passo do MDF-e",
+    seoTitle: "Como emitir manifesto de carga online | EmitaGo",
     excerpt: "Veja como preparar os documentos, cadastrar veículo e motorista, preencher o MDF-e e acompanhar a autorização do manifesto de carga.",
-    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 8, image: "https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=1200&q=80", author: "Equipe EmitaGo",
+    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 8, image: "https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=1200&q=80", imageWidth: 1200, imageHeight: 800, imageAlt: "Pessoa trabalhando com notebook e documentos em um escritório", author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "Para emitir manifesto de carga online, a transportadora utiliza o MDF-e (Manifesto Eletrônico de Documentos Fiscais), documento fiscal eletrônico que organiza informações da viagem e os documentos vinculados à carga." },
       { type: "heading", text: "Antes de começar a emissão do manifesto" },
@@ -180,7 +193,7 @@ export const transportBlogPosts: BlogPost[] = [
     slug: "manifesto-de-carga-encerramento-e-consulta", category: "Transporte",
     title: "Como encerrar manifesto de carga e consultar o MDF-e",
     excerpt: "Saiba quando encerrar o manifesto de carga, por que o evento é importante e como consultar a situação do MDF-e após a viagem.",
-    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 6, image: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=80", author: "Equipe EmitaGo",
+    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 6, image: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=80", imageWidth: 1200, imageHeight: 801, imageAlt: "Ônibus rodoviário em uma estrada", author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O encerramento do manifesto de carga é o evento que informa ao ambiente fiscal que a viagem vinculada ao MDF-e foi concluída. Depois de finalizar a operação, a transportadora deve conferir os dados e registrar o evento de encerramento no momento e nas condições previstos pela legislação." },
       { type: "heading", text: "Por que encerrar o MDF-e?" },
@@ -197,8 +210,9 @@ export const transportBlogPosts: BlogPost[] = [
   {
     slug: "emissor-de-manifesto-de-carga-para-transportadora", category: "Transporte",
     title: "Emissor de manifesto de carga para transportadora: como escolher",
+    seoTitle: "Emissor de manifesto de carga: como escolher | EmitaGo",
     excerpt: "Compare os recursos importantes em um emissor de manifesto de carga: MDF-e, CT-e, CIOT, calculadora ANTT, autorização e controle de viagens.",
-    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 7, image: "https://images.unsplash.com/photo-1633409361618-c73427e4e206?auto=format&fit=crop&w=1200&q=80", author: "Equipe EmitaGo",
+    date: "18 Nov 2026", updatedAt: "18 Nov 2026", readMin: 7, image: "https://images.unsplash.com/photo-1633409361618-c73427e4e206?auto=format&fit=crop&w=1200&q=80", imageWidth: 1200, imageHeight: 1200, imageAlt: "Caminhão em uma estrada ao entardecer", author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "Um emissor de manifesto de carga é o sistema utilizado pela transportadora para preencher, assinar, transmitir e acompanhar o MDF-e. Ao escolher uma plataforma, vale avaliar também como ela se conecta à rotina de CT-e, CIOT, veículos, motoristas e documentos da viagem." },
       { type: "heading", text: "O que avaliar em um emissor de MDF-e?" },
@@ -218,10 +232,14 @@ export const transportBlogPosts: BlogPost[] = [
     slug: "cte-os-modelo-67",
     category: "Transporte",
     title: "CT-e OS modelo 67: guia para transporte de passageiros e outros serviços",
+    seoTitle: "CT-e OS modelo 67: guia de transporte | EmitaGo",
     excerpt: "Entenda quando emitir CT-e OS, a diferença para o CT-e modelo 57, os requisitos de credenciamento e os cuidados com o DACTE OS.",
     date: "18 Nov 2026",
     readMin: 8,
     image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 802,
+    imageAlt: "Ônibus rodoviário utilizado no transporte de passageiros",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O Conhecimento de Transporte Eletrônico para Outros Serviços (CT-e OS), modelo 67, é um documento fiscal eletrônico destinado a determinadas prestações de transporte que não são documentadas pelo CT-e de cargas modelo 57. Seu uso mais conhecido é no transporte fretado de pessoas, mas a legislação também prevê hipóteses específicas para transporte de valores e excesso de bagagem." },
@@ -261,11 +279,15 @@ export const transportBlogPosts: BlogPost[] = [
   "slug": "cte-subcontratacao-cbs-2027-o-que-muda",
   "category": "Transporte",
   "title": "Contra CT-e (CT-e de subcontratação) em 2027: CBS e crédito para transportadoras",
+  "seoTitle": "Contra CT-e em 2027: CBS e crédito | EmitaGo",
   "excerpt": "Entenda o que é Contra CT-e, quando ele se relaciona à subcontratação de frete e quais cuidados de documentação e CBS as transportadoras devem observar em 2027.",
   "date": "27 Nov 2026",
   "updatedAt": "27 Nov 2026",
   "readMin": 8,
   image: cteTransporteImage,
+  imageWidth: 1200,
+  imageHeight: 800,
+  imageAlt: "Caminhão de transporte rodoviário em uma estrada",
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -372,11 +394,15 @@ export const transportBlogPosts: BlogPost[] = [
   "slug": "subcontratada-ct-e-cbs-credito-2027",
   "category": "Transporte",
   "title": "Subcontratada precisa emitir CT-e em 2027 para a contratante aproveitar crédito de CBS?",
+  "seoTitle": "Subcontratada e o crédito de CBS no CT-e | EmitaGo",
   "excerpt": "Veja por que a documentação fiscal da subcontratação importa na apuração de créditos e quais condições precisam ser observadas em 2027.",
   "date": "27 Nov 2026",
   "updatedAt": "27 Nov 2026",
   "readMin": 7,
   image: cteTransporteImage,
+  imageWidth: 1200,
+  imageHeight: 800,
+  imageAlt: "Caminhão de transporte rodoviário em uma estrada",
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -474,11 +500,15 @@ export const transportBlogPosts: BlogPost[] = [
   "slug": "como-emitir-cte-subcontratacao-transportadora-2027",
   "category": "Transporte",
   "title": "Como emitir CT-e de subcontratação: dados e cuidados para 2027",
+  "seoTitle": "Como emitir CT-e de subcontratação | EmitaGo",
   "excerpt": "Passo a passo para transportadoras subcontratadas que precisam emitir CT-e, informar a contratante e referenciar o documento anterior.",
   "date": "27 Nov 2026",
   "updatedAt": "27 Nov 2026",
   "readMin": 7,
   image: cteTransporteImage,
+  imageWidth: 1200,
+  imageHeight: 800,
+  imageAlt: "Caminhão de transporte rodoviário em uma estrada",
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -590,11 +620,15 @@ export const transportBlogPosts: BlogPost[] = [
   "slug": "ibs-cbs-ct-e-subcontratacao-valor-liquido-2027",
   "category": "Transporte",
   "title": "CBS no CT-e de subcontratação: valor do frete, documento e crédito em 2027",
+  "seoTitle": "CBS no CT-e de subcontratação: frete e crédito | EmitaGo",
   "excerpt": "Entenda o valor líquido da prestação, o total do CT-e com IBS e CBS e como comparar valores entre a transportadora contratante e a subcontratada.",
   "date": "27 Nov 2026",
   "updatedAt": "27 Nov 2026",
   "readMin": 7,
   image: cteTransporteImage,
+  imageWidth: 1200,
+  imageHeight: 800,
+  imageAlt: "Caminhão de transporte rodoviário em uma estrada",
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -688,11 +722,15 @@ export const transportBlogPosts: BlogPost[] = [
   "slug": "checklist-transportadora-subcontratacao-cbs-2027",
   "category": "Transporte",
   "title": "Checklist 2027: como transportadoras devem se preparar para CT-e de subcontratação e CBS",
+  "seoTitle": "Checklist 2027: CT-e de subcontratação e CBS | EmitaGo",
   "excerpt": "Organize contratos, emissão de CT-e, recebimento de XML e conferência de crédito para a nova etapa tributária de 2027.",
   "date": "27 Nov 2026",
   "updatedAt": "27 Nov 2026",
   "readMin": 6,
   image: cteTransporteImage,
+  imageWidth: 1200,
+  imageHeight: 800,
+  imageAlt: "Caminhão de transporte rodoviário em uma estrada",
   "author": "Equipe EmitaGo",
   "content": [
     {

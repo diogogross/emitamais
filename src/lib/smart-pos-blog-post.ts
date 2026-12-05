@@ -5,11 +5,15 @@ export const smartPosBlogPosts: BlogPost[] = [
     slug: "como-emitir-nfce-na-smart-pos",
     category: "Notas Fiscais",
     title: "Como emitir NFC-e na Smart POS: o que conferir antes de contratar",
+    seoTitle: "Como emitir NFC-e na Smart POS | EmitaGo",
     excerpt: "Entenda a diferença entre uma maquininha tradicional e uma Smart POS Android e confira os requisitos para usar PDV e emitir NFC-e no equipamento.",
     date: "02 Dec 2026",
     updatedAt: "02 Dec 2026",
     readMin: 6,
-    image: "/images/blog/ibs-nfce-varejo.svg",
+    image: "/images/blog/ibs-cbs-nfce-varejo.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre NFC-e no varejo e os novos campos de IBS e CBS",
     author: "Equipe EmitaGo",
     content: [
       {
