@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -120,6 +120,13 @@ function toIsoDate(dateLabel: string): string {
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
+    // O padrão literal da rota ("/blog/$slug") vaza para o HTML no manifesto
+    // do roteador (TanStack Start) e o Google chegou a rastreá-lo como URL,
+    // gerando um 404 no Search Console. Um slug literal nunca é um artigo:
+    // redireciona para o índice do blog em vez de devolver 404.
+    if (params.slug === "$slug") {
+      throw redirect({ to: "/blog", statusCode: 301 });
+    }
     const post = getPostBySlug(params.slug);
     if (!post) throw notFound();
     return { post };

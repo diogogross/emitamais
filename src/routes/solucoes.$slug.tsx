@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowRight, Check, FileText } from "lucide-react";
 import { getSolutionBySlug, solutionPages } from "@/lib/solution-pages";
 import { blogPosts } from "@/lib/blog-posts";
@@ -26,6 +26,13 @@ const pricingFaq = [
 
 export const Route = createFileRoute("/solucoes/$slug")({
   loader: ({ params }) => {
+    // Mesmo caso do blog: o padrão literal "/solucoes/$slug" aparece no
+    // manifesto do roteador embutido no HTML das páginas de solução.
+    // Um slug literal nunca é uma solução: redireciona para a home,
+    // que lista todas as soluções.
+    if (params.slug === "$slug") {
+      throw redirect({ to: "/", statusCode: 301 });
+    }
     const page = getSolutionBySlug(params.slug);
     if (!page) throw notFound();
     return { page };
