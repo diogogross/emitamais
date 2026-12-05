@@ -16,11 +16,15 @@ export type BlogPost = {
   slug: string;
   category: "Notas Fiscais" | "Transporte" | "Certificado Digital";
   title: string;
+  seoTitle?: string;
   excerpt: string;
   date: string;
   updatedAt?: string;
   readMin: number;
   image: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  imageAlt?: string;
   author: string;
   content: BlogSection[];
 };
@@ -32,14 +36,157 @@ export const blogPosts: BlogPost[] = [
   ...contraCteBlogPosts,
   ...sefazSupportBlogPosts,
 {
+  "slug": "rejeicao-1115-ibs-cbs-nao-informado",
+  "category": "Notas Fiscais",
+  "title": "Rejeição 1115: IBS e CBS não informados na NF-e — o que fazer",
+  "seoTitle": "Rejeição 1115: IBS e CBS na NF-e | EmitaGo",
+  "excerpt": "Rejeição 1115 — Grupo IBSCBS não informado: entenda o que é, por que a cobrança em produção foi adiada e o que revisar na NF-e e na NFC-e.",
+  "date": "05 Dec 2026",
+  "updatedAt": "05 Dec 2026",
+  "readMin": 8,
+  "image": "/images/blog/nfe-rejeicao.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Ilustração sobre rejeição de NF-e e revisão de dados fiscais",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A rejeição 1115 é o retorno da SEFAZ quando a NF-e ou a NFC-e é transmitida sem o grupo IBSCBS, que reúne as informações do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços) de cada item. A mensagem é “Rejeição: Grupo IBSCBS não informado” e corresponde à regra de validação UB12-10 da Nota Técnica 2025.002-RTC, a norma que adapta a NF-e e a NFC-e à Reforma Tributária do consumo."
+    },
+    {
+      "type": "paragraph",
+      "text": "O ponto que mais gera confusão é o cronograma: a rejeição estava prevista para bloquear a autorização em produção a partir de 3 de agosto de 2026, mas a versão 1.51 da Nota Técnica, publicada em 1º de agosto de 2026, retirou essa data e passou a indicar a aplicação em produção como “implementação futura”, sem nova data definida. Ou seja, hoje a NF-e sem o grupo IBSCBS não é barrada pela regra UB12-10 em produção — mas a obrigação de preencher IBS e CBS continua valendo. Este guia explica o que está em vigor, o que foi adiado e o que revisar."
+    },
+    {
+      "type": "heading",
+      "text": "O que é a rejeição 1115"
+    },
+    {
+      "type": "paragraph",
+      "text": "A rejeição 1115 acontece quando o documento é transmitido sem o grupo IBSCBS em um item que deveria trazê-lo. O grupo reúne o enquadramento tributário e a base de cálculo comum do IBS e da CBS, com os detalhamentos próprios de cada tributo. A validação é a UB12-10, da Nota Técnica 2025.002-RTC, publicada no Portal Nacional da NF-e e aprovada pelo Ato Técnico Conjunto RFB/CGIBS nº 1/2026."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Código: 1115 — mensagem “Grupo IBSCBS não informado”.",
+        "Regra de validação: UB12-10, da Nota Técnica 2025.002-RTC.",
+        "Documentos atingidos: NF-e modelo 55 e NFC-e modelo 65.",
+        "O que falta no XML: o grupo IBSCBS de ao menos um item da nota.",
+        "Efeito: a nota não é autorizada enquanto a rejeição estiver ativa para aquela situação — é preciso corrigir os dados e transmitir novamente."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "A rejeição 1115 está bloqueando notas em produção?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não, no momento. A versão 1.51 da Nota Técnica 2025.002, publicada em 1º de agosto de 2026, tachou as datas de produção da regra UB12-10 e passou a indicar “implementação futura para produção”. O cronograma original previa a rejeição em produção para o Regime Normal (CRT 3) em notas emitidas a partir de 3 de agosto de 2026 e para Simples Nacional, MEI e demais regimes (CRT 1, 2 e 4) a partir de 4 de janeiro de 2027. As duas datas foram retiradas. As versões seguintes da Nota Técnica — 1.52, de 1º de outubro de 2026, e 1.53, de 30 de outubro de 2026 — não trouxeram uma nova data para a produção da UB12-10."
+    },
+    {
+      "type": "paragraph",
+      "text": "Em homologação, a regra já vale: desde 1º de julho de 2026, emissões de teste do Regime Normal sem o grupo IBSCBS são rejeitadas com o código 1115. Por isso, mesmo sem bloqueio em produção hoje, o ambiente de homologação é o lugar certo para validar se o emissor já preenche o grupo corretamente antes que uma nova data seja definida."
+    },
+    {
+      "type": "heading",
+      "text": "A obrigação de preencher IBS e CBS continua valendo"
+    },
+    {
+      "type": "paragraph",
+      "text": "O adiamento atinge apenas a trava automática na autorização, não a obrigação legal. O Ato Conjunto RFB/CGIBS nº 4/2026 manteve a obrigatoriedade de emitir NF-e e NFC-e com os campos de IBS e CBS para os fatos geradores ocorridos a partir de 3 de agosto de 2026. Na prática, uma nota autorizada sem o grupo não comprova, por si só, que todas as obrigações foram cumpridas — e a falta do destaque pode gerar autuação ou necessidade de correção posterior, conforme a norma aplicável."
+    },
+    {
+      "type": "paragraph",
+      "text": "As alíquotas de referência de 2026 para o destaque são 0,1% para o IBS estadual, 0% para o IBS municipal e 0,9% para a CBS. Os códigos de situação tributária e as classes de tributação do IBS e da CBS seguem as tabelas do Informe Técnico 2025.002. Confirme sempre o enquadramento da operação com a contabilidade, porque a alíquota efetiva e a classificação dependem do produto, da operação e do regime tributário do emitente."
+    },
+    {
+      "type": "heading",
+      "text": "Como corrigir a rejeição 1115 passo a passo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Leia o retorno da SEFAZ e confirme se o código é mesmo o 1115 e em qual item o grupo IBSCBS está ausente.",
+        "Atualize o emissor para o leiaute vigente da Nota Técnica 2025.002-RTC — sem a versão atualizada, o grupo nem aparece para preenchimento.",
+        "Revise o cadastro fiscal com a contabilidade: regime tributário (CRT), CST e classe de tributação (cClassTrib) de IBS e CBS por produto e operação.",
+        "Confira se o grupo IBSCBS está preenchido em todos os itens da nota, com base de cálculo e valores coerentes com a operação.",
+        "Teste a emissão em homologação antes de transmitir em produção e confirme que a nota foi autorizada, sem novas rejeições.",
+        "Transmita a nota corrigida e guarde o XML autorizado e o DANFE. Uma nota rejeitada não foi autorizada: não libere a mercadoria nem trate o documento como válido."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Preencher IBS e CBS com erro também pode rejeitar"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Nota Técnica deixa claro que as validações de IBS, CBS e Imposto Seletivo só são aplicadas quando os campos desses tributos são preenchidos — mas, uma vez preenchidos, valores, alíquotas e classificações inconsistentes podem gerar outras rejeições. Por isso, não basta “preencher qualquer valor” para passar na validação: a parametrização tributária precisa estar correta, e a conferência deve ser feita com a contabilidade antes da transmissão."
+    },
+    {
+      "type": "heading",
+      "text": "Rejeição 1115 x rejeição 1116"
+    },
+    {
+      "type": "paragraph",
+      "text": "A rejeição 1116 é a validação vizinha: ela cobra o grupo de monofasia (regra UB13-40) quando aplicável. Assim como a 1115, ela também voltou para “implementação futura” na versão 1.51 da Nota Técnica. As duas tratam de grupos novos da Reforma Tributária no item da nota, mas cobram informações diferentes — não confunda os códigos ao corrigir o retorno da SEFAZ."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Minha NF-e foi autorizada sem IBS e CBS. Está tudo certo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não necessariamente. A autorização confirma que o XML passou nas validações ativas no momento da transmissão, mas a obrigação de destacar IBS e CBS para fatos geradores a partir de 3 de agosto de 2026 continua valendo. Regularize o preenchimento com a contabilidade e acompanhe as atualizações da Nota Técnica."
+    },
+    {
+      "type": "heading",
+      "text": "A rejeição 1115 afeta o Simples Nacional e o MEI?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A data de produção prevista para Simples Nacional, MEI e demais regimes (CRT 1, 2 e 4), 4 de janeiro de 2027, também foi retirada pela versão 1.51 e passou para “implementação futura”. A obrigação de preencher os campos, conforme a legislação vigente, não foi adiada junto. Acompanhe o cronograma oficial, porque uma nova data pode ser definida."
+    },
+    {
+      "type": "heading",
+      "text": "Preciso trocar de emissor por causa da rejeição 1115?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Antes de trocar, confirme se o seu emissor já está atualizado para o leiaute da Nota Técnica 2025.002-RTC e se o cadastro tributário da empresa está parametrizado para IBS e CBS. Na maioria dos casos, a correção é atualização do sistema e revisão da parametrização — não uma troca de emissor. Ao avaliar um emissor, verifique se ele exibe o código e a mensagem retornados pela SEFAZ, permite localizar a nota, revisar os dados e consultar o status final. O EmitaGo oferece emissão online de NF-e modelo 55, com preço pré-pago de R$ 60,00 por CNPJ ativo em cada mês de uso, pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade."
+    },
+    {
+      "type": "heading",
+      "text": "Leitura complementar"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis — NF-e: Rejeição 1115 de IBS e CBS adiada, mas obrigação permanece",
+      "href": "https://www.contabeis.com.br/noticias/79337/nf-e-rejeicao-1115-de-ibs-e-cbs-adiada-mas-obrigacao-permanece/"
+    },
+    {
+      "type": "source",
+      "label": "Tax360 — NT 2025.002 v1.52: IBS/CBS em produção adiado",
+      "href": "https://www.tax360.com.br/conteudo/nt-nfe-nfce-2025-002-rtc-v152"
+    }
+  ]
+},
+{
   "slug": "simples-nacional-2027-resolucao-cgsn-196",
   "category": "Notas Fiscais",
   "title": "Resolução CGSN 196/2026: o que muda no Simples em 2027 | EmitaGo",
+  "seoTitle": "Resolução CGSN 196/2026: Simples Nacional 2027 | EmitaGo",
   "excerpt": "Resolução CGSN 196/2026: veja o que muda no Simples Nacional em 2027 — IBS, CBS, apuração por competência e prazo da Defis.",
   "date": "25 Nov 2026",
   "updatedAt": "25 Nov 2026",
   "readMin": 9,
   "image": "/images/blog/simples-nacional-cgsn-196-2027.svg",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -218,6 +365,8 @@ export const blogPosts: BlogPost[] = [
   "updatedAt": "16 Nov 2026",
   "readMin": 7,
   "image": "/images/blog/nfe-rejeicao.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -330,6 +479,8 @@ export const blogPosts: BlogPost[] = [
   "updatedAt": "16 Nov 2026",
   "readMin": 6,
   "image": "/images/blog/nfe-xml.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -451,6 +602,8 @@ export const blogPosts: BlogPost[] = [
   "updatedAt": "16 Nov 2026",
   "readMin": 6,
   "image": "/images/blog/nfe-danfe.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -570,6 +723,8 @@ export const blogPosts: BlogPost[] = [
   "updatedAt": "16 Nov 2026",
   "readMin": 7,
   "image": "/images/blog/nfe-cfop.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -688,6 +843,8 @@ export const blogPosts: BlogPost[] = [
   "updatedAt": "16 Nov 2026",
   "readMin": 7,
   "image": "/images/blog/nfe-devolucao.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
   "author": "Equipe EmitaGo",
   "content": [
     {
@@ -819,6 +976,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "14 Nov 2026",
     "readMin": 9,
     "image": "/images/blog/ibs-cbs-lucro-real-presumido.svg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -944,6 +1103,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/nfe-ibs-cbs-campos.svg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -1060,6 +1221,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "14 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/checklist-reforma-2027.svg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -1190,6 +1353,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "14 Nov 2026",
     "readMin": 9,
     "image": "/images/blog/simples-nacional-ibs-cbs.svg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -1301,6 +1466,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "14 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/pgdasd-fs12-competencia.svg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -1416,6 +1583,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "14 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/nfse-nacional-simples.svg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -1524,6 +1693,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "26 Nov 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 798,
+    imageAlt: "Pessoa trabalhando em um notebook com documentos fiscais sobre a mesa",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A Nota Fiscal Eletrônica (NF-e, modelo 55) é o documento digital utilizado para registrar operações com mercadorias, conforme as regras fiscais aplicáveis. A emissão ocorre em sistema emissor integrado ao ambiente autorizador da SEFAZ. A nota só pode ser tratada como autorizada depois do retorno oficial de autorização." },
@@ -1574,6 +1746,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "26 Nov 2026",
     readMin: 8,
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Cliente pagando no caixa de uma loja de varejo",
     author: "Equipe EmitaGo",
     content: [
       {
@@ -1687,6 +1862,9 @@ export const blogPosts: BlogPost[] = [
     date: "28 Dez 2025",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão de carga em uma estrada durante o transporte de mercadorias",
     author: "Equipe EmitaGo",
     content: [
       {
@@ -1746,6 +1924,9 @@ export const blogPosts: BlogPost[] = [
     date: "18 Dez 2025",
     readMin: 6,
     image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 1800,
+    imageAlt: "Frota de caminhões estacionada em pátio de transportadora",
     author: "Equipe EmitaGo",
     content: [
       {
@@ -1804,6 +1985,9 @@ export const blogPosts: BlogPost[] = [
     date: "10 Dez 2025",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 795,
+    imageAlt: "Profissional assinando um documento digital em um notebook",
     author: "Equipe EmitaGo",
     content: [
       {
@@ -1863,6 +2047,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "25 Nov 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Edifício comercial de escritórios em área urbana",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A Nota Fiscal de Serviço eletrônica (NFS-e) registra a prestação de serviços. Em 2026, é importante diferenciar as regras por enquadramento: o MEI prestador de serviços já utiliza o padrão nacional desde setembro de 2023; para microempresas (ME) e empresas de pequeno porte (EPP) optantes pelo Simples Nacional, a obrigatoriedade do padrão nacional passou a valer em 1º de novembro de 2026 nas prestações sujeitas à emissão." },
@@ -1898,6 +2085,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "14 Nov 2026",
     readMin: 6,
     image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Mesa de escritório com notebook, papéis e caneta",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A Carta de Correção Eletrônica (CC-e) é um evento vinculado a uma NF-e já autorizada, utilizado para corrigir determinadas informações permitidas pela legislação. Ela não substitui a nota original nem permite alterar livremente os dados da operação. Antes de emitir uma CC-e, confira as restrições do Ajuste SINIEF 07/05, do Manual de Orientação do Contribuinte e da SEFAZ competente." },
@@ -1934,6 +2124,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "24 Nov 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Mesa de trabalho com notebook e documentos em um escritório",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O cancelamento de uma Nota Fiscal Eletrônica (NF-e, modelo 55) não é uma simples exclusão do documento. A NF-e precisa ter sido autorizada pela SEFAZ e, em regra, o cancelamento depende de a mercadoria não ter circulado nem a prestação ter ocorrido. O prazo e o procedimento devem ser conferidos na legislação da unidade federada do emitente: não use um único prazo como se fosse igual em todo o Brasil." },
@@ -1979,6 +2172,9 @@ export const blogPosts: BlogPost[] = [
     date: "22 Jan 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 1799,
+    imageAlt: "Equipe reunida em uma sala de reunião de escritório",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A manifestação do destinatário é o mecanismo que permite ao comprador confirmar, desconhecer ou recusar uma NFe emitida contra o seu CNPJ. Além de obrigatória em vários setores, ela protege contra notas fraudulentas." },
@@ -2001,6 +2197,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "15 Nov 2026",
     readMin: 6,
     image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Aperto de mãos em uma reunião de negócios",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A Reforma Tributária do Consumo cria a CBS, de competência federal, e o IBS, compartilhado por estados e municípios. A transição não acontece de uma só vez: as regras tributárias, os leiautes dos documentos fiscais e as datas de obrigatoriedade têm cronogramas próprios. Por isso, empresas não devem tratar 2026 e 2027 como uma única virada nem presumir que todos os documentos seguem a mesma data." },
@@ -2052,6 +2251,9 @@ export const blogPosts: BlogPost[] = [
     date: "18 Fev 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Profissional em reunião de trabalho com notebook sobre a mesa",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O CIOT (Código Identificador da Operação de Transporte) é obrigatório sempre que uma empresa contrata um transportador autônomo (TAC) ou uma ETC para transporte rodoviário de cargas. Ele garante que o frete e os tributos sociais sejam registrados corretamente." },
@@ -2074,6 +2276,9 @@ export const blogPosts: BlogPost[] = [
     date: "09 Fev 2026",
     readMin: 4,
     image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Pessoa digitando em um notebook em ambiente de escritório",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O DAMDFe é a representação impressa do MDFe. Ele acompanha o veículo durante toda a viagem e é o primeiro documento pedido em barreira fiscal." },
@@ -2097,6 +2302,9 @@ export const blogPosts: BlogPost[] = [
     date: "30 Jan 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Cidade com prédios e trânsito ao entardecer",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O CTe globalizado permite emitir um único Conhecimento de Transporte para várias NFes do mesmo remetente e destinatário, na mesma viagem. Reduz burocracia e simplifica a apuração." },
@@ -2120,6 +2328,9 @@ export const blogPosts: BlogPost[] = [
     date: "20 Jan 2026",
     readMin: 6,
     image: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 844,
+    imageAlt: "Calculadora, papéis e caneta sobre uma mesa de trabalho",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "Todo transportador de carga precisa contratar seguros obrigatórios e informá-los no CTe. A ausência ou o preenchimento errado pode transferir para a transportadora prejuízos que seriam da seguradora." },
@@ -2142,6 +2353,9 @@ export const blogPosts: BlogPost[] = [
     date: "10 Jan 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Equipe de trabalho colaborando em um escritório",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O RNTRC é o cadastro da ANTT que autoriza empresas, cooperativas e autônomos a exercerem transporte rodoviário de cargas. Sem ele, não há emissão válida de CTe nem CIOT." },
@@ -2171,6 +2385,9 @@ export const blogPosts: BlogPost[] = [
     date: "16 Fev 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Mãos digitando em um notebook com a tela de um sistema",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O certificado em nuvem armazena a chave privada em servidores de alta segurança da Autoridade Certificadora. Você assina pelo celular ou navegador, sem precisar carregar token USB." },
@@ -2194,6 +2411,9 @@ export const blogPosts: BlogPost[] = [
     date: "07 Fev 2026",
     readMin: 4,
     image: "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Pessoa usando notebook e celular em uma mesa de trabalho",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O e-CNPJ representa a empresa e assina documentos em nome da pessoa jurídica. O e-CPF representa a pessoa física — inclusive o próprio empresário ou representante legal." },
@@ -2220,6 +2440,9 @@ export const blogPosts: BlogPost[] = [
     date: "28 Jan 2026",
     readMin: 4,
     image: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão em operação logística em uma estrada",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "Certificado vencido é sinônimo de operação parada: nem NFe, nem folha de pagamento, nem acesso ao e-CAC. A boa notícia é que a renovação pode ser 100% online quando feita dentro do prazo." },
@@ -2243,6 +2466,9 @@ export const blogPosts: BlogPost[] = [
     date: "18 Jan 2026",
     readMin: 4,
     image: "https://images.unsplash.com/photo-1566933293069-b55c7f326dd4?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Operação logística com carga em um centro de distribuição",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A revogação cancela a validade do certificado antes do prazo. É uma medida de segurança essencial em situações críticas — e uma vez feita, é irreversível." },
@@ -2265,6 +2491,9 @@ export const blogPosts: BlogPost[] = [
     date: "08 Jan 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão de carga em operação logística",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A procuração eletrônica no e-CAC permite que o contador acesse serviços da Receita Federal em nome da empresa, usando o próprio certificado dele — sem que você precise emprestar o seu." },
@@ -2295,6 +2524,8 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "26 Nov 2026",
     readMin: 6,
     image: "/images/blog/mei-nfse-govbr-2027.svg",
+    imageWidth: 1200,
+    imageHeight: 630,
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O MEI que presta serviços deve observar as regras específicas da Nota Fiscal de Serviço eletrônica (NFS-e). Desde 1º de setembro de 2023, a emissão de NFS-e pelo MEI ocorre no padrão nacional. A obrigação de emitir depende também de quem recebe o serviço: para tomador pessoa jurídica, a nota é obrigatória; para pessoa física, em regra, é facultativa, salvo quando solicitada pelo consumidor." },
@@ -2332,6 +2563,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "26 Nov 2026",
     readMin: 6,
     image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 900,
+    imageAlt: "Pessoa trabalhando em um escritório com notebook",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "As regras de emissão fiscal do MEI receberam novidades para 2027. Para operações com empresas (pessoas jurídicas), a emissão do documento fiscal continua obrigatória conforme a natureza da operação. Para vendas de produtos e serviços a consumidor final pessoa física, o Decreto nº 13.140/2026 prevê que a DASN-SIMEI poderá ser utilizada como documento fiscal eletrônico, observadas as deliberações do Comitê Gestor do Simples Nacional e a regulamentação operacional aplicável. Antes de usar a declaração no lugar de outro documento em uma operação específica, confira as orientações oficiais vigentes. Isso não elimina a necessidade de registrar corretamente a receita nem substitui obrigações em operações com empresas." },
@@ -2367,6 +2601,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "26 Nov 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Pessoa escrevendo em um caderno com um laptop sobre a mesa",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "Este artigo trata da preparação da empresa para emitir NF-e (modelo 55) em 2027: cadastro, credenciamento, certificado e revisão do sistema. Para acompanhar o fluxo completo de preenchimento e transmissão, consulte também nosso guia de como emitir NF-e online passo a passo." },
@@ -2409,6 +2646,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "25 Nov 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 801,
+    imageAlt: "Interior de escritório moderno com mesas e computadores",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A NFS-e de padrão nacional passou a ser obrigatória, a partir de 1º de novembro de 2026, para microempresas (ME) e empresas de pequeno porte (EPP) optantes pelo Simples Nacional nas prestações de serviços que exigem emissão de nota. A regra determina o uso do Emissor Nacional, pela aplicação Web ou por integração via API, conforme as orientações oficiais." },
@@ -2443,6 +2683,9 @@ export const blogPosts: BlogPost[] = [
     date: "22 Out 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão em uma estrada ao pôr do sol",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O Conhecimento de Transporte Eletrônico (CT-e, modelo 57) documenta prestações de serviço de transporte de cargas. A implantação da Reforma Tributária exige atenção aos leiautes fiscais e às informações relacionadas à CBS e ao IBS. Para transportadoras, preparar sistemas, cadastros e processos com antecedência ajuda a reduzir erros operacionais." },
@@ -2476,6 +2719,9 @@ export const blogPosts: BlogPost[] = [
     date: "22 Out 2026",
     readMin: 7,
     image: "https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 1800,
+    imageAlt: "Calculadora e documentos fiscais sobre uma mesa",
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A Reforma Tributária sobre o consumo cria dois tributos centrais: a CBS, de competência federal, e o IBS, compartilhado por estados e municípios. A transição acontece em etapas e exige mudanças em documentos eletrônicos e sistemas fiscais. O impacto concreto depende do regime tributário, da atividade e das regras técnicas vigentes para cada documento." },
@@ -2513,6 +2759,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 7,
     "image": "/images/blog/mei-limite-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -2598,6 +2846,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 6,
     "image": "/images/blog/mei-funcionarios-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -2675,6 +2925,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 6,
     "image": "/images/blog/mei-das-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -2755,6 +3007,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 7,
     "image": "/images/blog/mei-dasn-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -2841,6 +3095,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 7,
     "image": "/images/blog/mei-ibs-cbs-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -2921,6 +3177,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 6,
     "image": "/images/blog/mei-proporcional-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -2993,6 +3251,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "24 Nov 2026",
     "readMin": 7,
     "image": "/images/blog/mei-excesso-limite-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 675,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -3069,7 +3329,7 @@ export const blogPosts: BlogPost[] = [
 ,
 
   {
-    "slug":"nfse-ibs-cbs-calendario-prazos-2027","category":"Notas Fiscais","title":"NFS-e com IBS e CBS em 2027: calendário atualizado por tipo de serviço","excerpt":"Confira as datas oficiais para adequar a NFS-e ao IBS e à CBS em 2027 e entenda por que o prazo depende da operação.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":6,"image":"/images/blog/nfse-ibs-cbs-calendario-2027.svg","author":"Equipe EmitaGo",
+    "slug":"nfse-ibs-cbs-calendario-prazos-2027","category":"Notas Fiscais","title":"NFS-e com IBS e CBS em 2027: calendário atualizado por tipo de serviço", "seoTitle": "NFS-e com IBS e CBS em 2027: calendário | EmitaGo","excerpt":"Confira as datas oficiais para adequar a NFS-e ao IBS e à CBS em 2027 e entenda por que o prazo depende da operação.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":6,"image":"/images/blog/nfse-ibs-cbs-calendario-2027.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"A implantação dos campos de IBS e CBS na Nota Fiscal de Serviço eletrônica não tem uma única data para todas as atividades. O cronograma foi atualizado pelo Ato Conjunto RFB/CGIBS nº 7/2026, em novembro. Prestadores devem identificar o tipo de fornecimento e conferir a data aplicável antes de parametrizar o emissor."},
       {"type":"heading","text":"Datas que merecem atenção em 2027"},
@@ -3085,7 +3345,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"ibs-cbs-transicao-2026-2027-o-que-muda","category":"Notas Fiscais","title":"IBS e CBS: o que muda de 2026 para 2027 na prática","excerpt":"Entenda o ano de teste, a mudança dos tributos em 2027 e os cuidados para não confundir destaque fiscal com recolhimento.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/ibs-cbs-transicao-2026-2027.svg","author":"Equipe EmitaGo",
+    "slug":"ibs-cbs-transicao-2026-2027-o-que-muda","category":"Notas Fiscais","title":"IBS e CBS: o que muda de 2026 para 2027 na prática","excerpt":"Entenda o ano de teste, a mudança dos tributos em 2027 e os cuidados para não confundir destaque fiscal com recolhimento.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/ibs-cbs-transicao-2026-2027.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"A Reforma Tributária do Consumo está sendo implantada por etapas. Em 2026, IBS e CBS fazem parte de uma fase de teste e adaptação dos documentos fiscais. Em 2027 começa uma nova etapa, com a CBS substituindo PIS/Cofins e o IBS iniciando sua transição. Separe as obrigações de informação nos documentos da apuração efetiva dos tributos."},
       {"type":"heading","text":"2026: fase de teste e adaptação"},
@@ -3103,7 +3363,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"ibs-e-cbs-diferenca-federal-estadual-municipal","category":"Notas Fiscais","title":"IBS e CBS: qual é a diferença entre os dois tributos?","excerpt":"Saiba o que é CBS, o que é IBS, quem administra cada tributo e por que os dois aparecem juntos na Reforma Tributária.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":6,"image":"/images/blog/diferenca-ibs-cbs-2027.svg","author":"Equipe EmitaGo",
+    "slug":"ibs-e-cbs-diferenca-federal-estadual-municipal","category":"Notas Fiscais","title":"IBS e CBS: qual é a diferença entre os dois tributos?","excerpt":"Saiba o que é CBS, o que é IBS, quem administra cada tributo e por que os dois aparecem juntos na Reforma Tributária.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":6,"image":"/images/blog/diferenca-ibs-cbs-2027.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"IBS e CBS são tributos diferentes que compõem o novo modelo de tributação sobre o consumo. Eles foram desenhados para funcionar de forma coordenada, mas têm competências distintas. Entender essa diferença ajuda a interpretar documentos fiscais e planejar a adaptação do sistema."},
       {"type":"heading","text":"O que é a CBS?"},
@@ -3121,7 +3381,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"credito-ibs-cbs-como-funciona-empresa","category":"Notas Fiscais","title":"Crédito de IBS e CBS: como funciona para empresas?","excerpt":"Entenda a lógica da não cumulatividade, a relação entre compras e vendas e os cuidados antes de considerar um crédito tributário.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":8,"image":"/images/blog/credito-ibs-cbs-empresa.svg","author":"Equipe EmitaGo",
+    "slug":"credito-ibs-cbs-como-funciona-empresa","category":"Notas Fiscais","title":"Crédito de IBS e CBS: como funciona para empresas?","excerpt":"Entenda a lógica da não cumulatividade, a relação entre compras e vendas e os cuidados antes de considerar um crédito tributário.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":8,"image":"/images/blog/credito-ibs-cbs-empresa.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"Uma mudança estrutural da Reforma Tributária é a lógica de não cumulatividade do IBS e da CBS. Em termos gerais, o modelo prevê que créditos relacionados a aquisições possam ser considerados na apuração, conforme as condições legais. Isso não significa que toda compra gera automaticamente crédito ou que o valor pode ser abatido sem documentação."},
       {"type":"heading","text":"O que significa não cumulatividade?"},
@@ -3139,7 +3399,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"nota-fornecedor-ibs-cbs-credito-comprador","category":"Notas Fiscais","title":"Nota do fornecedor com IBS e CBS: o que o comprador precisa conferir?","excerpt":"Veja quais dados revisar em notas de entrada e por que erros no documento podem afetar a escrituração e a análise de créditos.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/nota-fornecedor-ibs-cbs.svg","author":"Equipe EmitaGo",
+    "slug":"nota-fornecedor-ibs-cbs-credito-comprador","category":"Notas Fiscais","title":"Nota do fornecedor com IBS e CBS: o que o comprador precisa conferir?", "seoTitle": "Nota do fornecedor com IBS e CBS: o que conferir | EmitaGo","excerpt":"Veja quais dados revisar em notas de entrada e por que erros no documento podem afetar a escrituração e a análise de créditos.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/nota-fornecedor-ibs-cbs.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"Com a implantação do IBS e da CBS, a conferência de documentos fiscais recebidos ganha importância. A empresa compradora deve verificar se a nota representa corretamente a operação e se os dados estão consistentes. Isso ajuda a evitar divergências na escrituração e permite à contabilidade avaliar eventual crédito conforme a legislação."},
       {"type":"heading","text":"Confira a operação e os participantes"},
@@ -3157,7 +3417,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"ibs-cbs-nfce-varejo-pdv-2027","category":"Notas Fiscais","title":"IBS e CBS na NFC-e: o que o varejo deve preparar no PDV","excerpt":"Checklist para lojas revisarem cadastro, emissão de NFC-e e integração do ponto de venda na transição tributária.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/ibs-cbs-nfce-varejo.svg","author":"Equipe EmitaGo",
+    "slug":"ibs-cbs-nfce-varejo-pdv-2027","category":"Notas Fiscais","title":"IBS e CBS na NFC-e: o que o varejo deve preparar no PDV","excerpt":"Checklist para lojas revisarem cadastro, emissão de NFC-e e integração do ponto de venda na transição tributária.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/ibs-cbs-nfce-varejo.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"A NFC-e documenta vendas ao consumidor no varejo. Durante a transição para IBS e CBS, lojas precisam acompanhar os leiautes e regras de validação do modelo 65, além de preparar o cadastro de produtos e o sistema de ponto de venda. O cronograma oficial inclui a NFC-e entre os documentos abrangidos."},
       {"type":"heading","text":"Revise o cadastro de produtos"},
@@ -3175,7 +3435,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"ibs-cbs-cte-transporte-frete-2027","category":"Transporte","title":"IBS e CBS no CT-e: cuidados para transportadoras e embarcadores","excerpt":"Entenda como acompanhar o leiaute do CT-e na reforma tributária e organizar dados de frete, tomador e documentos vinculados.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/ibs-cbs-cte-transporte.svg","author":"Equipe EmitaGo",
+    "slug":"ibs-cbs-cte-transporte-frete-2027","category":"Transporte","title":"IBS e CBS no CT-e: cuidados para transportadoras e embarcadores", "seoTitle": "IBS e CBS no CT-e: guia para transportadoras | EmitaGo","excerpt":"Entenda como acompanhar o leiaute do CT-e na reforma tributária e organizar dados de frete, tomador e documentos vinculados.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":7,"image":"/images/blog/ibs-cbs-cte-transporte.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"O CT-e documenta prestações de transporte de cargas em situações previstas na legislação. A implantação de IBS e CBS inclui documentos de transporte no cronograma de adequação, por isso transportadoras, embarcadores e equipes fiscais devem revisar dados operacionais e acompanhar as notas técnicas do modelo."},
       {"type":"heading","text":"Dados que merecem revisão"},
@@ -3193,7 +3453,7 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    "slug":"simples-ibs-cbs-consultar-opcao-cancelamento-2027","category":"Notas Fiscais","title":"IBS e CBS no Simples: como consultar ou cancelar a opção para 2027","excerpt":"Saiba onde verificar o pedido de regime regular, quais prazos de cancelamento foram divulgados e o que confirmar antes de 2027.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":6,"image":"/images/blog/simples-ibs-cbs-consulta-opcao.svg","author":"Equipe EmitaGo",
+    "slug":"simples-ibs-cbs-consultar-opcao-cancelamento-2027","category":"Notas Fiscais","title":"IBS e CBS no Simples: como consultar ou cancelar a opção para 2027", "seoTitle": "IBS e CBS no Simples: consultar opção 2027 | EmitaGo","excerpt":"Saiba onde verificar o pedido de regime regular, quais prazos de cancelamento foram divulgados e o que confirmar antes de 2027.","date":"24 Nov 2026","updatedAt":"24 Nov 2026","readMin":6,"image":"/images/blog/simples-ibs-cbs-consulta-opcao.svg", "imageWidth": 1200, "imageHeight": 675,"author":"Equipe EmitaGo",
     "content":[
       {"type":"paragraph","text":"Empresas do Simples Nacional (exceto MEI) puderam escolher se manteriam IBS e CBS dentro do recolhimento unificado ou se optariam pelo regime regular para o primeiro semestre de 2027. Como o período de opção passou, a dúvida agora é consultar o registro, conferir o processamento e entender os prazos de cancelamento ainda vigentes."},
       {"type":"heading","text":"Onde consultar a solicitação"},
@@ -3221,6 +3481,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "26 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/nota-fiscal-simples-nacional-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 630,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -3332,6 +3594,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "26 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/nota-fiscal-produtor-rural-rs-2027.svg",
+    "imageWidth": 1200,
+    "imageHeight": 630,
     "author": "Equipe EmitaGo",
     "content": [
       {
@@ -3430,6 +3694,8 @@ export const blogPosts: BlogPost[] = [
     "updatedAt": "26 Nov 2026",
     "readMin": 8,
     "image": "/images/blog/contra-nota-produtor-rural-rs.svg",
+    "imageWidth": 1200,
+    "imageHeight": 630,
     "author": "Equipe EmitaGo",
     "content": [
       {

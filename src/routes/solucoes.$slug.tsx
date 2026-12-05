@@ -2,6 +2,10 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowRight, Check, FileText } from "lucide-react";
 import { getSolutionBySlug, solutionPages } from "@/lib/solution-pages";
 import { blogPosts } from "@/lib/blog-posts";
+import docNfce from "@/assets/docs/nfce.jpg";
+import docNfpe from "@/assets/docs/nfpe.jpg";
+import dashboardReal from "@/assets/dashboard-real.jpg";
+import smartPosFrame from "@/assets/smart-pos-frame.jpg";
 
 const BASE_URL = "https://www.emitago.com.br";
 
@@ -44,6 +48,8 @@ export const Route = createFileRoute("/solucoes/$slug")({
         { property: "og:title", content: page.seoTitle },
         { property: "og:description", content: page.description },
         { property: "og:image", content: `${BASE_URL}/og-emita.png` },
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "675" },
         { property: "og:image:alt", content: `${page.title} — EmitaGo` },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: page.seoTitle },
@@ -51,7 +57,11 @@ export const Route = createFileRoute("/solucoes/$slug")({
         { name: "twitter:image", content: `${BASE_URL}/og-emita.png` },
         { name: "twitter:image:alt", content: `${page.title} — EmitaGo` },
       ],
-      links: [{ rel: "canonical", href: url }],
+      links: [
+        { rel: "canonical", href: url },
+        { rel: "alternate", hrefLang: "pt-BR", href: url },
+        { rel: "alternate", hrefLang: "x-default", href: url },
+      ],
       scripts: [
         {
           type: "application/ld+json",
@@ -80,7 +90,7 @@ export const Route = createFileRoute("/solucoes/$slug")({
                   price: 60.00,
             priceCurrency: "BRL",
                   description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs; R$ 40,00 por CNPJ/mês acima de 5 CNPJs. Emissão ilimitada no mês pago, sem fidelidade e sem taxa de implementação.",
-                  url: `${BASE_URL}/#planos`,
+                  url: `${BASE_URL}/planos`,
                 },
                 url
               },
@@ -122,6 +132,58 @@ const landingVisuals: Record<string, { image: string; alt: string; eyebrow: stri
       { title: "Venda de mercadorias", text: "Registre operações de venda de produtos com os dados do destinatário e os itens da nota." },
       { title: "Distribuição e revenda", text: "Mantenha os documentos fiscais das saídas organizados para consulta e rotina contábil." },
       { title: "Indústria e produção", text: "Estruture a emissão de NF-e conforme a natureza da operação e a configuração tributária da empresa." }
+    ]
+  },
+  nfce: {
+    image: docNfce,
+    alt: "PDV com emissão de NFC-e no varejo",
+    eyebrow: "NFC-e modelo 65 • Cupom fiscal",
+    headline: "O cupom fiscal do varejo, emitido no fluxo da venda",
+    description: "Registre a venda no PDV online e emita a NFC-e com QR Code para o consumidor, conforme a configuração fiscal da empresa e as regras da SEFAZ do seu estado. O fluxo também funciona em Smart POS Android compatível, após confirmação do equipamento.",
+    points: ["PDV online integrado à emissão de NFC-e modelo 65", "Cupom fiscal com QR Code após a autorização", "Cadastro de produtos, preços e informações fiscais", "Uso em computador e Smart POS Android compatível, após confirmação do equipamento"],
+    useCases: [
+      { title: "Lojas e varejo", text: "Emita o cupom fiscal no balcão, no ritmo da venda, sem trocar de sistema." },
+      { title: "Mercados e minimercados", text: "Organize as vendas do dia e os documentos fiscais em um só fluxo." },
+      { title: "Venda presencial com Smart POS", text: "Confira a compatibilidade do equipamento e emita a NFC-e direto na maquininha." }
+    ]
+  },
+  nfpe: {
+    image: docNfpe,
+    alt: "Produtor rural com a produção agrícola",
+    eyebrow: "NFP-e • Nota fiscal do produtor rural",
+    headline: "A nota do produtor rural, organizada do campo à contabilidade",
+    description: "Documente a comercialização da produção rural com a NFP-e, conforme as regras e o modelo definidos pela SEFAZ do seu estado. Cadastre produtos e operações, acompanhe o retorno do ambiente autorizador e mantenha DANFE e XML organizados para a contabilidade.",
+    points: ["Emissão online de NFP-e, conforme as regras estaduais", "Cadastro de produtos e operações da produção rural", "Documentos fiscais e XML organizados", "Acesso por navegador, no computador ou no celular"],
+    useCases: [
+      { title: "Comercialização da produção", text: "Documente a venda de grãos, hortifrúti, leite, gado e outros produtos do campo." },
+      { title: "Agricultura familiar", text: "Simplifique a rotina fiscal da pequena propriedade com emissão online." },
+      { title: "Contadores de produtores rurais", text: "Acompanhe os documentos dos produtores atendidos em um só painel." }
+    ]
+  },
+  "pdv-smart-pos": {
+    image: smartPosFrame,
+    alt: "Smart POS Android com o PDV do EmitaGo",
+    eyebrow: "PDV • NFC-e • Smart POS Android",
+    headline: "Venda e cupom fiscal no mesmo equipamento",
+    description: "Integre o PDV à emissão de NFC-e e opere no balcão com um Smart POS Android compatível. Registre a venda, emita o cupom fiscal com QR Code e acompanhe os documentos no sistema — sem taxa de implementação.",
+    points: ["PDV online integrado à emissão de NFC-e", "Fluxo de vendas e documentos fiscais centralizados", "Smart POS Android compatível, após confirmação do modelo", "Preço pré-pago por CNPJ ativo, sem fidelidade e sem taxa de implementação"],
+    useCases: [
+      { title: "Lojas e varejo", text: "Venda e emita a NFC-e no mesmo equipamento, sem retrabalho." },
+      { title: "Mercados e minimercados", text: "Agilize o atendimento no balcão com PDV e cupom fiscal integrados." },
+      { title: "Restaurantes e balcão", text: "Confira a compatibilidade fiscal e do equipamento antes de contratar." }
+    ]
+  },
+  "sistema-notas-fiscais": {
+    image: dashboardReal,
+    alt: "Painel do sistema EmitaGo com documentos fiscais",
+    eyebrow: "Sistema multi-CNPJ • Todos os documentos",
+    headline: "Todos os documentos fiscais em um só painel",
+    description: "Emita NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e em uma única plataforma online, com gerenciamento de múltiplos CNPJs no mesmo painel e cobrança individual por CNPJ ativo. A disponibilidade de cada documento depende da operação, da configuração fiscal e da integração aplicável.",
+    points: ["NF-e, NFC-e, NFS-e, CT-e, MDF-e e NFP-e em um só sistema", "Gestão de múltiplos CNPJs no mesmo painel", "PDV online integrado para o varejo", "Recursos relacionados ao CIOT, conforme a operação", "Acesso pelo navegador, sem instalar programa"],
+    useCases: [
+      { title: "Empresas com vários documentos", text: "Centralize produtos, serviços, varejo e transporte em uma só plataforma." },
+      { title: "Operações multi-CNPJ", text: "Gerencie matriz, filiais e clientes sem trocar de sistema." },
+      { title: "Escritórios contábeis", text: "Acompanhe a emissão de vários CNPJs em um painel, com os documentos organizados." }
     ]
   },
   nfse: {
@@ -198,6 +260,10 @@ function SolutionPage() {
   const visual = landingVisuals[page.slug];
   const sectionCopy: Record<string, { benefitsEyebrow: string; benefitsTitle: string; benefitsIntro: string; stepsTitle: string; stepsIntro: string; audienceTitle: string }> = {
     nfe: { benefitsEyebrow: "Emissão de nota de produto", benefitsTitle: "Recursos para a rotina de NF-e da empresa", benefitsIntro: "Da conferência dos itens à autorização da SEFAZ, mantenha os dados da venda e os arquivos fiscais organizados.", stepsTitle: "Etapas para emitir uma NF-e", stepsIntro: "Confira os dados comerciais e tributários antes de assinar e transmitir o documento.", audienceTitle: "Quem emite NF-e modelo 55?" },
+    nfce: { benefitsEyebrow: "Emissor de NFC-e online", benefitsTitle: "Recursos para a rotina de NFC-e do varejo", benefitsIntro: "Do registro da venda no PDV ao cupom fiscal com QR Code, mantenha a operação de balcão e os documentos organizados.", stepsTitle: "Etapas para emitir NFC-e", stepsIntro: "Confira credenciamento, configuração fiscal e equipamento antes de transmitir o cupom.", audienceTitle: "Quem emite NFC-e modelo 65?" },
+    nfpe: { benefitsEyebrow: "Nota fiscal do produtor rural", benefitsTitle: "Recursos para a rotina de NFP-e do produtor", benefitsIntro: "Da comercialização da produção ao documento organizado para a contabilidade, conforme as regras do seu estado.", stepsTitle: "Etapas para emitir NFP-e", stepsIntro: "Confira inscrição, produtos e dados da operação antes de transmitir o documento.", audienceTitle: "Quem emite NFP-e?" },
+    "pdv-smart-pos": { benefitsEyebrow: "PDV com NFC-e e Smart POS", benefitsTitle: "Recursos para o PDV com Smart POS", benefitsIntro: "Venda e cupom fiscal no mesmo fluxo: registre no PDV, emita a NFC-e e acompanhe os documentos no sistema.", stepsTitle: "Etapas para usar o PDV com Smart POS", stepsIntro: "Confira a compatibilidade do equipamento e a configuração fiscal antes de operar.", audienceTitle: "Quem usa o PDV com Smart POS?" },
+    "sistema-notas-fiscais": { benefitsEyebrow: "Sistema multi-CNPJ", benefitsTitle: "Recursos do sistema de notas fiscais", benefitsIntro: "Todos os documentos fiscais em um só painel multi-CNPJ, com cobrança individual por CNPJ ativo.", stepsTitle: "Etapas para começar no sistema", stepsIntro: "Confirme os documentos e as integrações para a sua operação e configure os dados fiscais.", audienceTitle: "Quem usa o sistema de notas fiscais?" },
     nfse: { benefitsEyebrow: "Emissor de NFS-e online", benefitsTitle: "Mais organização para a rotina de notas de serviço", benefitsIntro: "Reúna cadastros e informações da prestação em um fluxo online. A disponibilidade de emissão é confirmada conforme município, enquadramento e padrão integrado.", stepsTitle: "Como emitir nota fiscal de serviço pelo EmitaGo", stepsIntro: "Antes da primeira emissão, confirme a cobertura municipal e configure os dados fiscais com apoio da contabilidade.", audienceTitle: "Para quem é o emissor de NFS-e?" },
     cte: { benefitsEyebrow: "Documentos fiscais de transporte", benefitsTitle: "Recursos para a rotina de CT-e e CT-e OS", benefitsIntro: "Organize os dados da prestação, acompanhe a autorização e conecte o conhecimento à documentação da viagem quando necessário.", stepsTitle: "Etapas para emitir CT-e", stepsIntro: "Revise participantes, percurso, valores e tributação antes de transmitir o conhecimento à SEFAZ.", audienceTitle: "Quem utiliza CT-e e CT-e OS?" },
     "cte-os": { benefitsEyebrow: "CT-e OS modelo 67", benefitsTitle: "Recursos para a emissão de CT-e OS", benefitsIntro: "O modelo 67 atende hipóteses específicas. Confirme enquadramento, credenciamento e disponibilidade para sua operação.", stepsTitle: "Etapas para emitir CT-e OS", stepsIntro: "Revise os requisitos estaduais, os dados da prestação e a autorização da SEFAZ antes de considerar o documento emitido.", audienceTitle: "Quem utiliza CT-e OS modelo 67?" },
@@ -216,7 +282,7 @@ function SolutionPage() {
           </Link>
           <div className="flex items-center gap-3">
             <Link to="/" hash="documentos" className="hidden text-sm text-muted-foreground hover:text-foreground sm:inline-flex">Soluções</Link>
-            <Link to="/" hash="planos" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:opacity-90">
+            <Link to="/planos" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:opacity-90">
               Conhecer planos <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -233,10 +299,10 @@ function SolutionPage() {
               <h1 className="max-w-3xl font-display text-4xl font-bold leading-[1.08] tracking-tight md:text-6xl">{page.h1}</h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">{page.intro}</p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/" hash="planos" className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/15 transition hover:-translate-y-0.5 hover:opacity-90">
+                <Link to="/planos" className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/15 transition hover:-translate-y-0.5 hover:opacity-90">
                   Começar agora <ArrowRight className="h-4 w-4" />
                 </Link>
-                <Link to="/" hash="planos" className="inline-flex items-center rounded-full border border-border bg-background/70 px-6 py-3.5 font-semibold transition hover:bg-muted">Ver condições</Link>
+                <Link to="/planos" className="inline-flex items-center rounded-full border border-border bg-background/70 px-6 py-3.5 font-semibold transition hover:bg-muted">Ver condições</Link>
                 {page.slug === "nfse" && (
                   <a href="https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20confirmar%20se%20o%20EmitaGo%20atende%20meu%20munic%C3%ADpio%20para%20emitir%20NFS-e." target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-full border border-primary/30 bg-primary/5 px-6 py-3.5 font-semibold text-primary transition hover:bg-primary/10">
                     Consultar meu município
@@ -247,7 +313,7 @@ function SolutionPage() {
             </div>
             <div className="relative">
               <div className="absolute -inset-5 rounded-[2rem] bg-primary/10 blur-2xl" aria-hidden="true" />
-              <img src={visual?.image ?? "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=85"} alt={visual?.alt ?? "Rotina de trabalho e gestão fiscal"} width="1200" height="900" fetchPriority="high" decoding="async" className="relative aspect-[4/3] w-full rounded-[1.75rem] object-cover shadow-2xl" />
+              <img src={visual?.image ?? "/og-emita.png"} alt={visual?.alt ?? "EmitaGo — emissor de notas fiscais online"} width="1200" height="900" fetchPriority="high" decoding="async" className="relative aspect-[4/3] w-full rounded-[1.75rem] object-cover shadow-2xl" />
               <div className="absolute -bottom-4 left-4 right-4 rounded-2xl border border-border/70 bg-background/95 p-4 shadow-xl backdrop-blur md:left-8 md:right-8">
                 <p className="text-xs font-semibold uppercase tracking-wider text-primary">EmitaGo • Emissão online</p>
                 <p className="mt-1 text-sm font-medium">{visual?.headline ?? page.title}</p>
@@ -277,7 +343,7 @@ function SolutionPage() {
             <p className="text-xs font-semibold uppercase tracking-wider text-background/60">Precisa confirmar sua operação?</p>
             <h2 className="mt-3 font-display text-2xl font-bold">Veja se o EmitaGo atende seu negócio.</h2>
             <p className="mt-3 text-sm leading-relaxed text-background/70">Confirme requisitos fiscais, município ou configuração antes de começar.</p>
-            <Link to="/" hash="planos" className="mt-6 inline-flex items-center gap-2 rounded-full bg-background px-5 py-3 text-sm font-semibold text-foreground hover:opacity-90">Ver planos <ArrowRight className="h-4 w-4" /></Link>
+            <Link to="/planos" className="mt-6 inline-flex items-center gap-2 rounded-full bg-background px-5 py-3 text-sm font-semibold text-foreground hover:opacity-90">Ver planos <ArrowRight className="h-4 w-4" /></Link>
           </aside>
         </section>
 
@@ -401,7 +467,7 @@ function SolutionPage() {
                 <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold md:text-4xl">Organize sua emissão fiscal sem complicar a rotina.</h2>
                 <p className="mt-4 max-w-2xl text-sm leading-relaxed text-background/70">R$ 60,00 por CNPJ/mês para até 5 CNPJs ou R$ 40,00 por CNPJ/mês acima de 5. Pré-pago, sem fidelidade e sem cobrança nos meses sem ativação.</p>
               </div>
-              <Link to="/" hash="planos" className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-4 font-semibold text-foreground transition hover:opacity-90">Conhecer o EmitaGo <ArrowRight className="h-4 w-4" /></Link>
+              <Link to="/planos" className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-4 font-semibold text-foreground transition hover:opacity-90">Conhecer o EmitaGo <ArrowRight className="h-4 w-4" /></Link>
             </div>
           </div>
         </section>

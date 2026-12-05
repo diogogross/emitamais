@@ -98,6 +98,10 @@ export const Route = createFileRoute("/")({
         content:
           "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Pague R$ 60 por CNPJ/mês até 5 CNPJs ou R$ 40 acima de 5, no modelo pré-pago, sem fidelidade e sem taxa de implementação.",
       },
+      { property: "og:image", content: "https://www.emitago.com.br/og-emita.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "675" },
+      { property: "og:image:alt", content: "EmitaGo — emissor de notas fiscais online" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
@@ -108,40 +112,16 @@ export const Route = createFileRoute("/")({
         content:
           "Emita NF-e, NFS-e, NFC-e, CT-e e MDF-e online. Planos pré-pagos de R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5, sem fidelidade e sem taxa de implementação.",
       },
+      { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
+      { name: "twitter:image:alt", content: "EmitaGo — emissor de notas fiscais online" },
     ],
     links: [
       { rel: "canonical", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/" },
+      { rel: "alternate", hrefLang: "x-default", href: "https://www.emitago.com.br/" },
       { rel: "preload", as: "image", href: heroPerson, imageSizes: "100vw", fetchpriority: "high" },
     ],
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "WebSite",
-          name: "EmitaGo",
-          url: "https://www.emitago.com.br/",
-          inLanguage: "pt-BR",
-          description:
-            "Emissor de nota fiscal online para empresas brasileiras, com emissão de documentos fiscais e Certificado Digital A1.",
-          publisher: {
-            "@type": "Organization",
-            name: "EmitaGo",
-            url: "https://www.emitago.com.br/",
-          },
-        }),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "EmitaGo",
-          url: "https://www.emitago.com.br/",
-          logo: "https://www.emitago.com.br/logo%20transparente%20letra%20braca.png",
-        }),
-      },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -172,7 +152,7 @@ export const Route = createFileRoute("/")({
               name: "Plano por CNPJ — até 5 CNPJs",
               price: 60.00,
               priceCurrency: "BRL",
-              url: "https://www.emitago.com.br/#planos",
+              url: "https://www.emitago.com.br/planos",
               description: "R$ 60,00 por CNPJ/mês para contratação de até 5 CNPJs. Modelo pré-pago, sem fidelidade.",
             },
             {
@@ -180,15 +160,11 @@ export const Route = createFileRoute("/")({
               name: "Plano por CNPJ — acima de 5 CNPJs",
               price: 40.00,
               priceCurrency: "BRL",
-              url: "https://www.emitago.com.br/#planos",
+              url: "https://www.emitago.com.br/planos",
               description: "R$ 40,00 por CNPJ/mês na contratação de mais de 5 CNPJs. Modelo pré-pago, sem fidelidade.",
             },
           ],
-          provider: {
-            "@type": "Organization",
-            name: "EmitaGo",
-            url: "https://www.emitago.com.br/",
-          },
+          provider: { "@id": "https://www.emitago.com.br/#organization" },
         }),
       },
       {
@@ -212,7 +188,7 @@ export const Route = createFileRoute("/")({
               name: "Plano por CNPJ — até 5 CNPJs",
               price: 60.00,
               priceCurrency: "BRL",
-              url: "https://www.emitago.com.br/#planos",
+              url: "https://www.emitago.com.br/planos",
               description: "R$ 60,00 por CNPJ/mês para contratação de até 5 CNPJs. Modelo pré-pago, sem fidelidade.",
             },
             {
@@ -220,7 +196,7 @@ export const Route = createFileRoute("/")({
               name: "Plano por CNPJ — acima de 5 CNPJs",
               price: 40.00,
               priceCurrency: "BRL",
-              url: "https://www.emitago.com.br/#planos",
+              url: "https://www.emitago.com.br/planos",
               description: "R$ 40,00 por CNPJ/mês na contratação de mais de 5 CNPJs. Modelo pré-pago, sem fidelidade.",
             },
           ],
@@ -236,11 +212,7 @@ export const Route = createFileRoute("/")({
           inLanguage: "pt-BR",
           description:
             "Página oficial do EmitaGo, emissor de notas fiscais online e soluções de Certificado Digital A1.",
-          isPartOf: {
-            "@type": "WebSite",
-            name: "EmitaGo",
-            url: "https://www.emitago.com.br/",
-          },
+          isPartOf: { "@id": "https://www.emitago.com.br/#website" },
           about: [
             { "@type": "Thing", name: "Emissão de nota fiscal eletrônica" },
             { "@type": "Thing", name: "Certificado Digital A1" },
@@ -443,17 +415,17 @@ function Index() {
               </div>
             </div>
             <a href="#certificado" className="hover:text-foreground transition">Certificado Digital</a>
-            <a href="#planos" className="hover:text-foreground transition">Planos</a>
+            <Link to="/planos" className="hover:text-foreground transition">Planos</Link>
             <Link to="/blog" className="hover:text-foreground transition">Blog</Link>
           </div>
 
-          <a
-            href="#planos"
+          <Link
+            to="/planos"
             className="hidden md:inline-flex group items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium hover:bg-white/5 transition"
           >
             Ver planos
             <ArrowUpRight className="w-4 h-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -475,11 +447,11 @@ function Index() {
             <div className="grid gap-1">
               <a href="#documentos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Documentos fiscais</a>
               <a href="#certificado" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Certificado Digital</a>
-              <a href="#planos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Planos</a>
+              <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Planos</Link>
               <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Blog</Link>
-              <a href="#planos" onClick={() => setMobileMenuOpen(false)} className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition">
+              <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition">
                 Ver planos <ArrowUpRight className="w-4 h-4" />
-              </a>
+              </Link>
             </div>
           </div>
         )}
@@ -1299,8 +1271,9 @@ function Index() {
               <li><a href="#produto" className="hover:text-white transition">O produto</a></li>
               <li><a href="#documentos" className="hover:text-white transition">Documentos fiscais</a></li>
               <li><a href="/solucoes/sistema-notas-fiscais" className="hover:text-white transition">Sistema de notas fiscais</a></li>
-              <li><a href="#planos" className="hover:text-white transition">Planos</a></li>
+              <li><Link to="/planos" className="hover:text-white transition">Planos</Link></li>
               <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
+              <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
               <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
               <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
             </ul>

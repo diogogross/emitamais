@@ -12,6 +12,8 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CertificadoDigitalRouteImport } from './routes/certificado-digital'
 import { Route as ParaContadoresRouteImport } from './routes/para-contadores'
+import { Route as ParaMeiRouteImport } from './routes/para-mei'
+import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
@@ -31,6 +33,16 @@ const CertificadoDigitalRoute = CertificadoDigitalRouteImport.update({
 const ParaContadoresRoute = ParaContadoresRouteImport.update({
   id: '/para-contadores',
   path: '/para-contadores',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ParaMeiRoute = ParaMeiRouteImport.update({
+  id: '/para-mei',
+  path: '/para-mei',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanosRoute = PlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacidadeRoute = PrivacidadeRouteImport.update({
@@ -63,6 +75,8 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
   '/para-contadores': typeof ParaContadoresRoute
+  '/para-mei': typeof ParaMeiRoute
+  '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -73,6 +87,8 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
   '/para-contadores': typeof ParaContadoresRoute
+  '/para-mei': typeof ParaMeiRoute
+  '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -84,6 +100,8 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
   '/para-contadores': typeof ParaContadoresRoute
+  '/para-mei': typeof ParaMeiRoute
+  '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -96,6 +114,8 @@ export interface FileRouteTypes {
     | '/'
     | '/certificado-digital'
     | '/para-contadores'
+    | '/para-mei'
+    | '/planos'
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
@@ -106,6 +126,8 @@ export interface FileRouteTypes {
     | '/'
     | '/certificado-digital'
     | '/para-contadores'
+    | '/para-mei'
+    | '/planos'
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
@@ -116,6 +138,8 @@ export interface FileRouteTypes {
     | '/'
     | '/certificado-digital'
     | '/para-contadores'
+    | '/para-mei'
+    | '/planos'
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
@@ -127,6 +151,8 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CertificadoDigitalRoute: typeof CertificadoDigitalRoute
   ParaContadoresRoute: typeof ParaContadoresRoute
+  ParaMeiRoute: typeof ParaMeiRoute
+  PlanosRoute: typeof PlanosRoute
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
@@ -155,6 +181,20 @@ declare module '@tanstack/react-router' {
       path: '/para-contadores'
       fullPath: '/para-contadores'
       preLoaderRoute: typeof ParaContadoresRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/para-mei': {
+      id: '/para-mei'
+      path: '/para-mei'
+      fullPath: '/para-mei'
+      preLoaderRoute: typeof ParaMeiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/planos': {
+      id: '/planos'
+      path: '/planos'
+      fullPath: '/planos'
+      preLoaderRoute: typeof PlanosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacidade': {
@@ -199,6 +239,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CertificadoDigitalRoute: CertificadoDigitalRoute,
   ParaContadoresRoute: ParaContadoresRoute,
+  ParaMeiRoute: ParaMeiRoute,
+  PlanosRoute: PlanosRoute,
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,

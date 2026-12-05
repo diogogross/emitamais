@@ -35,7 +35,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "Qual a diferença entre um emissor gratuito e um sistema emissor de NF-e?", answer: "A diferença depende dos recursos oferecidos. Ao comparar, avalie cadastro de produtos e clientes, regras fiscais, transmissão, consulta de autorização, geração de DANFE e XML, suporte, organização de documentos e custo total da operação." },
             { question: "Quanto custa emitir NF-e pelo EmitaGo?", answer: "O EmitaGo custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. O pagamento é antecipado; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade." }
     ],
-    relatedSlugs: ["nfe-passo-a-passo", "rejeicao-nfe-como-identificar-e-corrigir", "xml-nfe-o-que-e-como-baixar-e-guardar", "danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "cfop-na-nfe-o-que-e-como-escolher", "nota-fiscal-devolucao-como-emitir-nfe", "carta-correcao-eletronica", "cancelamento-nfe"]
+    relatedSlugs: ["nfe-passo-a-passo", "rejeicao-1115-ibs-cbs-nao-informado", "rejeicao-nfe-como-identificar-e-corrigir", "xml-nfe-o-que-e-como-baixar-e-guardar", "danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "cfop-na-nfe-o-que-e-como-escolher", "nota-fiscal-devolucao-como-emitir-nfe", "carta-correcao-eletronica", "cancelamento-nfe"]
   },
   {
     slug: "nfce",
@@ -121,16 +121,22 @@ export const solutionPages: SolutionPage[] = [
     seoTitle: "NFP-e online: nota fiscal do produtor rural | EmitaGo",
     description: "Emissor de NFP-e para produtor rural, conforme operação e regras estaduais. Pré-pago: R$ 60,00 por CNPJ/mês até 5 CNPJs e R$ 40,00 acima de 5.",
     h1: "NFPe online para o produtor rural",
-    intro: "Centralize a emissão e a organização dos documentos fiscais da produção rural, com acesso online e rotina simplificada.",
-    benefits: ["Emissão online de NFPe", "Cadastro de produtos e operações", "Organização dos documentos fiscais", "Acesso por navegador", "Histórico para consulta"],
-    audience: ["Produtores rurais", "Agricultores", "Pequenas propriedades", "Operações de comercialização rural"],
-    steps: ["Cadastre os dados do produtor.", "Configure produtos e informações fiscais.", "Informe os dados da operação.", "Emita e acompanhe o documento fiscal.", "Mantenha os documentos organizados para consulta."],
+    intro: "Centralize a emissão e a organização dos documentos fiscais da produção rural, com acesso online e rotina simplificada. A NFP-e é a nota fiscal do produtor rural: documenta a comercialização da produção — grãos, hortifrúti, leite, gado e outros produtos do campo — conforme as regras e o modelo definidos pela SEFAZ de cada estado.",
+    benefits: ["Emissão online de NFP-e, conforme as regras estaduais", "Cadastro de produtos e operações da produção rural", "Organização dos documentos fiscais e do XML", "Acesso por navegador, no computador ou no celular", "Histórico de notas para consulta e organização contábil", "Preço pré-pago por CNPJ ativo, sem fidelidade"],
+    audience: ["Produtores rurais", "Agricultores e pecuaristas", "Agricultura familiar", "Pequenas propriedades rurais", "Operações de comercialização da produção rural", "Contadores que atendem produtores rurais"],
+    steps: ["Cadastre os dados do produtor e a inscrição estadual de produtor, quando exigida.", "Configure produtos e informações fiscais com apoio da contabilidade.", "Informe os dados da operação: destinatário, produtos, quantidades e valores.", "Confira os dados fiscais antes de transmitir o documento.", "Emita e acompanhe o retorno do ambiente autorizador.", "Mantenha os documentos organizados para consulta e para a contabilidade."],
     faq: [
-      { question: "O que é NFPe?", answer: "NFPe é a Nota Fiscal Eletrônica utilizada em operações relacionadas ao produtor rural, conforme as regras fiscais aplicáveis." },
+      { question: "O que é NFP-e?", answer: "NFP-e é a Nota Fiscal do Produtor Eletrônica, utilizada em operações relacionadas ao produtor rural, como a comercialização da produção agropecuária, conforme as regras fiscais aplicáveis." },
+      { question: "Quem pode emitir NFP-e?", answer: "O produtor rural, conforme as regras da SEFAZ do seu estado. Em geral, é necessária inscrição estadual de produtor e credenciamento para emissão. Confirme os requisitos da sua UF e com a contabilidade antes de contratar." },
+      { question: "Qual a diferença entre NFP-e e NF-e?", answer: "A NF-e modelo 55 é o documento fiscal eletrônico geral para operações com mercadorias. A NFP-e é a nota fiscal do produtor rural, com regras, modelo e credenciamento definidos pela SEFAZ de cada estado — por isso, o fluxo exato varia conforme a UF." },
+      { question: "O que é contra-nota e quando ela aparece?", answer: "Quando uma empresa compra a produção de um produtor rural, é comum a emissão de uma NF-e de entrada pelo comprador — a chamada contra-nota. As regras variam por estado e operação. Veja o guia sobre contra-nota do produtor rural no blog do EmitaGo." },
+      { question: "Preciso de certificado digital para emitir NFP-e?", answer: "Em regra, a emissão de documentos fiscais eletrônicos exige assinatura digital por certificado compatível com a operação e com as exigências fiscais aplicáveis. Confirme os requisitos do seu estado e com a contabilidade." },
+      { question: "A NFP-e gera DANFE e XML?", answer: "Como nos demais documentos fiscais eletrônicos, a NFP-e autorizada possui XML e documento auxiliar para consulta e arquivo. Confira com a equipe os recursos disponíveis para a sua operação e estado." },
       { question: "Posso acessar o sistema pelo celular?", answer: "O EmitaGo é uma plataforma online e responsiva, permitindo acesso por dispositivos compatíveis." },
-      { question: "A emissão depende das regras do estado?", answer: "Sim. Documentos fiscais do produtor rural podem seguir regras e integrações específicas de cada estado." }
+      { question: "A emissão depende das regras do estado?", answer: "Sim. Documentos fiscais do produtor rural podem seguir regras e integrações específicas de cada estado." },
+      { question: "Quanto custa emitir NFP-e pelo EmitaGo?", answer: "O EmitaGo custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. O pagamento é antecipado; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade." }
     ],
-    relatedSlugs: ["nfe-passo-a-passo"]
+    relatedSlugs: ["nota-fiscal-produtor-rural-rs-2027", "contra-nota-produtor-rural-rs-como-emitir", "nfe-passo-a-passo", "rejeicao-nfe-como-identificar-e-corrigir"]
   },
   {
     slug: "cte",

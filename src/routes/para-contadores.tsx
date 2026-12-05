@@ -69,6 +69,8 @@ export const Route = createFileRoute("/para-contadores")({
       { property: "og:title", content: PAGE_TITLE },
       { property: "og:description", content: PAGE_DESCRIPTION },
       { property: "og:image", content: "https://www.emitago.com.br/og-emita.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "675" },
       { property: "og:image:alt", content: "EmitaGo — emissor fiscal white-label para contadores" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: PAGE_TITLE },
@@ -79,7 +81,11 @@ export const Route = createFileRoute("/para-contadores")({
         content: "EmitaGo — emissor fiscal white-label para contadores",
       },
     ],
-    links: [{ rel: "canonical", href: PAGE_URL }],
+    links: [
+      { rel: "canonical", href: PAGE_URL },
+      { rel: "alternate", hrefLang: "pt-BR", href: PAGE_URL },
+      { rel: "alternate", hrefLang: "x-default", href: PAGE_URL },
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -345,10 +351,10 @@ function ParaContadoresPage() {
             ))}
           </ul>
           <div className="mt-8 flex flex-wrap gap-3 text-sm">
-            <Link to="/solucoes/nfe" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">NF-e</Link>
-            <Link to="/solucoes/nfse" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">NFS-e</Link>
-            <Link to="/solucoes/cte" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">CT-e</Link>
-            <Link to="/solucoes/mdfe" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">MDF-e</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "nfe" }} className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">NF-e</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "nfse" }} className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">NFS-e</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "cte" }} className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">CT-e</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "mdfe" }} className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">MDF-e</Link>
             <Link to="/certificado-digital" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">Certificado Digital A1</Link>
           </div>
         </div>

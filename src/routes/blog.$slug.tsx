@@ -49,6 +49,7 @@ const RELATED_POST_SLUGS: Record<string, string[]> = {
   "sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho": ["sefaz-fora-do-ar-o-que-fazer", "organizar-emissao-notas-fiscais-evitar-atrasos", "nfe-passo-a-passo"],
   "organizar-emissao-notas-fiscais-evitar-atrasos": ["sefaz-fora-do-ar-o-que-fazer", "sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho", "como-emitir-nfe-passo-a-passo-2027"],
   "rejeicao-nfe-como-identificar-e-corrigir": ["nfe-passo-a-passo", "cancelamento-nfe", "carta-correcao-eletronica"],
+  "rejeicao-1115-ibs-cbs-nao-informado": ["rejeicao-nfe-como-identificar-e-corrigir", "nfe-ibs-cbs-novos-campos-2027", "ibs-cbs-transicao-2026-2027-o-que-muda"],
   "xml-nfe-o-que-e-como-baixar-e-guardar": ["danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "nfe-passo-a-passo", "manifestacao-destinatario"],
   "cfop-na-nfe-o-que-e-como-escolher": ["nota-fiscal-devolucao-como-emitir-nfe", "nfe-passo-a-passo", "como-emitir-nota-fiscal-simples-nacional-2027"],
   "checklist-reforma-tributaria-empresa-2027": ["ibs-cbs-transicao-2026-2027-o-que-muda", "nfe-ibs-cbs-novos-campos-2027", "ibs-cbs-2027-lucro-real-presumido"],
@@ -138,7 +139,11 @@ export const Route = createFileRoute("/blog/$slug")({
     const image = post.image.startsWith("http") ? post.image : `${BASE_URL}${post.image}`;
     const publishedDate = toIsoDate(post.date);
     const modifiedDate = toIsoDate(post.updatedAt ?? post.date);
-    const seoTitle = post.title.length <= 55 ? post.title + " | EmitaGo" : post.title;
+    const seoTitle =
+      post.seoTitle ??
+      (post.title.length + " | EmitaGo".length <= 60
+        ? `${post.title} | EmitaGo`
+        : post.title);
     return {
       meta: [
         { title: seoTitle },
@@ -153,7 +158,9 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
         { property: "og:image", content: image },
-        { property: "og:image:alt", content: post.title },
+        ...(post.imageWidth ? [{ property: "og:image:width", content: String(post.imageWidth) }] : []),
+        ...(post.imageHeight ? [{ property: "og:image:height", content: String(post.imageHeight) }] : []),
+        { property: "og:image:alt", content: post.imageAlt ?? post.title },
         { property: "article:published_time", content: publishedDate },
         { property: "article:modified_time", content: modifiedDate },
         { property: "article:author", content: post.author },
@@ -161,9 +168,13 @@ export const Route = createFileRoute("/blog/$slug")({
         { name: "twitter:title", content: post.title },
         { name: "twitter:description", content: post.excerpt },
         { name: "twitter:image", content: image },
-        { name: "twitter:image:alt", content: post.title },
+        { name: "twitter:image:alt", content: post.imageAlt ?? post.title },
       ],
-      links: [{ rel: "canonical", href: url }],
+      links: [
+        { rel: "canonical", href: url },
+        { rel: "alternate", hrefLang: "pt-BR", href: url },
+        { rel: "alternate", hrefLang: "x-default", href: url },
+      ],
       scripts: [
         {
           type: "application/ld+json",
@@ -237,7 +248,7 @@ function ArticlePage() {
   const preferredSlugs = RELATED_POST_SLUGS[post.slug] ?? [];
   const preferredPosts = preferredSlugs
     .map((slug) => blogPosts.find((p) => p.slug === slug))
-    .filter((p): p is (typeof blogPosts)[number] => Boolean(p) && p.slug !== post.slug);
+    .filter((p): p is (typeof blogPosts)[number] => p !== undefined && p.slug !== post.slug);
   const related = [
     ...preferredPosts,
     ...blogPosts.filter((p) => p.slug !== post.slug && !preferredSlugs.includes(p.slug) && p.category === post.category),
@@ -318,7 +329,7 @@ function ArticlePage() {
         <div className="relative rounded-3xl overflow-hidden ring-1 ring-white/10 glow-ring">
           <img
             src={post.image}
-            alt={post.title}
+            alt={post.imageAlt ?? post.title}
             width={1600}
             height={900}
             fetchPriority="high"
@@ -411,7 +422,7 @@ function ArticlePage() {
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
                     src={p.image}
-                    alt={p.title}
+                    alt={p.imageAlt ?? p.title}
                     loading="lazy" decoding="async"
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
