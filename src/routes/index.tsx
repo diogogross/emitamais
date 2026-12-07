@@ -417,6 +417,7 @@ function Index() {
             <a href="#certificado" className="hover:text-foreground transition">Certificado Digital</a>
             <Link to="/planos" className="hover:text-foreground transition">Planos</Link>
             <Link to="/blog" className="hover:text-foreground transition">Blog</Link>
+            <Link to="/ferramentas/consulta-codigos" className="hover:text-foreground transition">Consulta de códigos fiscais</Link>
           </div>
 
           <Link
@@ -449,6 +450,7 @@ function Index() {
               <a href="#certificado" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Certificado Digital</a>
               <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Planos</Link>
               <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Blog</Link>
+              <Link to="/ferramentas/consulta-codigos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Consulta de códigos fiscais</Link>
               <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition">
                 Ver planos <ArrowUpRight className="w-4 h-4" />
               </Link>
@@ -1275,6 +1277,7 @@ function Index() {
               <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
               <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
               <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
+              <li><Link to="/ferramentas/consulta-codigos" className="hover:text-white transition">Consulta de códigos fiscais</Link></li>
               <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
             </ul>
           </div>

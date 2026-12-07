@@ -19,6 +19,7 @@ import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
+import { Route as FerramentasConsultaCodigosRouteImport } from './routes/ferramentas.consulta-codigos'
 import { Route as SolucoesSlugRouteImport } from './routes/solucoes.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -71,6 +72,12 @@ const ComparativoEmitagoVsIobRoute = ComparativoEmitagoVsIobRouteImport.update({
   path: '/comparativo/emitago-vs-iob',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FerramentasConsultaCodigosRoute =
+  FerramentasConsultaCodigosRouteImport.update({
+    id: '/ferramentas/consulta-codigos',
+    path: '/ferramentas/consulta-codigos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SolucoesSlugRoute = SolucoesSlugRouteImport.update({
   id: '/solucoes/$slug',
   path: '/solucoes/$slug',
@@ -87,6 +94,7 @@ export interface FileRoutesByFullPath {
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -100,6 +108,7 @@ export interface FileRoutesByTo {
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -114,6 +123,7 @@ export interface FileRoutesById {
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/termos'
     | '/blog/$slug'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/consulta-codigos'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
@@ -142,6 +153,7 @@ export interface FileRouteTypes {
     | '/termos'
     | '/blog/$slug'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/consulta-codigos'
     | '/solucoes/$slug'
     | '/blog'
   id:
@@ -155,6 +167,7 @@ export interface FileRouteTypes {
     | '/termos'
     | '/blog/$slug'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/consulta-codigos'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -169,6 +182,7 @@ export interface RootRouteChildren {
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
+  FerramentasConsultaCodigosRoute: typeof FerramentasConsultaCodigosRoute
   SolucoesSlugRoute: typeof SolucoesSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -245,6 +259,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ComparativoEmitagoVsIobRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ferramentas/consulta-codigos': {
+      id: '/ferramentas/consulta-codigos'
+      path: '/ferramentas/consulta-codigos'
+      fullPath: '/ferramentas/consulta-codigos'
+      preLoaderRoute: typeof FerramentasConsultaCodigosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solucoes/$slug': {
       id: '/solucoes/$slug'
       path: '/solucoes/$slug'
@@ -265,6 +286,7 @@ const rootRouteChildren: RootRouteChildren = {
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
+  FerramentasConsultaCodigosRoute: FerramentasConsultaCodigosRoute,
   SolucoesSlugRoute: SolucoesSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }
