@@ -43,6 +43,7 @@ const RELATED_POST_SLUGS: Record<string, string[]> = {
   "mei-limite-proporcional-2027": ["mei-limite-faturamento-2027-110-mil", "mei-ultrapassou-limite-faturamento-2027", "mei-dois-funcionarios-2027"],
   "mei-ultrapassou-limite-faturamento-2027": ["mei-limite-faturamento-2027-110-mil", "mei-limite-proporcional-2027", "dasn-simei-2027-como-declarar-2026"],
   "danfe-nfe-o-que-e-para-que-serve-e-como-consultar": ["xml-nfe-o-que-e-como-baixar-e-guardar", "rejeicao-nfe-como-identificar-e-corrigir", "cfop-na-nfe-o-que-e-como-escolher"],
+  "danfe-simplificado-o-que-e-quando-usar": ["danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "xml-nfe-o-que-e-como-baixar-e-guardar", "nfe-passo-a-passo"],
   
 
   "sefaz-fora-do-ar-o-que-fazer": ["sefaz-instavel-como-emitir-nota-fiscal-sem-retrabalho", "organizar-emissao-notas-fiscais-evitar-atrasos", "nfe-passo-a-passo"],

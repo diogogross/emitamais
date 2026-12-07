@@ -36,6 +36,163 @@ export const blogPosts: BlogPost[] = [
   ...contraCteBlogPosts,
   ...sefazSupportBlogPosts,
 {
+  "slug": "danfe-simplificado-o-que-e-quando-usar",
+  "category": "Notas Fiscais",
+  "title": "DANFE simplificado: o que é e quando usar",
+  "seoTitle": "DANFE simplificado: o que é e quando usar | EmitaGo",
+  "excerpt": "O DANFE simplificado é a versão reduzida do documento auxiliar da NF-e. Veja quando ele pode ser usado, o que muda com o Tipo 2 e como consultar a nota pela chave de acesso.",
+  "date": "07 Dec 2026",
+  "updatedAt": "07 Dec 2026",
+  "readMin": 7,
+  "image": "/images/blog/nfe-danfe.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Ilustração sobre DANFE simplificado da NF-e",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A consulta por DANFE simplificado é uma das mais frequentes sobre NF-e no Google: quem vende fora do estabelecimento, emite etiqueta de remessa ou atende no balcão quer saber se pode usar a versão reduzida do documento auxiliar — e em que situações ela é válida. A resposta curta é que o DANFE simplificado existe há anos, mas só vale nas hipóteses previstas na legislação. Em 2026, ele ganhou ainda uma variação nova, o Tipo 2, e um novo leiaute ligado à Reforma Tributária. Este guia explica cada caso."
+    },
+    {
+      "type": "heading",
+      "text": "O que é o DANFE simplificado"
+    },
+    {
+      "type": "paragraph",
+      "text": "O DANFE simplificado é a versão reduzida do Documento Auxiliar da Nota Fiscal Eletrônica. Ele mantém os dados essenciais da operação — emitente, destinatário, chave de acesso de 44 dígitos, valores totais e protocolo de autorização — sem todos os quadros do leiaute completo. A base legal é o Ajuste SINIEF 07/2005, que na cláusula nona define o DANFE e as situações em que a versão simplificada pode ser usada. Como o DANFE completo, ele não é a nota fiscal: o documento com validade jurídica continua sendo o XML da NF-e, assinado e autorizado pela SEFAZ."
+    },
+    {
+      "type": "heading",
+      "text": "Quando o DANFE simplificado pode ser usado"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Venda fora do estabelecimento (§ 5º-A da cláusula nona): o DANFE Simplificado pode ser impresso em qualquer tipo de papel, em tamanho inferior ao A4. É o caso clássico do vendedor externo, que emite a nota fora da loja ou do escritório.",
+        "Remessas com etiqueta (§ 15): o DANFE Simplificado - Etiqueta, impresso em formato de etiqueta e fixado na mercadoria ou na embalagem.",
+        "Varejo ao consumidor final com entrega (§ 16): o DANFE pode ser apresentado em meio eletrônico, desde que emitido o MDF-e. Na prática, nessa hipótese o documento pode nem ser impresso.",
+        "Atenção: o formato reduzido não é uma escolha livre. Cada hipótese tem condições próprias e a legislação do estado pode detalhar as regras. Antes de deixar de imprimir o modelo completo, leia a cláusula nona do Ajuste SINIEF 07/2005 e confirme a regra aplicável à operação."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "DANFE Simplificado Tipo 2: a novidade de 2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "Em 2026 surgiu uma variação nova para o balcão: o DANFE Simplificado Tipo 2, tratado nas Notas Técnicas 2026.002 e 2026.003. A especificação do Tipo 2 (NT 2026.003) entrou em produção em 03/08/2026. A NT 2026.002 v1.11 trata das operações presenciais e não presenciais com esse documento, da contingência off-line e de restrições à NF-e que referencia NFC-e. As regras de validação I08-180, BA02-35 e VC02-40 foram adiadas para 14/12/2026. Datas de nota técnica mudam com frequência, por isso confira a versão vigente no Portal DF-e da SVRS antes de usar o novo formato."
+    },
+    {
+      "type": "heading",
+      "text": "O novo leiaute do DANFE da Reforma Tributária"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NT 2026.010 v1.00, de outubro de 2026, cria um novo leiaute de impressão do DANFE da NF-e (modelo 55), com produção prevista para 01/12/2026. As mudanças principais são: o cabeçalho ganha o CRT e um espaço reservado para o tipo de regime de apuração do IBS e da CBS; a área de totais ganha o quadro Total do IBS/CBS/IS, com CBS, IBS UF, IBS Município, Imposto Seletivo e os valores monofásicos; e cada item mostra o cClassTrib, a base, as alíquotas e os valores de IBS, CBS e IS, com a alíquota efetiva quando há redução."
+    },
+    {
+      "type": "paragraph",
+      "text": "A versão 1.10 da NT, aprovada pelo Ato Técnico Conjunto nº 14, de 03/12/2026, determina que o valor unitário e o total de cada item mostrem o preço anunciado ao comprador — no varejo, o preço de gôndola — já com IBS, CBS e IS. Até o XML ter campo próprio para o valor final, esse valor impresso pode diferir de vUnCom e vProd, sem alterar o XML. A produção da v1.10 vai até 01/2027. Na prática, o DANFE novo apenas exibe o que já vai no grupo de IBS e CBS do arquivo: se o XML não traz o grupo, o DANFE não tem o que mostrar."
+    },
+    {
+      "type": "heading",
+      "text": "DANFE simplificado x DANFE completo x DANFE NFC-e"
+    },
+    {
+      "type": "list",
+      "items": [
+        "DANFE completo: o leiaute cheio do Manual de Orientação do Contribuinte, com todos os quadros — produtos, impostos, transporte, fatura e dados adicionais. É o padrão para acompanhar a mercadoria em circulação.",
+        "DANFE simplificado: a versão reduzida, válida apenas nas hipóteses previstas — venda fora do estabelecimento, etiqueta de remessa e Tipo 2 no balcão. Mantém a chave de acesso e os dados essenciais da operação.",
+        "DANFE NFC-e: o documento da NFC-e (modelo 65), impresso em bobina e com QR Code de consulta. Tem leiaute e regras diferentes e não deve ser confundido com o DANFE simplificado da NF-e."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Como consultar e imprimir o DANFE simplificado"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Gere o DANFE somente depois da Autorização de Uso da NF-e, salvo nas hipóteses de contingência, em que o documento traz a indicação da modalidade usada.",
+        "Confira se a chave de acesso de 44 dígitos e o protocolo de autorização estão legíveis: são eles que permitem consultar a nota.",
+        "Para consultar, informe a chave no Portal Nacional da NF-e ou no portal da SEFAZ autorizadora e confira se a situação é autorizada e se emitente, destinatário, valor total e itens conferem.",
+        "Guarde o XML e o protocolo de autorização: o DANFE não substitui o arquivo eletrônico, que deve ser mantido por 5 anos.",
+        "Se a nota foi cancelada ou rejeitada, o DANFE impresso não acoberta a mercadoria. Consulte a chave antes de aceitar ou despachar a carga."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Erros comuns com o DANFE simplificado"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Usar o modelo simplificado fora das hipóteses previstas: o formato reduzido não vale para qualquer operação.",
+        "Imprimir antes da autorização e despachar a mercadoria com um DANFE sem validade.",
+        "Guardar só o PDF e descartar o XML: quem emite NF-e precisa do arquivo eletrônico e do protocolo.",
+        "Confundir o DANFE simplificado com o DANFE NFC-e, que é o documento do modelo 65.",
+        "Usar um leiaute antigo sem verificar a versão vigente do Manual de Orientação do Contribuinte e das notas técnicas."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O DANFE simplificado tem valor fiscal?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Assim como o DANFE completo, ele é apenas a representação auxiliar da NF-e. O documento fiscal é o XML assinado com certificado digital e autorizado pela SEFAZ. Um DANFE pode existir sem nota válida: se a nota foi rejeitada ou cancelada, o papel continua impresso, mas não acoberta nada."
+    },
+    {
+      "type": "heading",
+      "text": "Posso imprimir o DANFE simplificado em qualquer papel?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Na venda fora do estabelecimento, sim: o § 5º-A da cláusula nona permite qualquer tipo de papel em tamanho inferior ao A4. Nas demais hipóteses valem as regras próprias de cada formato — etiqueta, meio eletrônico ou Tipo 2. Confirme o leiaute vigente no Manual de Orientação do Contribuinte antes de imprimir."
+    },
+    {
+      "type": "heading",
+      "text": "O DANFE substitui a NF-e?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O DANFE é uma representação simplificada da NF-e, usada para acompanhar a mercadoria e para consultar a nota pela chave de acesso. Quem recebe a mercadoria deve conferir a chave no portal oficial, porque só a consulta confirma se a nota está autorizada."
+    },
+    {
+      "type": "heading",
+      "text": "Como gerar o DANFE simplificado na rotina da empresa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um emissor de NF-e deve manter coerência entre o XML autorizado e sua representação gráfica, seja no leiaute completo ou no simplificado, e permitir localizar a nota, consultar seu status e obter o DANFE e o XML correspondentes. O EmitaGo oferece emissão online de NF-e modelo 55 com disponibilização de DANFE e XML, por R$ 60,00 por CNPJ ativo em cada mês de uso — R$ 40,00 por CNPJ acima de 5 CNPJs — com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade. Conheça os planos em /planos e a página da solução para confirmar as condições."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "CONFAZ — Ajuste SINIEF 07/05, regras gerais da NF-e",
+      "href": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ_007_05"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NF-e — Perguntas frequentes sobre DANFE, consulta e autorização",
+      "href": "https://www.nfe.fazenda.gov.br/portal/perguntasFrequentes.aspx"
+    },
+    {
+      "type": "source",
+      "label": "Portal DF-e da SVRS — Notas Técnicas 2026.002, 2026.003 e 2026.010",
+      "href": "https://dfe-portal.svrs.rs.gov.br/"
+    }
+  ]
+},
+{
   "slug": "rejeicao-1115-ibs-cbs-nao-informado",
   "category": "Notas Fiscais",
   "title": "Rejeição 1115: IBS e CBS não informados na NF-e — o que fazer",
