@@ -417,7 +417,38 @@ function Index() {
             <a href="#certificado" className="hover:text-foreground transition">Certificado Digital</a>
             <Link to="/planos" className="hover:text-foreground transition">Planos</Link>
             <Link to="/blog" className="hover:text-foreground transition">Blog</Link>
-            <Link to="/ferramentas/consulta-codigos" className="hover:text-foreground transition">Consulta de códigos fiscais</Link>
+            <div className="relative group">
+              <button
+                type="button"
+                className="hover:text-foreground transition inline-flex items-center gap-1"
+                aria-haspopup="true"
+              >
+                Ferramentas
+                <ChevronDown className="w-3.5 h-3.5 transition group-hover:rotate-180" />
+              </button>
+              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 z-50">
+                <div className="min-w-[280px] rounded-2xl border border-white/10 bg-background/95 backdrop-blur-xl shadow-2xl p-2">
+                  <Link
+                    to="/ferramentas/consulta-codigos"
+                    className="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-white/5 transition"
+                  >
+                    <span className="flex-1">
+                      <span className="block text-sm font-semibold text-foreground">Consulta de códigos fiscais</span>
+                      <span className="block text-xs text-muted-foreground line-clamp-1">NBS, NCM, LC 116, cIndOp e cClassTrib</span>
+                    </span>
+                  </Link>
+                  <Link
+                    to="/ferramentas/recibo-ordem-servico"
+                    className="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-white/5 transition"
+                  >
+                    <span className="flex-1">
+                      <span className="block text-sm font-semibold text-foreground">Recibo e ordem de serviço</span>
+                      <span className="block text-xs text-muted-foreground line-clamp-1">Gerador de recibo em PDF e OS grátis</span>
+                    </span>
+                  </Link>
+                </div>
+              </div>
+            </div>
           </div>
 
           <Link
@@ -450,7 +481,9 @@ function Index() {
               <a href="#certificado" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Certificado Digital</a>
               <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Planos</Link>
               <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Blog</Link>
+              <div className="px-4 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Ferramentas</div>
               <Link to="/ferramentas/consulta-codigos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Consulta de códigos fiscais</Link>
+              <Link to="/ferramentas/recibo-ordem-servico" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Recibo e ordem de serviço</Link>
               <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition">
                 Ver planos <ArrowUpRight className="w-4 h-4" />
               </Link>
@@ -1278,6 +1311,7 @@ function Index() {
               <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
               <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
               <li><Link to="/ferramentas/consulta-codigos" className="hover:text-white transition">Consulta de códigos fiscais</Link></li>
+              <li><Link to="/ferramentas/recibo-ordem-servico" className="hover:text-white transition">Recibo e ordem de serviço</Link></li>
               <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
             </ul>
           </div>
