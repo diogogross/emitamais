@@ -12,6 +12,7 @@ import {
   TriangleAlert,
   Wrench,
 } from "lucide-react";
+import { prepareQuery, scoreRow } from "../lib/busca-codigos";
 
 // ---------------------------------------------------------------------------
 // Consulta de códigos fiscais — ferramenta gratuita
@@ -39,13 +40,16 @@ const PAGE_DESCRIPTION =
 
 const DATA_BASE = "/data/consulta-codigos";
 
-const POPULAR_SEARCHES = [
-  "contabilidade",
-  "software",
-  "suporte técnico",
-  "consultoria",
-  "construção",
-  "cabeleireiro",
+const POPULAR_SEARCHES: { term: string; tab: "servicos" | "produtos" }[] = [
+  { term: "contabilidade", tab: "servicos" },
+  { term: "software", tab: "servicos" },
+  { term: "suporte técnico", tab: "servicos" },
+  { term: "consultoria", tab: "servicos" },
+  { term: "construção", tab: "servicos" },
+  { term: "cabeleireiro", tab: "servicos" },
+  { term: "chapeação", tab: "servicos" },
+  { term: "refrigerante", tab: "produtos" },
+  { term: "celular", tab: "produtos" },
 ];
 
 const EXAMPLE_LC = ["01.01", "01.02", "01.07", "17.19", "06.01", "09.02"];
@@ -97,40 +101,28 @@ type NbsData = { version: string; rows: NbsRow[] };
 type NcmData = { version: string; rows: NcmRow[] };
 type CnaeData = { map: Record<string, [code: string, desc: string]> };
 
-function norm(value: string): string {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
-}
-
-function digitsOnly(value: string): string {
-  return value.replace(/\D/g, "");
-}
-
-function matchesQuery(haystack: string, query: string): boolean {
-  const q = norm(query).trim();
-  if (!q) return true;
-  const hay = norm(haystack);
-  const hayDigits = digitsOnly(haystack);
-  return q.split(/\s+/).every((token) => {
-    if (token.length >= 2 && hay.includes(token)) return true;
-    const tokenDigits = digitsOnly(token);
-    return tokenDigits.length >= 2 && hayDigits.includes(tokenDigits);
-  });
-}
-
-function groupServices(rows: ServiceRow[]): { lc: string; lcDesc: string; rows: ServiceRow[] }[] {
-  const groups = new Map<string, { lc: string; lcDesc: string; rows: ServiceRow[] }>();
-  for (const row of rows) {
-    const existing = groups.get(row[0]);
+function groupServices(
+  rows: { row: ServiceRow; score: number }[],
+): { lc: string; lcDesc: string; rows: { row: ServiceRow; score: number }[]; topScore: number }[] {
+  const groups = new Map<
+    string,
+    { lc: string; lcDesc: string; rows: { row: ServiceRow; score: number }[]; topScore: number }
+  >();
+  for (const item of rows) {
+    const existing = groups.get(item.row[0]);
     if (existing) {
-      existing.rows.push(row);
+      existing.rows.push(item);
+      existing.topScore = Math.max(existing.topScore, item.score);
     } else {
-      groups.set(row[0], { lc: row[0], lcDesc: row[1], rows: [row] });
+      groups.set(item.row[0], {
+        lc: item.row[0],
+        lcDesc: item.row[1],
+        rows: [item],
+        topScore: item.score,
+      });
     }
   }
-  return [...groups.values()].sort((a, b) => a.lc.localeCompare(b.lc));
+  return [...groups.values()].sort((a, b) => b.topScore - a.topScore || a.lc.localeCompare(b.lc));
 }
 
 export const Route = createFileRoute("/ferramentas/consulta-codigos")({
@@ -250,40 +242,59 @@ function ConsultaCodigosPage() {
     if (!services) return [];
     const q = query.trim();
     if (!q) {
-      return groupServices(services.rows.filter((row) => EXAMPLE_LC.includes(row[0])));
+      return groupServices(
+        services.rows
+          .filter((row) => EXAMPLE_LC.includes(row[0]))
+          .map((row) => ({ row, score: 1 })),
+      );
     }
-    const matched = services.rows.filter((row) =>
-      matchesQuery([row[0], row[1], row[2], row[3], row[4], row[6]].join(" "), q),
-    );
-    return groupServices(matched).slice(0, 20);
+    const plan = prepareQuery(q);
+    const scored = services.rows
+      .map((row) => ({
+        row,
+        score: scoreRow([row[0], row[2]], [row[1], row[3], row[5], row[7]].join(" "), plan),
+      }))
+      .filter((item) => item.score > 0)
+      .sort((a, b) => b.score - a.score);
+    return groupServices(scored).slice(0, 20);
   }, [services, query]);
 
   const ncmResults = useMemo(() => {
     if (!ncm) return [];
     const q = query.trim();
     if (!q) return [];
+    const plan = prepareQuery(q);
     return ncm.rows
-      .filter((row) => matchesQuery(`${row[0]} ${row[1]}`, q))
+      .map((row) => ({
+        row,
+        score: scoreRow([row[0]], row[1], plan),
+      }))
+      .filter((item) => item.score > 0)
+      .sort((a, b) => b.score - a.score)
       .slice(0, 50);
   }, [ncm, query]);
 
   const unmatchedNbs = useMemo(() => {
     if (!nbsList || tab !== "servicos" || !query.trim()) return null;
-    const qDigits = digitsOnly(query);
-    const hit = nbsList.rows.find(
-      (row) =>
-        !row[2] &&
-        (digitsOnly(row[0]) === qDigits ||
-          (qDigits.length >= 4 && digitsOnly(row[0]).startsWith(qDigits)) ||
-          matchesQuery(row[1], query)),
-    );
-    return hit ?? null;
+    const plan = prepareQuery(query.trim());
+    if (plan.groups.length === 0) return null;
+    let best: NbsRow | null = null;
+    let bestScore = 0;
+    for (const row of nbsList.rows) {
+      if (row[2]) continue;
+      const score = scoreRow([row[0]], row[1], plan);
+      if (score > bestScore) {
+        bestScore = score;
+        best = row;
+      }
+    }
+    return best;
   }, [nbsList, tab, query]);
 
   const totalServiceRows = services?.rows.length ?? 0;
 
   return (
-    <div className="min-h-screen bg-white text-[#17152b] overflow-x-hidden">
+    <div className="min-h-screen bg-white text-[#17152b] overflow-x-clip">
       {/* NAV */}
       <header className="sticky top-0 z-50 bg-[#17152b]">
         <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
@@ -306,8 +317,8 @@ function ConsultaCodigosPage() {
       </header>
 
       {/* HERO + BUSCA */}
-      <section className="bg-[#eef4ff] border-b border-[#dbe4f5]">
-        <div className="max-w-7xl mx-auto px-6 pt-12 pb-10 md:pt-16 md:pb-14">
+      <section className="bg-[#eef4ff] border-b border-[#dbe4f5] scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6 pt-14 pb-10 md:pt-16 md:pb-14">
           <div className="max-w-3xl">
             <div className="text-xs uppercase tracking-[0.3em] text-[#E85A2C] mb-4 flex items-center gap-2 font-semibold">
               <FileSearch className="w-3.5 h-3.5" /> Ferramenta gratuita
@@ -327,25 +338,25 @@ function ConsultaCodigosPage() {
             <button
               type="button"
               onClick={() => setTab("servicos")}
-              className={`flex-1 rounded-full px-5 py-3 text-sm md:text-base font-semibold transition ${
+              className={`flex-1 min-w-0 whitespace-nowrap rounded-full px-3 md:px-5 py-3 text-sm md:text-base font-semibold transition ${
                 tab === "servicos"
                   ? "bg-[#2859bd] text-white shadow-[0_10px_25px_-8px_rgba(40,89,189,0.55)]"
                   : "bg-white text-[#17152b] border border-[#dbe4f5] hover:border-[#2859bd]"
               }`}
             >
-              <Wrench className="w-4 h-4 inline-block mr-2 -mt-0.5" />
+              <Wrench className="w-4 h-4 inline-block mr-1.5 md:mr-2 -mt-0.5 shrink-0" />
               Serviços (NFS-e)
             </button>
             <button
               type="button"
               onClick={() => setTab("produtos")}
-              className={`flex-1 rounded-full px-5 py-3 text-sm md:text-base font-semibold transition ${
+              className={`flex-1 min-w-0 whitespace-nowrap rounded-full px-3 md:px-5 py-3 text-sm md:text-base font-semibold transition ${
                 tab === "produtos"
                   ? "bg-[#2859bd] text-white shadow-[0_10px_25px_-8px_rgba(40,89,189,0.55)]"
                   : "bg-white text-[#17152b] border border-[#dbe4f5] hover:border-[#2859bd]"
               }`}
             >
-              <Package className="w-4 h-4 inline-block mr-2 -mt-0.5" />
+              <Package className="w-4 h-4 inline-block mr-1.5 md:mr-2 -mt-0.5 shrink-0" />
               Produtos (NF-e)
             </button>
           </div>
@@ -369,17 +380,17 @@ function ConsultaCodigosPage() {
             </div>
             <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
               <span className="text-[#65647a]">Buscas populares:</span>
-              {POPULAR_SEARCHES.map((term) => (
+              {POPULAR_SEARCHES.map((item) => (
                 <button
-                  key={term}
+                  key={item.term}
                   type="button"
                   onClick={() => {
-                    setTab("servicos");
-                    setQuery(term);
+                    setTab(item.tab);
+                    setQuery(item.term);
                   }}
                   className="rounded-full bg-white border border-[#dbe4f5] px-3 py-1 text-[#2859bd] font-medium hover:border-[#2859bd] transition"
                 >
-                  {term}
+                  {item.term}
                 </button>
               ))}
             </div>
@@ -407,10 +418,11 @@ function ConsultaCodigosPage() {
           <div className="max-w-3xl rounded-2xl border border-[#dbe4f5] bg-[#eef4ff] p-6">
             <p className="font-semibold">Nenhum resultado para “{query}”.</p>
             <p className="mt-2 text-sm text-[#45445a]">
-              Tente outra palavra do serviço (ex: “consultoria”, “transporte”) ou o item
-              da LC 116 (ex: 01.01). Se o serviço é muito específico, o código NBS pode
-              não ter correlação publicada no Anexo VIII — nesse caso, confirme com o seu
-              contador.
+              Tente outra palavra do serviço (ex: “consultoria”, “transporte”) ou o
+              item da LC 116 (ex: 01.01). Vale escrever como você fala no dia a dia —
+              “chapeação”, “encanador”, “eletricista” também funcionam. Se o serviço
+              é muito específico, o código NBS pode não ter correlação publicada no
+              Anexo VIII — nesse caso, confirme com o seu contador.
             </p>
           </div>
         )}
@@ -447,33 +459,33 @@ function ConsultaCodigosPage() {
                       </p>
                     )}
                     <div className="mt-5 space-y-4">
-                      {visibleRows.map((row) => (
+                      {visibleRows.map((item) => (
                         <div
-                          key={`${row[2]}-${row[4]}-${row[6]}`}
+                          key={`${item.row[2]}-${item.row[4]}-${item.row[6]}`}
                           className="grid md:grid-cols-3 gap-3 rounded-xl bg-[#eef4ff] border border-[#dbe4f5] p-4"
                         >
                           <div>
                             <div className="text-[11px] font-bold uppercase tracking-wider text-[#2859bd]">
                               NBS
                             </div>
-                            <div className="font-display text-lg font-bold">{row[2]}</div>
-                            <div className="text-sm text-[#45445a]">{row[3]}</div>
+                            <div className="font-display text-lg font-bold">{item.row[2]}</div>
+                            <div className="text-sm text-[#45445a]">{item.row[3]}</div>
                           </div>
                           <div>
                             <div className="text-[11px] font-bold uppercase tracking-wider text-[#2859bd]">
                               cIndOp — indicador da operação
                             </div>
-                            <div className="font-display text-lg font-bold">{row[4]}</div>
+                            <div className="font-display text-lg font-bold">{item.row[4]}</div>
                             <div className="text-sm text-[#45445a]">
-                              IBS devido: {row[5].toLowerCase()}
+                              IBS devido: {item.row[5].toLowerCase()}
                             </div>
                           </div>
                           <div>
                             <div className="text-[11px] font-bold uppercase tracking-wider text-[#2859bd]">
                               cClassTrib — IBS/CBS
                             </div>
-                            <div className="font-display text-lg font-bold">{row[6]}</div>
-                            <div className="text-sm text-[#45445a]">{row[7]}</div>
+                            <div className="font-display text-lg font-bold">{item.row[6]}</div>
+                            <div className="text-sm text-[#45445a]">{item.row[7]}</div>
                           </div>
                         </div>
                       ))}
@@ -528,9 +540,10 @@ function ConsultaCodigosPage() {
           <div className="max-w-3xl rounded-2xl border border-[#dbe4f5] bg-[#eef4ff] p-6">
             <p className="font-semibold">Nenhum NCM encontrado para “{query}”.</p>
             <p className="mt-2 text-sm text-[#45445a]">
-              Tente o nome do produto com outras palavras ou só os números do código
-              (ex: 8471). Classificação de mercadoria pode ter detalhes — em caso de
-              dúvida, confirme com o seu contador.
+              Tente o nome do produto como você fala no dia a dia (ex: “geladeira”,
+              “celular”, “notebook”) ou só os números do código (ex: 8471).
+              Classificação de mercadoria pode ter detalhes — em caso de dúvida,
+              confirme com o seu contador.
             </p>
           </div>
         )}
@@ -541,16 +554,16 @@ function ConsultaCodigosPage() {
               {ncmResults.length} {ncmResults.length === 1 ? "código NCM encontrado" : "códigos NCM encontrados"}
             </p>
             <div className="grid md:grid-cols-2 gap-4">
-              {ncmResults.map((row) => (
+              {ncmResults.map((item) => (
                 <article
-                  key={row[0]}
+                  key={item.row[0]}
                   className="rounded-2xl border border-[#dbe4f5] bg-white p-5 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]"
                 >
                   <div className="text-[11px] font-bold uppercase tracking-wider text-[#2859bd]">
                     NCM
                   </div>
-                  <div className="font-display text-xl font-bold">{row[0]}</div>
-                  <p className="mt-1 text-sm text-[#45445a]">{row[1]}</p>
+                  <div className="font-display text-xl font-bold">{item.row[0]}</div>
+                  <p className="mt-1 text-sm text-[#45445a]">{item.row[1]}</p>
                 </article>
               ))}
             </div>
