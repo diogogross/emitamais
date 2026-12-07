@@ -13,7 +13,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/comparativo/emitago-vs-iob";
 const PAGE_TITLE = "EmitaGo vs IOB Emissor: qual vale mais a pena? | EmitaGo";
 const PAGE_DESCRIPTION =
-  "EmitaGo custa R$ 60 por CNPJ/mês, pré-pago e sem fidelidade, com NF-e, NFC-e, NFS-e, CT-e e MDF-e inclusos; CIOT por R$ 1,50 a emissão. O IOB Emissor custa R$ 85/mês e cobra o CIOT por pacotes mensais. Compare e escolha.";
+  "Compare EmitaGo e IOB Emissor: preços por CNPJ, documentos fiscais, CIOT e modelo de cobrança. Veja qual sistema atende melhor sua empresa.";
 
 const FAQ = [
   {
