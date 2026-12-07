@@ -263,6 +263,9 @@ function ArticlePage() {
     ...blogPosts.filter((p) => p.slug !== post.slug && !preferredSlugs.includes(p.slug) && p.category !== post.category),
   ].slice(0, 3);
 
+  // O CTA do meio do artigo entra depois de aproximadamente metade das seções.
+  const midIndex = Math.max(0, Math.ceil(post.content.length / 2) - 1);
+
   // Connect informational searches to the matching commercial solution without
   // forcing unrelated certificate or general-interest articles into a sales path.
   const slug = post.slug.toLowerCase();
@@ -348,28 +351,35 @@ function ArticlePage() {
         </div>
       </div>
 
-      {/* CONTENT */}
-      <article className="max-w-3xl mx-auto px-6 py-16 space-y-6">
-        {post.content.map((section: BlogSection, i: number) => (
-          <SectionRenderer key={i} section={section} />
-        ))}
-      </article>
-
-      {solutionCta && (
-        <section className="max-w-3xl mx-auto px-6 pb-12" aria-label="Solução fiscal relacionada">
-          <div className="rounded-2xl border border-primary/25 bg-primary/5 p-6 md:p-8">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Solução relacionada</p>
-            <h2 className="mt-2 font-display text-2xl font-bold">{solutionCta.label}</h2>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{solutionCta.description}</p>
-            <a
-              href={solutionCta.href}
-              className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
-            >
-              Ver solução <ArrowUpRight className="h-4 w-4" />
-            </a>
+      {/* CONTEÚDO — fundo claro para leitura confortável */}
+      <section className="bg-[#f7f6fb] text-[#1F1F1F]">
+        <article className="max-w-3xl mx-auto px-6 py-16">
+          <div className="text-[17px] leading-[1.75] space-y-7">
+            {post.content.map((section: BlogSection, i: number) => (
+              <div key={i}>
+                <SectionRenderer section={section} />
+                {i === midIndex && <MidArticleCta />}
+              </div>
+            ))}
           </div>
-        </section>
-      )}
+        </article>
+
+        {solutionCta && (
+          <section className="max-w-3xl mx-auto px-6 pb-16" aria-label="Solução fiscal relacionada">
+            <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6 md:p-8 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#2859bd]">Solução relacionada</p>
+              <h2 className="mt-2 font-display text-2xl font-bold text-[#17152b]">{solutionCta.label}</h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#45445a]">{solutionCta.description}</p>
+              <a
+                href={solutionCta.href}
+                className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#2859bd] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1f469a]"
+              >
+                Ver solução <ArrowUpRight className="h-4 w-4" />
+              </a>
+            </div>
+          </section>
+        )}
+      </section>
 
       {/* CTA */}
       <section className="max-w-5xl mx-auto px-6 pb-20">
@@ -452,18 +462,48 @@ function ArticlePage() {
   );
 }
 
+function MidArticleCta() {
+  return (
+    <aside className="my-10 rounded-2xl bg-[#17152b] p-8 text-center shadow-[0_16px_40px_-16px_rgba(23,21,43,0.6)]">
+      <h2 className="font-display text-2xl md:text-3xl font-bold text-white">
+        Emita essa nota no EmitaGo
+      </h2>
+      <p className="mt-3 text-[#c3c9d8] max-w-xl mx-auto">
+        NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT num só lugar — a partir de R$ 60/CNPJ
+        por mês, sem fidelidade e sem taxa de implantação.
+      </p>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a
+          href={WHATSAPP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 rounded-full bg-[#E85A2C] px-6 py-3 text-sm font-semibold text-white hover:scale-[1.02] transition"
+        >
+          Falar no WhatsApp <ArrowUpRight className="w-4 h-4" />
+        </a>
+        <Link
+          to="/planos"
+          className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white hover:bg-white/10 transition"
+        >
+          Ver planos
+        </Link>
+      </div>
+    </aside>
+  );
+}
+
 function SectionRenderer({ section }: { section: BlogSection }) {
   switch (section.type) {
     case "heading":
-      return <h2 className="font-display text-2xl md:text-3xl font-bold mt-10 mb-2">{section.text}</h2>;
+      return <h2 className="font-display text-2xl md:text-[2rem] font-bold leading-snug text-[#17152b] scroll-mt-24 pt-4">{section.text}</h2>;
     case "paragraph":
-      return <p className="text-lg leading-relaxed text-foreground/90">{section.text}</p>;
+      return <p className="text-[17px] md:text-lg leading-[1.75] text-[#1F1F1F]/90">{section.text}</p>;
     case "list":
       return (
-        <ul className="space-y-2.5 pl-1">
+        <ul className="space-y-3 pl-1">
           {section.items.map((item, i) => (
-            <li key={i} className="flex gap-3 text-foreground/90 leading-relaxed">
-              <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-primary-glow shrink-0" />
+            <li key={i} className="flex gap-3 text-[17px] leading-[1.75] text-[#1F1F1F]/90">
+              <span className="mt-2.5 w-2 h-2 rounded-full bg-[#2859bd] shrink-0" />
               <span>{item}</span>
             </li>
           ))}
@@ -471,26 +511,27 @@ function SectionRenderer({ section }: { section: BlogSection }) {
       );
     case "quote":
       return (
-        <blockquote className="glass-card p-6 md:p-8 border-l-4 border-primary-glow/60">
-          <p className="text-lg md:text-xl font-display italic leading-relaxed text-foreground">
-            "{section.text}"
+        <blockquote className="rounded-2xl bg-white ring-1 ring-[#dbe4f5] border-l-4 border-l-[#E85A2C] p-6 md:p-8 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#E85A2C]">Destaque</p>
+          <p className="mt-2 text-lg md:text-xl font-display leading-relaxed text-[#17152b]">
+            &ldquo;{section.text}&rdquo;
           </p>
-          {section.cite && <cite className="not-italic mt-3 block text-sm text-muted-foreground">— {section.cite}</cite>}
+          {section.cite && <cite className="not-italic mt-3 block text-sm text-[#65647a]">— {section.cite}</cite>}
         </blockquote>
       );
     case "image":
       return (
         <figure className="my-6">
-          <img src={section.src} alt={section.alt} className="w-full rounded-2xl ring-1 ring-white/10" loading="lazy" decoding="async" />
+          <img src={section.src} alt={section.alt} className="w-full rounded-2xl ring-1 ring-black/10" loading="lazy" decoding="async" />
           {section.caption && (
-            <figcaption className="mt-2 text-sm text-muted-foreground text-center">{section.caption}</figcaption>
+            <figcaption className="mt-2 text-sm text-[#65647a] text-center">{section.caption}</figcaption>
           )}
         </figure>
       );
     case "source":
       return (
         <p className="text-sm leading-relaxed">
-          <a href={section.href} target="_blank" rel="noopener noreferrer" className="text-primary-glow underline underline-offset-4 hover:opacity-80">
+          <a href={section.href} target="_blank" rel="noopener noreferrer" className="text-[#2859bd] underline underline-offset-4 hover:opacity-80">
             {section.label}
           </a>
         </p>

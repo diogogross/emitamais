@@ -36,7 +36,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/consulta-codigos";
 const PAGE_TITLE = "Consulta de códigos fiscais: NBS, NCM e LC 116 | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Consulte grátis o código NBS, o item da LC 116, o cIndOp e o cClassTrib do seu serviço, ou o NCM do seu produto. Dados oficiais da Receita Federal. Depois, emita a nota no EmitaGo por R$ 60/CNPJ/mês, sem fidelidade.";
+  "Consulte grátis o NBS, a LC 116, o cIndOp, o cClassTrib e o IBS/CBS do seu serviço, ou o NCM do seu produto. Dados oficiais da Receita Federal.";
 
 const DATA_BASE = "/data/consulta-codigos";
 
@@ -74,6 +74,26 @@ const FAQ = [
     question: "E se eu usar um código errado na nota?",
     answer:
       "A combinação errada de item da LC 116 com NBS gera a rejeição 345 (código NBS inválido para o item de serviço), e um cClassTrib fora da correlação oficial gera a rejeição 660. Por isso vale conferir os códigos antes de emitir — e confirmar o enquadramento com o seu contador.",
+  },
+  {
+    question: "O que é IBS?",
+    answer:
+      "O IBS (Imposto sobre Bens e Serviços) é o imposto criado pela reforma tributária para substituir o ISS dos municípios e o ICMS dos estados. Ele é devido no destino, ou seja, no local onde o bem ou o serviço é consumido — por isso, na NFS-e, o cIndOp indica em qual município o IBS é devido.",
+  },
+  {
+    question: "O que é CBS?",
+    answer:
+      "A CBS (Contribuição sobre Bens e Serviços) é o tributo federal da reforma tributária que substitui o PIS, a Cofins e o IPI. Junto com o IBS, ela forma o chamado IVA dual. Na NFS-e, o IBS e a CBS aparecem no grupo de tributos da nota, e o cClassTrib indica como a operação é tributada.",
+  },
+  {
+    question: "Como encontro o NCM de um produto?",
+    answer:
+      "Busque pelo nome do produto como você fala no dia a dia (por exemplo, “notebook”, “geladeira” ou “celular”) ou pelos primeiros dígitos do código. O NCM tem 8 dígitos e segue a tabela oficial da Receita Federal. Produtos parecidos podem ter NCM diferentes conforme o material e o uso — em caso de dúvida, confirme com o seu contador.",
+  },
+  {
+    question: "Quando o NBS é obrigatório?",
+    answer:
+      "No padrão nacional da NFS-e, o NBS de 9 dígitos é o código que identifica o serviço na nota. Quem emite NFS-e pelo padrão nacional precisa informar o NBS correspondente ao serviço. O item da LC 116 continua obrigatório junto com o NBS durante a transição, até 2032, quando o ISS deixa de ser cobrado.",
   },
   {
     question: "O item da LC 116 ainda é usado?",
@@ -679,6 +699,122 @@ function ConsultaCodigosPage() {
                 </span>
               </li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* IBS, CBS E OS CÓDIGOS DA NOTA */}
+      <section className="max-w-7xl mx-auto px-6 py-14">
+        <div className="max-w-3xl">
+          <div className="text-xs uppercase tracking-[0.3em] text-[#E85A2C] mb-3 flex items-center gap-2 font-semibold">
+            <BookOpen className="w-3.5 h-3.5" /> Reforma tributária
+          </div>
+          <h2 className="font-display text-3xl md:text-4xl font-bold">
+            IBS, CBS e os códigos da sua nota
+          </h2>
+          <p className="mt-4 text-[#45445a]">
+            Com a reforma tributária, a nota de serviço passou a carregar os novos
+            impostos — e os códigos que você informa na nota é que dizem como eles
+            são calculados. Entenda cada um antes de emitir.
+          </p>
+        </div>
+
+        <div className="mt-10 grid md:grid-cols-2 gap-4">
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">O que é IBS?</h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              O IBS (Imposto sobre Bens e Serviços) é o imposto criado pela reforma
+              tributária para substituir o ISS dos municípios e o ICMS dos estados.
+              Ele é devido no destino — onde o bem ou o serviço é consumido. Por
+              isso, na NFS-e, o cIndOp indica em qual município o IBS é devido.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">O que é CBS?</h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              A CBS (Contribuição sobre Bens e Serviços) é o tributo federal da
+              reforma, que substitui o PIS, a Cofins e o IPI. Junto com o IBS, ela
+              forma o chamado IVA dual. A cobrança começou em fase de testes em 2026
+              e avança a partir de 2027.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">
+              Como o IBS e a CBS aparecem na NFS-e
+            </h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              Os dois aparecem no grupo de tributos da nota. O cIndOp diz para qual
+              município vai o IBS, e o cClassTrib diz como a operação é tributada:
+              tributação integral, redução, isenção ou outro tratamento. A combinação
+              certa de NBS, cIndOp e cClassTrib vem da correlação oficial do Anexo
+              VIII — é ela que esta ferramenta consulta.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">
+              O que é NCM e como encontrar o NCM de um produto
+            </h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              O NCM (Nomenclatura Comum do Mercosul) é o código de 8 dígitos que
+              classifica mercadorias e vai na NF-e. Para encontrar o NCM de um
+              produto, busque pelo nome como você fala no dia a dia — “notebook”,
+              “geladeira”, “celular” — ou pelos primeiros dígitos do código. Confira
+              o material e o uso do produto, porque itens parecidos podem ter NCM
+              diferentes.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">
+              O que é NBS e quando ele é obrigatório
+            </h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              O NBS (Nomenclatura Brasileira de Serviços) é o código de 9 dígitos
+              que identifica o serviço na NFS-e de padrão nacional. Quem emite NFS-e
+              pelo padrão nacional precisa informar o NBS correspondente ao serviço.
+              O item da LC 116 continua obrigatório junto com ele durante a
+              transição, até 2032.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">O que é cIndOp?</h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              O cIndOp (indicador da operação) tem 6 dígitos e indica o local de
+              incidência do IBS — em qual município o imposto é devido. Na maioria
+              dos serviços, é o município do tomador. Ex.: 100301.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">O que é cClassTrib?</h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              O cClassTrib (código de classificação tributária) tem 6 dígitos e diz
+              como o IBS e a CBS são tributados naquela operação: tributação
+              integral (000001), redução de 30% para profissões intelectuais
+              (200052), isenção, imunidade e outros tratamentos previstos em lei.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6">
+            <h3 className="font-display text-lg font-bold">
+              NBS × NCM: qual é a diferença?
+            </h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              O NBS é para serviços e vai na NFS-e; o NCM é para mercadorias e vai
+              na NF-e. Um não substitui o outro: usar NCM numa nota de serviço — ou
+              NBS numa nota de produto — rejeita a nota. Na dúvida, busque aqui pelo
+              que você vende ou pelo serviço que presta.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6 md:col-span-2">
+            <h3 className="font-display text-lg font-bold">
+              Como saber o código certo antes de emitir
+            </h3>
+            <p className="mt-2 text-sm text-[#45445a] leading-relaxed">
+              Busque pelo serviço ou produto nesta página, confira a descrição
+              completa do código encontrado e veja o cIndOp e o cClassTrib
+              correspondentes. Depois, confirme o enquadramento com o seu contador
+              antes de emitir — principalmente se a operação tiver redução, isenção
+              ou tomador no exterior. Código certo na primeira vez evita nota
+              rejeitada e retrabalho.
+            </p>
           </div>
         </div>
       </section>
