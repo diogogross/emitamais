@@ -315,6 +315,11 @@ function SolutionPage() {
                     Consultar meu município
                   </a>
                 )}
+                {page.slug === "nfse" && (
+                  <Link to="/ferramentas/consulta-codigos" className="inline-flex items-center rounded-full border border-border bg-background/70 px-6 py-3.5 font-semibold transition hover:bg-muted">
+                    Consultar códigos da NFS-e
+                  </Link>
+                )}
               </div>
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">Consulte a configuração fiscal e a disponibilidade da operação para o seu CNPJ antes de emitir.</p>
             </div>
