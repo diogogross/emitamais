@@ -18,6 +18,7 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
 import { Route as SolucoesSlugRouteImport } from './routes/solucoes.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -65,6 +66,11 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ComparativoEmitagoVsIobRoute = ComparativoEmitagoVsIobRouteImport.update({
+  id: '/comparativo/emitago-vs-iob',
+  path: '/comparativo/emitago-vs-iob',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolucoesSlugRoute = SolucoesSlugRouteImport.update({
   id: '/solucoes/$slug',
   path: '/solucoes/$slug',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/comparativo/emitago-vs-iob'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/comparativo/emitago-vs-iob'
     | '/solucoes/$slug'
     | '/blog'
   id:
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/comparativo/emitago-vs-iob'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -156,6 +168,7 @@ export interface RootRouteChildren {
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
   SolucoesSlugRoute: typeof SolucoesSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -225,6 +238,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/comparativo/emitago-vs-iob': {
+      id: '/comparativo/emitago-vs-iob'
+      path: '/comparativo/emitago-vs-iob'
+      fullPath: '/comparativo/emitago-vs-iob'
+      preLoaderRoute: typeof ComparativoEmitagoVsIobRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solucoes/$slug': {
       id: '/solucoes/$slug'
       path: '/solucoes/$slug'
@@ -244,6 +264,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
+  ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
   SolucoesSlugRoute: SolucoesSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }
