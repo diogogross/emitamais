@@ -20,6 +20,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
 import { Route as FerramentasConsultaCodigosRouteImport } from './routes/ferramentas.consulta-codigos'
+import { Route as FerramentasReciboOrdemServicoRouteImport } from './routes/ferramentas.recibo-ordem-servico'
 import { Route as SolucoesSlugRouteImport } from './routes/solucoes.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -78,6 +79,12 @@ const FerramentasConsultaCodigosRoute =
     path: '/ferramentas/consulta-codigos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FerramentasReciboOrdemServicoRoute =
+  FerramentasReciboOrdemServicoRouteImport.update({
+    id: '/ferramentas/recibo-ordem-servico',
+    path: '/ferramentas/recibo-ordem-servico',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SolucoesSlugRoute = SolucoesSlugRouteImport.update({
   id: '/solucoes/$slug',
   path: '/solucoes/$slug',
@@ -95,6 +102,7 @@ export interface FileRoutesByFullPath {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
+  '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -109,6 +117,7 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
+  '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -124,6 +133,7 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
+  '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -140,6 +150,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/consulta-codigos'
+    | '/ferramentas/recibo-ordem-servico'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
@@ -154,6 +165,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/consulta-codigos'
+    | '/ferramentas/recibo-ordem-servico'
     | '/solucoes/$slug'
     | '/blog'
   id:
@@ -168,6 +180,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/consulta-codigos'
+    | '/ferramentas/recibo-ordem-servico'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -183,6 +196,7 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
   FerramentasConsultaCodigosRoute: typeof FerramentasConsultaCodigosRoute
+  FerramentasReciboOrdemServicoRoute: typeof FerramentasReciboOrdemServicoRoute
   SolucoesSlugRoute: typeof SolucoesSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -266,6 +280,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FerramentasConsultaCodigosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ferramentas/recibo-ordem-servico': {
+      id: '/ferramentas/recibo-ordem-servico'
+      path: '/ferramentas/recibo-ordem-servico'
+      fullPath: '/ferramentas/recibo-ordem-servico'
+      preLoaderRoute: typeof FerramentasReciboOrdemServicoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solucoes/$slug': {
       id: '/solucoes/$slug'
       path: '/solucoes/$slug'
@@ -287,6 +308,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
   FerramentasConsultaCodigosRoute: FerramentasConsultaCodigosRoute,
+  FerramentasReciboOrdemServicoRoute: FerramentasReciboOrdemServicoRoute,
   SolucoesSlugRoute: SolucoesSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }
