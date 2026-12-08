@@ -35,6 +35,7 @@ import {
   Clock3,
   UserRound,
   MessageCircle,
+  Mail,
 } from "lucide-react";
 
 
@@ -1297,6 +1298,12 @@ function Index() {
               className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/10 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/15 transition"
             >
               Conhecer os planos <ArrowUpRight className="w-4 h-4" />
+            </a>
+            <a
+              href="mailto:contato@emitago.com.br"
+              className="mt-3 flex items-center gap-2 text-sm text-white/85 hover:text-white transition"
+            >
+              <Mail className="w-4 h-4" /> contato@emitago.com.br
             </a>
           </div>
 
