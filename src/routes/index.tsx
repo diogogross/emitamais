@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { CookieConsent, openCookiePreferences } from "@/components/CookieConsent";
+import { WHATSAPP_URL } from "@/lib/whatsapp";
 import {
   ArrowUpRight,
   FileText,
@@ -35,7 +35,6 @@ import {
   Clock3,
   UserRound,
   MessageCircle,
-  Mail,
 } from "lucide-react";
 
 
@@ -64,9 +63,6 @@ import docNfse from "@/assets/docs/nfse.jpg";
 import docCte from "@/assets/docs/cte.jpg";
 import docMdfe from "@/assets/docs/mdfe.jpg";
 import docNfpe from "@/assets/docs/nfpe.jpg";
-
-const WHATSAPP_URL =
-  "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20o%20EmitaGo.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -1275,74 +1271,6 @@ function Index() {
       </section>
 
       </main>
-
-      {/* FOOTER */}
-      <footer className="relative mt-16 border-t border-white/10 bg-[oklch(0.14_0.05_285)]">
-        <div
-          className="pointer-events-none absolute inset-x-0 top-0 h-px"
-          style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent)" }}
-        />
-
-        <div className="max-w-7xl mx-auto px-6 py-12 md:py-14 grid gap-10 md:grid-cols-12">
-          <div className="md:col-span-6">
-            <div className="flex items-center gap-3">
-              <img src="/logo%20transparente%20letra%20braca.png" alt="EmitaGo" width={160} height={48} loading="lazy" decoding="async" className="w-36 sm:w-40 h-12 object-contain" />
-            </div>
-            <p className="mt-4 text-sm leading-relaxed text-white/85 max-w-lg">
-              Emissão fiscal online com documentos fiscais, PDV e Certificado Digital A1 em uma única plataforma.
-            </p>
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/10 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/15 transition"
-            >
-              Conhecer os planos <ArrowUpRight className="w-4 h-4" />
-            </a>
-            <a
-              href="mailto:contato@emitago.com.br"
-              className="mt-3 flex items-center gap-2 text-sm text-white/85 hover:text-white transition"
-            >
-              <Mail className="w-4 h-4" /> contato@emitago.com.br
-            </a>
-          </div>
-
-          <div className="md:col-span-3">
-            <div className="text-xs uppercase tracking-widest text-white/80 font-semibold">Navegação</div>
-            <ul className="mt-4 space-y-2.5 text-sm text-white/85">
-              <li><a href="#produto" className="hover:text-white transition">O produto</a></li>
-              <li><a href="#documentos" className="hover:text-white transition">Documentos fiscais</a></li>
-              <li><a href="/solucoes/sistema-notas-fiscais" className="hover:text-white transition">Sistema de notas fiscais</a></li>
-              <li><Link to="/planos" className="hover:text-white transition">Planos</Link></li>
-              <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
-              <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
-              <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
-              <li><Link to="/ferramentas/consulta-codigos" className="hover:text-white transition">Consulta de códigos fiscais</Link></li>
-              <li><Link to="/ferramentas/recibo-ordem-servico" className="hover:text-white transition">Recibo e ordem de serviço</Link></li>
-              <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
-            </ul>
-          </div>
-
-          <div className="md:col-span-3">
-            <div className="text-xs uppercase tracking-widest text-white/80 font-semibold">Legal</div>
-            <ul className="mt-4 space-y-2.5 text-sm text-white/70">
-              <li><Link to="/termos" className="hover:text-white transition">Termos de uso</Link></li>
-              <li><Link to="/privacidade" className="hover:text-white transition">Política de privacidade</Link></li>
-              <li><Link to="/privacidade" className="hover:text-white transition">Cookies e LGPD</Link></li>
-              <li><button onClick={openCookiePreferences} className="hover:text-white transition">Preferências de cookies</button></li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="border-t border-white/10">
-          <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-white/75">
-            <div>© {new Date().getFullYear()} EmitaGo. Todos os direitos reservados.</div>
-            <div>Emissor fiscal online para empresas brasileiras.</div>
-          </div>
-        </div>
-      </footer>
-
-      <CookieConsent />
 
     </div>
   );
