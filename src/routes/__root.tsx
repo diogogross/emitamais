@@ -13,7 +13,6 @@ import appCss from "../styles.css?url";
 import indexCss from "../index.css?url";
 
 import { FloatingActions } from "../components/FloatingActions";
-import brandMark from "@/assets/emita-mark.svg";
 
 const absoluteOgImage = "https://www.emitago.com.br/og-emita.png";
 
@@ -110,7 +109,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: indexCss },
-      { rel: "icon", href: brandMark, type: "image/svg+xml" },
+      { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
+      { rel: "icon", type: "image/png", sizes: "48x48", href: "/favicon-48x48.png" },
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
