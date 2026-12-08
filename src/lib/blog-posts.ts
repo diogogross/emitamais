@@ -497,6 +497,182 @@ export const blogPosts: BlogPost[] = [
 }
 ,
 {
+  "slug": "emitir-recibo-ordem-servico-online-gratis",
+  "category": "Notas Fiscais",
+  "title": "Emitir recibo e ordem de serviço online grátis",
+  "seoTitle": "Emitir recibo e ordem de serviço online grátis | EmitaGo",
+  "excerpt": "Emita recibo e ordem de serviço online grátis: passo a passo, o que um recibo válido precisa ter, modelos e quando a nota fiscal é obrigatória.",
+  "date": "08 Dec 2026",
+  "updatedAt": "08 Dec 2026",
+  "readMin": 7,
+  "image": "/images/blog/recibo-ordem-servico-online-gratis.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Ilustração de recibo e ordem de serviço online grátis",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem presta serviço ou vende e recebe pagamento precisa de um comprovante na hora: o recibo comprova que o dinheiro foi recebido e a ordem de serviço formaliza o trabalho combinado antes ou durante a execução. Os dois podem ser emitidos online, grátis e em PDF, sem cadastro — e quando o cliente pedir nota fiscal, o caminho é outro: NFS-e, NF-e ou NFC-e. Este guia mostra o passo a passo dos dois documentos, o que um recibo válido precisa ter e quando cada um deve ser usado."
+    },
+    {
+      "type": "heading",
+      "text": "Emitir recibo online grátis: passo a passo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Abra a ferramenta gratuita em /ferramentas/recibo-ordem-servico e escolha a aba Recibo.",
+        "Preencha quem recebeu (você ou a sua empresa), com CPF ou CNPJ, o valor, a descrição do pagamento em \"referente a\", quem pagou, a cidade e a data.",
+        "Confira a prévia na hora: o valor sai escrito por extenso automaticamente, sem você precisar digitar.",
+        "Imprima ou salve como PDF em A4 — o documento sai em 1 página, com a logo do EmitaGo.",
+        "Assine e entregue ao cliente ou envie o PDF por WhatsApp ou e-mail. Nada do que você digitou fica salvo no site."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que um recibo válido precisa ter"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Valor em números e por extenso — o extenso evita divergência sobre o valor pago.",
+        "Nome de quem recebeu e de quem pagou, de preferência com CPF ou CNPJ de cada um.",
+        "Descrição do que foi pago: o serviço prestado, o produto vendido, o aluguel ou a parcela.",
+        "Cidade e data do pagamento.",
+        "Assinatura de quem recebeu. O art. 320 do Código Civil trata da quitação: é ela que prova que a dívida foi paga."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Tipos de recibo que a ferramenta gera"
+    },
+    {
+      "type": "paragraph",
+      "text": "O formato do recibo é o mesmo — o que muda é a descrição do pagamento. A ferramenta atende os casos mais comuns do dia a dia: recibo de pagamento de serviço, recibo de aluguel, recibo de prestação de serviço, recibo de venda de produto e recibo de sinal ou entrada. Em todos eles, o valor por extenso é preenchido automaticamente e o PDF sai pronto para imprimir ou enviar."
+    },
+    {
+      "type": "heading",
+      "text": "Emitir ordem de serviço online grátis: passo a passo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Na mesma ferramenta (/ferramentas/recibo-ordem-servico), escolha a aba Ordem de Serviço.",
+        "Informe o número da OS, o cliente e a descrição do serviço a ser executado.",
+        "Liste a mão de obra e os materiais ou peças com os valores: o total é calculado automaticamente.",
+        "Defina o prazo de entrega e a garantia do serviço.",
+        "Confira a prévia, imprima ou salve o PDF em A4 e colha as duas assinaturas: a do prestador e a do cliente."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Ordem de serviço para cada tipo de trabalho"
+    },
+    {
+      "type": "paragraph",
+      "text": "A ordem de serviço é o documento de quem presta serviço técnico: oficinas mecânicas, assistências técnicas, eletricistas, encanadores, técnicos de refrigeração, instaladores e prestadores de serviço em geral. Ela registra o que foi combinado antes do trabalho começar — o que será feito, com quais materiais, por quanto, até quando e com qual garantia — e protege os dois lados: o cliente sabe o que vai receber e o prestador tem o serviço formalizado."
+    },
+    {
+      "type": "quote",
+      "text": "Recibo comprova, ordem de serviço combina, nota fiscal oficializa: cada documento tem a sua hora — e usar o errado custa caro."
+    },
+    {
+      "type": "heading",
+      "text": "Recibo, ordem de serviço ou nota fiscal: quando usar cada um?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Recebeu o pagamento? Dê um recibo — com valor por extenso, nomes, data e assinatura.",
+        "Vai executar um serviço? Abra uma ordem de serviço com prazo, valores e garantia — e peça a assinatura do cliente.",
+        "O cliente é uma empresa ou a lei exige documento fiscal? Aí é nota fiscal: NFS-e para serviço, NF-e para produto e NFC-e para venda no balcão.",
+        "O recibo e a ordem de serviço não são documentos fiscais: não recolhem imposto e não substituem a nota fiscal."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quando o cliente pedir nota fiscal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se o cliente pedir nota fiscal, o recibo não basta: é preciso emitir o documento fiscal correspondente. Prestou serviço para uma empresa? Emita a NFS-e. Vendeu produto? Emita a NF-e. Fez venda no balcão para consumidor final? Emita a NFC-e. No EmitaGo você emite NF-e, NFC-e e NFS-e em segundos, pelo computador ou pelo celular, a partir de R$ 60,00 por CNPJ ativo por mês, sem fidelidade — e a ferramenta de recibo e ordem de serviço continua grátis para usar quando a nota não for exigida."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O recibo substitui a nota fiscal?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O recibo é um comprovante de que um valor foi pago — ele prova o pagamento, mas não é um documento fiscal e não recolhe imposto. Quem é obrigado a emitir nota fiscal (por exemplo, ao prestar serviço para uma empresa) precisa emitir a NF-e, a NFC-e ou a NFS-e. O recibo serve para os casos em que a nota não é obrigatória, como um pagamento entre pessoas físicas ou um sinal."
+    },
+    {
+      "type": "heading",
+      "text": "Preciso de cadastro para emitir o recibo ou a ordem de serviço?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A ferramenta é grátis e não pede cadastro: você preenche, vê a prévia na hora e baixa o PDF quantas vezes quiser. Nada do que você digita é salvo no site nem enviado para nenhum servidor — ao fechar a página, os dados somem."
+    },
+    {
+      "type": "heading",
+      "text": "O recibo gerado online tem validade?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, desde que tenha os dados da quitação e a assinatura de quem recebeu: valor em números e por extenso, nome de quem pagou e de quem recebeu (com CPF ou CNPJ), descrição do pagamento, cidade, data e assinatura. A ferramenta já monta o recibo com todos esses campos — é só preencher, conferir e imprimir."
+    },
+    {
+      "type": "heading",
+      "text": "MEI pode emitir recibo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. O MEI pode emitir recibo para comprovar um recebimento, principalmente quando vende ou presta serviço para pessoa física e a nota fiscal não é exigida. Mas atenção: quando o cliente é uma empresa, ela geralmente exige a nota fiscal — nesse caso, o MEI emite a NFS-e (ou a NF-e, conforme o caso) no EmitaGo."
+    },
+    {
+      "type": "heading",
+      "text": "Quanto custa emitir recibo e ordem de serviço no EmitaGo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nada: o gerador de recibo e ordem de serviço é grátis e sem limite de uso. A nota fiscal é outro serviço: no EmitaGo, NF-e, NFC-e e NFS-e custam R$ 60,00 por CNPJ ativo por mês para até 5 CNPJs e R$ 40,00 por CNPJ acima de 5 CNPJs, com emissão ilimitada no mês pago e sem fidelidade. O certificado digital A1 custa R$ 129,90, com 12 meses de validade. Conheça os planos em /planos."
+    },
+    {
+      "type": "heading",
+      "text": "Como emitir recibo e ordem de serviço com o EmitaGo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use a ferramenta gratuita em /ferramentas/recibo-ordem-servico — sem cadastro, sem limite e com o PDF pronto em A4. E quando o cliente pedir nota fiscal, emita a NFS-e, a NF-e ou a NFC-e no EmitaGo a partir de R$ 60,00 por CNPJ ativo por mês, sem fidelidade, com suporte humano das 07h às 00h. Conheça os planos em /planos e chame a equipe no WhatsApp pelo site para confirmar as condições."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Planalto — Código Civil, art. 320 (requisitos da quitação)",
+      "href": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NF-e — perguntas frequentes sobre DANFE, consulta e autorização",
+      "href": "https://www.nfe.fazenda.gov.br/portal/perguntasFrequentes.aspx"
+    },
+    {
+      "type": "source",
+      "label": "Sebrae SC — quando o MEI precisa emitir nota fiscal (PJ, e-commerce e consumidor final)",
+      "href": "https://www.sebrae-sc.com.br/blog/como-emitir-nota-fiscal-mei"
+    }
+  ]
+}
+,
+{
   "slug": "rejeicao-1115-ibs-cbs-nao-informado",
   "category": "Notas Fiscais",
   "title": "Rejeição 1115: IBS e CBS não informados na NF-e — o que fazer",
