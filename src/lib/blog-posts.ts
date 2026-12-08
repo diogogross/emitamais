@@ -316,6 +316,187 @@ export const blogPosts: BlogPost[] = [
   ]
 },
 {
+  "slug": "nfe-produto-mei-loja-virtual",
+  "category": "Notas Fiscais",
+  "title": "NF-e de produto para MEI e loja virtual",
+  "seoTitle": "NF-e de produto para MEI e loja virtual | EmitaGo",
+  "excerpt": "MEI e loja virtual que vendem produto precisam de NF-e: veja quando a emissão é obrigatória, o que é inscrição estadual, como funcionam NCM e CFOP e como emitir pelo celular.",
+  "date": "08 Dec 2026",
+  "updatedAt": "08 Dec 2026",
+  "readMin": 8,
+  "image": "/images/blog/nfe-produto-mei-loja-virtual-cover.jpg",
+  "imageWidth": 1200,
+  "imageHeight": 675,
+  "imageAlt": "Painel do EmitaGo com cartões de documentos e gráfico de emissões mensais de NF-e",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem vende produto como MEI ou loja virtual esbarra cedo ou tarde na mesma pergunta: preciso emitir NF-e? A resposta depende de para quem você vende e de como a mercadoria chega ao cliente — mas, na prática, quem vende online, vende para empresa ou despacha por transportadora precisa da Nota Fiscal Eletrônica de produto, modelo 55. Este guia explica quando a NF-e é obrigatória, o que é inscrição estadual, como funcionam NCM e CFOP e o passo a passo para emitir a primeira nota."
+    },
+    {
+      "type": "heading",
+      "text": "Quem precisa emitir NF-e de produto"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Venda para pessoa jurídica (empresa): a emissão da NF-e é obrigatória sempre que o cliente é CNPJ, exceto quando a empresa compradora emite a nota de entrada.",
+        "Venda com entrega (e-commerce, catálogo ou delivery): a emissão é obrigatória mesmo quando o cliente é pessoa física, porque a mercadoria circula e precisa do documento.",
+        "Venda interestadual: o produto atravessa a fronteira do estado e a nota acompanha a carga.",
+        "Cliente pessoa física que solicita a nota: pelo Código de Defesa do Consumidor, o cliente tem direito ao documento fiscal.",
+        "Venda no balcão para consumidor final que não pede nota: nesse caso a emissão da NF-e é facultativa para o MEI — no varejo de balcão, o documento usual é a NFC-e, modelo 65."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "MEI pode emitir NF-e de produto?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, desde que a atividade do MEI envolva circulação de mercadoria (comércio, indústria ou transporte) e ele tenha inscrição estadual ativa e certificado digital A1. Em muitos estados a inscrição estadual é gerada junto com o CNPJ do MEI; em outros é preciso solicitá-la na SEFAZ do estado. Alguns estados ainda exigem o credenciamento do emissor antes da primeira transmissão em produção. Sem inscrição estadual não há emissão de NF-e — nesse caso, a alternativa em alguns estados é a Nota Fiscal Avulsa Eletrônica (NFA-e), emitida no portal da SEFAZ. O teto de faturamento do MEI em 2026 é de R$ 81 mil por ano; um teto maior para 2027 (R$ 110 mil) chegou a ser discutido, mas não virou lei — antes de contar com ele, confirme a regra vigente. Confirme a regra do seu estado com o contador antes de vender."
+    },
+    {
+      "type": "heading",
+      "text": "Inscrição estadual: o que é e como conseguir"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A inscrição estadual (IE) é o cadastro da empresa como contribuinte do ICMS na SEFAZ do estado. É ela que autoriza a empresa a emitir NF-e.",
+        "Consulte a situação da sua IE no Sintegra do seu estado ou no Cadastro Centralizado de Contribuintes (CCC) da SVRS.",
+        "Se o MEI ainda não tem IE, o pedido é feito pela Redesim ou direto na SEFAZ do estado, conforme a regra local.",
+        "Depois da IE ativa, o passo seguinte é o certificado digital A1 (e-CNPJ): o login do gov.br serve para a NFS-e nacional, mas a NF-e de produto só é assinada com certificado digital.",
+        "Guarde o número da IE: ele aparece na nota e o cliente pessoa jurídica usa para lançar a compra na contabilidade dele."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Vender online com nota: marketplace e loja própria"
+    },
+    {
+      "type": "paragraph",
+      "text": "Os principais marketplaces — Mercado Livre, Shopee e Amazon, entre outros — exigem NF-e para vender e o DANFE impresso acompanhando o pacote. Na loja própria com entrega, a regra é a mesma: sem nota, a mercadoria circula sem documento e a operação fica exposta a autuação e à apreensão da carga. Além disso, o cliente pessoa jurídica só consegue lançar a compra na contabilidade dele com a nota. Em resumo: para vender online de forma regular, a NF-e não é opcional — é parte da operação."
+    },
+    {
+      "type": "image",
+      "src": "/images/blog/dashboard-cards-nfe.jpg",
+      "alt": "Painel do EmitaGo com cartões de NF-e, NFS-e, MDF-e e clientes",
+      "caption": "Painel do EmitaGo: NF-e, NFS-e, MDF-e e clientes em um só lugar. Os números são de uma conta real; nenhum dado de cliente aparece na imagem."
+    },
+    {
+      "type": "heading",
+      "text": "NCM e CFOP: os dois códigos que mais travam a NF-e"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dois códigos decidem se a NF-e autoriza ou volta rejeitada. O NCM (Nomenclatura Comum do Mercosul) classifica a mercadoria: são 8 dígitos — por exemplo, camiseta 6109.10.00 e notebook 8471.30.12. O CFOP diz qual é a operação: venda de mercadoria dentro do estado (por exemplo, CFOP 5102) ou para outro estado (por exemplo, CFOP 6102). Um NCM errado ou um CFOP que não corresponde à operação gera rejeição e retrabalho. Para encontrar o código certo, use a ferramenta gratuita de consulta de códigos do site (/ferramentas/consulta-codigos), que busca NCM e NBS pelos nomes que você usa no dia a dia, e confirme o enquadramento com o contador antes de transmitir."
+    },
+    {
+      "type": "quote",
+      "text": "Sem NF-e, a loja virtual não entra em marketplace, não vende para empresa e não despacha pela transportadora: a nota é o documento que deixa a mercadoria circular."
+    },
+    {
+      "type": "heading",
+      "text": "Passo a passo para emitir a primeira NF-e"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confirme a inscrição estadual ativa no Sintegra ou no CCC do seu estado.",
+        "Tenha o certificado digital A1 (e-CNPJ) válido — o EmitaGo oferece o A1 por R$ 129,90, com 12 meses de validade.",
+        "Cadastre os produtos com descrição, NCM e CFOP, e os clientes com CNPJ, endereço e inscrição estadual.",
+        "Preencha a operação: destinatário, itens, valores e tributos. Desde 2026 a NF-e destaca IBS e CBS — a rejeição 1115 (grupo IBSCBS não informado) hoje só vale em homologação, mas o preenchimento continua obrigatório.",
+        "Assine com o certificado digital e transmita à SEFAZ. Acompanhe o retorno até a autorização.",
+        "Guarde o XML autorizado e o DANFE. O XML é o documento fiscal — o DANFE apenas o acompanha — e deve ser mantido por 5 anos."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/blog/dashboard-mobile-nfe.jpg",
+      "alt": "Painel do EmitaGo no celular com notas e gráfico de emissões",
+      "caption": "O painel do EmitaGo também funciona no celular — dá para emitir NF-e fora da loja."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "MEI é obrigado a emitir NF-e para pessoa física?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não, exceto em três casos: quando o cliente pessoa física solicita a nota, quando a venda tem entrega (e-commerce, catálogo ou delivery) e quando a venda é interestadual. Para 2027, o Decreto nº 13.140/2026 prevê que a DASN-SIMEI poderá ser usada como documento fiscal eletrônico para consumidor pessoa física nas hipóteses previstas, conforme a regulamentação — acompanhe as orientações oficiais e confirme com o contador antes de mudar a rotina."
+    },
+    {
+      "type": "heading",
+      "text": "Preciso de inscrição estadual para emitir NF-e?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. A NF-e de produto exige inscrição estadual ativa na SEFAZ do estado. Sem ela, não há emissão de NF-e — verifique a situação no Sintegra do seu estado ou no Cadastro Centralizado de Contribuintes (CCC) e, se necessário, solicite a inscrição pela Redesim ou direto na SEFAZ."
+    },
+    {
+      "type": "heading",
+      "text": "Dá para emitir NF-e pelo celular?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. O EmitaGo funciona no navegador do computador e do celular, sem instalar programa: dá para cadastrar produtos e clientes, preencher a operação, assinar com o certificado digital e acompanhar a autorização de onde você estiver."
+    },
+    {
+      "type": "heading",
+      "text": "O que acontece se eu vender sem nota?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A mercadoria circula sem documento fiscal, o que pode gerar autuação e apreensão da carga. Na venda online, o marketplace pode suspender a conta do vendedor. E o cliente pessoa jurídica não consegue lançar a compra na contabilidade dele — ou seja, além do risco fiscal, você perde vendas para empresas."
+    },
+    {
+      "type": "heading",
+      "text": "Quanto custa emitir NF-e com o EmitaGo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O EmitaGo custa R$ 60,00 por CNPJ ativo por mês para até 5 CNPJs e R$ 40,00 por CNPJ acima de 5 CNPJs. O pagamento é antecipado e, no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade e sem taxa de implementação. O certificado digital A1 custa R$ 129,90, com 12 meses de validade. Conheça os planos em /planos e a página da solução em /solucoes/nfe."
+    },
+    {
+      "type": "heading",
+      "text": "Como emitir NF-e de produto com o EmitaGo"
+    },
+    {
+      "type": "paragraph",
+      "text": "O EmitaGo é um emissor online de NF-e modelo 55 para MEI, loja virtual e pequenas empresas: cadastre produtos com NCM e CFOP, emita pelo computador ou pelo celular e mantenha DANFE e XML organizados para a contabilidade — tudo por R$ 60,00 por CNPJ ativo por mês, sem fidelidade. Conheça os planos em /planos e a página da solução em /solucoes/nfe para confirmar as condições."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NF-e — perguntas frequentes sobre DANFE, consulta e autorização",
+      "href": "https://www.nfe.fazenda.gov.br/portal/perguntasFrequentes.aspx"
+    },
+    {
+      "type": "source",
+      "label": "CONFAZ — Ajuste SINIEF 07/05, regras gerais da NF-e",
+      "href": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ_007_05"
+    },
+    {
+      "type": "source",
+      "label": "Sebrae SC — quando o MEI precisa emitir nota fiscal (PJ, e-commerce e consumidor final)",
+      "href": "https://www.sebrae-sc.com.br/blog/como-emitir-nota-fiscal-mei"
+    },
+    {
+      "type": "source",
+      "label": "Planalto — Decreto nº 13.140/2026, art. 2º (DASN-SIMEI como documento fiscal eletrônico)",
+      "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13140.htm"
+    }
+  ]
+}
+,
+{
   "slug": "rejeicao-1115-ibs-cbs-nao-informado",
   "category": "Notas Fiscais",
   "title": "Rejeição 1115: IBS e CBS não informados na NF-e — o que fazer",
