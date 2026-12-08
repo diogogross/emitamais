@@ -193,6 +193,129 @@ export const blogPosts: BlogPost[] = [
   ]
 },
 {
+  "slug": "nfce-em-contingencia-o-que-fazer-sem-internet",
+  "category": "Notas Fiscais",
+  "title": "NFC-e em contingência: o que fazer sem internet",
+  "seoTitle": "NFC-e em contingência: o que fazer sem internet | EmitaGo",
+  "excerpt": "A internet caiu ou a SEFAZ saiu do ar e a NFC-e não autoriza? Veja como funciona a emissão em contingência, o passo a passo no caixa e o prazo para transmitir as notas depois.",
+  "date": "08 Dec 2026",
+  "updatedAt": "08 Dec 2026",
+  "readMin": 7,
+  "image": "/images/blog/ibs-cbs-nfce-varejo.svg",
+  "imageWidth": 1200,
+  "imageHeight": 675,
+  "imageAlt": "Ilustração sobre NFC-e no varejo e emissão no PDV",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A internet caiu no meio do expediente, a SEFAZ está fora do ar e a NFC-e não autoriza — o que fazer? Essa é uma das dúvidas mais comuns de quem vende no varejo, e também a dúvida por trás da consulta mais frequente do site no Google, “sefaz fora do ar”. A resposta é a emissão em contingência: um modo previsto na legislação para o caixa continuar vendendo quando a nota não pode ser autorizada na hora, com transmissão posterior à SEFAZ. Este guia explica quando usar, o passo a passo no balcão e o que conferir quando a conexão voltar."
+    },
+    {
+      "type": "heading",
+      "text": "O que é a NFC-e em contingência"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NFC-e em contingência é a Nota Fiscal de Consumidor Eletrônica (modelo 65) gerada e assinada pelo emissor sem a resposta de autorização da SEFAZ, para ser transmitida depois, quando o problema técnico acabar. A base é o Ajuste SINIEF 19/16, que institui a NFC-e e, na cláusula décima primeira, prevê a emissão em contingência quando não for possível transmitir a nota — incluindo a geração prévia com autorização posterior e o Evento Prévio de Emissão em Contingência (EPEC). Cada estado define qual modalidade vale na sua UF. O DANFE NFC-e impresso nesse modo traz a indicação de que a nota foi emitida em contingência e ainda não foi autorizada."
+    },
+    {
+      "type": "heading",
+      "text": "Quando a contingência pode ser usada"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A internet da loja caiu ou está instável e o emissor não consegue falar com a SEFAZ.",
+        "A SEFAZ está fora do ar ou lenta demais e a autorização não volta.",
+        "A nota é transmitida, mas a resposta não chega (timeout) e a fila do caixa trava.",
+        "Atenção: a contingência existe para o problema técnico real. Não é um atalho para emitir depois por comodidade — a nota de contingência continua sendo um documento fiscal, e os itens, os valores e o cliente precisam estar certos desde a impressão."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Passo a passo no caixa quando a internet cai"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confirme onde está o problema: abra qualquer site em outro aparelho da loja. Se nada abre, o problema é a sua internet; se a internet funciona e só a nota não sai, veja a mensagem do emissor — um certificado digital vencido, por exemplo, trava a emissão mesmo com tudo online.",
+        "Entre em contingência no emissor, no modo previsto pelo sistema, e continue vendendo normalmente: itens, forma de pagamento e CPF do cliente, se ele pedir, entram como sempre.",
+        "Entregue o DANFE NFC-e ao cliente normalmente. Explique, se ele perguntar, que a consulta pelo QR Code só funciona depois que a nota for transmitida e autorizada.",
+        "Não cancele nem refaça vendas para tentar forçar a autorização: cada tentativa gera um novo documento e as duplicidades aparecem depois como problema fiscal e de caixa.",
+        "Não anote vendas no papel para lançar mais tarde: uma venda sem documento emitido no momento é exatamente o que a contingência existe para evitar.",
+        "Anote o horário em que o problema começou e avise quem é responsável pelo sistema ou pela parte fiscal, para acompanhar a transmissão depois."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Depois que a conexão volta: a conferência"
+    },
+    {
+      "type": "paragraph",
+      "text": "A parte mais negligenciada da contingência é o depois. O sistema costuma transmitir as notas pendentes de forma automática, mas isso não garante que todas foram aceitas. A conferência mínima é: abrir a lista de notas pendentes do emissor e confirmar que ela ficou vazia; ler o motivo de cada nota rejeitada e corrigir o dado indicado, como o cadastro fiscal do produto; verificar se há números de nota pulados na sequência; e comparar o total vendido no caixa com o total de notas autorizadas no dia. Se uma venda foi cancelada durante a contingência, confirme que o cancelamento também foi transmitido."
+    },
+    {
+      "type": "heading",
+      "text": "Qual é o prazo para transmitir a NFC-e em contingência"
+    },
+    {
+      "type": "paragraph",
+      "text": "O prazo para transmitir as notas emitidas em contingência varia por estado. Em Minas Gerais e em Mato Grosso, o envio deve acontecer assim que o problema acabar, com limite no primeiro dia útil subsequente à emissão. Outros estados têm prazos próprios, e alguns sistemas adotam 24 horas como referência. Antes de operar, confirme a regra da SEFAZ da sua UF com o contador — transmitir fora do prazo pode gerar problema fiscal mesmo quando a venda foi registrada corretamente."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Posso vender sem emitir nota se a internet cair?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A venda no varejo precisa do documento fiscal no momento da operação, e é para isso que existe a contingência: a nota é gerada, assinada e impressa na hora, e transmitida depois. Vender sem emitir nada, nem em contingência, deixa a operação sem documento e expõe a empresa a autuação."
+    },
+    {
+      "type": "heading",
+      "text": "O cliente consegue consultar a NFC-e em contingência pelo QR Code?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Só depois que a nota for transmitida e autorizada pela SEFAZ. Enquanto ela estiver pendente, o DANFE NFC-e impresso traz a indicação de contingência e a consulta não retorna a nota como autorizada. Por isso vale avisar o cliente no balcão e conferir a transmissão assim que a conexão voltar."
+    },
+    {
+      "type": "heading",
+      "text": "A NFC-e em contingência pode ser rejeitada depois?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. A transmissão posterior passa pelas mesmas validações de uma nota comum: um erro no cadastro do produto, no CFOP ou na tributação pode gerar rejeição. Nesse caso, leia o motivo indicado na mensagem, corrija o dado e retransmita conforme as orientações do contador. A conferência do dia evita que uma rejeição só seja descoberta semanas depois."
+    },
+    {
+      "type": "heading",
+      "text": "Como emitir NFC-e em contingência com o EmitaGo"
+    },
+    {
+      "type": "paragraph",
+      "text": "O EmitaGo oferece emissão de NFC-e modelo 65 no PDV online, por R$ 60,00 por CNPJ ativo em cada mês de uso — R$ 40,00 por CNPJ acima de 5 CNPJs — com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade. Antes de contratar, confirme com a equipe se o modo de contingência está disponível para a sua operação e como ele funciona no seu estado. Conheça os planos em /planos e a página da solução em /solucoes/nfce."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "CONFAZ — Ajuste SINIEF 19/16, que institui a NFC-e e trata da emissão em contingência",
+      "href": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2016/AJ_019_16"
+    },
+    {
+      "type": "source",
+      "label": "SEFAZ-SP — NFC-e, orientações e consulta do documento",
+      "href": "https://portal.fazenda.sp.gov.br/servicos/nfce/"
+    }
+  ]
+},
+{
   "slug": "rejeicao-1115-ibs-cbs-nao-informado",
   "category": "Notas Fiscais",
   "title": "Rejeição 1115: IBS e CBS não informados na NF-e — o que fazer",

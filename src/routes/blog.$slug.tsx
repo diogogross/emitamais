@@ -32,6 +32,7 @@ const RELATED_POST_SLUGS: Record<string, string[]> = {
   "credito-ibs-cbs-como-funciona-empresa": ["nota-fornecedor-ibs-cbs-credito-comprador", "ibs-e-cbs-diferenca-federal-estadual-municipal", "ibs-cbs-simples-nacional-2027"],
   "nota-fornecedor-ibs-cbs-credito-comprador": ["credito-ibs-cbs-como-funciona-empresa", "nfe-ibs-cbs-novos-campos-2027", "ibs-cbs-transicao-2026-2027-o-que-muda"],
   "nfce-varejo": ["ibs-cbs-nfce-varejo-pdv-2027", "nfe-passo-a-passo", "nfe-ibs-cbs-novos-campos-2027"],
+  "nfce-em-contingencia-o-que-fazer-sem-internet": ["nfce-varejo", "sefaz-fora-do-ar-o-que-fazer", "como-emitir-nfce-na-smart-pos"],
   "ibs-cbs-nfce-varejo-pdv-2027": ["nfce-varejo", "nfe-ibs-cbs-novos-campos-2027", "ibs-cbs-transicao-2026-2027-o-que-muda"],
   "ibs-cbs-cte-transporte-frete-2027": ["ciot-para-todos-2026-o-que-mudou", "ibs-cbs-transicao-2026-2027-o-que-muda", "checklist-reforma-tributaria-empresa-2027"],
   "simples-ibs-cbs-consultar-opcao-cancelamento-2027": ["simples-nacional-2027-resolucao-cgsn-196", "ibs-cbs-simples-nacional-2027", "pgdas-d-2027-reforma-tributaria-fs12-competencia"],
