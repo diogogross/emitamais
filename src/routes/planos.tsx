@@ -431,6 +431,12 @@ function PlanosPage() {
               Comparativo: EmitaGo vs IOB
             </Link>
             <Link
+              to="/comparativo/emitago-vs-bling"
+              className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition"
+            >
+              Comparativo: EmitaGo vs Bling
+            </Link>
+            <Link
               to="/certificado-digital"
               className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition"
             >

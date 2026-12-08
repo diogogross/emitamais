@@ -18,6 +18,7 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
 import { Route as FerramentasConsultaCodigosRouteImport } from './routes/ferramentas.consulta-codigos'
 import { Route as FerramentasReciboOrdemServicoRouteImport } from './routes/ferramentas.recibo-ordem-servico'
@@ -68,6 +69,12 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ComparativoEmitagoVsBlingRoute =
+  ComparativoEmitagoVsBlingRouteImport.update({
+    id: '/comparativo/emitago-vs-bling',
+    path: '/comparativo/emitago-vs-bling',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ComparativoEmitagoVsIobRoute = ComparativoEmitagoVsIobRouteImport.update({
   id: '/comparativo/emitago-vs-iob',
   path: '/comparativo/emitago-vs-iob',
@@ -100,6 +107,7 @@ export interface FileRoutesByFullPath {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
@@ -115,6 +123,7 @@ export interface FileRoutesByTo {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
@@ -131,6 +140,7 @@ export interface FileRoutesById {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
@@ -148,6 +158,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/recibo-ordem-servico'
@@ -163,6 +174,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/recibo-ordem-servico'
@@ -178,6 +190,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/recibo-ordem-servico'
@@ -194,6 +207,7 @@ export interface RootRouteChildren {
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  ComparativoEmitagoVsBlingRoute: typeof ComparativoEmitagoVsBlingRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
   FerramentasConsultaCodigosRoute: typeof FerramentasConsultaCodigosRoute
   FerramentasReciboOrdemServicoRoute: typeof FerramentasReciboOrdemServicoRoute
@@ -266,6 +280,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/comparativo/emitago-vs-bling': {
+      id: '/comparativo/emitago-vs-bling'
+      path: '/comparativo/emitago-vs-bling'
+      fullPath: '/comparativo/emitago-vs-bling'
+      preLoaderRoute: typeof ComparativoEmitagoVsBlingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/comparativo/emitago-vs-iob': {
       id: '/comparativo/emitago-vs-iob'
       path: '/comparativo/emitago-vs-iob'
@@ -306,6 +327,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
+  ComparativoEmitagoVsBlingRoute: ComparativoEmitagoVsBlingRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
   FerramentasConsultaCodigosRoute: FerramentasConsultaCodigosRoute,
   FerramentasReciboOrdemServicoRoute: FerramentasReciboOrdemServicoRoute,
