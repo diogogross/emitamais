@@ -144,7 +144,7 @@ export const blogPosts: BlogPost[] = [
       "text": "O DANFE simplificado tem valor fiscal?"
     },
     {
-      "type": "paragraph",
+      "type": "quote",
       "text": "Não. Assim como o DANFE completo, ele é apenas a representação auxiliar da NF-e. O documento fiscal é o XML assinado com certificado digital e autorizado pela SEFAZ. Um DANFE pode existir sem nota válida: se a nota foi rejeitada ou cancelada, o papel continua impresso, mas não acoberta nada."
     },
     {
@@ -272,7 +272,7 @@ export const blogPosts: BlogPost[] = [
       "text": "Posso vender sem emitir nota se a internet cair?"
     },
     {
-      "type": "paragraph",
+      "type": "quote",
       "text": "Não. A venda no varejo precisa do documento fiscal no momento da operação, e é para isso que existe a contingência: a nota é gerada, assinada e impressa na hora, e transmitida depois. Vender sem emitir nada, nem em contingência, deixa a operação sem documento e expõe a empresa a autuação."
     },
     {
