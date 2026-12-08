@@ -352,8 +352,8 @@ function ArticlePage() {
         </div>
       </div>
 
-      {/* CONTEÚDO — fundo claro para leitura confortável */}
-      <section className="bg-[#f7f6fb] text-[#1F1F1F]">
+      {/* CONTEÚDO — fundo branco, estilo revista */}
+      <section className="bg-white text-[#1F1F1F]">
         <article className="max-w-3xl mx-auto px-6 py-16">
           <div className="text-[17px] leading-[1.75] space-y-7">
             {post.content.map((section: BlogSection, i: number) => (
@@ -465,29 +465,51 @@ function ArticlePage() {
 
 function MidArticleCta() {
   return (
-    <aside className="my-10 rounded-2xl bg-[#17152b] p-8 text-center shadow-[0_16px_40px_-16px_rgba(23,21,43,0.6)]">
-      <h2 className="font-display text-2xl md:text-3xl font-bold text-white">
-        Emita essa nota no EmitaGo
-      </h2>
-      <p className="mt-3 text-[#c3c9d8] max-w-xl mx-auto">
-        NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT num só lugar — a partir de R$ 60/CNPJ
-        por mês, sem fidelidade e sem taxa de implantação.
-      </p>
-      <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-        <a
-          href={WHATSAPP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-full bg-[#E85A2C] px-6 py-3 text-sm font-semibold text-white hover:scale-[1.02] transition"
-        >
-          Falar no WhatsApp <ArrowUpRight className="w-4 h-4" />
-        </a>
-        <Link
-          to="/planos"
-          className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white hover:bg-white/10 transition"
-        >
-          Ver planos
-        </Link>
+    <aside className="my-10 overflow-hidden rounded-2xl bg-[#17152b] shadow-[0_16px_40px_-16px_rgba(23,21,43,0.6)]">
+      <div className="h-1.5 bg-[#E85A2C]" aria-hidden="true" />
+      <div className="p-8 text-center">
+        <img
+          src="/logo%20transparente%20letra%20braca.png"
+          alt="EmitaGo"
+          width={160}
+          height={48}
+          loading="lazy"
+          decoding="async"
+          className="mx-auto h-10 w-auto object-contain"
+        />
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+          {["NF-e", "NFC-e", "NFS-e", "CT-e", "MDF-e", "CIOT"].map((doc) => (
+            <span
+              key={doc}
+              className="rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-semibold tracking-wide text-white"
+            >
+              {doc}
+            </span>
+          ))}
+        </div>
+        <h2 className="mt-5 font-display text-2xl md:text-3xl font-bold text-white">
+          Emita essa nota no EmitaGo
+        </h2>
+        <p className="mt-3 text-[#c3c9d8] max-w-xl mx-auto">
+          NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT num só lugar — a partir de R$ 60/CNPJ
+          por mês, sem fidelidade e sem taxa de implantação.
+        </p>
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-[#E85A2C] px-6 py-3 text-sm font-semibold text-white hover:scale-[1.02] transition"
+          >
+            Falar no WhatsApp <ArrowUpRight className="w-4 h-4" />
+          </a>
+          <Link
+            to="/planos"
+            className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white hover:bg-white/10 transition"
+          >
+            Ver planos
+          </Link>
+        </div>
       </div>
     </aside>
   );
@@ -512,7 +534,7 @@ function SectionRenderer({ section }: { section: BlogSection }) {
       );
     case "quote":
       return (
-        <blockquote className="rounded-2xl bg-white ring-1 ring-[#dbe4f5] border-l-4 border-l-[#E85A2C] p-6 md:p-8 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]">
+        <blockquote className="rounded-2xl bg-[#eef4ff] ring-1 ring-[#dbe4f5] border-l-4 border-l-[#E85A2C] p-6 md:p-8 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#E85A2C]">Destaque</p>
           <p className="mt-2 text-lg md:text-xl font-display leading-relaxed text-[#17152b]">
             &ldquo;{section.text}&rdquo;
