@@ -129,8 +129,8 @@ export const Route = createFileRoute("/solucoes/$slug")({
 
 const landingVisuals: Record<string, { image: string; alt: string; eyebrow: string; headline: string; description: string; points: string[]; useCases: { title: string; text: string }[] }> = {
   nfe: {
-    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=85",
-    alt: "Empresário conferindo documentos e informações financeiras em uma mesa de trabalho",
+    image: "/images/nfe-dashboard-hero.jpg",
+    alt: "Painel do EmitaGo com cartões de documentos e gráfico de emissões mensais de NF-e",
     eyebrow: "NF-e modelo 55 • Nota fiscal de produto",
     headline: "Sua rotina de vendas com a parte fiscal em ordem",
     description: "Emita notas de produto em um fluxo organizado: reúna os dados da operação, confira as informações fiscais, transmita o documento e mantenha DANFE e XML disponíveis para a equipe e a contabilidade.",
