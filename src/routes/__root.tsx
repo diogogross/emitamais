@@ -13,6 +13,8 @@ import appCss from "../styles.css?url";
 import indexCss from "../index.css?url";
 
 import { FloatingActions } from "../components/FloatingActions";
+import { SiteFooter } from "../components/SiteFooter";
+import { CookieConsent } from "../components/CookieConsent";
 
 const absoluteOgImage = "https://www.emitago.com.br/og-emita.png";
 
@@ -181,6 +183,8 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
+      <SiteFooter />
+      <CookieConsent />
       <FloatingActions />
     </QueryClientProvider>
   );
