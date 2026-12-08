@@ -267,6 +267,7 @@ function ReciboOrdemServicoPage() {
 
   // Ordem de serviço
   const [osNumero, setOsNumero] = useState("0042");
+  const [osPrestador, setOsPrestador] = useState("João Silva — MEI");
   const [osCliente, setOsCliente] = useState("Maria Souza");
   const [osDescricao, setOsDescricao] = useState(
     "Manutenção preventiva de ar-condicionado split 12.000 BTUs, com limpeza e troca de filtro.",
@@ -289,22 +290,17 @@ function ReciboOrdemServicoPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-[#17152b] overflow-x-clip">
-      {/* CSS de impressão: imprime SOMENTE o documento */}
+    <div className="min-h-screen bg-white text-[#17152b] overflow-x-clip print:min-h-0">
+      {/* CSS de impressão: imprime SOMENTE o documento, numa única página A4.
+          NÃO usar `visibility: hidden` aqui: elementos invisíveis continuam
+          ocupando altura no fluxo e geram páginas em branco (foi o bug que
+          fazia o PDF sair com 5 páginas). Em vez disso, escondemos cada
+          bloco da página com `print:hidden` (display: none na impressão),
+          então a altura da página impressa é só a do documento. */}
       <style>{`
         @page { size: A4; margin: 15mm; }
         @media print {
-          body * { visibility: hidden !important; }
-          #doc-impressao, #doc-impressao * { visibility: visible !important; }
           #doc-impressao {
-            position: absolute !important;
-            left: 0; top: 0;
-            width: 100% !important;
-            max-width: none !important;
-            margin: 0 !important;
-            border: none !important;
-            border-radius: 0 !important;
-            box-shadow: none !important;
             break-inside: avoid;
             page-break-inside: avoid;
           }
@@ -316,7 +312,7 @@ function ReciboOrdemServicoPage() {
       `}</style>
 
       {/* NAV */}
-      <header className="sticky top-0 z-50 bg-[#17152b]">
+      <header className="sticky top-0 z-50 bg-[#17152b] print:hidden">
         <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
           <Link to="/" className="flex items-center gap-1.5 font-display text-xl font-bold">
             <img
@@ -337,9 +333,9 @@ function ReciboOrdemServicoPage() {
       </header>
 
       {/* HERO + FERRAMENTA */}
-      <section className="bg-[#eef4ff] border-b border-[#dbe4f5]">
-        <div className="max-w-7xl mx-auto px-6 pt-14 pb-10 md:pt-16 md:pb-14">
-          <div className="max-w-3xl">
+      <section className="bg-[#eef4ff] border-b border-[#dbe4f5] print:bg-white print:border-0">
+        <div className="max-w-7xl mx-auto px-6 pt-14 pb-10 md:pt-16 md:pb-14 print:max-w-none print:px-0 print:pt-0 print:pb-0">
+          <div className="max-w-3xl print:hidden">
             <div className="text-xs uppercase tracking-[0.3em] text-[#E85A2C] mb-4 flex items-center gap-2 font-semibold">
               <Receipt className="w-3.5 h-3.5" /> Ferramenta gratuita
             </div>
@@ -358,7 +354,7 @@ function ReciboOrdemServicoPage() {
           </div>
 
           {/* SELETOR RECIBO / OS */}
-          <div className="mt-8 flex gap-2 max-w-3xl">
+          <div className="mt-8 flex gap-2 max-w-3xl print:hidden">
             <button
               type="button"
               onClick={() => setTipo("recibo")}
@@ -386,9 +382,9 @@ function ReciboOrdemServicoPage() {
           </div>
 
           {/* FORMULÁRIO + PRÉVIA */}
-          <div className="mt-6 grid lg:grid-cols-2 gap-6 items-start">
+          <div className="mt-6 grid lg:grid-cols-2 gap-6 items-start print:mt-0 print:block">
             {/* FORMULÁRIO */}
-            <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6 md:p-8 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]">
+            <div className="rounded-2xl border border-[#dbe4f5] bg-white p-6 md:p-8 shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)] print:hidden">
               {tipo === "recibo" ? (
                 <div className="space-y-4">
                   <Campo label="Quem recebeu (você / sua empresa)">
@@ -480,6 +476,15 @@ function ReciboOrdemServicoPage() {
                       />
                     </Campo>
                   </div>
+                  <Campo label="Prestador (você / sua empresa)">
+                    <input
+                      type="text"
+                      value={osPrestador}
+                      onChange={(e) => setOsPrestador(e.target.value)}
+                      className={inputClass}
+                      placeholder="Ex.: João Silva — MEI"
+                    />
+                  </Campo>
                   <Campo label="Cliente">
                     <input
                       type="text"
@@ -540,7 +545,7 @@ function ReciboOrdemServicoPage() {
             <div>
               <div
                 id="doc-impressao"
-                className="rounded-2xl border border-[#d5dbe8] bg-white overflow-hidden shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)]"
+                className="rounded-2xl border border-[#d5dbe8] bg-white overflow-hidden shadow-[0_10px_30px_-18px_rgba(23,21,43,0.35)] print:rounded-none print:border-0 print:shadow-none print:w-full"
               >
                 <div className="bg-[#17152b] px-5 md:px-6 py-4 flex items-center justify-between gap-4">
                   <img
@@ -574,8 +579,10 @@ function ReciboOrdemServicoPage() {
                         RECIBO
                       </h2>
                       <p>
-                        Recebemos de <strong>{cliente || "—"}</strong> a importância
-                        de <strong>{formatarBRL(valorNumerico)}</strong> (
+                        Eu, <strong>{emitente || "—"}</strong>
+                        {emitenteDoc ? `, ${emitenteDoc}` : ""}, recebi de{" "}
+                        <strong>{cliente || "—"}</strong> a importância de{" "}
+                        <strong>{formatarBRL(valorNumerico)}</strong> (
                         {valorPorExtenso(valorNumerico)}), referente a:{" "}
                         {descricao || "—"}.
                       </p>
@@ -605,6 +612,9 @@ function ReciboOrdemServicoPage() {
                         ORDEM DE SERVIÇO
                       </h2>
                       <p>
+                        <strong>Prestador:</strong> {osPrestador || "—"}
+                      </p>
+                      <p className="mt-2">
                         <strong>Cliente:</strong> {osCliente || "—"}
                       </p>
                       <p className="mt-2">
@@ -630,13 +640,15 @@ function ReciboOrdemServicoPage() {
                       </p>
                       <div className="mt-10 text-center text-sm">
                         <div className="mx-auto w-4/5 border-t border-[#333] pt-1.5">
-                          Assinatura do prestador
+                          {osPrestador || "—"}
                         </div>
+                        <div className="text-[#65647a] text-xs mt-1">Prestador</div>
                       </div>
                       <div className="mt-8 text-center text-sm">
                         <div className="mx-auto w-4/5 border-t border-[#333] pt-1.5">
-                          Assinatura do cliente
+                          {osCliente || "—"}
                         </div>
+                        <div className="text-[#65647a] text-xs mt-1">Cliente</div>
                       </div>
                     </>
                   )}
@@ -650,12 +662,12 @@ function ReciboOrdemServicoPage() {
               <button
                 type="button"
                 onClick={imprimir}
-                className="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2859bd] px-6 py-4 text-base font-bold text-white hover:bg-[#1f48a0] transition"
+                className="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2859bd] px-6 py-4 text-base font-bold text-white hover:bg-[#1f48a0] transition print:hidden"
               >
                 <Printer className="w-5 h-5" />
                 Baixar / Imprimir PDF
               </button>
-              <p className="mt-3 text-center text-xs text-[#65647a]">
+              <p className="mt-3 text-center text-xs text-[#65647a] print:hidden">
                 Na janela de impressão, escolha “Salvar como PDF”. Só o documento é
                 impresso — o formulário e os menus ficam de fora.
               </p>
@@ -665,7 +677,7 @@ function ReciboOrdemServicoPage() {
       </section>
 
       {/* BANNER CTA */}
-      <section className="max-w-7xl mx-auto px-6 py-10">
+      <section className="max-w-7xl mx-auto px-6 py-10 print:hidden">
         <div className="rounded-2xl bg-[#2859bd] p-8 md:p-10 text-white">
           <h2 className="font-display text-2xl md:text-3xl font-bold">
             Seu cliente pediu Nota Fiscal? Emita em segundos no EmitaGo.
@@ -695,7 +707,7 @@ function ReciboOrdemServicoPage() {
       </section>
 
       {/* GUIA */}
-      <section className="bg-[#eef4ff] border-y border-[#dbe4f5]">
+      <section className="bg-[#eef4ff] border-y border-[#dbe4f5] print:hidden">
         <div className="max-w-7xl mx-auto px-6 py-14">
           <div className="max-w-3xl">
             <div className="text-xs uppercase tracking-[0.3em] text-[#E85A2C] mb-3 flex items-center gap-2 font-semibold">
@@ -788,7 +800,7 @@ function ReciboOrdemServicoPage() {
       </section>
 
       {/* FAQ */}
-      <section className="max-w-7xl mx-auto px-6 py-14">
+      <section className="max-w-7xl mx-auto px-6 py-14 print:hidden">
         <div className="max-w-3xl">
           <div className="text-xs uppercase tracking-[0.3em] text-[#E85A2C] mb-3 font-semibold">
             Perguntas frequentes
@@ -818,7 +830,7 @@ function ReciboOrdemServicoPage() {
       </section>
 
       {/* CTA FINAL */}
-      <section className="max-w-7xl mx-auto px-6 pb-20">
+      <section className="max-w-7xl mx-auto px-6 pb-20 print:hidden">
         <div className="rounded-2xl bg-[#17152b] p-8 md:p-12 text-center">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-white">
             Do recibo à nota fiscal, tudo no EmitaGo.
