@@ -120,6 +120,27 @@ function toIsoDate(dateLabel: string): string {
   return parsed.toISOString().slice(0, 10);
 }
 
+// Extrai o FAQ da seção "Perguntas frequentes" do artigo (pergunta = heading
+// terminado em "?" seguido de um parágrafo com a resposta) para o JSON-LD
+// FAQPage. Artigos sem essa seção não ganham o script.
+function extractFaq(content: BlogSection[]): { question: string; answer: string }[] {
+  const start = content.findIndex(
+    (s) => s.type === "heading" && s.text === "Perguntas frequentes",
+  );
+  if (start === -1) return [];
+  const faq: { question: string; answer: string }[] = [];
+  let i = start + 1;
+  while (i < content.length - 1) {
+    const q = content[i];
+    const a = content[i + 1];
+    if (q.type !== "heading" || !q.text.trim().endsWith("?")) break;
+    if (a.type !== "paragraph") break;
+    faq.push({ question: q.text, answer: a.text });
+    i += 2;
+  }
+  return faq;
+}
+
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
     // O padrão literal da rota ("/blog/$slug") vaza para o HTML no manifesto
@@ -148,6 +169,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const image = post.image.startsWith("http") ? post.image : `${BASE_URL}${post.image}`;
     const publishedDate = toIsoDate(post.date);
     const modifiedDate = toIsoDate(post.updatedAt ?? post.date);
+    const faq = extractFaq(post.content);
     const seoTitle =
       post.seoTitle ??
       (post.title.length + " | EmitaGo".length <= 60
@@ -228,6 +250,25 @@ export const Route = createFileRoute("/blog/$slug")({
             isPartOf: { "@id": "https://www.emitago.com.br/blog" },
           }),
         },
+        ...(faq.length > 0
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: faq.map((item) => ({
+                    "@type": "Question",
+                    name: item.question,
+                    acceptedAnswer: {
+                      "@type": "Answer",
+                      text: item.answer,
+                    },
+                  })),
+                }),
+              },
+            ]
+          : []),
       ],
     };
   },
