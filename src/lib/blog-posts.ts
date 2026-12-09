@@ -36,6 +36,154 @@ export const blogPosts: BlogPost[] = [
   ...contraCteBlogPosts,
   ...sefazSupportBlogPosts,
 {
+  "slug": "como-cancelar-nfse-prazo-e-substituicao",
+  "category": "Notas Fiscais",
+  "title": "Como cancelar NFS-e: prazo, motivos e substituição",
+  "seoTitle": "Como cancelar NFS-e: prazo e substituição | EmitaGo",
+  "excerpt": "Emitiu a NFS-e errada ou o serviço não aconteceu? Veja quem pode cancelar, qual é o prazo na sua cidade, os motivos aceitos e quando substituir em vez de cancelar.",
+  "date": "09 Dec 2026",
+  "updatedAt": "09 Dec 2026",
+  "readMin": 7,
+  "image": "/images/blog/nfse-nacional-simples.svg",
+  "imageWidth": 1200,
+  "imageHeight": 675,
+  "imageAlt": "Ilustração sobre NFS-e nacional e emissão de nota fiscal de serviço",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Emitiu a NFS-e com o valor errado, em duplicidade, ou o serviço acabou não acontecendo? “Como cancelar NFS-e” é uma das dúvidas mais frequentes de quem presta serviço — e a resposta tem um detalhe que pega muita gente de surpresa: não existe um prazo único para todo o Brasil. O cancelamento é um evento registrado na nota já autorizada, feito pelo prestador no Emissor Nacional, dentro do prazo que o município definiu. Este guia explica quem pode cancelar, até quando, os motivos aceitos e quando a saída é substituir a nota em vez de cancelar."
+    },
+    {
+      "type": "heading",
+      "text": "O que é o cancelamento da NFS-e"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cancelar a NFS-e é registrar um evento de cancelamento vinculado à nota já autorizada, com um motivo oficial e uma justificativa por escrito. A nota não some: ela continua consultável, agora com a situação cancelada, e o histórico fiscal fica rastreável. O cancelamento é o caminho certo quando a nota não deveria existir — o serviço não foi prestado, o cliente desistiu ou a nota saiu em duplicidade. Se o serviço aconteceu e só um dado saiu errado, o caminho costuma ser outro: a substituição, explicada mais abaixo."
+    },
+    {
+      "type": "heading",
+      "text": "Quem pode cancelar a NFS-e"
+    },
+    {
+      "type": "paragraph",
+      "text": "Só quem emitiu a nota pode cancelá-la: o prestador, pelo Emissor Nacional ou pelo sistema que gerou a nota. O tomador não cancela. Ele pode rejeitar a nota na manifestação, mas a rejeição só registra a discordância — a nota continua emitida até o prestador cancelar ou substituir. A prefeitura, por sua vez, pode cancelar a nota de ofício, sem pedido do contribuinte, mesmo que ela já tenha confirmação. Se o seu cliente disse que “rejeitou” a nota, confira a situação dela na consulta: a rejeição é prova, não é o cancelamento em si."
+    },
+    {
+      "type": "heading",
+      "text": "Qual é o prazo para cancelar a NFS-e"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não há um prazo nacional único. Cada município parametriza as regras de cancelamento: o prazo máximo, um valor limite, se aceita cancelar nota sem tomador identificado e se aceita cancelar nota com imposto já recolhido. Sem prazo definido pelo município, o sistema aplica o teto de 730 dias. Os prazos variam muito de cidade para cidade: Maringá (PR), por exemplo, dá 60 dias contados da emissão para cancelar ou substituir de forma automatizada, e Mucambo (CE) adota 10 dias. Descubra o prazo da prefeitura onde a nota foi emitida antes de contar com o cancelamento — e não use o prazo de outra cidade como se valesse na sua."
+    },
+    {
+      "type": "heading",
+      "text": "Quais motivos de cancelamento são aceitos"
+    },
+    {
+      "type": "paragraph",
+      "text": "O padrão nacional aceita só três códigos de motivo para o evento de cancelamento, com justificativa obrigatória de 15 a 255 caracteres: 1 — erro na emissão; 2 — serviço não prestado; 9 — outros. Escreva a justificativa com o fato concreto — o que aconteceu, e por que a nota não deveria existir — porque ela fica registrada no evento. Se o pedido esbarrar numa regra do município, como prazo vencido ou imposto já recolhido, o sistema recusa o cancelamento direto e oferece transformar o pedido numa solicitação de análise fiscal."
+    },
+    {
+      "type": "heading",
+      "text": "Passo a passo para cancelar no Emissor Nacional"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confirme que a nota está autorizada. Só nota autorizada tem o que cancelar: se ela foi rejeitada, corrija os dados e emita de novo.",
+        "Confira as regras da prefeitura do município emissor: prazo, limite de valor e exigência de tomador identificado.",
+        "Entre no Emissor Nacional com o acesso da empresa e abra NFS-e Emitidas.",
+        "Localize a nota pelos filtros de pesquisa e, nas ações da linha da nota, escolha Cancelar NFS-e.",
+        "Informe o motivo do cancelamento (1, 2 ou 9) e a justificativa, ambos obrigatórios.",
+        "Confirme. O sistema gera o evento de cancelamento vinculado à nota, que segue consultável em Visualizar NFS-e.",
+        "Confira o status na consulta, que é o dado oficial, e avise o cliente e o contador para a nota sair dos lançamentos dos dois lados."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Cancelar ou substituir: qual dos dois usar"
+    },
+    {
+      "type": "paragraph",
+      "text": "A diferença é simples: cancelar desfaz a nota; substituir emite uma nova no lugar. Na substituição, você envia uma nova DPS — a declaração que gera a nota — com a chave de acesso da nota antiga. O sistema cancela a original por um Cancelamento por Substituição e vincula as duas notas, mantendo o histórico. Use o cancelamento quando o serviço não aconteceu, houve desistência ou a nota saiu duplicada. Use a substituição quando o serviço foi prestado normalmente, mas é preciso corrigir um dado — valor, descrição ou tomador, por exemplo. O prazo da substituição também é do município, e há limites: só os motivos 01 e 02, de desenquadramento e enquadramento, permitem substituir em qualquer situação. Em caso de dúvida entre os dois, pergunte ao contador antes de enviar."
+    },
+    {
+      "type": "heading",
+      "text": "Passou do prazo: o que fazer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Passado o prazo do município, o cancelamento deixa de ser automático e vira processo na prefeitura. O caminho é a solicitação de cancelamento por análise fiscal, com os mesmos três motivos e a mesma justificativa de 15 a 255 caracteres: a prefeitura analisa e registra o deferimento ou o indeferimento na própria nota. Em Maringá, por exemplo, depois dos 60 dias o pedido exige processo administrativo e análise do auditor tributário. Não tente “resolver” emitindo outra nota por cima ou deixando a nota errada no ar: enquanto ela estiver autorizada, ela conta na sua receita e pode gerar imposto a pagar."
+    },
+    {
+      "type": "heading",
+      "text": "E o DAS? A nota cancelada sai da receita"
+    },
+    {
+      "type": "paragraph",
+      "text": "No Simples Nacional, a nota cancelada sai da receita bruta — mas se a nota era de um mês já apurado, o PGDAS-D pode precisar de retificação para refletir a exclusão. Cancele a nota primeiro e ajuste a apuração depois, com o contador, para não pagar imposto sobre um serviço que não aconteceu. Desde 1º de novembro de 2026, ME e EPP do Simples Nacional emitem a NFS-e exclusivamente pelo Emissor Nacional, pela data de competência do serviço — o cancelamento e a substituição dessas notas também passam por ele."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O cliente rejeitou a nota. Ela já está cancelada?"
+    },
+    {
+      "type": "quote",
+      "text": "Não. A rejeição do tomador é só o registro da discordância dele. A nota continua com a situação “emitida” até o prestador cancelar ou substituir, ou a prefeitura cancelar de ofício. Confira a situação na consulta e faça o cancelamento ou a substituição você mesmo."
+    },
+    {
+      "type": "heading",
+      "text": "Posso cancelar uma NFS-e com o ISS já recolhido?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Depende do município. Cada prefeitura define se aceita cancelar nota com tributo recolhido; se a sua não aceitar, o sistema recusa o pedido e o caminho é a análise fiscal. Se o imposto foi pago a maior, o direito de pedir a restituição segue as regras do município e o prazo geral de cinco anos do crédito tributário — confirme com o contador."
+    },
+    {
+      "type": "heading",
+      "text": "Errei só o valor da nota. Preciso cancelar?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Em geral, não: se o serviço foi prestado, o caminho é a substituição, que emite uma nota nova e cancela a antiga por substituição, mantendo as duas vinculadas. O cancelamento é para a nota que não deveria existir. Se o erro for em campo que a substituição não corrige, confirme o procedimento com o contador antes de enviar."
+    },
+    {
+      "type": "heading",
+      "text": "Como emitir NFS-e com o EmitaGo"
+    },
+    {
+      "type": "paragraph",
+      "text": "O EmitaGo emite NFS-e no padrão nacional, com cadastro de serviços favoritos e consulta das notas emitidas, por R$ 60,00 por CNPJ ativo em cada mês de uso — R$ 40,00 por CNPJ acima de 5 CNPJs — com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade. O cancelamento e a substituição seguem as regras do município emissor e o fluxo do Emissor Nacional. Conheça os planos em /planos e a página da solução em /solucoes/nfse."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NFS-e — perguntas frequentes (cancelamento, itens 9.1 a 9.6, e substituição, itens 10.1 a 10.5)",
+      "href": "https://www.gov.br/nfse/pt-br/copy_of_perguntas-frequentes/copy_of_faq-nfs-e"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal — NFS-e nacional obrigatória para ME e EPP do Simples desde 1º/11/2026",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026"
+    },
+    {
+      "type": "source",
+      "label": "Prefeitura de Mucambo (CE) — cancelamento e substituição de NFS-e, prazos municipais",
+      "href": "https://mucambo.ce.gov.br/cancelamento-e-substituicao-de-nfs-e/"
+    }
+  ]
+},
+{
   "slug": "danfe-simplificado-o-que-e-quando-usar",
   "category": "Notas Fiscais",
   "title": "DANFE simplificado: o que é e quando usar",
