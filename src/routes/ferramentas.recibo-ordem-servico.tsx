@@ -1,7 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
-  ArrowLeft,
   ArrowUpRight,
   BookOpen,
   Check,
@@ -312,25 +311,6 @@ function ReciboOrdemServicoPage() {
       `}</style>
 
       {/* NAV */}
-      <header className="sticky top-0 z-50 bg-[#17152b] print:hidden">
-        <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-          <Link to="/" className="flex items-center gap-1.5 font-display text-xl font-bold">
-            <img
-              src="/logo%20transparente%20letra%20braca.png"
-              alt="EmitaGo"
-              width={160}
-              height={48}
-              className="w-36 sm:w-40 h-12 object-contain"
-            />
-          </Link>
-          <Link
-            to="/"
-            className="group inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-sm font-medium text-white hover:bg-white/10 transition"
-          >
-            <ArrowLeft className="w-4 h-4" /> Voltar
-          </Link>
-        </nav>
-      </header>
 
       {/* HERO + FERRAMENTA */}
       <section className="bg-[#eef4ff] border-b border-[#dbe4f5] print:bg-white print:border-0">
