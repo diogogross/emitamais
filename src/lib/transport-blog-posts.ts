@@ -8,7 +8,8 @@ export const transportBlogPosts: BlogPost[] = [
     slug: "ciot-para-todos-2026-o-que-mudou",
     category: "Transporte",
     title: "CIOT para Todos em 2026: o que mudou e quem precisa emitir",
-    excerpt: "Entenda a ampliação da obrigatoriedade do CIOT, as responsabilidades de contratantes e transportadoras e os cuidados antes de iniciar uma operação.",
+    seoTitle: "CIOT para Todos 2026: o que mudou e quem emite | EmitaGo",
+    excerpt: "A ANTT ampliou a obrigatoriedade do CIOT em 2026: veja quem precisa emitir, quem é responsável pelo registro e os cuidados antes de cada viagem.",
     date: "18 Nov 2026",
     updatedAt: "21 Nov 2026",
     readMin: 9,
@@ -232,8 +233,8 @@ export const transportBlogPosts: BlogPost[] = [
     slug: "cte-os-modelo-67",
     category: "Transporte",
     title: "CT-e OS modelo 67: guia para transporte de passageiros e outros serviços",
-    seoTitle: "CT-e OS modelo 67: guia de transporte | EmitaGo",
-    excerpt: "Entenda quando emitir CT-e OS, a diferença para o CT-e modelo 57, os requisitos de credenciamento e os cuidados com o DACTE OS.",
+    seoTitle: "CT-e OS modelo 67: quando emitir e como funciona | EmitaGo",
+    excerpt: "Quando emitir CT-e OS modelo 67? Veja as hipóteses (fretamento de pessoas, valores e excesso de bagagem), a diferença para o CT-e 57 e o credenciamento.",
     date: "18 Nov 2026",
     readMin: 8,
     image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80",
@@ -362,7 +363,7 @@ export const transportBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "O EmitaGo oferece emissão online de CT-e, incluindo CT-e de subcontratação. A plataforma ajuda a organizar a rotina fiscal de transporte; o enquadramento tributário e a obrigação de emissão devem ser confirmados conforme a operação e a legislação aplicável."
+      "text": "O EmitaGo oferece emissão online de CT-e, incluindo CT-e de subcontratação — conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte). A plataforma ajuda a organizar a rotina fiscal de transporte; o enquadramento tributário e a obrigação de emissão devem ser confirmados conforme a operação e a legislação aplicável."
     },
     {
       "type": "heading",
@@ -473,7 +474,7 @@ export const transportBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "A CBS aumenta a importância da organização documental na cadeia de transporte. A contratante deve solicitar e guardar os documentos necessários à comprovação da aquisição, mas a obrigação de emissão do CT-e da subcontratada deve ser verificada por estado e operação — não presumida como universal."
+      "text": "A CBS aumenta a importância da organização documental na cadeia de transporte. A contratante deve solicitar e guardar os documentos necessários à comprovação da aquisição, mas a obrigação de emissão do CT-e da subcontratada deve ser verificada por estado e operação — não presumida como universal. Para organizar a emissão, conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) do EmitaGo."
     },
     {
       "type": "heading",
@@ -593,7 +594,7 @@ export const transportBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "O EmitaGo oferece emissão online de CT-e, incluindo operações de subcontratação. A plataforma ajuda a organizar os dados e a rotina de emissão; confirme com seu contador o enquadramento fiscal e a regra estadual aplicável."
+      "text": "O EmitaGo oferece emissão online de CT-e, incluindo operações de subcontratação — veja o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte). A plataforma ajuda a organizar os dados e a rotina de emissão; confirme com seu contador o enquadramento fiscal e a regra estadual aplicável."
     },
     {
       "type": "heading",
