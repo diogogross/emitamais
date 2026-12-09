@@ -225,16 +225,6 @@ const sections = [
 function TermosPage() {
   return (
     <div className="min-h-screen text-foreground overflow-x-hidden" style={{ background: "var(--gradient-hero)" }}>
-      <header className="sticky top-0 z-50 backdrop-blur-xl bg-background/40 border-b border-white/5">
-        <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-          <Link to="/" className="flex items-center gap-1.5 font-display text-xl font-bold">
-            <img src="/logo%20transparente%20letra%20braca.png" alt="EmitaGo" width={160} height={48} className="w-36 sm:w-40 h-12 object-contain" />
-          </Link>
-          <Link to="/" className="group inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium hover:bg-white/5 transition">
-            <ArrowLeft className="w-4 h-4" /> Voltar
-          </Link>
-        </nav>
-      </header>
 
       <section className="max-w-4xl mx-auto px-6 pt-16 pb-10">
         <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4 flex items-center gap-2">

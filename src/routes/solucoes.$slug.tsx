@@ -282,19 +282,6 @@ function SolutionPage() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="sticky top-0 z-40 border-b border-border/60 bg-background/90 backdrop-blur">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 md:px-8">
-          <Link to="/" aria-label="EmitaGo - página inicial">
-            <img src="/logo%20transparente%20letra%20braca.png" alt="EmitaGo" width={160} height={48} className="h-11 w-36 object-contain sm:w-40" />
-          </Link>
-          <div className="flex items-center gap-3">
-            <Link to="/" hash="documentos" className="hidden text-sm text-muted-foreground hover:text-foreground sm:inline-flex">Soluções</Link>
-            <Link to="/planos" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:opacity-90">
-              Conhecer planos <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </nav>
-      </header>
 
       <main>
         <section className="relative overflow-hidden border-b border-border/60 bg-gradient-to-br from-background via-background to-primary/5">

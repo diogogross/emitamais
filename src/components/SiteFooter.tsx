@@ -38,8 +38,8 @@ export function SiteFooter() {
         <div className="md:col-span-3">
           <div className="text-xs uppercase tracking-widest text-white/80 font-semibold">Navegação</div>
           <ul className="mt-4 space-y-2.5 text-sm text-white/85">
-            <li><a href="#produto" className="hover:text-white transition">O produto</a></li>
-            <li><a href="#documentos" className="hover:text-white transition">Documentos fiscais</a></li>
+            <li><a href="/#produto" className="hover:text-white transition">O produto</a></li>
+            <li><a href="/#documentos" className="hover:text-white transition">Documentos fiscais</a></li>
             <li><a href="/solucoes/sistema-notas-fiscais" className="hover:text-white transition">Sistema de notas fiscais</a></li>
             <li><Link to="/planos" className="hover:text-white transition">Planos</Link></li>
             <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
