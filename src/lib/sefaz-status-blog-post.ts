@@ -4,10 +4,11 @@ export const sefazStatusBlogPosts: BlogPost[] = [
   {
     slug: "sefaz-fora-do-ar-o-que-fazer",
     category: "Notas Fiscais",
-    title: "SEFAZ fora do ar? O que fazer e como consultar | EmitaGo",
-    excerpt: "SEFAZ fora do ar e você não consegue emitir nota? Veja como consultar a instabilidade, o que fazer e como emitir sem duplicar documentos.",
+    title: "SEFAZ fora do ar hoje? O que fazer e como consultar",
+    seoTitle: "SEFAZ fora do ar hoje: o que fazer e consultar | EmitaGo",
+    excerpt: "SEFAZ fora do ar hoje? O Emissor Nacional da NFS-e está instável em 09/12/2026: veja como consultar, o que fazer e como emitir sem duplicar documentos.",
     date: "30 Nov 2026",
-    updatedAt: "4 Dec 2026",
+    updatedAt: "9 Dec 2026",
     readMin: 8,
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -22,6 +23,14 @@ export const sefazStatusBlogPosts: BlogPost[] = [
       {
         type: "paragraph",
         text: "Antes de tentar transmitir várias vezes, vale identificar a origem da falha. Isso evita retrabalho e reduz o risco de repetir uma solicitação que já foi recebida pelo ambiente autorizador. Neste guia, veja onde consultar a disponibilidade oficial e quais cuidados tomar quando não consegue emitir NF-e, NFC-e ou CT-e."
+      },
+      {
+        type: "heading",
+        text: "Instabilidade de hoje (09/12/2026): Emissor Nacional da NFS-e"
+      },
+      {
+        type: "paragraph",
+        text: "Em 09/12/2026, o Emissor Nacional da NFS-e apresenta instabilidade geral: a pergunta sobre incidência do ISSQN ('Sim/Não') não pode ser selecionada e o campo de descrição do serviço fica travado, o que bloqueia a emissão de NFS-e por MEI. Foram registrados mais de 2 mil relatos de problema no dia, e a falha parece estar relacionada a uma correção aplicada ao portal em 08/12/2026. Enquanto a situação não normaliza, evite insistir na emissão completa: confira o status da tentativa antes de reenviar e acompanhe os canais oficiais."
       },
       {
         type: "heading",
@@ -157,7 +166,7 @@ export const sefazStatusBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "O EmitaGo é uma plataforma online para emissão de documentos fiscais, com soluções para NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e. A empresa pode organizar a emissão em um único ambiente e consultar com a equipe a cobertura e os recursos adequados ao seu tipo de operação."
+        text: "O EmitaGo é uma plataforma online para emissão de documentos fiscais, com soluções para NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e. Para notas de serviço, veja o [emissor de NFS-e](https://www.emitago.com.br/solucoes/nfs-e) e os [planos](https://www.emitago.com.br/planos) do EmitaGo. A empresa pode organizar a emissão em um único ambiente e consultar com a equipe a cobertura e os recursos adequados ao seu tipo de operação."
       },
       {
         type: "paragraph",

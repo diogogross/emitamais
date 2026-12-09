@@ -40,7 +40,7 @@ export const contraCteBlogPosts: BlogPost[] = [
       { type: "paragraph", text: "Na orientação do RS para a subcontratação descrita, a transportadora contratante é informada como tomadora. Confirme a regra aplicável à operação e à UF." },
       { type: "source", label: "Receita Estadual do RS — subcontratação, redespacho e agenciamento", href: officialSources.rsSubcontracting },
       { type: "source", label: "Receita Estadual do RS — procedimento da transportadora subcontratada", href: officialSources.rsSubcontracted },
-      { type: "paragraph", text: "O EmitaGo reúne emissão online de CT-e e MDF-e para transportadoras. Conheça os recursos da plataforma e confirme se atendem ao fluxo fiscal da sua empresa." }
+      { type: "paragraph", text: "O EmitaGo reúne emissão online de CT-e e MDF-e para transportadoras — conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) e confirme se os recursos atendem ao fluxo fiscal da sua empresa." }
     ]
   },
   {
@@ -70,7 +70,7 @@ export const contraCteBlogPosts: BlogPost[] = [
       { type: "paragraph", text: "Combine o envio dos dados e da chave do CT-e com a contratante antes de concluir a emissão quando a referência documental for exigida. Não invente chave nem preencha dados por aproximação. Se houver divergência, interrompa a emissão e peça correção dos dados à parte responsável." },
       { type: "source", label: "Receita Estadual do RS — como emitir CT-e em subcontratação, redespacho e agenciamento", href: officialSources.rsSubcontracting },
       { type: "source", label: "Receita Estadual do RS — procedimento da subcontratada", href: officialSources.rsSubcontracted },
-      { type: "paragraph", text: "O EmitaGo oferece emissão online de documentos fiscais para transportadoras. Consulte os recursos disponíveis para CT-e e MDF-e e valide o fluxo adequado à sua operação." }
+      { type: "paragraph", text: "O EmitaGo oferece emissão online de documentos fiscais para transportadoras. Consulte os recursos do [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) e do MDF-e e valide o fluxo adequado à sua operação." }
     ]
   },
   {
@@ -103,7 +103,7 @@ export const contraCteBlogPosts: BlogPost[] = [
       { type: "heading", text: "Como decidir" },
       { type: "list", items: ["Quem assumiu perante o cliente a entrega da carga?", "A segunda transportadora executa o percurso integral ou apenas um trecho?", "Existe contrato entre as transportadoras?", "Quem é responsável pelo pagamento de cada prestação?", "Qual orientação da SEFAZ da UF se aplica?"] },
       { type: "source", label: "Receita Estadual do RS — diferenças entre subcontratação, redespacho e agenciamento", href: officialSources.rsSubcontracting },
-      { type: "paragraph", text: "Para aprofundar, leia também o artigo EmitaGo sobre quando emitir Contra CT-e e o guia de CT-e normal x CT-e de subcontratação." }
+      { type: "paragraph", text: "Para aprofundar, leia também o artigo EmitaGo sobre quando emitir Contra CT-e e o guia de CT-e normal x CT-e de subcontratação — e conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) para emitir os documentos da sua transportadora." }
     ]
   },
   {
@@ -137,14 +137,15 @@ export const contraCteBlogPosts: BlogPost[] = [
       { type: "paragraph", text: "Não é seguro concluir isso apenas pela Reforma. Verifique a legislação estadual e a orientação oficial para a operação." },
       { type: "source", label: "Portal Nacional do CT-e — notas técnicas", href: officialSources.cteTechnicalNotes },
       { type: "source", label: "Portal Nacional do CT-e — avisos e cronograma", href: officialSources.cteTechnicalSchedule },
-      { type: "paragraph", text: "O EmitaGo reúne emissão online de CT-e e MDF-e. Consulte os recursos disponíveis e confirme com a equipe fiscal a compatibilidade com as regras aplicáveis à sua transportadora." }
+      { type: "paragraph", text: "O EmitaGo reúne emissão online de CT-e e MDF-e. Consulte os recursos do [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) e confirme com a equipe fiscal a compatibilidade com as regras aplicáveis à sua transportadora." }
     ]
   },
   {
     slug: "cte-normal-vs-contra-cte-diferenca",
     category: "Transporte",
     title: "CT-e normal x Contra CT-e: qual a diferença e quando usar?",
-    excerpt: "Compare o CT-e normal com o CT-e de subcontratação, veja quem emite cada documento e como identificar o tipo de serviço.",
+    seoTitle: "Contra CT-e x CT-e normal: diferença e quando usar | EmitaGo",
+    excerpt: "CT-e normal ou Contra CT-e? Veja a diferença, quem emite cada documento, o tipo de serviço (tpServ) e quando usar o CT-e de subcontratação.",
     date: "04 Dec 2026",
     updatedAt: "04 Dec 2026",
     readMin: 7,
@@ -170,7 +171,7 @@ export const contraCteBlogPosts: BlogPost[] = [
       { type: "heading", text: "A transportadora que dirige o caminhão sempre emite CT-e normal?" },
       { type: "paragraph", text: "Não necessariamente. O enquadramento depende da prestação assumida, do contrato e da legislação aplicável." },
       { type: "source", label: "Receita Estadual do RS — subcontratação, redespacho e agenciamento", href: officialSources.rsSubcontracting },
-      { type: "paragraph", text: "Leia também os guias EmitaGo sobre o que é Contra CT-e e sobre quando emitir CT-e de subcontratação." }
+      { type: "paragraph", text: "Leia também os guias EmitaGo sobre o que é Contra CT-e e sobre quando emitir CT-e de subcontratação — e conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte)." }
     ]
   }
 ];
