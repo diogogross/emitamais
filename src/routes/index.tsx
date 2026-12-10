@@ -49,8 +49,7 @@ const heroProduto = "https://images.pexels.com/photos/4487383/pexels-photo-44873
 import womanPointing from "@/assets/hero-person.webp";
 import dashboardMock from "@/assets/dashboard-real.jpg";
 import dashboardList from "@/assets/dashboard-list.jpg";
-import smartPos from "@/assets/smart-pos.webp";
-import smartPosFrame from "@/assets/smart-pos-frame.jpg";
+import emissaoOndeVende from "@/assets/emissao-onde-vende.webp";
 import dashEmpresa from "@/assets/screens/dash-empresa.png";
 import pdvScreen from "@/assets/screens/pdv.png";
 import nfeScreen from "@/assets/screens/nfe.png";
@@ -679,90 +678,44 @@ function Index() {
         </div>
       </div></section>
 
-      {/* SMART POS FRAME */}
-      <section className="section-light w-full" data-reveal="up"><div className="max-w-7xl mx-auto px-6 py-20 md:py-24">
-        <figure className="glass-card p-3 md:p-4 glow-ring overflow-hidden">
-          <img
-            src={smartPosFrame}
-            alt="Ilustração: vendedor emitindo NF-e direto do Smart POS"
-            loading="lazy" decoding="async"
-            width={1600}
-            height={900}
-            className="w-full rounded-xl"
-          />
-        </figure>
-        <figcaption className="mt-8 text-center">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Smart POS</div>
-          <h3 className="font-display text-3xl md:text-4xl font-bold">
-            Venda direto na <span className="gradient-text">Smart POS</span>.
-          </h3>
-        </figcaption>
-      </div></section>
+      {/* EMISSÃO ONDE A VENDA ACONTECE */}
+      <section id="smartpos" className="section-light w-full" data-reveal="up"><div className="max-w-7xl mx-auto px-6 py-20 md:py-24">
+        <img
+          src={emissaoOndeVende}
+          alt="Emissão onde a venda acontece — NFC-e direto na maquininha, no celular ou com TEF integrado"
+          width={1696}
+          height={1392}
+          loading="lazy" decoding="async"
+          className="w-full rounded-3xl"
+        />
 
-      {/* SMART POS */}
-      <section id="smartpos" className="section-dark section-connector w-full" data-reveal="right"><div className="max-w-7xl mx-auto px-6 py-24">
-        <div className="grid lg:grid-cols-[0.85fr_1.15fr] gap-14 items-center">
-          {/* Device */}
-          <div className="relative flex justify-center">
-            <div
-              className="absolute inset-0 -z-10 blur-3xl opacity-60"
-              style={{ background: "radial-gradient(circle at center, oklch(0.75 0.2 60 / 0.35), transparent 65%)" }}
-            />
-            <img
-              src={smartPos}
-              alt="Smart POS Android com sistema EmitaGo rodando NFCe"
-              width={780}
-              height={1400}
-              loading="lazy" decoding="async"
-              className="relative w-full max-w-sm animate-float drop-shadow-[0_40px_60px_rgba(0,0,0,0.45)]"
-            />
-          </div>
-
-          {/* Copy + logo grid */}
-          <div>
-            <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Smart POS</div>
-            <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
-              Venda direto na <span className="gradient-text">Smart POS</span>.
-            </h2>
-            <p className="mt-4 text-muted-foreground text-lg max-w-xl">
-              Nosso sistema PDV (NFCe) integra emissão fiscal e recebimento em Smart POS Android, conforme os meios de pagamento disponíveis no produto.
-            </p>
-
-            <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 gap-3">
-              {[
-                { name: "Vero", color: "#1F3D8A", style: "font-black italic tracking-tight" },
-                { name: "Stone", color: "#00A868", style: "font-bold lowercase tracking-tight" },
-                { name: "PagBank", color: "#0B8E4E", style: "font-semibold" },
-                { name: "Mercado Pago", color: "#2D9CDB", style: "font-semibold" },
-                { name: "Clover", color: "#149954", style: "font-semibold lowercase" },
-                { name: "Rede Itaú", color: "#EE4D2D", style: "font-black lowercase tracking-tight" },
-                { name: "Azulzinha", color: "#1F3D8A", style: "font-bold lowercase tracking-tight" },
-                { name: "Bin Fiserv", color: "#E85A2C", style: "font-black lowercase" },
-                { name: "Sicredi", color: "#00995D", style: "italic font-bold" },
-                { name: "Getnet", color: "#E4002B", style: "font-black lowercase tracking-tight" },
-                { name: "Cielo", color: "#003A70", style: "font-semibold lowercase" },
-                { name: "SiPag", color: "#7BB53C", style: "font-black lowercase tracking-tight" },
-              ].map((brand) => (
-                <div
-                  key={brand.name}
-                  className="rounded-2xl bg-white aspect-[16/9] grid place-items-center px-4 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.5)] ring-1 ring-black/5 hover:-translate-y-0.5 transition"
-                >
-                  <span
-                    className={`font-display text-lg md:text-xl text-center leading-none ${brand.style}`}
-                    style={{ color: brand.color }}
-                  >
-                    {brand.name}
-                  </span>
+        {/* Marquee de adquirentes */}
+        <div className="mt-14">
+          <p className="text-center text-[11px] uppercase tracking-[0.3em] text-muted-foreground">Homologado com as principais adquirentes</p>
+          <div className="relative mt-6 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
+            <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
+              {[0, 1].map((copy) => (
+                <div key={copy} aria-hidden={copy === 1} className="flex items-center gap-12 pr-12 shrink-0">
+                  {[
+                    { name: "Vero", color: "#1F3D8A", style: "font-black italic tracking-tight" },
+                    { name: "Stone", color: "#00A868", style: "font-bold lowercase tracking-tight" },
+                    { name: "PagBank", color: "#0B8E4E", style: "font-semibold" },
+                    { name: "Mercado Pago", color: "#2D9CDB", style: "font-semibold" },
+                    { name: "Clover", color: "#149954", style: "font-semibold lowercase" },
+                    { name: "Rede Itaú", color: "#EE4D2D", style: "font-black lowercase tracking-tight" },
+                    { name: "Azulzinha", color: "#1F3D8A", style: "font-bold lowercase tracking-tight" },
+                    { name: "Bin Fiserv", color: "#E85A2C", style: "font-black lowercase" },
+                    { name: "Sicredi", color: "#00995D", style: "italic font-bold" },
+                    { name: "Getnet", color: "#E4002B", style: "font-black lowercase tracking-tight" },
+                    { name: "Cielo", color: "#003A70", style: "font-semibold lowercase" },
+                    { name: "SiPag", color: "#7BB53C", style: "font-black lowercase tracking-tight" },
+                  ].map((brand) => (
+                    <span key={brand.name} className={`font-display text-xl md:text-2xl whitespace-nowrap opacity-70 ${brand.style}`} style={{ color: brand.color }}>
+                      {brand.name}
+                    </span>
+                  ))}
                 </div>
               ))}
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-              <span className="text-foreground font-medium">Smart POS</span>
-              Android com NFCe integrada.
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="ml-auto font-medium text-primary-glow inline-flex items-center gap-1 hover:gap-2 transition-all">
-                Quero minha Smart POS <ArrowRight className="w-4 h-4" />
-              </a>
             </div>
           </div>
         </div>
