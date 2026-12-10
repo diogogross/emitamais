@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -543,19 +544,47 @@ function MidArticleCta() {
   );
 }
 
+// Converte links inline no formato [texto](url) em âncoras reais. O conteúdo
+// dos artigos usa essa sintaxe para links internos (ex.: /solucoes/nfe) e
+// externos; sem isso o texto aparecia literalmente na página. Links externos
+// abrem em nova aba; links do próprio site navegam normalmente.
+function renderInlineLinks(text: string): ReactNode[] {
+  const parts = text.split(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g);
+  const nodes: ReactNode[] = [];
+  for (let i = 0; i < parts.length; i += 3) {
+    if (parts[i]) nodes.push(parts[i]);
+    const label = parts[i + 1];
+    const href = parts[i + 2];
+    if (label && href) {
+      const external = /^https?:\/\//.test(href) && !href.startsWith("https://www.emitago.com.br");
+      nodes.push(
+        <a
+          key={`link-${i}`}
+          href={href}
+          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          className="text-[#2859bd] underline underline-offset-4 hover:opacity-80"
+        >
+          {label}
+        </a>,
+      );
+    }
+  }
+  return nodes;
+}
+
 function SectionRenderer({ section }: { section: BlogSection }) {
   switch (section.type) {
     case "heading":
       return <h2 className="font-display text-2xl md:text-[2rem] font-bold leading-snug text-[#17152b] scroll-mt-24 pt-4">{section.text}</h2>;
     case "paragraph":
-      return <p className="text-[17px] md:text-lg leading-[1.75] text-[#1F1F1F]/90">{section.text}</p>;
+      return <p className="text-[17px] md:text-lg leading-[1.75] text-[#1F1F1F]/90">{renderInlineLinks(section.text)}</p>;
     case "list":
       return (
         <ul className="space-y-3 pl-1">
           {section.items.map((item, i) => (
             <li key={i} className="flex gap-3 text-[17px] leading-[1.75] text-[#1F1F1F]/90">
               <span className="mt-2.5 w-2 h-2 rounded-full bg-[#2859bd] shrink-0" />
-              <span>{item}</span>
+              <span>{renderInlineLinks(item)}</span>
             </li>
           ))}
         </ul>

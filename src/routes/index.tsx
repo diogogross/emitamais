@@ -70,7 +70,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Emita NF-e, NFC-e, NFS-e, CT-e e MDF-e online por R$ 60/CNPJ/mês até 5 CNPJs. Pré-pago, sem fidelidade e emissão ilimitada no mês pago.",
+          "Emita nota fiscal online: NF-e, NFC-e, NFS-e, CT-e e MDF-e por R$ 60/CNPJ/mês até 5 CNPJs. Pré-pago, sem fidelidade e emissão ilimitada no mês pago.",
       },
       {
         name: "robots",
