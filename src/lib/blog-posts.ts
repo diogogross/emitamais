@@ -1145,10 +1145,11 @@ export const blogPosts: BlogPost[] = [
   "slug": "rejeicao-nfe-como-identificar-e-corrigir",
   "category": "Notas Fiscais",
   "title": "Rejeição de NF-e: causas e como corrigir",
-  "excerpt": "Entenda por que a SEFAZ rejeita uma NF-e, como interpretar o código de retorno e quais dados revisar antes de transmitir novamente.",
+  "seoTitle": "NF-e rejeitada: como identificar o erro e corrigir | EmitaGo",
+  "excerpt": "NF-e rejeitada pela SEFAZ? Veja como ler o código de retorno, as causas mais comuns — CFOP, NCM, cadastro e certificado — e o checklist para corrigir e transmitir de novo sem travar a operação.",
   "date": "16 Nov 2026",
-  "updatedAt": "16 Nov 2026",
-  "readMin": 7,
+  "updatedAt": "10 Dec 2026",
+  "readMin": 8,
   "image": "/images/blog/nfe-rejeicao.svg",
   "imageWidth": 1600,
   "imageHeight": 900,
@@ -1157,6 +1158,10 @@ export const blogPosts: BlogPost[] = [
     {
       "type": "paragraph",
       "text": "Uma rejeição de NF-e acontece quando a Secretaria da Fazenda identifica que a solicitação transmitida não atende a uma regra de validação. O retorno informa um código e uma mensagem que ajudam a localizar o problema. A rejeição não significa que a nota foi autorizada: antes de tentar novamente, é importante entender a causa, revisar os dados e corrigir a informação indicada."
+    },
+    {
+      "type": "quote",
+      "text": "Rejeição não é nota autorizada: nada de liberar a mercadoria antes de corrigir e receber o protocolo de autorização."
     },
     {
       "type": "heading",
@@ -1190,6 +1195,23 @@ export const blogPosts: BlogPost[] = [
     },
     {
       "type": "heading",
+      "text": "Os códigos de rejeição mais comuns"
+    },
+    {
+      "type": "list",
+      "items": [
+        "225 — falha no schema XML: o leiaute enviado não passou na validação. Confira a versão do leiaute e os campos obrigatórios.",
+        "696 — operação com não contribuinte deve indicar consumidor final: confira o indicador de consumidor final do destinatário.",
+        "778 — NCM inexistente: o código informado não existe na tabela vigente. Confira o NCM do produto.",
+        "999 — erro não catalogado: a SEFAZ não detalhou a causa. Muitas vezes é instabilidade do ambiente — confira o status da SEFAZ e tente novamente."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Os códigos e mensagens exatos estão no Manual de Orientação do Contribuinte. Se a rejeição envolver IBS ou CBS, veja também o guia sobre a [rejeição 1115: IBS/CBS não informado](https://www.emitago.com.br/blog/rejeicao-1115-ibs-cbs-nao-informado)."
+    },
+    {
+      "type": "heading",
       "text": "Checklist antes de transmitir novamente"
     },
     {
@@ -1217,7 +1239,7 @@ export const blogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "Ao avaliar um emissor de NF-e, verifique se ele apresenta o código e a mensagem retornados pela SEFAZ, permite localizar a nota, revisar os dados e consultar o status final. Também confira como ficam disponíveis o XML autorizado e o DANFE. O EmitaGo oferece emissão online de NF-e modelo 55, com preço pré-pago de R$ 60,00 por CNPJ ativo em cada mês de uso, com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade, com emissão ilimitada durante o mês pago. Consulte a página da solução para conhecer o fluxo."
+      "text": "Ao avaliar um emissor de NF-e, verifique se ele apresenta o código e a mensagem retornados pela SEFAZ, permite localizar a nota, revisar os dados e consultar o status final. Também confira como ficam disponíveis o XML autorizado e o DANFE. O EmitaGo oferece emissão online de NF-e modelo 55, com preço pré-pago de R$ 60,00 por CNPJ ativo em cada mês de uso, com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade. Consulte o [emissor de NF-e](https://www.emitago.com.br/solucoes/nfe) para conhecer o fluxo."
     },
     {
       "type": "heading",
@@ -1238,6 +1260,22 @@ export const blogPosts: BlogPost[] = [
     {
       "type": "paragraph",
       "text": "A rejeição significa que aquela solicitação não recebeu autorização de uso. Não confunda rejeição com uma NF-e já autorizada que precisa de evento de cancelamento."
+    },
+    {
+      "type": "heading",
+      "text": "Quanto tempo tenho para corrigir uma NF-e rejeitada?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não há um prazo fixo para retransmitir uma nota rejeitada — ela nunca foi autorizada, então não existe o prazo de cancelamento de 24 horas para ela. Corrija os dados com calma, confira o retorno e só libere a mercadoria depois da autorização."
+    },
+    {
+      "type": "heading",
+      "text": "A rejeição 999 é problema no meu sistema?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nem sempre. O código 999 é o 'erro não catalogado' da SEFAZ e muitas vezes indica instabilidade do ambiente autorizador. Confira o status da SEFAZ — veja [o que fazer quando a SEFAZ está fora do ar](https://www.emitago.com.br/blog/sefaz-fora-do-ar-o-que-fazer) — e tente novamente após normalizar."
     },
     {
       "type": "heading",
@@ -1382,10 +1420,11 @@ export const blogPosts: BlogPost[] = [
   "slug": "danfe-nfe-o-que-e-para-que-serve-e-como-consultar",
   "category": "Notas Fiscais",
   "title": "DANFE: o que é, para que serve e como consultar uma NF-e",
-  "excerpt": "Entenda a função do DANFE, quando ele acompanha a mercadoria e por que não substitui o XML da Nota Fiscal Eletrônica.",
+  "seoTitle": "DANFE: o que é, para que serve e como consultar a NF-e | EmitaGo",
+  "excerpt": "O DANFE é o documento auxiliar da NF-e: acompanha a mercadoria, traz a chave de acesso e permite consultar a nota — mas não substitui o XML. Veja quando imprimir, como consultar pela chave e o que é o DANFE simplificado.",
   "date": "16 Nov 2026",
-  "updatedAt": "16 Nov 2026",
-  "readMin": 6,
+  "updatedAt": "10 Dec 2026",
+  "readMin": 7,
   "image": "/images/blog/nfe-danfe.svg",
   "imageWidth": 1600,
   "imageHeight": 900,
@@ -1394,6 +1433,10 @@ export const blogPosts: BlogPost[] = [
     {
       "type": "paragraph",
       "text": "DANFE é a sigla de Documento Auxiliar da Nota Fiscal Eletrônica. Ele apresenta de forma simplificada informações da NF-e e facilita a consulta do documento eletrônico. No transporte de mercadorias, o DANFE acompanha a operação nas hipóteses previstas na legislação. Apesar de ser muito utilizado no dia a dia, ele não é a própria nota fiscal eletrônica."
+    },
+    {
+      "type": "quote",
+      "text": "O DANFE ajuda a conferir e acompanhar a mercadoria — mas a prova fiscal é o XML autorizado, não o papel."
     },
     {
       "type": "heading",
@@ -1453,7 +1496,7 @@ export const blogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "O leiaute do DANFE pode variar conforme o tipo de operação e as regras técnicas aplicáveis. O Portal Nacional publica manuais e notas técnicas que tratam de formatos simplificados e procedimentos de contingência. Não utilize um modelo antigo ou improvisado sem verificar a versão vigente e o cenário em que ele pode ser usado."
+      "text": "O leiaute do DANFE pode variar conforme o tipo de operação e as regras técnicas aplicáveis. O Portal Nacional publica manuais e notas técnicas que tratam de formatos simplificados e procedimentos de contingência. Não utilize um modelo antigo ou improvisado sem verificar a versão vigente e o cenário em que ele pode ser usado. Para operações específicas, a legislação admite o DANFE simplificado, com menos campos impressos — ele não vale para qualquer operação. Veja o guia completo sobre [DANFE simplificado: o que é e quando usar](https://www.emitago.com.br/blog/danfe-simplificado-o-que-e-quando-usar)."
     },
     {
       "type": "heading",
@@ -1461,7 +1504,7 @@ export const blogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "Um emissor de NF-e deve manter coerência entre o XML autorizado e sua representação gráfica. Ao avaliar um sistema, verifique se é possível localizar a nota, consultar seu status e obter o DANFE e o XML correspondentes. O EmitaGo oferece emissão online de NF-e com disponibilização de DANFE e XML, por R$ 60,00 por CNPJ ativo em cada mês de uso, com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade. Consulte a página da solução para conhecer as condições."
+      "text": "Um emissor de NF-e deve manter coerência entre o XML autorizado e sua representação gráfica. Ao avaliar um sistema, verifique se é possível localizar a nota, consultar seu status e obter o DANFE e o XML correspondentes. O EmitaGo oferece emissão online de NF-e com disponibilização de DANFE e XML, por R$ 60,00 por CNPJ ativo em cada mês de uso, com pagamento antecipado, emissão ilimitada no mês pago e sem fidelidade. Consulte o [emissor de NF-e](https://www.emitago.com.br/solucoes/nfe) para conhecer as condições."
     },
     {
       "type": "heading",
@@ -1482,6 +1525,22 @@ export const blogPosts: BlogPost[] = [
     {
       "type": "paragraph",
       "text": "O DANFE pode ser compartilhado como representação auxiliar, mas o emitente também deve disponibilizar o XML e o protocolo de autorização ao destinatário conforme as regras da NF-e."
+    },
+    {
+      "type": "heading",
+      "text": "O DANFE precisa ser impresso em todas as operações?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nas operações com circulação de mercadoria documentada por NF-e, o DANFE correspondente acompanha o trânsito nas hipóteses previstas na legislação. Confira a regra da sua operação — e lembre-se de que a impressão deve refletir o XML autorizado."
+    },
+    {
+      "type": "heading",
+      "text": "Como saber se um DANFE é verdadeiro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Confira a chave de acesso impressa no DANFE na consulta oficial do Portal Nacional da NF-e ou da SEFAZ autorizadora. Só a consulta eletrônica confirma a autorização — o papel, sozinho, não prova nada."
     },
     {
       "type": "heading",
@@ -2904,10 +2963,11 @@ export const blogPosts: BlogPost[] = [
     slug: "cancelamento-nfe",
     category: "Notas Fiscais",
     title: "Prazo de cancelamento de NF-e: até quando cancelar?",
-    excerpt: "Veja o prazo para cancelar nota fiscal eletrônica, os requisitos do evento e como regularizar a NF-e quando o prazo de cancelamento terminou.",
+    seoTitle: "Cancelar NF-e: prazo de 24h e o que fazer se vencer | EmitaGo",
+    excerpt: "A NF-e pode ser cancelada em até 24 horas após a autorização — mas vários estados ampliam o prazo: no RS são 168 horas. Veja os requisitos, o que fazer quando o prazo passa e quando usar carta de correção, nota complementar ou devolução.",
     date: "02 Fev 2026",
-    updatedAt: "24 Nov 2026",
-    readMin: 7,
+    updatedAt: "10 Dec 2026",
+    readMin: 8,
     image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
     imageHeight: 801,
@@ -2916,6 +2976,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       { type: "paragraph", text: "O cancelamento de uma Nota Fiscal Eletrônica (NF-e, modelo 55) não é uma simples exclusão do documento. A NF-e precisa ter sido autorizada pela SEFAZ e, em regra, o cancelamento depende de a mercadoria não ter circulado nem a prestação ter ocorrido. O prazo e o procedimento devem ser conferidos na legislação da unidade federada do emitente: não use um único prazo como se fosse igual em todo o Brasil." },
       { type: "paragraph", text: "Antes de solicitar o cancelamento, consulte a situação da NF-e e confirme o protocolo de autorização. Se a nota estiver rejeitada, não há evento de cancelamento a transmitir: corrija os dados indicados pela SEFAZ e faça uma nova tentativa de emissão. Se estiver autorizada, confira o prazo e as condições da sua unidade federada." },
+      { type: "quote", text: "O prazo de 24 horas é a regra nacional — mas cada estado pode ampliar. Antes de contar com um prazo, confira a regra da sua SEFAZ." },
       { type: "heading", text: "Prazo de cancelamento de NF-e: qual regra consultar?" },
       { type: "paragraph", text: "A regra nacional do Ajuste SINIEF 07/05 prevê o prazo de 24 horas contado da autorização, mas a aplicação de procedimentos e prazos estaduais precisa ser verificada na SEFAZ competente. No Rio Grande do Sul, por exemplo, a Receita Estadual informa prazo de até 168 horas (7 dias) após a autorização de uso. Consulte sempre a orientação atual da sua UF antes de transmitir o evento." },
       { type: "heading", text: "Quais são os requisitos para cancelar?" },
@@ -2942,6 +3003,14 @@ export const blogPosts: BlogPost[] = [
         "Guarde XML, protocolo de autorização, evento de cancelamento e documentos de ajuste.",
         "Converse com o contador antes de regularizar uma operação que já teve circulação de mercadoria."
       ]},
+      { type: "paragraph", text: "Para emitir e acompanhar suas NF-e sem retrabalho, conheça o [emissor de NF-e](https://www.emitago.com.br/solucoes/nfe) do EmitaGo: R$ 60 por CNPJ/mês, sem fidelidade, com DANFE e XML organizados. Veja também os [planos](https://www.emitago.com.br/planos). Se o erro está nos dados da nota e o serviço aconteceu, a saída costuma ser a carta de correção — veja [quando usar a carta de correção eletrônica](https://www.emitago.com.br/blog/carta-correcao-eletronica). E se a nota foi rejeitada pela SEFAZ, o caminho é outro: [como corrigir uma NF-e rejeitada](https://www.emitago.com.br/blog/rejeicao-nfe-como-identificar-e-corrigir)." },
+      { type: "heading", text: "Perguntas frequentes" },
+      { type: "heading", text: "Qual é o prazo para cancelar uma NF-e?" },
+      { type: "paragraph", text: "A regra nacional do Ajuste SINIEF 07/05 prevê 24 horas contadas da autorização, mas os estados podem ampliar o prazo — no Rio Grande do Sul são 168 horas (7 dias). Confira sempre a regra da SEFAZ do emitente antes de transmitir o evento." },
+      { type: "heading", text: "Posso cancelar a NF-e depois do prazo?" },
+      { type: "paragraph", text: "Depois do prazo, o cancelamento direto deixa de ser possível e o caminho passa a ser o procedimento do estado — no RS, por exemplo, a orientação é avaliar a NF-e de estorno quando a operação não ocorreu. Consulte a SEFAZ e a contabilidade antes de emitir outro documento." },
+      { type: "heading", text: "Uma NF-e cancelada gera imposto a pagar?" },
+      { type: "paragraph", text: "A nota cancelada não deve compor a receita da operação que não aconteceu. Se o mês já foi apurado, fale com o contador sobre a retificação da apuração — no Simples Nacional, o PGDAS-D pode precisar de ajuste." },
       { type: "heading", text: "Fontes oficiais" },
       { type: "source", label: "Receita Estadual do RS — prazo de 168 horas e procedimento após o prazo (atualizado em 24/08/2026)", href: "https://atendimento.receita.rs.gov.br/qual-e-o-prazo-legal-para-se-cancelar-uma-nf-e-e-possivel-cancelar-uma-nf-e-apos-esse-prazo" },
       { type: "source", label: "Portal Nacional da NF-e — perguntas frequentes sobre cancelamento e CC-e", href: "https://www.nfe.fazenda.gov.br/portal/perguntasFrequentes.aspx?AspxAutoDetectCookieSupport=1&tipoConteudo=auR4yGlWmRY%3D" },
