@@ -49,8 +49,7 @@ const heroProduto = "https://images.pexels.com/photos/4487383/pexels-photo-44873
 import womanPointing from "@/assets/hero-person.webp";
 import dashboardMock from "@/assets/dashboard-real.jpg";
 import dashboardList from "@/assets/dashboard-list.jpg";
-import emissaoMaquininha from "@/assets/emissao-maquininha.webp";
-import emissaoMobile from "@/assets/emissao-mobile.webp";
+import emissaoOndeVende from "@/assets/emissao-onde-vende.webp";
 import dashEmpresa from "@/assets/screens/dash-empresa.png";
 import pdvScreen from "@/assets/screens/pdv.png";
 import nfeScreen from "@/assets/screens/nfe.png";
@@ -681,75 +680,14 @@ function Index() {
 
       {/* EMISSÃO ONDE A VENDA ACONTECE */}
       <section id="smartpos" className="section-light w-full" data-reveal="up"><div className="max-w-7xl mx-auto px-6 py-20 md:py-24">
-        <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
-          Emissão onde<br />a venda acontece.
-        </h2>
-        <p className="mt-4 text-muted-foreground text-lg max-w-2xl">
-          No balcão, na maquininha ou no celular: o pagamento acontece e a nota sai.
-        </p>
-
-        <div className="mt-12 grid gap-5 lg:grid-cols-[1.05fr_1fr]">
-          {/* Direto na maquininha */}
-          <article className="rounded-3xl p-7 md:p-9 overflow-hidden flex flex-col lg:row-span-2 text-[#f8f8fc]" style={{ background: "#17152b" }}>
-            <div className="text-xs uppercase tracking-[0.25em] text-[#ffffff99]">Direto na maquininha</div>
-            <p className="mt-3 leading-relaxed max-w-md text-[#ffffffc2]">
-              NFC-e emitido direto no smart POS, sem precisar de PC no balcão. Homologado com as principais adquirentes.
-            </p>
-            <img
-              src={emissaoMaquininha}
-              alt="Smart POS EmitaGo com grade de produtos e NFC-e de R$ 54,90 emitida"
-              width={1920}
-              height={1280}
-              loading="lazy" decoding="async"
-              className="mt-8 w-full rounded-2xl"
-            />
-          </article>
-
-          {/* Mobile de verdade */}
-          <article className="glass-card rounded-3xl p-7 md:p-8 overflow-hidden">
-            <div className="text-xs uppercase tracking-[0.25em] text-accent">Mobile de verdade</div>
-            <p className="mt-3 text-muted-foreground leading-relaxed">
-              Painel e emissão completos no celular — não é site espremido.
-            </p>
-            <div className="mt-6 h-64 md:h-72 overflow-hidden rounded-2xl ring-1 ring-black/5">
-              <img
-                src={emissaoMobile}
-                alt="Painel EmitaGo no celular com últimas vendas e NFC-e emitidas"
-                width={1152}
-                height={2048}
-                loading="lazy" decoding="async"
-                className="w-full h-full object-cover object-top"
-              />
-            </div>
-          </article>
-
-          {/* TEF integrado */}
-          <article className="glass-card rounded-3xl p-7 md:p-8">
-            <div className="text-xs uppercase tracking-[0.25em] text-accent">TEF integrado</div>
-            <p className="mt-3 text-muted-foreground leading-relaxed">
-              Pagamento e nota na mesma transação. Obrigatório em vários estados.
-            </p>
-            <div className="mt-6 flex items-center gap-4">
-              <div className="w-16 h-11 rounded-lg grid place-items-center shrink-0" style={{ background: "#17152b" }}>
-                <CreditCard className="w-7 h-7 text-[#ffffff]" />
-              </div>
-              <div className="w-12 h-16 rounded-md p-1.5 shrink-0 flex flex-col" style={{ background: "#17152b" }}>
-                <div className="rounded bg-[#22c55e]/15 text-[#22c55e] text-[9px] font-bold text-center leading-4">R$ 54,90</div>
-                <div className="mt-1.5 grid grid-cols-3 gap-1 px-0.5">
-                  {Array.from({ length: 9 }).map((_, i) => (
-                    <span key={i} className="h-1.5 rounded-full bg-white/25" />
-                  ))}
-                </div>
-              </div>
-              <div className="rounded-xl border-2 border-dashed border-[#22c55e]/60 px-3 py-2 flex items-center gap-2 shrink-0">
-                <span className="w-5 h-5 rounded-full bg-[#22c55e] grid place-items-center">
-                  <Check className="w-3.5 h-3.5 text-[#ffffff]" strokeWidth={3} />
-                </span>
-                <span className="text-xs font-bold leading-tight">NFC-e<br />AUTORIZADA</span>
-              </div>
-            </div>
-          </article>
-        </div>
+        <img
+          src={emissaoOndeVende}
+          alt="Emissão onde a venda acontece — NFC-e direto na maquininha, no celular ou com TEF integrado"
+          width={1696}
+          height={1392}
+          loading="lazy" decoding="async"
+          className="w-full rounded-3xl"
+        />
 
         {/* Marquee de adquirentes */}
         <div className="mt-14">
