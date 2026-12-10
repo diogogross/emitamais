@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { WHATSAPP_CERTIFICADO_URL } from "@/lib/whatsapp";
+import type { ReactNode } from "react";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -15,24 +17,57 @@ import {
   Target,
 } from "lucide-react";
 
-const WHATSAPP_URL =
-  "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20o%20EmitaGo.";
+const faqs: { q: string; a: string; link?: { label: string; to: string } }[] = [
+  {
+    q: "Quanto custa o certificado digital A1?",
+    a: "R$ 129,90, pagamento único, com 12 meses de validade. Não há taxa de emissão, mensalidade ou custo escondido — é esse preço, esse modelo, essa velocidade.",
+  },
+  {
+    q: "Qual é a validade do certificado A1?",
+    a: "12 meses a partir da emissão. Avisamos com antecedência quando chegar a hora de renovar, para a sua operação nunca parar.",
+  },
+  {
+    q: "Como funciona a emissão por videoconferência?",
+    a: "Você chama no WhatsApp, agenda a videochamada no melhor horário e entra na reunião com o RG em mãos. Um agente credenciado valida os seus dados em minutos e o arquivo A1 é liberado na hora, pronto para instalar.",
+  },
+  {
+    q: "Qual a diferença entre o A1 para CPF e para CNPJ?",
+    a: "O A1 CPF (e-CPF) é o certificado da pessoa física: assina documentos, acessa o e-CAC e o gov.br em nível ouro. O A1 CNPJ (e-CNPJ) é o certificado da empresa: emite NF-e, NFC-e, NFS-e, CT-e e MDF-e e acessa SEFAZ e prefeituras. Os dois custam R$ 129,90.",
+  },
+  {
+    q: "O que preciso ter em mãos para emitir?",
+    a: "Documento de identidade com foto (RG) e CPF do titular ou do representante legal. Para CNPJ, também o cartão CNPJ e o contrato social. E um computador ou celular com câmera para a videochamada.",
+  },
+  {
+    q: "Quem emite o certificado digital A1?",
+    a: "A emissão é feita em parceria com a Rede Certi, com validação 100% online por videoconferência, dentro dos padrões ICP-Brasil.",
+  },
+  {
+    q: "Quem compra o certificado ganha o 1º mês grátis do EmitaGo?",
+    a: "Sim. Quem emite o A1 com a gente ganha o primeiro mês do emissor EmitaGo grátis. Depois, o plano é R$ 60 por CNPJ ativo por mês até 5 CNPJs (R$ 40 por CNPJ acima de 5), sem fidelidade.",
+    link: { label: "Conhecer os planos", to: "/planos" },
+  },
+  {
+    q: "E se eu precisar de ajuda para instalar o certificado?",
+    a: "O suporte especializado na instalação está incluso. A nossa equipe acompanha você do começo ao fim — do agendamento da videochamada até o certificado instalado e pronto para emitir nota.",
+  },
+];
 
 export const Route = createFileRoute("/certificado-digital")({
   head: () => ({
     meta: [
-      { title: "Certificado Digital A1 CPF e CNPJ por R$ 129,90 | EmitaGo" },
+      { title: "Comprar Certificado Digital A1 por R$ 129,90 | EmitaGo" },
       {
         name: "description",
         content:
-          "Compre seu Certificado Digital A1 CPF ou CNPJ por R$ 129,90. Emissão 100% online por videoconferência, sem token, sem cartório, com 12 meses de validade.",
+          "Comprar certificado digital A1 CPF ou CNPJ por R$ 129,90. Emissão 100% online por videoconferência, sem token, com 12 meses de validade e suporte na instalação.",
       },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:locale", content: "pt_BR" },
       { property: "og:site_name", content: "EmitaGo" },
       { property: "og:type", content: "product" },
       { property: "og:url", content: "https://www.emitago.com.br/certificado-digital" },
-      { property: "og:title", content: "Certificado Digital A1 CPF e CNPJ por R$ 129,90" },
+      { property: "og:title", content: "Comprar Certificado Digital A1 por R$ 129,90" },
       {
         property: "og:description",
         content:
@@ -43,7 +78,7 @@ export const Route = createFileRoute("/certificado-digital")({
       { property: "og:image:height", content: "675" },
       { property: "og:image:alt", content: "EmitaGo — Certificado Digital A1 para CPF e CNPJ" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Certificado Digital A1 CPF/CNPJ por R$ 129,90" },
+      { name: "twitter:title", content: "Comprar Certificado Digital A1 por R$ 129,90" },
       { name: "twitter:description", content: "Emissão 100% online por videoconferência. 12 meses de validade." },
       { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
       { name: "twitter:image:alt", content: "EmitaGo — Certificado Digital A1 para CPF e CNPJ" },
@@ -83,6 +118,18 @@ export const Route = createFileRoute("/certificado-digital")({
             { "@type": "ListItem", position: 1, name: "Início", item: "https://www.emitago.com.br/" },
             { "@type": "ListItem", position: 2, name: "Certificado Digital A1", item: "https://www.emitago.com.br/certificado-digital" },
           ],
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
         }),
       },
     ],
@@ -145,7 +192,7 @@ function CertificadoDigital() {
               <KeyRound className="w-3.5 h-3.5" /> Certificado Digital A1
             </div>
             <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.02]">
-              Seu <span className="gradient-text">certificado A1</span> em minutos.
+              Seu <span className="gradient-text">certificado digital A1</span> em minutos.
               <br />
               Sem token. Sem cartório. Sem desculpa.
             </h1>
@@ -157,7 +204,7 @@ function CertificadoDigital() {
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
-                href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
+                href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.02] transition"
                 style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
               >
@@ -201,6 +248,7 @@ function CertificadoDigital() {
                 "Arquivo digital — sem token, sem cartão",
                 "Compatível com NFe, NFCe, NFSe, CTe e MDFe",
                 "Suporte especializado na instalação",
+                "1º mês grátis do EmitaGo para quem emite o A1",
               ].map((perk) => (
                 <li key={perk} className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-primary-glow mt-0.5 shrink-0" />
@@ -210,12 +258,23 @@ function CertificadoDigital() {
             </ul>
 
             <a
-              href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
+              href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
               className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-semibold text-accent-foreground hover:scale-[1.02] transition"
               style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
             >
               Emitir por R$ 129,90 <ArrowUpRight className="w-4 h-4" />
             </a>
+            <p className="mt-4 text-center text-xs text-muted-foreground">
+              Emissão em parceria com a{" "}
+              <a
+                href="https://redecerti.com.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-glow underline underline-offset-2 hover:opacity-80"
+              >
+                Rede Certi
+              </a>
+            </p>
           </div>
         </div>
       </section>
@@ -284,7 +343,7 @@ function CertificadoDigital() {
                   <span className="text-xs text-muted-foreground ml-1">/ 12 meses</span>
                 </div>
                 <a
-                  href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
+                  href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
                   className="text-sm font-medium text-primary-glow inline-flex items-center gap-1 hover:gap-2 transition-all"
                 >
                   Quero esse <ArrowRight className="w-4 h-4" />
@@ -364,6 +423,51 @@ function CertificadoDigital() {
         </div>
       </section>
 
+      {/* FAQ */}
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="max-w-3xl mb-10">
+          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Dúvidas frequentes</div>
+          <h2 className="font-display text-3xl md:text-4xl font-bold">
+            Perguntas frequentes sobre o <span className="gradient-text">certificado digital A1</span>
+          </h2>
+        </div>
+
+        <div className="max-w-3xl space-y-4">
+          {faqs.map(({ q, a, link }) => (
+            <div key={q} className="glass-card p-6 md:p-7">
+              <h3 className="font-display text-lg font-bold">{q}</h3>
+              <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+                {a}
+                {link && (
+                  <>
+                    {" "}
+                    <Link to={link.to} className="text-primary-glow font-medium underline underline-offset-2 hover:opacity-80">
+                      {link.label}
+                    </Link>
+                  </>
+                )}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <p className="max-w-3xl mt-10 text-sm text-muted-foreground">
+          Quer entender melhor? Leia no blog:{" "}
+          <Link to="/blog/$slug" params={{ slug: "certificado-digital-a1-a3" }} className="text-primary-glow underline underline-offset-2 hover:opacity-80">
+            Certificado Digital A1 ou A3: qual escolher?
+          </Link>
+          {", "}
+          <Link to="/blog/$slug" params={{ slug: "renovacao-certificado-digital" }} className="text-primary-glow underline underline-offset-2 hover:opacity-80">
+            Renovação do certificado digital
+          </Link>
+          {" e "}
+          <Link to="/blog/$slug" params={{ slug: "revocacao-certificado" }} className="text-primary-glow underline underline-offset-2 hover:opacity-80">
+            Revogação de certificado
+          </Link>
+          .
+        </p>
+      </section>
+
       {/* CTA */}
       <section id="emitir" className="max-w-5xl mx-auto px-6 py-24">
         <div
@@ -382,7 +486,7 @@ function CertificadoDigital() {
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
-              href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
+              href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full px-9 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.02] transition"
               style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
             >

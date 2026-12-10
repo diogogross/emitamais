@@ -2827,6 +2827,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Diferenças entre A1 e A3, mídias suportadas (token, cartão, nuvem) e como emitir 100% online com validação por videoconferência.",
     date: "10 Dez 2025",
+    updatedAt: "10 Dec 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -2856,7 +2857,15 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "quote",
-        text: "Regra prática: escolha A1 para produtividade e integração; escolha A3 quando precisar de mobilidade ou compartilhar o uso com o contador.",
+        text: "Regra prática: para emitir nota fiscal e integrar com o emissor, o A1 resolve — é o modelo que o EmitaGo vende e recomenda.",
+      },
+      {
+        type: "heading",
+        text: "Nossa recomendação: A1",
+      },
+      {
+        type: "paragraph",
+        text: "O EmitaGo trabalha somente com o certificado A1: arquivo digital, sem token, emitido 100% online por videoconferência, por R$ 129,90 com 12 meses de validade. Se você emite NF-e, NFC-e, NFS-e, CT-e ou MDF-e, o A1 é o certificado certo — e quem emite o A1 ganha o 1º mês grátis do EmitaGo. Veja como [emitir seu certificado digital A1](https://www.emitago.com.br/certificado-digital).",
       },
       {
         type: "heading",
@@ -3237,6 +3246,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Como funciona o A3 em nuvem, quais os limites de uso e por que ele vem substituindo o token USB.",
     date: "16 Fev 2026",
+    updatedAt: "10 Dec 2026",
     readMin: 5,
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -3254,6 +3264,8 @@ export const blogPosts: BlogPost[] = [
       ]},
       { type: "heading", text: "Cuidados" },
       { type: "paragraph", text: "Como a assinatura é liberada por app, proteja o celular com biometria e nunca compartilhe o PIN. Ative sempre a autenticação em duas etapas oferecida pela AC." },
+      { type: "heading", text: "O EmitaGo trabalha só com A1" },
+      { type: "paragraph", text: "O certificado em nuvem é um modelo A3 — e o EmitaGo não vende A3 nem certificado em nuvem. Aqui é só A1: arquivo digital, sem token, emitido 100% online por videoconferência por R$ 129,90, com 12 meses de validade. Para emitir NF-e, NFC-e, NFS-e, CT-e e MDF-e, o A1 resolve. Veja como [emitir seu certificado digital A1](https://www.emitago.com.br/certificado-digital)." },
     ],
   },
   {
@@ -3292,6 +3304,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Alertas, renovação online e o que fazer quando o certificado vence no meio de uma emissão.",
     date: "28 Jan 2026",
+    updatedAt: "10 Dec 2026",
     readMin: 4,
     image: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -3309,6 +3322,8 @@ export const blogPosts: BlogPost[] = [
         "Backup do A1 em local seguro imediatamente após emissão.",
       ]},
       { type: "quote", text: "Perder o certificado no meio da emissão da folha ou de uma NFe custa muito mais caro do que renovar com antecedência." },
+      { type: "heading", text: "Venceu? Emita um novo A1" },
+      { type: "paragraph", text: "Se o seu certificado venceu ou está perto de vencer, emitir um novo A1 sai por R$ 129,90, com 12 meses de validade e emissão 100% online por videoconferência — e quem emite o A1 ganha o 1º mês grátis do EmitaGo. Veja como [emitir seu certificado digital A1](https://www.emitago.com.br/certificado-digital)." },
     ],
   },
   {
@@ -3318,6 +3333,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Perdeu o token, mudou o representante legal ou desconfia de acesso indevido? Revogar é urgente.",
     date: "18 Jan 2026",
+    updatedAt: "10 Dec 2026",
     readMin: 4,
     image: "https://images.unsplash.com/photo-1566933293069-b55c7f326dd4?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -3333,7 +3349,7 @@ export const blogPosts: BlogPost[] = [
         "Troca do representante legal da empresa.",
         "Encerramento da empresa titular.",
       ]},
-      { type: "paragraph", text: "A revogação é feita pelo site da AC emissora, geralmente com autenticação por documentos e confirmação por telefone. Após revogar, emita um novo certificado imediatamente para não parar a operação." },
+      { type: "paragraph", text: "A revogação é feita pelo site da AC emissora, geralmente com autenticação por documentos e confirmação por telefone. Após revogar, [emita um novo certificado digital A1](https://www.emitago.com.br/certificado-digital) imediatamente para não parar a operação — R$ 129,90, 12 meses de validade, emissão 100% online por videoconferência." },
     ],
   },
   {

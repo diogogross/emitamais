@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { WHATSAPP_URL } from "@/lib/whatsapp";
+import { WHATSAPP_URL, WHATSAPP_CERTIFICADO_URL } from "@/lib/whatsapp";
 import {
   ArrowUpRight,
   FileText,
@@ -799,7 +799,7 @@ function Index() {
               </div>
             </div>
             <a
-              href={WHATSAPP_URL}
+              href={WHATSAPP_CERTIFICADO_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.03] transition shrink-0"
@@ -957,7 +957,7 @@ function Index() {
               ))}
             </ul>
             <a
-              href={WHATSAPP_URL}
+              href={WHATSAPP_CERTIFICADO_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
@@ -1360,7 +1360,7 @@ function HeroSlide2() {
       titleAccent="por apenas R$ 129,90."
       description="Emissão A1 CPF ou CNPJ 100% online por videoconferência, sem token, sem cartão e sem leitora. Pronto em minutos."
       ctaLabel="Emitir por R$ 129,90"
-      ctaHref={WHATSAPP_URL}
+      ctaHref={WHATSAPP_CERTIFICADO_URL}
       secondaryLabel="Ver todos os modelos"
       secondaryHref="/certificado-digital"
       stats={[
