@@ -173,7 +173,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       autoPrompt: window.location.pathname.startsWith("/blog/"),
                       text: {
                         actionMessage:
-                          "Receba alertas da SEFAZ e dicas fiscais pra não perder prazo nem cair em multa.",
+                          "Dicas fiscais, alertas da SEFAZ e novidades pra emitir nota sem dor de cabeça.",
                         acceptButton: "Quero receber",
                         cancelButton: "Agora não",
                       },
