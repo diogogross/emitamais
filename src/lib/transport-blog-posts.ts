@@ -5,6 +5,70 @@ import cteTransporteImage from "../assets/blog/cte-transporte.jpg";
 // Conteúdo editorial focado nas dúvidas que cresceram após a ampliação das regras do CIOT em 2026.
 export const transportBlogPosts: BlogPost[] = [
   {
+    slug: "como-emitir-ciot-e-vincular-ao-mdfe",
+    category: "Transporte",
+    title: "Como emitir o CIOT e vincular ao MDF-e",
+    seoTitle: "Como emitir o CIOT e vincular ao MDF-e | EmitaGo",
+    excerpt: "Como emitir o CIOT antes da viagem, vincular o código ao MDF-e sem cair na rejeição 684 e o que fazer se o módulo CIOT aparecer bloqueado no sistema.",
+    date: "11 Dec 2026",
+    updatedAt: "11 Dec 2026",
+    readMin: 8,
+    image: mdfeFrotaImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhões de uma frota de transporte rodoviário de cargas",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "“Como emitir o CIOT?” virou a pergunta que decide se o caminhão sai do pátio. Desde 24 de maio de 2026, o CIOT (Código Identificador da Operação de Transporte) é obrigatório, em regra, para toda operação de transporte rodoviário remunerado de cargas — não só na contratação de autônomo. E desde 23 de novembro de 2026 a SEFAZ rejeita o MDF-e rodoviário sem o CIOT informado quando a operação exige o registro: é a rejeição 684, da Nota Técnica MDF-e 2026.001. Neste guia você vê quem deve gerar o código, o passo a passo antes da viagem, como vincular ao manifesto e o que fazer se o módulo CIOT aparecer bloqueado no seu sistema. Para o panorama da mudança, veja também o guia sobre o [CIOT para Todos em 2026](https://www.emitago.com.br/blog/ciot-para-todos-2026-o-que-mudou)." },
+      { type: "quote", text: "A ordem é esta: primeiro gera o CIOT, depois emite o MDF-e com o código vinculado — e só então a viagem começa." },
+      { type: "heading", text: "Quando o CIOT é obrigatório e quem deve emitir" },
+      { type: "paragraph", text: "A regra geral, da Resolução ANTT nº 6.078/2026 e da Portaria SUROC nº 6/2026, é o registro de toda operação de transporte rodoviário remunerado de cargas, antes do início da viagem. Quem gera depende de quem transporta:" },
+      { type: "list", items: [
+        "Contratou transportador autônomo (TAC) ou TAC equiparado: quem gera é o contratante — ou o subcontratante, quando houver — por meio de instituição de pagamento autorizada pela ANTT.",
+        "Transportadora (ETC) levando a carga com frota própria, sem subcontratar autônomo: a própria transportadora registra a operação, por integração com a ANTT ou via instituição de pagamento autorizada.",
+        "Carga própria, em veículo próprio e sem frete pago a terceiro: não há transporte remunerado, então não há CIOT.",
+        "Exceções previstas na regulamentação: operações com veículos não emplacados e transporte de cargas especiais, nos termos da Portaria SUROC nº 6/2026."
+      ]},
+      { type: "paragraph", text: "O descumprimento gera multa de R$ 10.500 por operação, que pode alcançar contratante, subcontratante e transportadora. Na prática, o custo maior é outro: sem CIOT, o MDF-e volta rejeitado e a carga não sai." },
+      { type: "heading", text: "Passo a passo: como emitir o CIOT antes da viagem" },
+      { type: "list", items: [
+        "Defina o tipo da operação: carga lotação (um contratante), carga fracionada (vários) ou TAC-agregado.",
+        "Separe os dados do contratante e do transportador, com RNTRC ativo de quem vai efetivamente transportar.",
+        "Informe o veículo principal da operação (e os implementos, no caso de cavalo-trator), origem, destino e as datas de início e término previsto.",
+        "Informe o valor do frete e a forma e o prazo de pagamento — na carga lotação, valor abaixo do piso mínimo de frete bloqueia o registro e o CIOT não é gerado.",
+        "Gere o código pelo canal autorizado para o seu caso e confira o retorno: o CIOT só vale depois que a ANTT recebe as informações obrigatórias da operação.",
+        "Guarde o código gerado: ele vai informado e vinculado ao MDF-e da mesma viagem."
+      ]},
+      { type: "heading", text: "Como vincular o CIOT ao MDF-e e emitir o manifesto" },
+      { type: "paragraph", text: "Com o CIOT em mãos, monte o MDF-e (modelo 58) da viagem: tipo de emitente, os CT-e ou NF-e da carga, veículo, condutor, UF de carregamento, percurso e UF de descarregamento — um manifesto para cada UF de descarregamento. Informe o CIOT no grupo próprio do manifesto, confira se contratante, transportador e veículo batem com os do registro na ANTT e transmita à SEFAZ. Só com o MDF-e autorizado você emite o DAMDFE que acompanha a carga. Se voltar a rejeição 684, o manifesto foi transmitido sem CIOT (ou sem o vínculo) numa operação que exige o registro: gere ou localize o código, vincule e transmita de novo. O passo a passo completo do manifesto está no guia [como emitir e encerrar o MDF-e](https://www.emitago.com.br/blog/mdfe-como-emitir-e-encerrar-manifesto)." },
+      { type: "heading", text: "Módulo CIOT bloqueado no sistema: o que conferir" },
+      { type: "paragraph", text: "Se o módulo CIOT aparece bloqueado ou a geração não conclui, confira nesta ordem antes de tentar de novo:" },
+      { type: "list", items: [
+        "O módulo está liberado para o seu CNPJ? No EmitaGo, o CIOT é um módulo cobrado à parte: R$ 1,50 por emissão, separado do plano de R$ 60,00 por CNPJ/mês. Se ele não foi contratado ou o saldo acabou, a geração fica bloqueada — chame a equipe no WhatsApp para liberar.",
+        "O plano do CNPJ está ativo no mês? Sem CNPJ ativo, a emissão dos documentos também para.",
+        "O RNTRC do transportador está ativo e o veículo informado está na frota registrada? Transportador inativo ou veículo fora do cadastro trava o registro.",
+        "O valor do frete respeita o piso mínimo? Na carga lotação, frete abaixo do piso bloqueia a geração na ANTT, em qualquer sistema.",
+        "Os dados da operação estão completos e coerentes — contratante, transportador, veículo, origem, destino, valor e forma de pagamento?"
+      ]},
+      { type: "paragraph", text: "Um esclarecimento importante: o cadastramento da operação e a geração do CIOT na ANTT são gratuitos. Os R$ 1,50 por emissão são a cobrança do módulo CIOT do EmitaGo pelo serviço dentro da plataforma — não é uma taxa da ANTT. E não tente “resolver” saindo sem o código: sem CIOT vinculado, o MDF-e é rejeitado (684) e a operação fica sujeita à multa de R$ 10.500." },
+      { type: "heading", text: "Encerramento: feche o MDF-e e o CIOT no fim da viagem" },
+      { type: "paragraph", text: "Viagem terminada, dois fechamentos. O MDF-e deve ser encerrado ao término do último descarregamento — e também em transbordo, redespacho, subcontratação, troca de veículo ou retenção imprevista de parte da carga (Ajuste SINIEF 21/2010, cláusula décima quarta). Manifesto esquecido em aberto trava a próxima emissão: existe rejeição para novo MDF-e com outro não encerrado para a mesma placa e para manifesto aberto há mais de 30 dias. Já o cancelamento do MDF-e só cabe em até 24 horas da autorização e antes de o transporte começar. Do lado do CIOT, o cancelamento da operação pode ser feito até 24 horas antes do início da viagem, e o encerramento deve ocorrer em até cinco dias após o término previsto, conforme as regras operacionais da ANTT." },
+      { type: "heading", text: "Perguntas frequentes" },
+      { type: "heading", text: "Preciso de CIOT para emitir MDF-e de carga própria?" },
+      { type: "paragraph", text: "Não. Quem transporta a própria mercadoria em veículo próprio, sem pagar frete a terceiro, não faz transporte remunerado e não gera CIOT — mas pode continuar obrigado ao MDF-e nas situações previstas no Ajuste SINIEF 21/2010. A rejeição 684 mira o manifesto de operação que exige o registro do CIOT." },
+      { type: "heading", text: "O CIOT substitui o CT-e ou o MDF-e?" },
+      { type: "paragraph", text: "Não. O CT-e documenta o serviço de transporte, o MDF-e reúne os documentos da viagem e o CIOT identifica a operação registrada na ANTT. São três peças diferentes da mesma viagem, e o CIOT deve ser informado e vinculado ao MDF-e correspondente." },
+      { type: "heading", text: "Quanto custa emitir CIOT no EmitaGo?" },
+      { type: "paragraph", text: "O módulo CIOT custa R$ 1,50 por emissão, cobrado à parte. O plano principal é R$ 60,00 por CNPJ ativo por mês — e R$ 40,00 por CNPJ acima de 5 CNPJs — com emissão ilimitada de CT-e e MDF-e no mês pago, sem fidelidade." },
+      { type: "heading", text: "Emita CIOT, CT-e e MDF-e no mesmo sistema" },
+      { type: "paragraph", text: "No EmitaGo, sua transportadora emite CT-e e MDF-e de forma ilimitada no mês ativo do CNPJ e gera o CIOT pelo módulo próprio, a R$ 1,50 por emissão. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h. Conheça o [emissor de CIOT](https://www.emitago.com.br/solucoes/ciot) e o [emissor de MDF-e](https://www.emitago.com.br/solucoes/mdfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20CIOT%2C%20CT-e%20e%20MDF-e%20no%20EmitaGo.) para liberar o módulo CIOT e tirar a dúvida da sua operação." },
+      { type: "heading", text: "Fontes oficiais para consulta" },
+      { type: "source", label: "ANTT — CIOT para Todos: orientações e legislação", href: "https://www.gov.br/antt/pt-br/assuntos/cargas/ciot-para-todos-1/codigo-identificador-da-operacao-de-transporte-ciot" },
+      { type: "source", label: "ANTT — Novas regras do CIOT entram em vigor em 24/05/2026", href: "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias/ciot-para-todos-novas-regras-entram-em-vigor-neste-domingo-24-as-18h" },
+      { type: "source", label: "Portal Nacional do MDF-e", href: "https://www.mdfe.fazenda.gov.br/" }
+    ]
+  },
+  {
     slug: "ciot-para-todos-2026-o-que-mudou",
     category: "Transporte",
     title: "CIOT para Todos em 2026: o que mudou e quem precisa emitir",
