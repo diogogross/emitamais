@@ -5,13 +5,18 @@ import {
   Building2,
   Check,
   Copy,
+  Download,
   FileSearch,
+  FileSpreadsheet,
+  ListChecks,
   Mail,
   MapPin,
   MessageCircle,
   Phone,
+  Printer,
   Search,
   TriangleAlert,
+  Upload,
   Users,
 } from "lucide-react";
 
@@ -28,11 +33,21 @@ const WHATSAPP_URL =
   "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20consultei%20um%20CNPJ%20no%20site%20e%20quero%20testar%20o%20EmitaGo.";
 
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/consulta-cnpj";
-const PAGE_TITLE = "Consultar CNPJ grátis: inscrição estadual e dados | EmitaGo";
+const PAGE_TITLE = "Consultar CNPJ e SINTEGRA grátis: inscrição estadual | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Consulte grátis os dados de qualquer CNPJ: razão social, inscrição estadual, endereço, telefone, e-mail, CNAE e situação na Receita Federal. Ideal para cadastrar cliente e emitir nota sem erro.";
+  "Consulta CNPJ e inscrição estadual tipo SINTEGRA, grátis e sem captcha: razão social, IE, endereço, contatos e situação na Receita. Valide até 50 CNPJs em lote por planilha ou PDF e exporte o resultado.";
 
 const FAQ = [
+  {
+    question: "Esta consulta substitui o SINTEGRA?",
+    answer:
+      "Para achar a inscrição estadual pelo CNPJ, sim: aqui você consulta a IE, a UF e se ela está ativa, sem captcha e sem entrar no site de cada estado. O SINTEGRA oficial é a consulta pública das Secretarias da Fazenda estaduais (sintegra.gov.br), feita estado a estado. Para confirmar a situação fiscal completa do contribuinte no estado, o SINTEGRA oficial continua sendo a fonte final.",
+  },
+  {
+    question: "Como validar vários CNPJs de uma vez (ativa, inapta ou baixada)?",
+    answer:
+      "Use o validador em lote nesta página: suba uma planilha Excel, um CSV ou um PDF com os CNPJs, ou cole a lista. O site lê até 50 CNPJs por vez, consulta a situação cadastral de cada um na Receita Federal (ativa, inapta, baixada ou suspensa) e mostra a tabela com razão social e município. Depois é só exportar em PDF ou CSV.",
+  },
   {
     question: "Como descobrir a inscrição estadual pelo CNPJ?",
     answer:
@@ -314,6 +329,377 @@ function Campo({ label, value, copy }: { label: string; value: string; copy?: bo
   );
 }
 
+// ---------------------------------------------------------------------------
+// Validador em lote: até 50 CNPJs por vez, de planilha Excel, CSV, PDF ou
+// lista colada. A leitura do arquivo acontece no navegador do visitante.
+// ---------------------------------------------------------------------------
+
+const LIMITE_LOTE = 50;
+
+type ResultadoLote = {
+  cnpj: string;
+  razaoSocial: string;
+  situacao: string;
+  municipio: string;
+};
+
+function extrairCnpjs(texto: string): string[] {
+  const achados = texto.match(/\d{2}\.?\d{3}\.?\d{3}\/?\d{4}-?\d{2}/g) ?? [];
+  const unicos = [...new Set(achados.map(onlyDigits))].filter(cnpjValido);
+  return unicos;
+}
+
+function carregarScript(src: string): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const existente = document.querySelector(`script[src="${src}"]`);
+    if (existente) {
+      resolve();
+      return;
+    }
+    const script = document.createElement("script");
+    script.src = src;
+    script.onload = () => resolve();
+    script.onerror = () => reject(new Error(src));
+    document.head.appendChild(script);
+  });
+}
+
+async function lerArquivo(file: File): Promise<string> {
+  const nome = file.name.toLowerCase();
+  if (nome.endsWith(".xlsx") || nome.endsWith(".xls")) {
+    await carregarScript("https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js");
+    const XLSX = (window as unknown as { XLSX: any }).XLSX;
+    const buffer = await file.arrayBuffer();
+    const workbook = XLSX.read(buffer, { type: "array" });
+    return workbook.SheetNames.map((sheet: string) =>
+      XLSX.utils.sheet_to_csv(workbook.Sheets[sheet]),
+    ).join("\n");
+  }
+  if (nome.endsWith(".pdf")) {
+    await carregarScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js");
+    const pdfjs = (window as unknown as { pdfjsLib: any }).pdfjsLib;
+    pdfjs.GlobalWorkerOptions.workerSrc =
+      "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+    const buffer = await file.arrayBuffer();
+    const pdf = await pdfjs.getDocument({ data: buffer }).promise;
+    let texto = "";
+    for (let pagina = 1; pagina <= pdf.numPages; pagina++) {
+      const page = await pdf.getPage(pagina);
+      const content = await page.getTextContent();
+      texto += content.items.map((item: { str: string }) => item.str).join(" ") + "\n";
+    }
+    return texto;
+  }
+  return file.text();
+}
+
+function corSituacao(situacao: string) {
+  const s = situacao.toLowerCase();
+  if (s.includes("ativa")) return "bg-emerald-500/15 text-emerald-300";
+  if (s.includes("inapta") || s.includes("suspensa")) return "bg-amber-500/15 text-amber-300";
+  return "bg-red-500/15 text-red-300";
+}
+
+function ValidadorLote() {
+  const [lista, setLista] = useState("");
+  const [resultados, setResultados] = useState<ResultadoLote[]>([]);
+  const [progresso, setProgresso] = useState("");
+  const [erroLote, setErroLote] = useState("");
+  const [rodando, setRodando] = useState(false);
+
+  async function validar(cnpjsBrutos: string[]) {
+    setErroLote("");
+    setResultados([]);
+    if (cnpjsBrutos.length === 0) {
+      setErroLote("Nenhum CNPJ válido encontrado. Confira o arquivo ou a lista colada.");
+      return;
+    }
+    const cnpjs = cnpjsBrutos.slice(0, LIMITE_LOTE);
+    if (cnpjsBrutos.length > LIMITE_LOTE) {
+      setErroLote(
+        `Encontramos ${cnpjsBrutos.length} CNPJs. O limite é ${LIMITE_LOTE} por vez — validamos os ${LIMITE_LOTE} primeiros. Rode o restante em seguida.`,
+      );
+    }
+    setRodando(true);
+    const saida: ResultadoLote[] = [];
+    for (let i = 0; i < cnpjs.length; i++) {
+      setProgresso(`Consultando ${i + 1} de ${cnpjs.length}…`);
+      try {
+        const res = await fetch(`https://brasilapi.com.br/api/cnpj/v1/${cnpjs[i]}`);
+        if (!res.ok) throw new Error(String(res.status));
+        const data = await res.json();
+        saida.push({
+          cnpj: cnpjs[i],
+          razaoSocial: data.razao_social ?? "",
+          situacao: data.descricao_situacao_cadastral ?? "—",
+          municipio: [data.municipio, data.uf].filter(Boolean).join("/"),
+        });
+      } catch {
+        saida.push({
+          cnpj: cnpjs[i],
+          razaoSocial: "Não encontrado ou base indisponível",
+          situacao: "Não consultado",
+          municipio: "",
+        });
+      }
+      setResultados([...saida]);
+      await new Promise((r) => setTimeout(r, 250));
+    }
+    setProgresso("");
+    setRodando(false);
+  }
+
+  function exportarCsv() {
+    const linhas = [
+      "CNPJ;Razão social;Situação cadastral;Município/UF",
+      ...resultados.map(
+        (r) => `${formatCnpj(r.cnpj)};${r.razaoSocial};${r.situacao};${r.municipio}`,
+      ),
+    ];
+    const blob = new Blob(["\uFEFF" + linhas.join("\n")], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "validacao-cnpjs-emitago.csv";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  const contagem = resultados.reduce<Record<string, number>>((acc, r) => {
+    const chave = r.situacao.toLowerCase().includes("ativa")
+      ? "Ativas"
+      : r.situacao.toLowerCase().includes("inapta")
+        ? "Inaptas"
+        : r.situacao.toLowerCase().includes("baixada")
+          ? "Baixadas"
+          : "Outras";
+    acc[chave] = (acc[chave] ?? 0) + 1;
+    return acc;
+  }, {});
+
+  return (
+    <section className="mt-14 rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
+        Validador em lote
+      </p>
+      <h2 className="mt-2 flex items-center gap-2 text-2xl font-bold text-foreground">
+        <ListChecks className="w-6 h-6 text-emerald-400" />
+        Empresa ativa, inapta ou baixada? Valide até {LIMITE_LOTE} CNPJs de uma vez
+      </h2>
+      <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+        Suba a planilha de clientes ou fornecedores (Excel, CSV ou PDF) ou cole a lista de CNPJs. O
+        site lê o arquivo no seu navegador, consulta a situação cadastral de cada empresa na Receita
+        Federal e monta a tabela para exportar em PDF ou CSV. Limite de {LIMITE_LOTE} CNPJs por vez,
+        grátis e sem cadastro.
+      </p>
+
+      <div className="no-print mt-6 grid gap-4 sm:grid-cols-2">
+        <label className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-white/20 px-5 py-8 text-center transition hover:border-emerald-400/50 hover:bg-white/[0.02]">
+          <FileSpreadsheet className="w-8 h-8 text-emerald-400" />
+          <span className="text-sm font-semibold text-foreground">
+            Subir planilha Excel, CSV ou PDF
+          </span>
+          <span className="text-xs text-muted-foreground">
+            O arquivo é lido no seu navegador e não é enviado para nenhum servidor.
+          </span>
+          <input
+            type="file"
+            accept=".xlsx,.xls,.csv,.txt,.pdf"
+            className="hidden"
+            onChange={async (e) => {
+              const file = e.target.files?.[0];
+              if (!file) return;
+              setErroLote("");
+              setProgresso("Lendo o arquivo…");
+              try {
+                const texto = await lerArquivo(file);
+                await validar(extrairCnpjs(texto));
+              } catch {
+                setProgresso("");
+                setErroLote("Não foi possível ler esse arquivo. Tente Excel (.xlsx), CSV ou PDF com texto.");
+              }
+              e.target.value = "";
+            }}
+          />
+        </label>
+        <div className="flex flex-col gap-3">
+          <textarea
+            value={lista}
+            onChange={(e) => setLista(e.target.value)}
+            placeholder={"Ou cole os CNPJs aqui, um por linha:\n00.000.000/0001-91\n33.000.167/0001-01"}
+            rows={5}
+            className="w-full flex-1 rounded-2xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:border-emerald-400/60 focus:outline-none"
+          />
+          <button
+            type="button"
+            disabled={rodando}
+            onClick={() => void validar(extrairCnpjs(lista))}
+            className="inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-emerald-400 disabled:opacity-60"
+          >
+            <Upload className="w-4 h-4" />
+            {rodando ? "Validando…" : `Validar até ${LIMITE_LOTE} CNPJs`}
+          </button>
+        </div>
+      </div>
+
+      {progresso ? <p className="mt-4 text-sm text-muted-foreground">{progresso}</p> : null}
+      {erroLote ? (
+        <p className="mt-4 flex items-start gap-2 rounded-2xl border border-amber-400/30 bg-amber-400/10 px-4 py-3 text-sm text-amber-200">
+          <TriangleAlert className="mt-0.5 w-4 h-4 shrink-0" />
+          {erroLote}
+        </p>
+      ) : null}
+
+      {resultados.length > 0 ? (
+        <div className="print-area mt-6">
+          <div className="flex flex-wrap items-center gap-2">
+            {Object.entries(contagem).map(([chave, total]) => (
+              <span key={chave} className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-foreground">
+                {chave}: {total}
+              </span>
+            ))}
+          </div>
+          <div className="mt-4 overflow-x-auto rounded-2xl border border-white/10">
+            <table className="w-full text-left text-sm">
+              <thead>
+                <tr className="border-b border-white/10 text-xs uppercase tracking-wide text-muted-foreground">
+                  <th className="px-4 py-3 font-medium">CNPJ</th>
+                  <th className="px-4 py-3 font-medium">Razão social</th>
+                  <th className="px-4 py-3 font-medium">Situação</th>
+                  <th className="px-4 py-3 font-medium">Município/UF</th>
+                </tr>
+              </thead>
+              <tbody>
+                {resultados.map((r) => (
+                  <tr key={r.cnpj} className="border-b border-white/5 last:border-0">
+                    <td className="whitespace-nowrap px-4 py-2.5 text-foreground">{formatCnpj(r.cnpj)}</td>
+                    <td className="px-4 py-2.5 text-foreground">{r.razaoSocial}</td>
+                    <td className="px-4 py-2.5">
+                      <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${corSituacao(r.situacao)}`}>
+                        {r.situacao}
+                      </span>
+                    </td>
+                    <td className="whitespace-nowrap px-4 py-2.5 text-muted-foreground">{r.municipio}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-muted-foreground">
+            Situação cadastral na Receita Federal via BrasilAPI. Para a inscrição estadual de cada
+            empresa, use a consulta individual acima.
+          </p>
+          <div className="no-print mt-5 flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => window.print()}
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-foreground transition hover:bg-white/5"
+            >
+              <Printer className="w-4 h-4" />
+              Exportar em PDF
+            </button>
+            <button
+              type="button"
+              onClick={exportarCsv}
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-foreground transition hover:bg-white/5"
+            >
+              <Download className="w-4 h-4" />
+              Baixar CSV (abre no Excel)
+            </button>
+          </div>
+        </div>
+      ) : null}
+    </section>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Busca de empresas por nome, CNAE, cidade e estado — pedido de lista
+// gratuita (captura de lead): a busca instantânea por nome não existe em
+// API gratuita estável, então montamos a lista e enviamos no WhatsApp.
+// ---------------------------------------------------------------------------
+
+const UFS = [
+  "AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG",
+  "PA", "PB", "PR", "PE", "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO",
+];
+
+function BuscaEmpresas() {
+  const [nome, setNome] = useState("");
+  const [cnae, setCnae] = useState("");
+  const [cidade, setCidade] = useState("");
+  const [uf, setUf] = useState("");
+
+  const partes = [
+    nome ? `nome/ramo: ${nome}` : "",
+    cnae ? `CNAE: ${cnae}` : "",
+    cidade ? `cidade: ${cidade}` : "",
+    uf ? `estado: ${uf}` : "",
+  ].filter(Boolean);
+  const mensagem = `Olá, quero a lista gratuita de empresas (${partes.join(", ") || "a definir"}) com CNPJ, inscrição estadual e contatos. Pode me enviar?`;
+  const url = `https://wa.me/5554991193146?text=${encodeURIComponent(mensagem)}`;
+
+  const inputClass =
+    "w-full rounded-2xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:border-emerald-400/60 focus:outline-none";
+
+  return (
+    <section className="mt-14 rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
+        Buscar empresas
+      </p>
+      <h2 className="mt-2 text-2xl font-bold text-foreground">
+        Procurando empresas por nome, CNAE, cidade ou estado?
+      </h2>
+      <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+        Monte o filtro do seu ramo e da sua região que a gente prepara a lista de empresas com CNPJ,
+        inscrição estadual e contatos, e te envia no WhatsApp — grátis. Serve para prospectar
+        clientes, achar fornecedores ou mapear concorrentes da sua cidade.
+      </p>
+      <div className="mt-6 grid gap-3 sm:grid-cols-2">
+        <input
+          value={nome}
+          onChange={(e) => setNome(e.target.value)}
+          placeholder="Nome da empresa ou ramo (ex.: padaria, clínica de estética)"
+          className={inputClass}
+        />
+        <input
+          value={cnae}
+          onChange={(e) => setCnae(e.target.value)}
+          placeholder="CNAE (ex.: 5611-2/01 restaurantes)"
+          className={inputClass}
+        />
+        <input
+          value={cidade}
+          onChange={(e) => setCidade(e.target.value)}
+          placeholder="Cidade (ex.: Porto Alegre)"
+          className={inputClass}
+        />
+        <select value={uf} onChange={(e) => setUf(e.target.value)} className={inputClass}>
+          <option value="">Estado (UF)</option>
+          {UFS.map((sigla) => (
+            <option key={sigla} value={sigla} className="bg-[#17152b]">
+              {sigla}
+            </option>
+          ))}
+        </select>
+      </div>
+      <a
+        href={url}
+        target="_blank"
+        rel="noreferrer"
+        className="mt-5 inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-emerald-400"
+      >
+        <MessageCircle className="w-4 h-4" />
+        Pedir lista gratuita no WhatsApp
+      </a>
+      <p className="mt-3 text-xs text-muted-foreground">
+        Já tem o CNPJ da empresa? Use a consulta individual no topo da página — o resultado sai na
+        hora, com a inscrição estadual.
+      </p>
+    </section>
+  );
+}
+
 function ConsultaCnpjPage() {
   const [input, setInput] = useState("");
   const [empresa, setEmpresa] = useState<Empresa | null>(null);
@@ -346,16 +732,30 @@ function ConsultaCnpjPage() {
 
   return (
     <main className="mx-auto w-full max-w-4xl px-4 pb-20 pt-28 sm:px-6">
+      <style>{`
+        @media print {
+          body * { visibility: hidden !important; }
+          .print-area, .print-area * { visibility: visible !important; }
+          .print-area {
+            position: absolute !important; top: 0; left: 0; width: 100%;
+            background: #fff !important; border: none !important;
+          }
+          .print-area * { color: #111 !important; border-color: #ddd !important; }
+          .no-print { display: none !important; }
+        }
+      `}</style>
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
-        Ferramenta gratuita
+        EmitaGo Consulta · ferramenta gratuita
       </p>
       <h1 className="mt-3 text-3xl font-bold leading-tight text-foreground sm:text-4xl">
-        Consultar CNPJ grátis: inscrição estadual, endereço e contatos
+        Consultar CNPJ e inscrição estadual grátis, sem captcha
       </h1>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
-        Digite o CNPJ e veja os dados da empresa na Receita Federal: razão social, nome fantasia,
-        situação cadastral, endereço, telefone, e-mail, CNAE e a <strong className="text-foreground">inscrição
-        estadual</strong> — o dado que falta na hora de cadastrar o cliente e emitir a nota.
+        A consulta que você fazia no <strong className="text-foreground">SINTEGRA</strong> de cada estado,
+        num lugar só: digite o CNPJ e veja razão social, nome fantasia, situação cadastral, endereço,
+        telefone, e-mail, CNAE e a <strong className="text-foreground">inscrição estadual</strong> — o dado
+        que falta na hora de cadastrar o cliente e emitir a nota. E mais: valide até{" "}
+        <strong className="text-foreground">50 CNPJs em lote</strong> subindo sua planilha ou PDF.
       </p>
 
       <form
@@ -395,7 +795,7 @@ function ConsultaCnpjPage() {
       ) : null}
 
       {empresa ? (
-        <section className="mt-8 rounded-3xl border border-white/10 bg-white/[0.03] p-5 sm:p-7">
+        <section className="print-area mt-8 rounded-3xl border border-white/10 bg-white/[0.03] p-5 sm:p-7">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <h2 className="flex items-center gap-2 text-xl font-bold text-foreground">
@@ -470,7 +870,16 @@ function ConsultaCnpjPage() {
             Fonte: {empresa.fonte}. Dados públicos — telefone e e-mail podem estar desatualizados.
           </p>
 
-          <div className="mt-6 flex flex-col gap-3 rounded-2xl bg-[#17152b] p-5 sm:flex-row sm:items-center sm:justify-between">
+          <button
+            type="button"
+            onClick={() => window.print()}
+            className="no-print mt-5 inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-foreground transition hover:bg-white/5"
+          >
+            <Printer className="w-4 h-4" />
+            Imprimir / salvar PDF do resultado
+          </button>
+
+          <div className="no-print mt-6 flex flex-col gap-3 rounded-2xl bg-[#17152b] p-5 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm leading-relaxed text-white">
               <strong>Cadastrou o cliente?</strong> Emita NF-e, NFC-e e NFS-e sem rejeição por{" "}
               <strong>R$ 60 por CNPJ/mês</strong>, sem fidelidade, com suporte humano das 7h à
@@ -516,6 +925,47 @@ function ConsultaCnpjPage() {
             <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{item.texto}</p>
           </div>
         ))}
+      </section>
+
+      <ValidadorLote />
+
+      <BuscaEmpresas />
+
+      <section className="mt-14 rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
+          Consulta SINTEGRA
+        </p>
+        <h2 className="mt-2 text-2xl font-bold text-foreground">
+          Veio pelo SINTEGRA? A inscrição estadual está aqui em cima
+        </h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+          O SINTEGRA é a consulta pública das Secretarias da Fazenda: cada estado tem o seu site, com
+          captcha e formulário próprio, e você só descobre a inscrição estadual se já souber em qual
+          UF procurar. Nesta página você digita o CNPJ uma vez e recebe a IE com a UF e o status,
+          junto com razão social, endereço e contatos da Receita Federal — sem captcha e sem cadastro.
+        </p>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+          Para a situação fiscal completa do contribuinte no estado (débitos, regime de apuração,
+          credenciamento), a fonte oficial continua sendo o{" "}
+          <a
+            href="https://www.sintegra.gov.br"
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-emerald-300 underline-offset-2 hover:underline"
+          >
+            SINTEGRA oficial (sintegra.gov.br)
+          </a>
+          . Para cadastrar o cliente e emitir a nota sem rejeição, a consulta acima resolve.
+        </p>
+        <a
+          href={WHATSAPP_URL}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 px-6 py-3 text-sm font-semibold text-emerald-300 transition hover:bg-emerald-400/10"
+        >
+          <MessageCircle className="w-4 h-4" />
+          Emitir nota com o cadastro certo — falar com o EmitaGo
+        </a>
       </section>
 
       <section className="mt-14">
