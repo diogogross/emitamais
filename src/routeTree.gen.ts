@@ -20,6 +20,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
+import { Route as FerramentasConsultaCnpjRouteImport } from './routes/ferramentas.consulta-cnpj'
 import { Route as FerramentasConsultaCodigosRouteImport } from './routes/ferramentas.consulta-codigos'
 import { Route as FerramentasReciboOrdemServicoRouteImport } from './routes/ferramentas.recibo-ordem-servico'
 import { Route as SolucoesSlugRouteImport } from './routes/solucoes.$slug'
@@ -80,6 +81,11 @@ const ComparativoEmitagoVsIobRoute = ComparativoEmitagoVsIobRouteImport.update({
   path: '/comparativo/emitago-vs-iob',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FerramentasConsultaCnpjRoute = FerramentasConsultaCnpjRouteImport.update({
+  id: '/ferramentas/consulta-cnpj',
+  path: '/ferramentas/consulta-cnpj',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FerramentasConsultaCodigosRoute =
   FerramentasConsultaCodigosRouteImport.update({
     id: '/ferramentas/consulta-codigos',
@@ -109,6 +115,7 @@ export interface FileRoutesByFullPath {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
@@ -125,6 +132,7 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
@@ -142,6 +150,7 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
@@ -160,6 +169,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/recibo-ordem-servico'
     | '/solucoes/$slug'
@@ -176,6 +186,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/recibo-ordem-servico'
     | '/solucoes/$slug'
@@ -192,6 +203,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/recibo-ordem-servico'
     | '/solucoes/$slug'
@@ -209,6 +221,7 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   ComparativoEmitagoVsBlingRoute: typeof ComparativoEmitagoVsBlingRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
+  FerramentasConsultaCnpjRoute: typeof FerramentasConsultaCnpjRoute
   FerramentasConsultaCodigosRoute: typeof FerramentasConsultaCodigosRoute
   FerramentasReciboOrdemServicoRoute: typeof FerramentasReciboOrdemServicoRoute
   SolucoesSlugRoute: typeof SolucoesSlugRoute
@@ -294,6 +307,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ComparativoEmitagoVsIobRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ferramentas/consulta-cnpj': {
+      id: '/ferramentas/consulta-cnpj'
+      path: '/ferramentas/consulta-cnpj'
+      fullPath: '/ferramentas/consulta-cnpj'
+      preLoaderRoute: typeof FerramentasConsultaCnpjRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ferramentas/consulta-codigos': {
       id: '/ferramentas/consulta-codigos'
       path: '/ferramentas/consulta-codigos'
@@ -329,6 +349,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   ComparativoEmitagoVsBlingRoute: ComparativoEmitagoVsBlingRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
+  FerramentasConsultaCnpjRoute: FerramentasConsultaCnpjRoute,
   FerramentasConsultaCodigosRoute: FerramentasConsultaCodigosRoute,
   FerramentasReciboOrdemServicoRoute: FerramentasReciboOrdemServicoRoute,
   SolucoesSlugRoute: SolucoesSlugRoute,
