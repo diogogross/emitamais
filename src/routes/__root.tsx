@@ -155,6 +155,41 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           ],
         }),
       },
+      {
+        src: "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js",
+        defer: true,
+      },
+      {
+        children: `
+          window.OneSignalDeferred = window.OneSignalDeferred || [];
+          OneSignalDeferred.push(async function (OneSignal) {
+            await OneSignal.init({
+              appId: "f2bac1ad-34cc-4ed7-9f0a-a253e8f519c5",
+              promptOptions: {
+                slidedown: {
+                  prompts: [
+                    {
+                      type: "push",
+                      autoPrompt: window.location.pathname.startsWith("/blog/"),
+                      text: {
+                        actionMessage:
+                          "Receba alertas da SEFAZ e dicas fiscais pra não perder prazo nem cair em multa.",
+                        acceptButton: "Quero receber",
+                        cancelButton: "Agora não",
+                      },
+                      delay: { pageViews: 1, timeDelay: 10 },
+                    },
+                  ],
+                },
+              },
+              welcomeNotification: {
+                title: "EmitaGo",
+                message: "Pronto! Você vai receber alertas da SEFAZ e dicas fiscais por aqui.",
+              },
+            });
+          });
+        `,
+      },
     ],
   }),
   shellComponent: RootShell,
