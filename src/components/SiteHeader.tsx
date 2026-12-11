@@ -22,6 +22,21 @@ const docTypes = [
   { name: "NFPe", slug: "nfpe", desc: "Nota fiscal do produtor rural, emissão simplificada e legalizada.", icon: Sprout },
 ];
 
+const tools = [
+  { name: "Consulta de CNPJ e SINTEGRA", to: "/ferramentas/consulta-cnpj", desc: "Inscrição estadual, endereço e validador em lote" },
+  { name: "Consulta de códigos fiscais", to: "/ferramentas/consulta-codigos", desc: "NBS, NCM, LC 116, cIndOp e cClassTrib" },
+  { name: "Validador de chave de acesso", to: "/ferramentas/validador-chave-acesso", desc: "Confira os 44 dígitos da NF-e, NFC-e e CT-e" },
+  { name: "Leitor de XML da NF-e", to: "/ferramentas/leitor-xml-nfe", desc: "Abra o XML e veja a nota organizada" },
+  { name: "Consulta de CFOP", to: "/ferramentas/consulta-cfop", desc: "Tabela de CFOP com busca por código ou operação" },
+  { name: "Gerador de QR Code Pix", to: "/ferramentas/gerador-qr-code-pix", desc: "Pix copia e cola grátis, com ou sem valor" },
+  { name: "Recibo e ordem de serviço", to: "/ferramentas/recibo-ordem-servico", desc: "Gerador de recibo em PDF e OS grátis" },
+  { name: "Calculadora IBS e CBS", to: "/ferramentas/calculadora-ibs-cbs", desc: "Simule o imposto da reforma tributária" },
+  { name: "Multa por cancelar nota em 2027", to: "/ferramentas/multa-cancelamento-nota", desc: "Simule os 33% e 66% e veja os prazos" },
+  { name: "Calculadora do teto do MEI", to: "/ferramentas/teto-mei", desc: "Limite de R$ 110 mil em 2027 e desenquadramento" },
+  { name: "Alíquota do Simples Nacional", to: "/ferramentas/aliquota-simples-nacional", desc: "Alíquota efetiva e DAS estimado por anexo" },
+  { name: "Validador de CPF e CNPJ", to: "/ferramentas/validador-cpf-cnpj", desc: "Confira dígitos e gere números para teste" },
+] as const;
+
 export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -75,34 +90,19 @@ export function SiteHeader() {
               <ChevronDown className="w-3.5 h-3.5 transition group-hover:rotate-180" />
             </button>
             <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 z-50">
-              <div className="min-w-[280px] rounded-2xl border border-white/10 bg-background/95 backdrop-blur-xl shadow-2xl p-2">
-                <Link
-                  to="/ferramentas/consulta-codigos"
-                  className="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-white/5 transition"
-                >
-                  <span className="flex-1">
-                    <span className="block text-sm font-semibold text-foreground">Consulta de códigos fiscais</span>
-                    <span className="block text-xs text-muted-foreground line-clamp-1">NBS, NCM, LC 116, cIndOp e cClassTrib</span>
-                  </span>
-                </Link>
-                <Link
-                  to="/ferramentas/consulta-cnpj"
-                  className="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-white/5 transition"
-                >
-                  <span className="flex-1">
-                    <span className="block text-sm font-semibold text-foreground">Consulta de CNPJ</span>
-                    <span className="block text-xs text-muted-foreground line-clamp-1">Inscrição estadual, endereço e contatos</span>
-                  </span>
-                </Link>
-                <Link
-                  to="/ferramentas/recibo-ordem-servico"
-                  className="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-white/5 transition"
-                >
-                  <span className="flex-1">
-                    <span className="block text-sm font-semibold text-foreground">Recibo e ordem de serviço</span>
-                    <span className="block text-xs text-muted-foreground line-clamp-1">Gerador de recibo em PDF e OS grátis</span>
-                  </span>
-                </Link>
+              <div className="w-[600px] max-w-[92vw] rounded-2xl border border-white/10 bg-background/95 backdrop-blur-xl shadow-2xl p-2 grid grid-cols-2">
+                {tools.map((tool) => (
+                  <Link
+                    key={tool.to}
+                    to={tool.to}
+                    className="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-white/5 transition"
+                  >
+                    <span className="flex-1">
+                      <span className="block text-sm font-semibold text-foreground">{tool.name}</span>
+                      <span className="block text-xs text-muted-foreground line-clamp-1">{tool.desc}</span>
+                    </span>
+                  </Link>
+                ))}
               </div>
             </div>
           </div>
@@ -139,9 +139,9 @@ export function SiteHeader() {
             <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Planos</Link>
             <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Blog</Link>
             <div className="px-4 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Ferramentas</div>
-            <Link to="/ferramentas/consulta-codigos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Consulta de códigos fiscais</Link>
-            <Link to="/ferramentas/consulta-cnpj" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Consulta de CNPJ</Link>
-            <Link to="/ferramentas/recibo-ordem-servico" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Recibo e ordem de serviço</Link>
+            {tools.map((tool) => (
+              <Link key={tool.to} to={tool.to} onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">{tool.name}</Link>
+            ))}
             <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition">
               Ver planos <ArrowUpRight className="w-4 h-4" />
             </Link>
