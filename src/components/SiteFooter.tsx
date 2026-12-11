@@ -46,6 +46,7 @@ export function SiteFooter() {
             <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
             <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
             <li><Link to="/ferramentas/consulta-codigos" className="hover:text-white transition">Consulta de códigos fiscais</Link></li>
+            <li><Link to="/ferramentas/consulta-cnpj" className="hover:text-white transition">Consulta de CNPJ</Link></li>
             <li><Link to="/ferramentas/recibo-ordem-servico" className="hover:text-white transition">Recibo e ordem de serviço</Link></li>
             <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
           </ul>

@@ -3,6 +3,7 @@ import { sefazStatusBlogPosts } from "./sefaz-status-blog-post";
 import { smartPosBlogPosts } from "./smart-pos-blog-post";
 import { contraCteBlogPosts } from "./contra-cte-blog-posts";
 import { sefazSupportBlogPosts } from "./sefaz-support-blog-posts";
+import { nfeOperacoesBlogPosts } from "./nfe-operacoes-blog-posts";
 
 export type BlogSection =
   | { type: "paragraph"; text: string }
@@ -35,6 +36,7 @@ export const blogPosts: BlogPost[] = [
   ...smartPosBlogPosts,
   ...contraCteBlogPosts,
   ...sefazSupportBlogPosts,
+  ...nfeOperacoesBlogPosts,
 {
   "slug": "como-cancelar-nfse-prazo-e-substituicao",
   "category": "Notas Fiscais",

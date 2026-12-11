@@ -16,6 +16,7 @@ import { FloatingActions } from "../components/FloatingActions";
 import { SiteFooter } from "../components/SiteFooter";
 import { SiteHeader } from "../components/SiteHeader";
 import { CookieConsent } from "../components/CookieConsent";
+import { BlogCapturePopup } from "../components/BlogCapturePopup";
 
 const absoluteOgImage = "https://www.emitago.com.br/og-emita.png";
 
@@ -190,6 +191,81 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           });
         `,
       },
+      {
+        // Ferramentas gratuitas de medição/remarketing, carregadas só com o
+        // consentimento de cookies correspondente (LGPD): Pixel do Meta =
+        // marketing; GA4 e Microsoft Clarity = análise.
+        children: `
+          (function () {
+            var loaded = {};
+            function loadPixel() {
+              if (loaded.pixel) return;
+              loaded.pixel = true;
+              !(function (f, b, e, v, n, t, s) {
+                if (f.fbq) return;
+                n = f.fbq = function () {
+                  n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+                };
+                if (!f._fbq) f._fbq = n;
+                n.push = n;
+                n.loaded = true;
+                n.version = "2.0";
+                n.queue = [];
+                t = b.createElement(e);
+                t.async = true;
+                t.src = v;
+                s = b.getElementsByTagName(e)[0];
+                s.parentNode.insertBefore(t, s);
+              })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+              fbq("init", "1878622283491421");
+              fbq("track", "PageView");
+            }
+            function loadAnalytics() {
+              if (loaded.analytics) return;
+              loaded.analytics = true;
+              var g = document.createElement("script");
+              g.async = true;
+              g.src = "https://www.googletagmanager.com/gtag/js?id=G-9DD8086WG8";
+              document.head.appendChild(g);
+              window.dataLayer = window.dataLayer || [];
+              function gtag() {
+                window.dataLayer.push(arguments);
+              }
+              window.gtag = gtag;
+              gtag("js", new Date());
+              gtag("config", "G-9DD8086WG8");
+              (function (c, l, a, r, i, t, y) {
+                c[a] =
+                  c[a] ||
+                  function () {
+                    (c[a].q = c[a].q || []).push(arguments);
+                  };
+                t = l.createElement(r);
+                t.async = 1;
+                t.src = "https://www.clarity.ms/tag/" + i;
+                y = l.getElementsByTagName(r)[0];
+                y.parentNode.insertBefore(t, y);
+              })(window, document, "clarity", "script", "zremstcutk");
+            }
+            function prefs() {
+              try {
+                return JSON.parse(localStorage.getItem("ef_cookie_consent_v1") || "null");
+              } catch (e) {
+                return null;
+              }
+            }
+            function apply(p) {
+              if (!p) return;
+              if (p.marketing) loadPixel();
+              if (p.analytics) loadAnalytics();
+            }
+            apply(prefs());
+            window.addEventListener("cookie-consent-changed", function (e) {
+              apply(e.detail);
+            });
+          })();
+        `,
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -223,6 +299,7 @@ function RootComponent() {
       <SiteFooter />
       <CookieConsent />
       <FloatingActions />
+      <BlogCapturePopup />
     </QueryClientProvider>
   );
 }
