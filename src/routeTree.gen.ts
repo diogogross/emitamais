@@ -20,9 +20,18 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
+import { Route as FerramentasAliquotaSimplesNacionalRouteImport } from './routes/ferramentas.aliquota-simples-nacional'
+import { Route as FerramentasCalculadoraIbsCbsRouteImport } from './routes/ferramentas.calculadora-ibs-cbs'
+import { Route as FerramentasConsultaCfopRouteImport } from './routes/ferramentas.consulta-cfop'
 import { Route as FerramentasConsultaCnpjRouteImport } from './routes/ferramentas.consulta-cnpj'
 import { Route as FerramentasConsultaCodigosRouteImport } from './routes/ferramentas.consulta-codigos'
+import { Route as FerramentasGeradorQrCodePixRouteImport } from './routes/ferramentas.gerador-qr-code-pix'
+import { Route as FerramentasLeitorXmlNfeRouteImport } from './routes/ferramentas.leitor-xml-nfe'
+import { Route as FerramentasMultaCancelamentoNotaRouteImport } from './routes/ferramentas.multa-cancelamento-nota'
 import { Route as FerramentasReciboOrdemServicoRouteImport } from './routes/ferramentas.recibo-ordem-servico'
+import { Route as FerramentasTetoMeiRouteImport } from './routes/ferramentas.teto-mei'
+import { Route as FerramentasValidadorChaveAcessoRouteImport } from './routes/ferramentas.validador-chave-acesso'
+import { Route as FerramentasValidadorCpfCnpjRouteImport } from './routes/ferramentas.validador-cpf-cnpj'
 import { Route as SolucoesSlugRouteImport } from './routes/solucoes.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -81,6 +90,23 @@ const ComparativoEmitagoVsIobRoute = ComparativoEmitagoVsIobRouteImport.update({
   path: '/comparativo/emitago-vs-iob',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FerramentasAliquotaSimplesNacionalRoute =
+  FerramentasAliquotaSimplesNacionalRouteImport.update({
+    id: '/ferramentas/aliquota-simples-nacional',
+    path: '/ferramentas/aliquota-simples-nacional',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FerramentasCalculadoraIbsCbsRoute =
+  FerramentasCalculadoraIbsCbsRouteImport.update({
+    id: '/ferramentas/calculadora-ibs-cbs',
+    path: '/ferramentas/calculadora-ibs-cbs',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FerramentasConsultaCfopRoute = FerramentasConsultaCfopRouteImport.update({
+  id: '/ferramentas/consulta-cfop',
+  path: '/ferramentas/consulta-cfop',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FerramentasConsultaCnpjRoute = FerramentasConsultaCnpjRouteImport.update({
   id: '/ferramentas/consulta-cnpj',
   path: '/ferramentas/consulta-cnpj',
@@ -92,10 +118,44 @@ const FerramentasConsultaCodigosRoute =
     path: '/ferramentas/consulta-codigos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FerramentasGeradorQrCodePixRoute =
+  FerramentasGeradorQrCodePixRouteImport.update({
+    id: '/ferramentas/gerador-qr-code-pix',
+    path: '/ferramentas/gerador-qr-code-pix',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FerramentasLeitorXmlNfeRoute = FerramentasLeitorXmlNfeRouteImport.update({
+  id: '/ferramentas/leitor-xml-nfe',
+  path: '/ferramentas/leitor-xml-nfe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FerramentasMultaCancelamentoNotaRoute =
+  FerramentasMultaCancelamentoNotaRouteImport.update({
+    id: '/ferramentas/multa-cancelamento-nota',
+    path: '/ferramentas/multa-cancelamento-nota',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FerramentasReciboOrdemServicoRoute =
   FerramentasReciboOrdemServicoRouteImport.update({
     id: '/ferramentas/recibo-ordem-servico',
     path: '/ferramentas/recibo-ordem-servico',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FerramentasTetoMeiRoute = FerramentasTetoMeiRouteImport.update({
+  id: '/ferramentas/teto-mei',
+  path: '/ferramentas/teto-mei',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FerramentasValidadorChaveAcessoRoute =
+  FerramentasValidadorChaveAcessoRouteImport.update({
+    id: '/ferramentas/validador-chave-acesso',
+    path: '/ferramentas/validador-chave-acesso',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FerramentasValidadorCpfCnpjRoute =
+  FerramentasValidadorCpfCnpjRouteImport.update({
+    id: '/ferramentas/validador-cpf-cnpj',
+    path: '/ferramentas/validador-cpf-cnpj',
     getParentRoute: () => rootRouteImport,
   } as any)
 const SolucoesSlugRoute = SolucoesSlugRouteImport.update({
@@ -115,9 +175,18 @@ export interface FileRoutesByFullPath {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
+  '/ferramentas/calculadora-ibs-cbs': typeof FerramentasCalculadoraIbsCbsRoute
+  '/ferramentas/consulta-cfop': typeof FerramentasConsultaCfopRoute
   '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
+  '/ferramentas/gerador-qr-code-pix': typeof FerramentasGeradorQrCodePixRoute
+  '/ferramentas/leitor-xml-nfe': typeof FerramentasLeitorXmlNfeRoute
+  '/ferramentas/multa-cancelamento-nota': typeof FerramentasMultaCancelamentoNotaRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
+  '/ferramentas/teto-mei': typeof FerramentasTetoMeiRoute
+  '/ferramentas/validador-chave-acesso': typeof FerramentasValidadorChaveAcessoRoute
+  '/ferramentas/validador-cpf-cnpj': typeof FerramentasValidadorCpfCnpjRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -132,9 +201,18 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
+  '/ferramentas/calculadora-ibs-cbs': typeof FerramentasCalculadoraIbsCbsRoute
+  '/ferramentas/consulta-cfop': typeof FerramentasConsultaCfopRoute
   '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
+  '/ferramentas/gerador-qr-code-pix': typeof FerramentasGeradorQrCodePixRoute
+  '/ferramentas/leitor-xml-nfe': typeof FerramentasLeitorXmlNfeRoute
+  '/ferramentas/multa-cancelamento-nota': typeof FerramentasMultaCancelamentoNotaRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
+  '/ferramentas/teto-mei': typeof FerramentasTetoMeiRoute
+  '/ferramentas/validador-chave-acesso': typeof FerramentasValidadorChaveAcessoRoute
+  '/ferramentas/validador-cpf-cnpj': typeof FerramentasValidadorCpfCnpjRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -150,9 +228,18 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
+  '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
+  '/ferramentas/calculadora-ibs-cbs': typeof FerramentasCalculadoraIbsCbsRoute
+  '/ferramentas/consulta-cfop': typeof FerramentasConsultaCfopRoute
   '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
+  '/ferramentas/gerador-qr-code-pix': typeof FerramentasGeradorQrCodePixRoute
+  '/ferramentas/leitor-xml-nfe': typeof FerramentasLeitorXmlNfeRoute
+  '/ferramentas/multa-cancelamento-nota': typeof FerramentasMultaCancelamentoNotaRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
+  '/ferramentas/teto-mei': typeof FerramentasTetoMeiRoute
+  '/ferramentas/validador-chave-acesso': typeof FerramentasValidadorChaveAcessoRoute
+  '/ferramentas/validador-cpf-cnpj': typeof FerramentasValidadorCpfCnpjRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -169,9 +256,18 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/aliquota-simples-nacional'
+    | '/ferramentas/calculadora-ibs-cbs'
+    | '/ferramentas/consulta-cfop'
     | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
+    | '/ferramentas/gerador-qr-code-pix'
+    | '/ferramentas/leitor-xml-nfe'
+    | '/ferramentas/multa-cancelamento-nota'
     | '/ferramentas/recibo-ordem-servico'
+    | '/ferramentas/teto-mei'
+    | '/ferramentas/validador-chave-acesso'
+    | '/ferramentas/validador-cpf-cnpj'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
@@ -186,9 +282,18 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/aliquota-simples-nacional'
+    | '/ferramentas/calculadora-ibs-cbs'
+    | '/ferramentas/consulta-cfop'
     | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
+    | '/ferramentas/gerador-qr-code-pix'
+    | '/ferramentas/leitor-xml-nfe'
+    | '/ferramentas/multa-cancelamento-nota'
     | '/ferramentas/recibo-ordem-servico'
+    | '/ferramentas/teto-mei'
+    | '/ferramentas/validador-chave-acesso'
+    | '/ferramentas/validador-cpf-cnpj'
     | '/solucoes/$slug'
     | '/blog'
   id:
@@ -203,9 +308,18 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
+    | '/ferramentas/aliquota-simples-nacional'
+    | '/ferramentas/calculadora-ibs-cbs'
+    | '/ferramentas/consulta-cfop'
     | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
+    | '/ferramentas/gerador-qr-code-pix'
+    | '/ferramentas/leitor-xml-nfe'
+    | '/ferramentas/multa-cancelamento-nota'
     | '/ferramentas/recibo-ordem-servico'
+    | '/ferramentas/teto-mei'
+    | '/ferramentas/validador-chave-acesso'
+    | '/ferramentas/validador-cpf-cnpj'
     | '/solucoes/$slug'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -221,9 +335,18 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   ComparativoEmitagoVsBlingRoute: typeof ComparativoEmitagoVsBlingRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
+  FerramentasAliquotaSimplesNacionalRoute: typeof FerramentasAliquotaSimplesNacionalRoute
+  FerramentasCalculadoraIbsCbsRoute: typeof FerramentasCalculadoraIbsCbsRoute
+  FerramentasConsultaCfopRoute: typeof FerramentasConsultaCfopRoute
   FerramentasConsultaCnpjRoute: typeof FerramentasConsultaCnpjRoute
   FerramentasConsultaCodigosRoute: typeof FerramentasConsultaCodigosRoute
+  FerramentasGeradorQrCodePixRoute: typeof FerramentasGeradorQrCodePixRoute
+  FerramentasLeitorXmlNfeRoute: typeof FerramentasLeitorXmlNfeRoute
+  FerramentasMultaCancelamentoNotaRoute: typeof FerramentasMultaCancelamentoNotaRoute
   FerramentasReciboOrdemServicoRoute: typeof FerramentasReciboOrdemServicoRoute
+  FerramentasTetoMeiRoute: typeof FerramentasTetoMeiRoute
+  FerramentasValidadorChaveAcessoRoute: typeof FerramentasValidadorChaveAcessoRoute
+  FerramentasValidadorCpfCnpjRoute: typeof FerramentasValidadorCpfCnpjRoute
   SolucoesSlugRoute: typeof SolucoesSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -307,6 +430,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ComparativoEmitagoVsIobRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ferramentas/aliquota-simples-nacional': {
+      id: '/ferramentas/aliquota-simples-nacional'
+      path: '/ferramentas/aliquota-simples-nacional'
+      fullPath: '/ferramentas/aliquota-simples-nacional'
+      preLoaderRoute: typeof FerramentasAliquotaSimplesNacionalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/calculadora-ibs-cbs': {
+      id: '/ferramentas/calculadora-ibs-cbs'
+      path: '/ferramentas/calculadora-ibs-cbs'
+      fullPath: '/ferramentas/calculadora-ibs-cbs'
+      preLoaderRoute: typeof FerramentasCalculadoraIbsCbsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/consulta-cfop': {
+      id: '/ferramentas/consulta-cfop'
+      path: '/ferramentas/consulta-cfop'
+      fullPath: '/ferramentas/consulta-cfop'
+      preLoaderRoute: typeof FerramentasConsultaCfopRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ferramentas/consulta-cnpj': {
       id: '/ferramentas/consulta-cnpj'
       path: '/ferramentas/consulta-cnpj'
@@ -321,11 +465,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FerramentasConsultaCodigosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ferramentas/gerador-qr-code-pix': {
+      id: '/ferramentas/gerador-qr-code-pix'
+      path: '/ferramentas/gerador-qr-code-pix'
+      fullPath: '/ferramentas/gerador-qr-code-pix'
+      preLoaderRoute: typeof FerramentasGeradorQrCodePixRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/leitor-xml-nfe': {
+      id: '/ferramentas/leitor-xml-nfe'
+      path: '/ferramentas/leitor-xml-nfe'
+      fullPath: '/ferramentas/leitor-xml-nfe'
+      preLoaderRoute: typeof FerramentasLeitorXmlNfeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/multa-cancelamento-nota': {
+      id: '/ferramentas/multa-cancelamento-nota'
+      path: '/ferramentas/multa-cancelamento-nota'
+      fullPath: '/ferramentas/multa-cancelamento-nota'
+      preLoaderRoute: typeof FerramentasMultaCancelamentoNotaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ferramentas/recibo-ordem-servico': {
       id: '/ferramentas/recibo-ordem-servico'
       path: '/ferramentas/recibo-ordem-servico'
       fullPath: '/ferramentas/recibo-ordem-servico'
       preLoaderRoute: typeof FerramentasReciboOrdemServicoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/teto-mei': {
+      id: '/ferramentas/teto-mei'
+      path: '/ferramentas/teto-mei'
+      fullPath: '/ferramentas/teto-mei'
+      preLoaderRoute: typeof FerramentasTetoMeiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/validador-chave-acesso': {
+      id: '/ferramentas/validador-chave-acesso'
+      path: '/ferramentas/validador-chave-acesso'
+      fullPath: '/ferramentas/validador-chave-acesso'
+      preLoaderRoute: typeof FerramentasValidadorChaveAcessoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/validador-cpf-cnpj': {
+      id: '/ferramentas/validador-cpf-cnpj'
+      path: '/ferramentas/validador-cpf-cnpj'
+      fullPath: '/ferramentas/validador-cpf-cnpj'
+      preLoaderRoute: typeof FerramentasValidadorCpfCnpjRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/solucoes/$slug': {
@@ -349,9 +535,19 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   ComparativoEmitagoVsBlingRoute: ComparativoEmitagoVsBlingRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
+  FerramentasAliquotaSimplesNacionalRoute:
+    FerramentasAliquotaSimplesNacionalRoute,
+  FerramentasCalculadoraIbsCbsRoute: FerramentasCalculadoraIbsCbsRoute,
+  FerramentasConsultaCfopRoute: FerramentasConsultaCfopRoute,
   FerramentasConsultaCnpjRoute: FerramentasConsultaCnpjRoute,
   FerramentasConsultaCodigosRoute: FerramentasConsultaCodigosRoute,
+  FerramentasGeradorQrCodePixRoute: FerramentasGeradorQrCodePixRoute,
+  FerramentasLeitorXmlNfeRoute: FerramentasLeitorXmlNfeRoute,
+  FerramentasMultaCancelamentoNotaRoute: FerramentasMultaCancelamentoNotaRoute,
   FerramentasReciboOrdemServicoRoute: FerramentasReciboOrdemServicoRoute,
+  FerramentasTetoMeiRoute: FerramentasTetoMeiRoute,
+  FerramentasValidadorChaveAcessoRoute: FerramentasValidadorChaveAcessoRoute,
+  FerramentasValidadorCpfCnpjRoute: FerramentasValidadorCpfCnpjRoute,
   SolucoesSlugRoute: SolucoesSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }
