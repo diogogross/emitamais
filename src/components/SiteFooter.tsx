@@ -45,9 +45,18 @@ export function SiteFooter() {
             <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
             <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
             <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
+            <li><Link to="/ferramentas/consulta-cnpj" className="hover:text-white transition">Consulta de CNPJ e SINTEGRA</Link></li>
             <li><Link to="/ferramentas/consulta-codigos" className="hover:text-white transition">Consulta de códigos fiscais</Link></li>
-            <li><Link to="/ferramentas/consulta-cnpj" className="hover:text-white transition">Consulta de CNPJ</Link></li>
+            <li><Link to="/ferramentas/validador-chave-acesso" className="hover:text-white transition">Validador de chave de acesso</Link></li>
+            <li><Link to="/ferramentas/leitor-xml-nfe" className="hover:text-white transition">Leitor de XML da NF-e</Link></li>
+            <li><Link to="/ferramentas/consulta-cfop" className="hover:text-white transition">Consulta de CFOP</Link></li>
+            <li><Link to="/ferramentas/gerador-qr-code-pix" className="hover:text-white transition">Gerador de QR Code Pix</Link></li>
             <li><Link to="/ferramentas/recibo-ordem-servico" className="hover:text-white transition">Recibo e ordem de serviço</Link></li>
+            <li><Link to="/ferramentas/calculadora-ibs-cbs" className="hover:text-white transition">Calculadora IBS e CBS</Link></li>
+            <li><Link to="/ferramentas/multa-cancelamento-nota" className="hover:text-white transition">Multa por cancelar nota em 2027</Link></li>
+            <li><Link to="/ferramentas/teto-mei" className="hover:text-white transition">Calculadora do teto do MEI</Link></li>
+            <li><Link to="/ferramentas/aliquota-simples-nacional" className="hover:text-white transition">Alíquota do Simples Nacional</Link></li>
+            <li><Link to="/ferramentas/validador-cpf-cnpj" className="hover:text-white transition">Validador de CPF e CNPJ</Link></li>
             <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
           </ul>
         </div>
