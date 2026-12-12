@@ -171,10 +171,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                   prompts: [
                     {
                       // Convite em todas as páginas (home, menus e blog),
-                        // no primeiro acesso. O OneSignal não mostra de novo
-                        // para quem já se cadastrou; quem não se cadastrou
-                        // volta a ver o convite nas próximas visitas.
-                        type: "push",
+                      // no primeiro acesso. O OneSignal não mostra de novo
+                      // para quem já se cadastrou; quem não se cadastrou
+                      // volta a ver o convite nas próximas visitas.
+                      type: "push",
                       autoPrompt: true,
                       text: {
                         actionMessage:
@@ -182,7 +182,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                         acceptButton: "Quero receber",
                         cancelButton: "Agora não",
                       },
-                      delay: { pageViews: 1, timeDelay: 10 },
+                      delay: { pageViews: 1, timeDelay: 3 },
                     },
                   ],
                 },
