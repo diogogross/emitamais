@@ -5,6 +5,73 @@ import cteTransporteImage from "../assets/blog/cte-transporte.jpg";
 // Conteúdo editorial focado nas dúvidas que cresceram após a ampliação das regras do CIOT em 2026.
 export const transportBlogPosts: BlogPost[] = [
   {
+    slug: "multa-do-ciot-quem-paga-e-como-evitar",
+    category: "Transporte",
+    title: "Multa do CIOT: R$ 10.500 por operação, quem paga",
+    seoTitle: "Multa do CIOT: R$ 10.500 por operação, quem paga | EmitaGo",
+    excerpt: "O que acontece se não emitir o CIOT: multa de R$ 10.500 por operação, quem paga em cada caso, as outras penalidades do pagamento de frete e como evitar.",
+    date: "12 Dec 2026",
+    updatedAt: "12 Dec 2026",
+    readMin: 7,
+    image: mdfeFrotaImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhões de uma frota de transporte rodoviário de cargas",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "“O que acontece se eu não emitir o CIOT?” é a pergunta que mais aparece quando o assunto é a multa do CIOT — e a resposta é direta: desde 24 de maio de 2026, toda operação de transporte rodoviário remunerado de cargas precisa ser registrada pelo CIOT (Código Identificador da Operação de Transporte) antes da viagem, e deixar de registrar custa R$ 10.500 por operação. A regra está na Resolução ANTT nº 5.862/2019, com a redação dada pela Resolução ANTT nº 6.078/2026, e a obrigação também entrou na lei: a Lei nº 15.485/2026 reescreveu o art. 7º da Lei nº 13.703/2018 prevendo a mesma multa de R$ 10.500 para quem descumprir. Neste artigo você vê quais situações geram a multa, quem paga em cada caso e o checklist para nunca recebê-la. Para o panorama da obrigatoriedade, veja o guia [CIOT para Todos em 2026](https://www.emitago.com.br/blog/ciot-para-todos-2026-o-que-mudou)." },
+      { type: "quote", text: "A multa do CIOT é de R$ 10.500 por operação — e pagar a multa não dispensa o registro: a penalidade não elide o cumprimento da obrigação." },
+      { type: "heading", text: "Quais situações geram a multa de R$ 10.500 do CIOT" },
+      { type: "paragraph", text: "O art. 19 da Resolução ANTT nº 5.862/2019 lista três infrações com multa fixa de R$ 10.500, que valem tanto para o contratante ou subcontratante de transportador autônomo (TAC ou TAC equiparado) quanto para a empresa de transporte (ETC) que realiza a operação:" },
+      { type: "list", items: [
+        "Deixar de cadastrar a operação de transporte — ou seja, rodar sem CIOT: multa de R$ 10.500.",
+        "Gerar CIOT com dados divergentes dos da efetiva contratação do frete, com intuito de burlar a fiscalização: multa de R$ 10.500.",
+        "Deixar de cadastrar o CIOT no MDF-e da operação: multa de R$ 10.500 — mesmo que o código exista, se ele não estiver vinculado ao manifesto, a infração está caracterizada."
+      ]},
+      { type: "paragraph", text: "Repare que são infrações diferentes: uma mesma viagem pode acumular mais de uma autuação se, por exemplo, a operação não foi registrada e o manifesto saiu sem o código. E na prática há um bloqueio anterior à multa: desde 23 de novembro de 2026, a SEFAZ rejeita o MDF-e rodoviário sem o CIOT informado quando a operação exige o registro (rejeição 684, da Nota Técnica MDF-e 2026.001). Ou seja, sem CIOT o caminhão muitas vezes nem sai do pátio — o passo a passo está no guia [como emitir o CIOT e vincular ao MDF-e](https://www.emitago.com.br/blog/como-emitir-ciot-e-vincular-ao-mdfe)." },
+      { type: "heading", text: "Quem paga a multa do CIOT: contratante, transportadora ou motorista?" },
+      { type: "paragraph", text: "Paga quem tinha a obrigação de registrar a operação, e isso depende de quem transporta:" },
+      { type: "list", items: [
+        "Contratou TAC ou TAC equiparado (autônomo ou transportadora com até três veículos no RNTRC, além das cooperativas): quem registra — e responde pela multa — é o contratante, ou o subcontratante quando houver subcontratação.",
+        "Transportadora (ETC) levando a carga com frota própria, sem subcontratar autônomo: a própria transportadora que realiza a operação é a responsável pelo registro e pela multa.",
+        "Se o contratante ou subcontratante não for identificado, o consignatário e o proprietário da carga respondem solidariamente pelas infrações do contratante, resguardado o direito de indicar, comprovadamente, quem contratou o transporte.",
+        "O motorista empregado não é o responsável pelo registro: a obrigação é de quem contrata ou de quem transporta como empresa, não de quem está ao volante."
+      ]},
+      { type: "paragraph", text: "Dois detalhes que pegam muita gente: pagar o frete por depósito ou Pix sem cadastrar a operação não impede a aplicação das penalidades — o pagamento não substitui o registro. E, em caso de reincidência, a nova penalidade é acrescida de 50% do valor da última penalidade aplicada em definitivo, até o limite legal de R$ 10.500." },
+      { type: "heading", text: "Outras multas ligadas ao CIOT e ao pagamento do frete" },
+      { type: "paragraph", text: "Além dos R$ 10.500 do registro, a mesma resolução prevê penalidades para o pagamento do frete ao TAC ou TAC equiparado, calculadas sobre o valor do frete:" },
+      { type: "list", items: [
+        "Desviar o pagamento do frete em proveito próprio ou de terceiro diverso do contratado, ou fazer qualquer deságio no frete: multa de 100% do valor do frete, entre R$ 550 e R$ 10.500.",
+        "Pagar o frete de forma diversa da prevista na regulamentação, ou desrespeitar a escolha do meio de pagamento pelo transportador: multa de 50% do valor de cada frete irregular, entre R$ 550 e R$ 10.500.",
+        "Comercializar carta-frete ou meio de pagamento similar para remunerar o TAC ou TAC equiparado: multa de R$ 10.500 por ocorrência — a carta-frete é vedada."
+      ]},
+      { type: "heading", text: "Como evitar a multa do CIOT: checklist antes de cada viagem" },
+      { type: "list", items: [
+        "Gere o CIOT antes do início da viagem, pelo canal do seu caso: instituição de pagamento autorizada pela ANTT na contratação de TAC/equiparado, ou integração com a ANTT/instituição autorizada na frota própria.",
+        "Confira os dados do registro contra a contratação real: contratante, transportador com RNTRC ativo, placas dos veículos, origem, destino, datas e valor do frete — dado divergente para burlar a fiscalização é a segunda infração de R$ 10.500.",
+        "Na carga lotação, respeite o piso mínimo de frete: valor abaixo do piso bloqueia o registro e o CIOT nem é gerado. Se precisar conferir, use a [calculadora do piso mínimo da ANTT](https://www.emitago.com.br/blog/calculadora-antt-piso-minimo-frete-como-calcular).",
+        "Informe e vincule o CIOT ao MDF-e da mesma viagem antes de transmitir o manifesto — código gerado e esquecido fora do MDF-e também multa.",
+        "Trocou o veículo da operação? Faça um novo cadastramento: o CIOT é da operação com aqueles veículos, não um código genérico da empresa.",
+        "Viagem que não vai acontecer: cancele o CIOT até 24 horas antes do início previsto. Viagem realizada: encerre em até cinco dias após o término previsto — cancelamento não serve para apagar operação que aconteceu."
+      ]},
+      { type: "heading", text: "Perguntas frequentes sobre a multa do CIOT" },
+      { type: "heading", text: "A multa de R$ 10.500 é por operação ou por mês?" },
+      { type: "paragraph", text: "Por operação e por infração. Cada viagem sem registro, cada CIOT com dados divergentes para burlar a fiscalização e cada MDF-e sem o código vinculado são autuações próprias — uma transportadora que roda várias viagens sem CIOT acumula várias multas de R$ 10.500." },
+      { type: "heading", text: "Paguei o frete via Pix, sem CIOT. Estou livre da multa?" },
+      { type: "paragraph", text: "Não. A resolução é expressa: o pagamento do frete por depósito em conta sem o cadastramento da operação não impede a aplicação das penalidades. O CIOT é o registro da operação na ANTT; o meio de pagamento é outra obrigação, que não substitui o registro." },
+      { type: "heading", text: "Carga própria, em veículo próprio, também gera multa sem CIOT?" },
+      { type: "paragraph", text: "Não, porque não há transporte remunerado: quem leva a própria mercadoria em veículo próprio, sem pagar frete a terceiro, não gera CIOT. A multa mira a operação de transporte rodoviário de cargas por conta de terceiros e mediante remuneração sem o registro." },
+      { type: "heading", text: "Quanto custa emitir o CIOT para não correr esse risco?" },
+      { type: "paragraph", text: "O cadastramento da operação e a geração do CIOT na ANTT são gratuitos. No EmitaGo, o módulo CIOT custa R$ 1,50 por emissão, cobrado à parte do plano de R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), que já inclui emissão ilimitada de CT-e e MDF-e no mês ativo, sem fidelidade. Comparando: uma única multa de R$ 10.500 paga milhares de emissões de CIOT." },
+      { type: "heading", text: "Emita CIOT, CT-e e MDF-e no mesmo sistema" },
+      { type: "paragraph", text: "No EmitaGo, sua transportadora gera o CIOT pelo módulo próprio, a R$ 1,50 por emissão, e emite CT-e e MDF-e de forma ilimitada no mês ativo do CNPJ, por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h. Conheça o [emissor de CIOT](https://www.emitago.com.br/solucoes/ciot), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20CIOT%2C%20CT-e%20e%20MDF-e%20no%20EmitaGo%20sem%20risco%20de%20multa.) para liberar o módulo e tirar a dúvida da sua operação." },
+      { type: "heading", text: "Fontes oficiais para consulta" },
+      { type: "source", label: "ANTT — Resolução nº 5.862/2019 (redação da Resolução nº 6.078/2026): cadastro do CIOT e penalidades", href: "https://anttlegis.antt.gov.br/action/TematicaAction.php?acao=abrirVinculos&cotematica=7672790&cod_menu=7144&cod_modulo=421" },
+      { type: "source", label: "ANTT — CIOT para Todos: orientações e legislação", href: "https://www.gov.br/antt/pt-br/assuntos/cargas/ciot-para-todos-1/codigo-identificador-da-operacao-de-transporte-ciot" },
+      { type: "source", label: "Lei nº 15.485, de 5 de agosto de 2026 — obrigatoriedade do CIOT e multa", href: "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15485.htm" }
+    ]
+  },
+  {
     slug: "como-emitir-ciot-e-vincular-ao-mdfe",
     category: "Transporte",
     title: "Como emitir o CIOT e vincular ao MDF-e",
