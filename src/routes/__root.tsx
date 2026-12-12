@@ -170,15 +170,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 slidedown: {
                   prompts: [
                     {
+                      // Convite em todas as páginas (home, menus e blog),
+                      // no primeiro acesso. O OneSignal não mostra de novo
+                      // para quem já se cadastrou; quem não se cadastrou
+                      // volta a ver o convite nas próximas visitas.
                       type: "push",
-                      autoPrompt: window.location.pathname.startsWith("/blog/"),
+                      autoPrompt: true,
                       text: {
                         actionMessage:
                           "Dicas fiscais, alertas da SEFAZ e novidades pra emitir nota sem dor de cabeça.",
                         acceptButton: "Quero receber",
                         cancelButton: "Agora não",
                       },
-                      delay: { pageViews: 1, timeDelay: 10 },
+                      delay: { pageViews: 1, timeDelay: 3 },
                     },
                   ],
                 },
