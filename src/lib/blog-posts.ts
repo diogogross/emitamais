@@ -4654,6 +4654,63 @@ export const blogPosts: BlogPost[] = [
         "href": "https://atendimento.receita.rs.gov.br/como-escriturar-a-contranota"
       }
     ]
+  },
+{
+    slug: "certificado-digital-vencido-da-para-renovar",
+    category: "Certificado Digital",
+    title: "Certificado digital vencido: dá para renovar?",
+    seoTitle: "Certificado digital vencido: dá para renovar? | EmitaGo",
+    excerpt:
+      "Certificado digital vencido não renova: é preciso emitir um novo. Veja o que para de funcionar, o que continua válido e como emitir o A1 online por R$ 129,90 sem sair de casa.",
+    date: "13 Dec 2026",
+    updatedAt: "13 Dec 2026",
+    readMin: 6,
+    image:
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+    imageWidth: 1200,
+    imageHeight: 795,
+    imageAlt: "Profissional assinando um documento digital em um notebook",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "“É possível renovar certificado digital vencido?” é uma das perguntas mais pesquisadas no Google sobre o tema — e a resposta curta é: não. Depois que a validade termina, não existe prorrogação nem renovação do mesmo certificado: o caminho é emitir um certificado novo, com nova validação de identidade. A boa notícia é que hoje essa emissão pode ser 100% online, por videoconferência, e o A1 novo sai em minutos. Neste artigo você vê o que para de funcionar quando o certificado vence, o que continua válido e o passo a passo para voltar a emitir nota fiscal no mesmo dia." },
+      { type: "heading", text: "Por que certificado vencido não renova" },
+      { type: "paragraph", text: "Todo certificado digital ICP-Brasil nasce com data de início e data de fim gravadas nele. A renovação é um processo que só existe enquanto o certificado atual ainda está válido: a Autoridade Certificadora emite um novo certificado para o mesmo titular aproveitando a validação já feita, muitas vezes sem nova videoconferência. Passou da data final, essa porta fecha — o certificado vencido não assina mais nada e não pode ser “reativado”, reinstalado ou prorrogado. Para o ITI (Instituto Nacional de Tecnologia da Informação), que coordena a ICP-Brasil, o que existe depois do vencimento é uma nova emissão, com conferência de identidade de novo." },
+      { type: "paragraph", text: "É por isso que a recomendação é sempre renovar antes de vencer, com alertas de 30, 15 e 7 dias. Se você ainda está dentro do prazo, veja nosso guia de [renovação do certificado digital](https://www.emitago.com.br/blog/renovacao-certificado-digital). Se já venceu, siga lendo: o processo de emissão nova é rápido." },
+      { type: "heading", text: "O que para de funcionar quando o certificado vence" },
+      { type: "paragraph", text: "O certificado é a assinatura eletrônica da empresa: é ele que assina cada NF-e, NFC-e, CT-e e MDF-e antes da autorização da SEFAZ. Sem assinatura válida, a nota não sai — nem em contingência, porque a contingência resolve falta de comunicação com a SEFAZ, não falta de assinatura. Na prática, com o certificado vencido param:" },
+      { type: "list", items: [
+        "Emissão de NF-e, NFC-e, CT-e, CT-e OS e MDF-e — e também cancelamento, carta de correção e inutilização de numeração, que também são assinados.",
+        "Acesso com certificado ao e-CAC da Receita Federal e aos portais das secretarias de fazenda estaduais.",
+        "Envio de eSocial, DCTFWeb e outras declarações que exigem assinatura com certificado.",
+        "Assinatura de contratos e documentos com validade jurídica ICP-Brasil.",
+      ]},
+      { type: "paragraph", text: "O sintoma típico é a emissão parar de um dia para o outro, com erro de assinatura ou de certificado expirado no emissor. Antes de culpar a internet ou o sistema, confira a data de validade do certificado instalado — é a peça da emissão com data marcada para parar." },
+      { type: "heading", text: "O que continua válido depois do vencimento" },
+      { type: "paragraph", text: "Nada do que já foi feito se perde. Notas fiscais autorizadas, declarações enviadas e documentos assinados enquanto o certificado estava válido continuam valendo normalmente: a verificação confere se o certificado estava válido no momento da assinatura, e não no dia em que alguém abre o arquivo. O vencimento só impede assinaturas novas. E o acesso ao e-CAC não fica totalmente bloqueado: a conta gov.br de nível prata ou ouro continua entrando — o que ela não faz é assinar nota fiscal no lugar do certificado." },
+      { type: "heading", text: "Como emitir um certificado A1 novo sem sair de casa" },
+      { type: "paragraph", text: "O A1 é o certificado em arquivo, instalado no computador ou no sistema emissor, com validade de 12 meses (1 ano, o máximo do modelo A1 na ICP-Brasil). Ele é o formato mais usado por quem emite nota fiscal todo dia, porque não depende de token físico e funciona em emissores em nuvem. Se você ainda está em dúvida entre os modelos, compare no artigo [Certificado Digital A1 ou A3: qual escolher?](https://www.emitago.com.br/blog/certificado-digital-a1-a3)." },
+      { type: "paragraph", text: "A validação de identidade pode ser feita por videoconferência, método previsto pela ICP-Brasil: você envia os documentos, agenda a videochamada e um agente de registro confirma sua identidade em minutos. Depois da validação, o arquivo A1 é liberado para baixar e instalar. No EmitaGo, o certificado digital A1 para CPF (e-CPF) ou CNPJ (e-CNPJ) custa R$ 129,90, pagamento único, com 12 meses de validade, em parceria com a Rede Certi — sem taxa de emissão escondida e com suporte na instalação. Veja os detalhes na página do [certificado digital A1](https://www.emitago.com.br/certificado-digital)." },
+      { type: "list", items: [
+        "Chame no WhatsApp e diga se precisa de A1 CPF ou A1 CNPJ.",
+        "Envie os documentos pedidos e agende a videoconferência no melhor horário, com o documento de identidade em mãos.",
+        "Na videochamada, o agente credenciado valida seus dados em minutos.",
+        "Baixe o arquivo A1, instale no computador ou no emissor e faça um backup em local seguro, guardando a senha.",
+        "Emita uma nota de teste e confira a autorização: assinatura aceita, operação de volta.",
+      ]},
+      { type: "heading", text: "Perguntas frequentes sobre certificado vencido" },
+      { type: "heading", text: "Quanto custa renovar o certificado A1?" },
+      { type: "paragraph", text: "Renovar dentro do prazo ou emitir um novo depois do vencimento custa, no EmitaGo, os mesmos R$ 129,90 do A1 CPF ou CNPJ, com 12 meses de validade e emissão online por videoconferência em parceria com a Rede Certi. O custo que pesa de verdade é o dos dias sem emitir nota enquanto o certificado não sai — por isso vale resolver no mesmo dia em que o vencimento é percebido." },
+      { type: "heading", text: "O que acontece se eu não renovar o certificado digital?" },
+      { type: "paragraph", text: "A empresa fica sem assinar documentos novos: para a emissão de notas fiscais, o acesso com certificado aos portais do governo e o envio de declarações como eSocial e DCTFWeb. Não há multa automática pelo vencimento em si, mas cada obrigação que deixar de ser entregue no prazo por falta de certificado pode gerar penalidade própria. As notas e documentos já assinados continuam válidos." },
+      { type: "heading", text: "É obrigatório renovar o certificado digital?" },
+      { type: "paragraph", text: "O certificado em si não é uma obrigação para toda empresa, mas ele é indispensável para quem emite NF-e, NFC-e, CT-e ou MDF-e, transmite eSocial ou precisa assinar com validade jurídica ICP-Brasil. Para essas operações, não há substituto: a assinatura gov.br gratuita não assina nota fiscal. Quem depende do certificado para faturar precisa manter um sempre válido — renovando antes do vencimento ou emitindo um novo logo depois." },
+      { type: "heading", text: "Dá para renovar o certificado digital de graça?" },
+      { type: "paragraph", text: "Não existe renovação gratuita de certificado ICP-Brasil: a emissão envolve Autoridade Certificadora e Autoridade de Registro credenciadas, com validação de identidade, e esse serviço é cobrado. Desconfie de promessas de certificado “grátis” para emitir nota — o que é gratuito é a assinatura eletrônica da conta gov.br, que serve para alguns serviços públicos, mas não substitui o certificado na emissão de documentos fiscais." },
+      { type: "heading", text: "Certificado novo instalado, nota emitindo de novo" },
+      { type: "paragraph", text: "Com o A1 novo instalado, o EmitaGo volta a emitir NF-e, NFC-e, NFS-e, CT-e e MDF-e de forma ilimitada no mês ativo, por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos), conheça o [certificado digital A1](https://www.emitago.com.br/certificado-digital) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20meu%20certificado%20digital%20A1.) para emitir o seu certificado hoje, sem sair de casa." },
+      { type: "heading", text: "Fontes oficiais para consulta" },
+      { type: "source", label: "ITI — Certificado Digital ICP-Brasil: tipos, validade e validação por videoconferência", href: "https://www.gov.br/iti/pt-br/assuntos/certificado-digital" },
+    ],
   }
 ];
 
