@@ -461,7 +461,7 @@ function CertificadoDigital() {
             Renovação do certificado digital
           </Link>
           {" e "}
-          <Link to="/blog/$slug" params={{ slug: "revocacao-certificado" }} className="text-primary-glow underline underline-offset-2 hover:opacity-80">
+          <Link to="/blog/$slug" params={{ slug: "revogacao-certificado" }} className="text-primary-glow underline underline-offset-2 hover:opacity-80">
             Revogação de certificado
           </Link>
           .
