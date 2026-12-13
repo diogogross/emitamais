@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CertificadoDigitalRouteImport } from './routes/certificado-digital'
+import { Route as EmissorNotaFiscalEmChar123cidadeChar125RouteImport } from './routes/emissor-nota-fiscal-em-{$cidade}'
 import { Route as ParaContadoresRouteImport } from './routes/para-contadores'
 import { Route as ParaMeiRouteImport } from './routes/para-mei'
 import { Route as PlanosRouteImport } from './routes/planos'
@@ -44,6 +45,12 @@ const CertificadoDigitalRoute = CertificadoDigitalRouteImport.update({
   path: '/certificado-digital',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EmissorNotaFiscalEmChar123cidadeChar125Route =
+  EmissorNotaFiscalEmChar123cidadeChar125RouteImport.update({
+    id: '/emissor-nota-fiscal-em-{$cidade}',
+    path: '/emissor-nota-fiscal-em-{$cidade}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ParaContadoresRoute = ParaContadoresRouteImport.update({
   id: '/para-contadores',
   path: '/para-contadores',
@@ -167,6 +174,7 @@ const SolucoesSlugRoute = SolucoesSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
+  '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
   '/para-mei': typeof ParaMeiRoute
   '/planos': typeof PlanosRoute
@@ -193,6 +201,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
+  '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
   '/para-mei': typeof ParaMeiRoute
   '/planos': typeof PlanosRoute
@@ -220,6 +229,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
+  '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
   '/para-mei': typeof ParaMeiRoute
   '/planos': typeof PlanosRoute
@@ -248,6 +258,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/certificado-digital'
+    | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
     | '/para-mei'
     | '/planos'
@@ -274,6 +285,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/certificado-digital'
+    | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
     | '/para-mei'
     | '/planos'
@@ -300,6 +312,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/certificado-digital'
+    | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
     | '/para-mei'
     | '/planos'
@@ -327,6 +340,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CertificadoDigitalRoute: typeof CertificadoDigitalRoute
+  EmissorNotaFiscalEmChar123cidadeChar125Route: typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   ParaContadoresRoute: typeof ParaContadoresRoute
   ParaMeiRoute: typeof ParaMeiRoute
   PlanosRoute: typeof PlanosRoute
@@ -365,6 +379,13 @@ declare module '@tanstack/react-router' {
       path: '/certificado-digital'
       fullPath: '/certificado-digital'
       preLoaderRoute: typeof CertificadoDigitalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/emissor-nota-fiscal-em-{$cidade}': {
+      id: '/emissor-nota-fiscal-em-{$cidade}'
+      path: '/emissor-nota-fiscal-em-{$cidade}'
+      fullPath: '/emissor-nota-fiscal-em-{$cidade}'
+      preLoaderRoute: typeof EmissorNotaFiscalEmChar123cidadeChar125RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/para-contadores': {
@@ -527,6 +548,8 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CertificadoDigitalRoute: CertificadoDigitalRoute,
+  EmissorNotaFiscalEmChar123cidadeChar125Route:
+    EmissorNotaFiscalEmChar123cidadeChar125Route,
   ParaContadoresRoute: ParaContadoresRoute,
   ParaMeiRoute: ParaMeiRoute,
   PlanosRoute: PlanosRoute,
