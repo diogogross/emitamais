@@ -325,8 +325,7 @@ function ComparativoPage() {
       {/* FAQ */}
       <section className="max-w-7xl mx-auto px-6 py-10">
         <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Perguntas frequentes</div>
-          <h2 className="font-display text-3xl md:text-4xl font-bold">Dúvidas sobre o comparativo, respondidas.</h2>
+          <h2 className="font-display text-3xl md:text-4xl font-bold">Dúvidas sobre o comparativo, respondidas</h2>
           <div className="mt-8 space-y-4">
             {FAQ.map((item) => (
               <div key={item.question} className="glass-card p-6">

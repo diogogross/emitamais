@@ -81,10 +81,10 @@ export function CookieConsent() {
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-[90] px-4 pb-4 sm:px-6 sm:pb-6 pointer-events-none">
-      <div className="pointer-events-auto mx-auto max-w-3xl rounded-2xl bg-[oklch(0.18_0.08_295)]/95 backdrop-blur-xl ring-1 ring-white/15 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] overflow-hidden">
+      <div className="pointer-events-auto mx-auto max-w-3xl rounded-2xl bg-[#17152b]/95 backdrop-blur-xl ring-1 ring-white/15 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] overflow-hidden">
         {!showPrefs ? (
           <div className="p-5 sm:p-6 flex flex-col sm:flex-row gap-4 items-start">
-            <div className="shrink-0 w-11 h-11 rounded-xl bg-gradient-to-br from-[oklch(0.68_0.22_300)] to-[oklch(0.82_0.18_75)] flex items-center justify-center shadow-lg">
+            <div className="shrink-0 w-11 h-11 rounded-xl bg-[#2859bd] flex items-center justify-center shadow-lg">
               <Cookie className="w-5 h-5 text-white" />
             </div>
             <div className="flex-1 min-w-0">
@@ -96,7 +96,7 @@ export function CookieConsent() {
               <div className="mt-4 flex flex-wrap gap-2">
                 <button
                   onClick={acceptAll}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-[oklch(0.82_0.18_75)] to-[oklch(0.75_0.20_45)] text-[oklch(0.2_0.05_60)] font-semibold text-sm hover:brightness-105 transition shadow-lg"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#E85A2C] text-white font-semibold text-sm hover:brightness-105 transition shadow-lg"
                 >
                   <Check className="w-4 h-4" /> Aceitar todos
                 </button>
@@ -173,13 +173,13 @@ export function CookieConsent() {
               </button>
               <button
                 onClick={saveChoice}
-                className="inline-flex items-center px-4 py-2 rounded-lg bg-white text-[oklch(0.2_0.05_295)] font-semibold text-sm hover:bg-white/90 transition"
+                className="inline-flex items-center px-4 py-2 rounded-lg bg-white text-[#17152b] font-semibold text-sm hover:bg-white/90 transition"
               >
                 Salvar preferências
               </button>
               <button
                 onClick={acceptAll}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-[oklch(0.82_0.18_75)] to-[oklch(0.75_0.20_45)] text-[oklch(0.2_0.05_60)] font-semibold text-sm hover:brightness-105 transition shadow-lg"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#E85A2C] text-white font-semibold text-sm hover:brightness-105 transition shadow-lg"
               >
                 <Check className="w-4 h-4" /> Aceitar todos
               </button>
@@ -221,7 +221,7 @@ function PrefRow({
           disabled={disabled}
           onChange={(e) => onChange?.(e.target.checked)}
         />
-        <span className={`w-10 h-6 rounded-full transition ${checked ? "bg-gradient-to-r from-[oklch(0.68_0.22_300)] to-[oklch(0.82_0.18_75)]" : "bg-white/20"} ${disabled ? "opacity-70" : ""}`} />
+        <span className={`w-10 h-6 rounded-full transition ${checked ? "bg-[#22C55E]" : "bg-white/20"} ${disabled ? "opacity-70" : ""}`} />
         <span className={`absolute top-0.5 left-0.5 w-5 h-5 rounded-full bg-white shadow transition ${checked ? "translate-x-4" : ""}`} />
       </span>
     </label>

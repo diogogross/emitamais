@@ -117,7 +117,7 @@ export const Route = createFileRoute("/para-contadores")({
                 price: 40.0,
                 priceCurrency: "BRL",
                 description:
-                  "R$ 40,00 por CNPJ/mês para carteiras acima de 5 CNPJs. Plano regular: R$ 60,00 por CNPJ/mês até 5 CNPJs. Pré-pago, sem fidelidade.",
+                  "R$ 40 por CNPJ/mês para carteiras acima de 5 CNPJs. Plano regular: R$ 60 por CNPJ/mês até 5 CNPJs. Pré-pago, sem fidelidade.",
                 url: PAGE_URL,
               },
               url: PAGE_URL,
@@ -206,7 +206,7 @@ function ParaContadoresPage() {
               <Users className="w-3.5 h-3.5" /> Para contadores • White-label
             </div>
             <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.02]">
-              Emissor fiscal com a <span className="gradient-text">sua marca</span>, para os seus clientes.
+              Emissor fiscal com a <span className="gradient-text">sua marca</span>, para os seus clientes
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-xl">
               Seus clientes precisam emitir nota fiscal — e hoje cada um emite de um jeito, com dúvida, erro e
@@ -283,7 +283,7 @@ function ParaContadoresPage() {
         <div className="max-w-2xl mb-12">
           <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Como funciona</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Do primeiro cliente à carteira inteira, <span className="gradient-text">em 3 passos</span>.
+            Do primeiro cliente à carteira inteira, <span className="gradient-text">em 3 passos</span>
           </h2>
         </div>
         <div className="grid md:grid-cols-3 gap-6">
@@ -300,9 +300,8 @@ function ParaContadoresPage() {
       {/* BENEFÍCIOS */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-2xl mb-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">O que o contador ganha</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Sua marca na frente, <span className="gradient-text">sua carteira organizada</span>.
+            Sua marca na frente, <span className="gradient-text">sua carteira organizada</span>
           </h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -319,10 +318,9 @@ function ParaContadoresPage() {
       {/* PARA QUEM É */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="glass-card p-8 md:p-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Para quem é</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold max-w-2xl">
             Para o escritório que quer <span className="gradient-text">oferecer emissão fiscal</span> sem desenvolver
-            sistema próprio.
+            sistema próprio
           </h2>
           <ul className="mt-8 space-y-3 text-sm md:text-base max-w-3xl">
             {[
@@ -351,8 +349,7 @@ function ParaContadoresPage() {
       {/* FAQ */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Perguntas frequentes</div>
-          <h2 className="font-display text-3xl md:text-4xl font-bold">Dúvidas de contador, respondidas.</h2>
+          <h2 className="font-display text-3xl md:text-4xl font-bold">Dúvidas de contador, respondidas</h2>
           <div className="mt-8 space-y-4">
             {FAQ.map((item) => (
               <div key={item.question} className="glass-card p-6">

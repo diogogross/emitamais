@@ -156,7 +156,7 @@ const models = [
     title: "A1 CPF",
     subtitle: "Para você, autônomo, profissional ou MEI.",
     icon: User,
-    accent: "linear-gradient(135deg, oklch(0.7 0.22 260), oklch(0.78 0.18 305))",
+    accent: "linear-gradient(135deg, #2859bd, #E85A2C)",
     bullets: [
       "Assinatura de documentos com validade jurídica",
       "Acesso ao portal e-CAC e Receita Federal",
@@ -194,7 +194,7 @@ function CertificadoDigital() {
             <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.02]">
               Seu <span className="gradient-text">certificado digital A1</span> em minutos.
               <br />
-              Sem token. Sem cartório. Sem desculpa.
+              Sem token. Sem cartório. Sem desculpa
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-xl">
               A1 para CPF ou CNPJ por <strong className="text-foreground">R$ 129,90</strong>, com 12 meses de validade e
@@ -225,7 +225,7 @@ function CertificadoDigital() {
           {/* PRICE CARD */}
           <div
             className="relative glass-card p-8 md:p-10 glow-ring border-primary/40"
-            style={{ background: "linear-gradient(180deg, oklch(0.35 0.15 300 / 0.55), oklch(0.22 0.09 295 / 0.55))" }}
+            style={{ background: "linear-gradient(180deg, rgba(23,21,43,0.55), rgba(23,21,43,0.55))" }}
           >
             <span className="absolute -top-3 left-8 text-[10px] uppercase tracking-widest rounded-full px-3 py-1 font-semibold" style={{ background: "var(--gradient-accent)", color: "var(--accent-foreground)" }}>
               Preço único
@@ -286,7 +286,7 @@ function CertificadoDigital() {
           <div className="relative max-w-3xl">
             <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Nossa missão</div>
             <h2 className="font-display text-3xl md:text-4xl font-bold leading-tight">
-              Acabar com a <span className="gradient-text">burocracia fiscal</span> que trava o seu negócio.
+              Acabar com a <span className="gradient-text">burocracia fiscal</span> que trava o seu negócio
             </h2>
             <p className="mt-5 text-muted-foreground text-lg">
               Existe muita gente ganhando dinheiro complicando o que deveria ser simples: token que quebra, cartório que
@@ -300,9 +300,8 @@ function CertificadoDigital() {
       {/* MODELOS */}
       <section id="modelos" className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-2xl mb-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Escolha o seu</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Só trabalhamos com <span className="gradient-text">A1</span>. E tem motivo.
+            Só trabalhamos com <span className="gradient-text">A1</span>. E tem motivo
           </h2>
           <p className="mt-3 text-muted-foreground">
             A1 é arquivo digital — instala no computador e pronto. Nada de token USB caindo, nada de leitora
@@ -358,9 +357,9 @@ function CertificadoDigital() {
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 items-center">
           <div className="glass-card p-8 md:p-10 relative overflow-hidden aspect-[4/3] flex flex-col justify-between">
-            <div className="absolute inset-0 opacity-40" style={{ background: "radial-gradient(circle at 30% 30%, oklch(0.65 0.25 300 / 0.5), transparent 60%)" }} />
+            <div className="absolute inset-0 opacity-40" style={{ background: "radial-gradient(circle at 30% 30%, rgba(40,89,189,0.5), transparent 60%)" }} />
             <div className="relative flex items-center gap-2 text-xs text-primary-glow">
-              <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse" /> AO VIVO — validação em andamento
+              Validação por videochamada, cerca de 5 minutos
             </div>
             <div className="relative">
               <div className="w-20 h-20 rounded-2xl grid place-items-center mb-4" style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}>
@@ -373,9 +372,8 @@ function CertificadoDigital() {
             </div>
           </div>
           <div>
-            <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Como funciona</div>
             <h2 className="font-display text-3xl md:text-4xl font-bold">
-              Do <span className="gradient-text">clique à emissão</span> em minutos.
+              Do <span className="gradient-text">clique à emissão</span> em minutos
             </h2>
             <p className="mt-4 text-muted-foreground">
               Chega de rodar cartório, chega de agendar autenticação, chega de esperar dias. A validação é feita por
@@ -402,9 +400,8 @@ function CertificadoDigital() {
       {/* OBJEÇÕES */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-2xl mb-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Por que A1 muda o jogo</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Você não precisa mais aguentar <span className="gradient-text">isso.</span>
+            Você não precisa mais aguentar <span className="gradient-text">isso</span>
           </h2>
         </div>
 
@@ -426,7 +423,6 @@ function CertificadoDigital() {
       {/* FAQ */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-3xl mb-10">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Dúvidas frequentes</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
             Perguntas frequentes sobre o <span className="gradient-text">certificado digital A1</span>
           </h2>
@@ -472,13 +468,12 @@ function CertificadoDigital() {
       <section id="emitir" className="max-w-5xl mx-auto px-6 py-24">
         <div
           className="glass-card p-10 md:p-14 text-center relative overflow-hidden glow-ring border-primary/40"
-          style={{ background: "linear-gradient(180deg, oklch(0.35 0.15 300 / 0.55), oklch(0.22 0.09 295 / 0.55))" }}
+          style={{ background: "linear-gradient(180deg, rgba(23,21,43,0.55), rgba(23,21,43,0.55))" }}
         >
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Última chamada</div>
           <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
             R$ <span className="gradient-text">129,90</span>. Uma videochamada.
             <br />
-            Seu certificado pronto hoje.
+            Seu certificado pronto hoje
           </h2>
           <p className="mt-5 text-muted-foreground text-lg max-w-2xl mx-auto">
             Não tem letras miúdas. Não tem taxa escondida. Não tem upgrade obrigatório. É esse preço, esse modelo, essa

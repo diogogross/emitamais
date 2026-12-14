@@ -5,7 +5,7 @@ import { WHATSAPP_URL } from "@/lib/whatsapp";
 
 export function SiteFooter() {
   return (
-    <footer className="relative mt-16 border-t border-white/10 bg-[oklch(0.14_0.05_285)]">
+    <footer className="relative mt-16 border-t border-white/10 bg-[#17152b]">
       <div
         className="pointer-events-none absolute inset-x-0 top-0 h-px"
         style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent)" }}

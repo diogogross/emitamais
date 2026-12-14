@@ -100,10 +100,10 @@ export const solutionPages: SolutionPage[] = [
     slug: "nfse",
     title: "NFSe — Nota Fiscal de Serviço",
     seoTitle: "Emissor de NFS-e Online a partir de R$ 60/mês | EmitaGo",
-    description: "Emita NFS-e online por R$ 60/CNPJ/mês, com integração a mais de 1.600 municípios. Para empresas, MEI e prestadores de serviço.",
+    description: "Emita NFS-e online por R$ 60/CNPJ/mês, com integração com prefeituras de todo o Brasil. Para empresas, MEI e prestadores de serviço.",
     h1: "Emissor de Nota Fiscal de Serviço (NFS-e) online para empresas",
-    intro: "Emita nota fiscal de serviço eletrônica (NFS-e) pela internet e organize a rotina fiscal da sua empresa em um só lugar. Com o EmitaGo, você cadastra clientes, tomadores e serviços, prepara os dados da prestação e acompanha o histórico dos documentos. A plataforma possui integração com mais de 1.600 municípios, conforme a cobertura disponível. Antes de contratar, confirme se atendemos seu município, enquadramento e padrão de emissão — municipal ou nacional.",
-    benefits: ["Emissão de nota fiscal de serviço (NFS-e) online pelo navegador", "Integração com mais de 1.600 municípios, conforme cobertura e padrão disponível", "Cadastro e organização de clientes e tomadores de serviço", "Cadastro de serviços para agilizar o preenchimento das notas", "Histórico das notas emitidas para consulta e organização contábil", "Acesso pelo computador, tablet e celular compatíveis"],
+    intro: "Emita nota fiscal de serviço eletrônica (NFS-e) pela internet e organize a rotina fiscal da sua empresa em um só lugar. Com o EmitaGo, você cadastra clientes, tomadores e serviços, prepara os dados da prestação e acompanha o histórico dos documentos. A plataforma possui integração com prefeituras de todo o Brasil, conforme a cobertura disponível. Antes de contratar, confirme se atendemos seu município, enquadramento e padrão de emissão — municipal ou nacional.",
+    benefits: ["Emissão de nota fiscal de serviço (NFS-e) online pelo navegador", "Integração com prefeituras de todo o Brasil, conforme cobertura e padrão disponível", "Cadastro e organização de clientes e tomadores de serviço", "Cadastro de serviços para agilizar o preenchimento das notas", "Histórico das notas emitidas para consulta e organização contábil", "Acesso pelo computador, tablet e celular compatíveis"],
     audience: ["Prestadores de serviços em geral", "Empresas de tecnologia, software e consultoria", "Clínicas, agências e profissionais liberais", "Micro e pequenas empresas", "Escritórios contábeis que acompanham vários CNPJs"],
     steps: ["Cadastre a empresa e informe os dados fiscais e municipais necessários.", "Confirme o município e o padrão de emissão disponível para o seu CNPJ.", "Cadastre os serviços e configure as informações fiscais com apoio da contabilidade.", "Informe o tomador e os detalhes da prestação antes de transmitir a NFS-e.", "Acompanhe o retorno da emissão e mantenha os documentos organizados para consulta."],
     faq: [
@@ -112,7 +112,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "A NFS-e nacional é obrigatória para empresas do Simples Nacional?", answer: "Desde 1º de novembro de 2026, microempresas e empresas de pequeno porte optantes pelo Simples Nacional devem emitir NFS-e pelo padrão nacional, via Emissor Web ou API, nas prestações sujeitas à emissão. Confirme se a integração disponível atende ao seu enquadramento e operação antes de contratar." },
       { question: "Como emitir NFS-e online pelo EmitaGo?", answer: "Cadastre a empresa e os dados municipais, configure os serviços e as informações fiscais, informe o tomador e os detalhes da prestação e transmita a nota pelo fluxo integrado disponível para o município." },
       { question: "Como escolher um emissor de NFS-e para minha empresa?", answer: "Antes de contratar, confirme se o emissor atende ao município e ao padrão nacional ou municipal aplicável à sua empresa. Avalie também cadastro de serviços e tomadores, transmissão, consulta de status, armazenamento dos documentos, suporte e preço por CNPJ." },
-      { question: "O EmitaGo atende empresas de qualquer município?", answer: "O EmitaGo possui integração com mais de 1.600 municípios, mas a disponibilidade depende da cidade, do padrão de integração e das regras aplicáveis à empresa. Consulte a equipe para confirmar seu município e sua operação antes de contratar." },
+      { question: "O EmitaGo atende empresas de qualquer município?", answer: "O EmitaGo possui integração com prefeituras de todo o Brasil, mas a disponibilidade depende da cidade, do padrão de integração e das regras aplicáveis à empresa. Consulte a equipe para confirmar seu município e sua operação antes de contratar." },
       { question: "Como saber se a integração atende meu município?", answer: "Informe à equipe o município, o CNPJ e o enquadramento da empresa. Assim é possível verificar a cobertura, o padrão de emissão aplicável e a disponibilidade para sua operação." },
       { question: "MEI e pequenas empresas podem emitir NFS-e pelo sistema?", answer: "A possibilidade depende da atividade, do enquadramento da empresa e das regras do município ou do ambiente nacional aplicável. Confirme a configuração necessária para seu CNPJ." },
       { question: "Quanto custa o emissor de NFS-e?", answer: "O EmitaGo custa R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5 CNPJs. O pagamento é antecipado por mês de uso; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade." },
@@ -224,7 +224,7 @@ export const solutionPages: SolutionPage[] = [
     benefits: [
       "Emissão online de NF-e para operações com produtos",
       "NFC-e integrada à rotina de PDV para o varejo",
-      "NFS-e com integração a mais de 1.600 municípios, conforme cobertura disponível",
+      "NFS-e com integração com prefeituras de todo o Brasil, conforme cobertura disponível",
       "Documentos de transporte como CT-e, CT-e OS e MDF-e, além de recursos relacionados ao CIOT",
       "Acesso pelo navegador em computador, tablet e celular compatíveis",
       "Gestão de múltiplos CNPJs no mesmo painel, com cobrança individual por CNPJ ativo",
@@ -253,7 +253,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "Posso usar o mesmo painel para mais de uma empresa?", answer: "Sim. É possível gerenciar múltiplos CNPJs no mesmo painel. A cobrança é individual por CNPJ ativo em cada mês de uso." },
       { question: "O sistema atende empresas do Simples Nacional?", answer: "O sistema atende empresas de diferentes segmentos e enquadramentos, mas a configuração fiscal e a disponibilidade de cada documento dependem da operação e das regras aplicáveis. Confirme os detalhes com a equipe e com a contabilidade." },
       { question: "Como escolher entre um emissor gratuito e um sistema pago?", answer: "Compare os documentos atendidos, limites de emissão, cadastro de produtos e serviços, integração com SEFAZ ou município, armazenamento de XML e DANFE, suporte, recursos de PDV e custo total. A melhor opção depende do volume e da complexidade da operação." },
-      { question: "O EmitaGo emite NFS-e em qualquer município?", answer: "O EmitaGo possui integração com mais de 1.600 municípios, mas a disponibilidade depende da cidade, do padrão de integração e das regras aplicáveis. Consulte a equipe para confirmar seu município." }
+      { question: "O EmitaGo emite NFS-e em qualquer município?", answer: "O EmitaGo possui integração com prefeituras de todo o Brasil, mas a disponibilidade depende da cidade, do padrão de integração e das regras aplicáveis. Consulte a equipe para confirmar seu município." }
     ],
     relatedSlugs: ["nfe-passo-a-passo", "nfse-servicos", "nfce-varejo", "cte-transporte"]
   },

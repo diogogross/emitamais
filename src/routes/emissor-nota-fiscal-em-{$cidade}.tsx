@@ -25,7 +25,7 @@ function buildFaq(page: CityPage) {
     {
       question: `Quanto custa o EmitaGo em ${page.city}?`,
       answer:
-        "R$ 60,00 por CNPJ/mês para até 5 CNPJs e R$ 40,00 por CNPJ/mês acima de 5. O modelo é pré-pago por mês de uso, sem fidelidade e sem taxa de implementação; no mês pago, a emissão é ilimitada para o CNPJ contratado. O CIOT custa R$ 1,50 por emissão, cobrado à parte do plano.",
+        "R$ 60 por CNPJ/mês para até 5 CNPJs e R$ 40 por CNPJ/mês acima de 5. O modelo é pré-pago por mês de uso, sem fidelidade e sem taxa de implementação; no mês pago, a emissão é ilimitada para o CNPJ contratado. O CIOT custa R$ 1,50 por emissão, cobrado à parte do plano.",
     },
     {
       question: "Quais documentos consigo emitir?",
@@ -142,7 +142,7 @@ export const Route = createFileRoute("/emissor-nota-fiscal-em-{$cidade}")({
                   price: 60.0,
                   priceCurrency: "BRL",
                   description:
-                    "R$ 60,00 por CNPJ/mês para até 5 CNPJs (R$ 40,00 acima de 5). Pré-pago, sem fidelidade e sem taxa de implementação. CIOT: R$ 1,50 por emissão, à parte.",
+                    "R$ 60 por CNPJ/mês para até 5 CNPJs (R$ 40 acima de 5). Pré-pago, sem fidelidade e sem taxa de implementação. CIOT: R$ 1,50 por emissão, à parte.",
                   url,
                 },
                 url,
@@ -271,7 +271,7 @@ function CityPageComponent() {
             className="relative glass-card p-8 md:p-10 glow-ring border-primary/40"
             style={{
               background:
-                "linear-gradient(180deg, oklch(0.35 0.15 300 / 0.55), oklch(0.22 0.09 295 / 0.55))",
+                "linear-gradient(180deg, rgba(23,21,43,0.55), rgba(23,21,43,0.55))",
             }}
           >
             <span
@@ -327,7 +327,7 @@ function CityPageComponent() {
               Feito para {page.city}
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-bold">
-              Quem emite nota em {page.city} <span className="gradient-text">não precisa de sistema caro</span>.
+              Quem emite nota em {page.city} <span className="gradient-text">não precisa de sistema caro</span>
             </h2>
             {page.localParagraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 32)} className="mt-5 text-muted-foreground leading-relaxed">
@@ -362,7 +362,6 @@ function CityPageComponent() {
       {/* BENEFÍCIOS */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-2xl mb-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Por que o EmitaGo</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
             O emissor que <span className="gradient-text">não pesa no bolso</span> de quem emite em{" "}
             {page.city}.

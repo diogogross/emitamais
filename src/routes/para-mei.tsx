@@ -40,12 +40,12 @@ const FAQ = [
   {
     question: "Quanto custa o EmitaGo para o MEI?",
     answer:
-      "R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs. O pagamento é antecipado por mês de uso; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade e sem taxa de implementação.",
+      "R$ 60 por CNPJ ativo/mês para até 5 CNPJs. O pagamento é antecipado por mês de uso; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade e sem taxa de implementação.",
   },
   {
     question: "O MEI consegue emitir NFS-e pelo EmitaGo?",
     answer:
-      "Sim, conforme o município e o padrão de emissão aplicável. O EmitaGo possui integração com mais de 1.600 municípios, conforme a cobertura disponível. Confirme com a equipe se o seu município e o seu enquadramento são atendidos antes de contratar.",
+      "Sim, conforme o município e o padrão de emissão aplicável. O EmitaGo tem integração com prefeituras de todo o Brasil, conforme a cobertura disponível. Confirme com a equipe se o seu município e o seu enquadramento são atendidos antes de contratar.",
   },
   {
     question: "O MEI consegue emitir NF-e de produto?",
@@ -139,7 +139,7 @@ export const Route = createFileRoute("/para-mei")({
                 price: 60.0,
                 priceCurrency: "BRL",
                 description:
-                  "R$ 60,00 por CNPJ/mês para até 5 CNPJs. Pré-pago, sem fidelidade e sem taxa de implementação.",
+                  "R$ 60 por CNPJ/mês para até 5 CNPJs. Pré-pago, sem fidelidade e sem taxa de implementação.",
                 url: PAGE_URL,
               },
               url: PAGE_URL,
@@ -227,7 +227,7 @@ function ParaMeiPage() {
             </div>
             <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.02]">
               Nota fiscal para MEI, <span className="gradient-text">sem complicação</span> e sem
-              mensalidade fixa.
+              mensalidade fixa
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-xl">
               Você vende um produto ou presta um serviço e precisa emitir nota — sem entender de
@@ -311,7 +311,7 @@ function ParaMeiPage() {
         <div className="max-w-2xl mb-12">
           <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Como funciona</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Da primeira nota à rotina, <span className="gradient-text">em 3 passos</span>.
+            Da primeira nota à rotina, <span className="gradient-text">em 3 passos</span>
           </h2>
         </div>
         <div className="grid md:grid-cols-3 gap-6">
@@ -330,9 +330,6 @@ function ParaMeiPage() {
       {/* BENEFÍCIOS */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-2xl mb-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">
-            Por que o MEI usa o EmitaGo
-          </div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
             O emissor que <span className="gradient-text">não pesa no bolso</span> do MEI.
           </h2>
@@ -351,10 +348,9 @@ function ParaMeiPage() {
       {/* PARA QUEM É */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="glass-card p-8 md:p-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Para quem é</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold max-w-2xl">
             Para o MEI que precisa emitir nota{" "}
-            <span className="gradient-text">sem virar especialista fiscal</span>.
+            <span className="gradient-text">sem virar especialista fiscal</span>
           </h2>
           <ul className="mt-8 space-y-3 text-sm md:text-base max-w-3xl">
             {[
@@ -410,9 +406,8 @@ function ParaMeiPage() {
       {/* GUIAS PARA MEI */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-2xl mb-12">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">Guias para MEI</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Tudo o que o MEI precisa saber, <span className="gradient-text">no nosso blog</span>.
+            Tudo o que o MEI precisa saber, <span className="gradient-text">no nosso blog</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
             Limite de faturamento, DAS, DASN, NFS-e e as mudanças de 2027 explicadas em linguagem
@@ -454,11 +449,8 @@ function ParaMeiPage() {
       {/* FAQ */}
       <section className="max-w-7xl mx-auto px-6 py-16">
         <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">
-            Perguntas frequentes
-          </div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Dúvidas de MEI, respondidas.
+            Dúvidas de MEI, respondidas
           </h2>
           <div className="mt-8 space-y-4">
             {FAQ.map((item) => (
@@ -474,9 +466,6 @@ function ParaMeiPage() {
       {/* CTA FINAL */}
       <section className="max-w-7xl mx-auto px-6 pb-20">
         <div className="glass-card p-8 md:p-12 text-center">
-          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.3em] text-accent mb-4">
-            <BadgeCheck className="w-4 h-4" /> R$ 60/CNPJ/mês · Pré-pago · Sem fidelidade
-          </div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
             Pronto para emitir sua primeira nota <span className="gradient-text">como MEI</span>?
           </h2>
