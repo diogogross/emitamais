@@ -74,10 +74,10 @@ export function BlogCapturePopup() {
 
   return (
     <div className="fixed bottom-5 left-5 z-[80] w-[calc(100vw-2.5rem)] max-w-sm print:hidden">
-      <div className="rounded-2xl bg-[oklch(0.18_0.08_295)]/95 backdrop-blur-xl ring-1 ring-white/15 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] overflow-hidden">
+      <div className="rounded-2xl bg-[#17152b]/95 backdrop-blur-xl ring-1 ring-white/15 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] overflow-hidden">
         <div className="p-5">
           <div className="flex items-start gap-3">
-            <div className="shrink-0 w-11 h-11 rounded-xl bg-gradient-to-br from-[oklch(0.68_0.22_300)] to-[oklch(0.82_0.18_75)] flex items-center justify-center shadow-lg">
+            <div className="shrink-0 w-11 h-11 rounded-xl bg-[#2859bd] flex items-center justify-center shadow-lg">
               <Gift className="w-5 h-5 text-white" />
             </div>
             <div className="flex-1 min-w-0">
@@ -108,7 +108,7 @@ export function BlogCapturePopup() {
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Seu nome"
                 autoComplete="name"
-                className="w-full rounded-lg bg-white/10 ring-1 ring-white/15 px-3 py-2.5 text-sm text-white placeholder:text-white/50 outline-none focus:ring-2 focus:ring-[oklch(0.82_0.18_75)]"
+                className="w-full rounded-lg bg-white/10 ring-1 ring-white/15 px-3 py-2.5 text-sm text-white placeholder:text-white/50 outline-none focus:ring-2 focus:ring-[#E85A2C]"
               />
               <input
                 value={phone}
@@ -116,11 +116,11 @@ export function BlogCapturePopup() {
                 placeholder="Seu WhatsApp (DDD + número)"
                 autoComplete="tel"
                 inputMode="tel"
-                className="w-full rounded-lg bg-white/10 ring-1 ring-white/15 px-3 py-2.5 text-sm text-white placeholder:text-white/50 outline-none focus:ring-2 focus:ring-[oklch(0.82_0.18_75)]"
+                className="w-full rounded-lg bg-white/10 ring-1 ring-white/15 px-3 py-2.5 text-sm text-white placeholder:text-white/50 outline-none focus:ring-2 focus:ring-[#E85A2C]"
               />
               <button
                 type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-gradient-to-r from-[oklch(0.82_0.18_75)] to-[oklch(0.75_0.20_45)] text-[oklch(0.2_0.05_60)] font-semibold text-sm hover:brightness-105 transition shadow-lg"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-[#E85A2C] text-white font-semibold text-sm hover:brightness-105 transition shadow-lg"
               >
                 <MessageCircle className="w-4 h-4" /> Quero receber grátis
               </button>

@@ -139,13 +139,13 @@ export const cityPages: CityPage[] = [
     solutionSlug: "nfse",
     localParagraphs: [
       "Florianópolis junta dois mundos: o polo de tecnologia e serviços (agências, software, consultorias que faturam para o Brasil inteiro) e o turismo forte das praias. Nos dois casos, a NFS-e é o documento central — e cada município tem seu padrão, o que torna o emissor nacional uma loteria para quem atende cliente de fora.",
-      "O EmitaGo emite NFS-e com integração a mais de 1.600 municípios, além de NF-e e NFC-e para o comércio da Ilha, tudo por R$ 60/CNPJ/mês sem fidelidade e suporte humano das 7h à meia-noite.",
+      "O EmitaGo emite NFS-e com integração com prefeituras de todo o Brasil, além de NF-e e NFC-e para o comércio da Ilha, tudo por R$ 60/CNPJ/mês sem fidelidade e suporte humano das 7h à meia-noite.",
     ],
     examples: ["Empresas de tecnologia e agências", "Consultorias e prestadores PJ", "Restaurantes e beach clubs", "Clínicas e serviços de saúde"],
     localFaq: {
       question: "Presto serviço de Florianópolis para clientes de outros estados. Funciona?",
       answer:
-        "Sim. O EmitaGo possui integração com mais de 1.600 municípios para NFS-e, conforme a cobertura disponível. Confirme pelo WhatsApp o seu município e enquadramento antes de contratar.",
+        "Sim. O EmitaGo possui integração com prefeituras de todo o Brasil para NFS-e, conforme a cobertura disponível. Confirme pelo WhatsApp o seu município e enquadramento antes de contratar.",
     },
   },
   {

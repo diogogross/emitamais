@@ -110,7 +110,7 @@ function BlogPage() {
         <div className="max-w-2xl">
           <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Blog</div>
           <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.05]">
-            Conteúdo <span className="gradient-text">fiscal</span> que acelera sua operação.
+            Conteúdo <span className="gradient-text">fiscal</span> que acelera sua operação
           </h1>
           <p className="mt-4 text-muted-foreground text-lg">
             Guias, novidades e boas práticas sobre notas fiscais, transporte e certificado digital.

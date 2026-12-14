@@ -41,7 +41,7 @@ const FAQ = [
   {
     question: "Quanto custa o EmitaGo?",
     answer:
-      "R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. O pagamento é antecipado por mês de uso; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade.",
+      "R$ 60 por CNPJ ativo/mês para até 5 CNPJs e R$ 40 por CNPJ ativo/mês acima de 5 CNPJs. O pagamento é antecipado por mês de uso; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade.",
   },
   {
     question: "Como funciona o modelo pré-pago?",
@@ -140,7 +140,7 @@ export const Route = createFileRoute("/planos")({
                   priceCurrency: "BRL",
                   url: PAGE_URL,
                   description:
-                    "R$ 60,00 por CNPJ/mês para contratação de até 5 CNPJs. Modelo pré-pago, sem fidelidade.",
+                    "R$ 60 por CNPJ/mês para contratação de até 5 CNPJs. Modelo pré-pago, sem fidelidade.",
                 },
                 {
                   "@type": "Offer",
@@ -149,7 +149,7 @@ export const Route = createFileRoute("/planos")({
                   priceCurrency: "BRL",
                   url: PAGE_URL,
                   description:
-                    "R$ 40,00 por CNPJ/mês na contratação de mais de 5 CNPJs. Modelo pré-pago, sem fidelidade.",
+                    "R$ 40 por CNPJ/mês na contratação de mais de 5 CNPJs. Modelo pré-pago, sem fidelidade.",
                 },
               ],
             },
@@ -193,7 +193,7 @@ function PlanosPage() {
       <section className="max-w-7xl mx-auto px-6 pt-16 pb-10 text-center">
         <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Planos</div>
         <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.02] max-w-3xl mx-auto">
-          Preços que <span className="gradient-text">cabem no seu bolso.</span>
+          Um preço só: <span className="gradient-text">R$ 60 por CNPJ</span>
         </h1>
         <p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto">
           Comece pequeno, escale sem trocar de sistema. Sem taxa de implementação.
@@ -226,8 +226,8 @@ function PlanosPage() {
               <span className="text-sm text-muted-foreground"> / CNPJ ativo / mês de uso</span>
             </div>
             <div className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              <span className="block font-semibold text-foreground">SISTEMA PRÉ-PAGO</span>
-              <span className="mt-2 block">Pague somente pelo mês que utilizar!</span>
+              <span className="block font-semibold text-foreground">Sistema pré-pago</span>
+              <span className="mt-2 block">Você paga só o mês que usar</span>
               <span className="mt-2 block">
                 Sem contratos, sem fidelidade e sem necessidade de cartão de crédito. O pagamento
                 antecipado libera o mês de uso de cada CNPJ; você ativa somente os CNPJs que
@@ -235,8 +235,8 @@ function PlanosPage() {
               </span>
               <span className="mt-4 block font-semibold text-foreground">VALORES POR CNPJ:</span>
               <ul className="mt-2 space-y-2">
-                <li>R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs.</li>
-                <li>R$ 40,00 por CNPJ ativo/mês para empresas com mais de 5 CNPJs.</li>
+                <li>R$ 60 por CNPJ ativo/mês para até 5 CNPJs.</li>
+                <li>R$ 40 por CNPJ ativo/mês para empresas com mais de 5 CNPJs.</li>
               </ul>
               <span className="mt-3 block">
                 Cada CNPJ ativo é cobrado individualmente. O pagamento contempla apenas os CNPJs
@@ -281,7 +281,7 @@ function PlanosPage() {
               PJ ou PF, emissão 100% online em minutos.
             </p>
             <div className="mt-6 flex items-baseline gap-1">
-              <span className="text-sm text-muted-foreground">a partir de R$</span>
+              <span className="text-sm text-muted-foreground">R$</span>
               <span className="font-display text-6xl font-bold">129</span>
               <span className="text-sm text-muted-foreground">,90</span>
             </div>
@@ -343,7 +343,7 @@ function PlanosPage() {
             O que o plano inclui
           </div>
           <h2 className="font-display text-3xl md:text-4xl font-bold max-w-2xl">
-            Um plano, <span className="gradient-text">todos os documentos fiscais</span>.
+            Um plano, <span className="gradient-text">todos os documentos fiscais</span>
           </h2>
           <p className="mt-4 text-muted-foreground max-w-2xl">
             O valor por CNPJ cobre a emissão dos documentos fiscais da sua operação, conforme a
@@ -429,11 +429,8 @@ function PlanosPage() {
       {/* FAQ */}
       <section className="max-w-7xl mx-auto px-6 py-10">
         <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-3">
-            Perguntas frequentes
-          </div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Dúvidas sobre planos e preços, respondidas.
+            Dúvidas sobre planos e preços, respondidas
           </h2>
           <div className="mt-8 space-y-4">
             {FAQ.map((item) => (
@@ -449,11 +446,8 @@ function PlanosPage() {
       {/* CTA FINAL */}
       <section className="max-w-7xl mx-auto px-6 pb-20">
         <div className="glass-card p-8 md:p-12 text-center">
-          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.3em] text-accent mb-4">
-            <BadgeCheck className="w-4 h-4" /> Sem fidelidade · Sem taxa de implementação
-          </div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
-            Comece a emitir <span className="gradient-text">ainda hoje</span>.
+            Comece a emitir <span className="gradient-text">ainda hoje</span>
           </h2>
           <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
             Fale com a equipe EmitaGo, confirme a cobertura para a sua operação e ative o CNPJ que

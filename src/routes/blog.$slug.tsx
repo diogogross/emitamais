@@ -415,13 +415,13 @@ function ArticlePage() {
       <section className="max-w-5xl mx-auto px-6 pb-20">
         <div
           className="glass-card p-10 md:p-14 text-center relative overflow-hidden glow-ring"
-          style={{ background: "linear-gradient(135deg, oklch(0.30 0.15 295 / 0.7), oklch(0.20 0.09 295 / 0.7))" }}
+          style={{ background: "linear-gradient(135deg, rgba(23,21,43,0.7), rgba(23,21,43,0.7))" }}
         >
           <div
             className="absolute inset-0 -z-10 opacity-40"
             style={{
               background:
-                "radial-gradient(circle at 30% 20%, oklch(0.7 0.25 305 / 0.6), transparent 60%), radial-gradient(circle at 70% 80%, oklch(0.75 0.2 60 / 0.4), transparent 55%)",
+                "radial-gradient(circle at 30% 20%, rgba(40,89,189,0.6), transparent 60%), radial-gradient(circle at 70% 80%, rgba(232,90,44,0.4), transparent 55%)",
             }}
           />
           <h2 className="font-display text-3xl md:text-5xl font-bold max-w-2xl mx-auto leading-tight">
