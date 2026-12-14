@@ -182,4 +182,133 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "remessa-para-conserto-cfop-5915-prazo-180-dias",
+    category: "Notas Fiscais",
+    title: "Remessa para conserto: CFOP 5.915 e prazo de 180 dias",
+    seoTitle: "Remessa para conserto: CFOP 5.915 e prazo de 180 dias | EmitaGo",
+    excerpt:
+      "Remessa para conserto usa CFOP 5.915/6.915, retorno 5.916/6.916 e, em regra, prazo de 180 dias com ICMS suspenso. Veja o passo a passo, peças, garantia e o que acontece se o bem não voltar.",
+    date: "14 Dec 2026",
+    updatedAt: "14 Dec 2026",
+    readMin: 7,
+    image: "/images/blog/nfe-cfop.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre CFOP na remessa de mercadoria para conserto",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "Equipamento quebrou e precisa ir para a assistência técnica: qual nota acompanha o bem, qual CFOP usar e quanto tempo ele pode ficar fora? A remessa para conserto é uma NF-e modelo 55 de saída, com CFOP 5.915 dentro do estado ou 6.915 para outro estado, sem destaque de ICMS enquanto o bem retorna dentro do prazo — em regra, 180 dias contados da saída, conforme a legislação de cada estado. Na volta, quem consertou emite a nota de retorno com CFOP 5.916/6.916. Este guia mostra o ciclo completo: ida, retorno, peças trocadas, garantia e o que acontece se o prazo estourar. Para os outros tipos de remessa, veja o guia geral de [nota fiscal de remessa](https://www.emitago.com.br/blog/nota-fiscal-de-remessa-como-emitir).",
+      },
+      { type: "quote", text: "No conserto, o bem sai e volta sem mudar de dono. A nota de remessa é a prova disso — e o prazo de retorno é o que mantém o ICMS suspenso." },
+      { type: "heading", text: "O ciclo do conserto em quatro CFOPs" },
+      {
+        type: "paragraph",
+        text: "A tabela oficial de CFOP (Anexo II do Convênio SINIEF s/nº de 1970) tem códigos próprios para o conserto. O primeiro dígito indica o destino: 5 é operação dentro do estado, 6 é para outro estado, e 1 e 2 são as entradas correspondentes. São quatro registros, dois em cada empresa:",
+      },
+      {
+        type: "list",
+        items: [
+          "5.915 / 6.915 — Remessa de mercadoria ou bem para conserto ou reparo: quem é dono do bem emite ao mandar para a assistência.",
+          "1.915 / 2.915 — Entrada de mercadoria ou bem recebido para conserto ou reparo: quem vai consertar registra a entrada do bem.",
+          "5.916 / 6.916 — Retorno de mercadoria ou bem recebido para conserto ou reparo: quem consertou emite ao devolver o bem ao dono.",
+          "1.916 / 2.916 — Retorno de mercadoria ou bem remetido para conserto ou reparo: o dono registra a volta e encerra o ciclo.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "O erro mais comum é inverter os papéis: o dono do bem não usa o 5.916, e a assistência não usa o 5.915 na devolução. Cada um emite a sua nota de saída — remessa na ida, retorno na volta — referenciando a chave de acesso da nota anterior.",
+      },
+      { type: "heading", text: "ICMS suspenso e o prazo de 180 dias" },
+      {
+        type: "paragraph",
+        text: "Na remessa para conserto, o ICMS em geral fica suspenso: não se destaca o imposto na saída nem no retorno, desde que o bem volte ao estabelecimento de origem dentro do prazo legal. Nas operações interestaduais, a suspensão vem do Convênio ICM 15/74, com prazo de retorno de 180 dias contados da saída. Nas operações internas, cada estado define a regra no seu regulamento — a maioria também trabalha com 180 dias, mas há exceções, então confirme o prazo da sua UF com a contabilidade antes de emitir.",
+      },
+      {
+        type: "paragraph",
+        text: "Suspensão não é isenção: é um imposto adiado e condicionado. Se o bem não retornar no prazo, a suspensão é descaracterizada e o ICMS passa a ser devido sobre a operação, com os acréscimos cabíveis — mesmo que o bem volte depois. Por isso, trate cada remessa como um vencimento: anote a data limite, cobre a assistência antes dela e, se o conserto for demorar, peça a prorrogação do prazo ao fisco estadual antes do vencimento, nos casos em que a legislação permite (em vários estados, por até igual período, mediante requerimento fundamentado).",
+      },
+      { type: "heading", text: "Peças trocadas e serviço: notas separadas" },
+      {
+        type: "paragraph",
+        text: "A nota de retorno com CFOP 5.916/6.916 acoberta só a volta do bem do cliente, pelo mesmo valor da remessa. O que a assistência vendeu ou prestou vai em documento próprio:",
+      },
+      {
+        type: "list",
+        items: [
+          "Peças novas aplicadas no conserto: são mercadoria vendida pela assistência — NF-e de venda (CFOP 5.101/5.102 ou 6.101/6.102, conforme o caso), com destaque de ICMS quando devido, em nome do dono do bem.",
+          "Mão de obra do conserto: é serviço — NFS-e emitida pela assistência, com ISS conforme o município.",
+          "Bem que não tem conserto e é substituído por um novo: a saída do bem novo é operação tributada normalmente, não é simples retorno de conserto.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Misturar tudo numa nota só — bem do cliente, peça nova e serviço com o mesmo CFOP — bagunça o estoque dos dois lados e pode gerar imposto indevido ou falta de recolhimento. Separe: retorno do bem, venda da peça, nota do serviço.",
+      },
+      { type: "heading", text: "E na garantia? Não existe CFOP de garantia" },
+      {
+        type: "paragraph",
+        text: "A tabela de CFOP não tem código de garantia nem de simples remessa. Bem enviado para conserto em garantia segue o mesmo caminho: remessa com 5.915/6.915 e retorno com 5.916/6.916. Já a troca de peça em garantia tem tratamento próprio em alguns estados: em São Paulo, por exemplo, a SEFAZ orienta que a peça nova enviada em substituição saia com nota de venda (CFOP 5.101/5.102) com destaque do ICMS, acompanhada do retorno simbólico da peça defeituosa. Como o entendimento varia por UF, confirme o procedimento do seu estado com a contabilidade antes de operar em garantia em volume.",
+      },
+      { type: "heading", text: "Como emitir a remessa para conserto passo a passo" },
+      {
+        type: "list",
+        items: [
+          "Natureza da operação: \"Remessa para conserto ou reparo\" — descreva o motivo real, não \"venda\" nem \"outras saídas\".",
+          "Destinatário: a assistência técnica que vai receber o bem, com CNPJ/CPF, inscrição estadual e endereço completos.",
+          "Itens: o bem que está saindo, com descrição, NCM, quantidade e valor — em regra, o valor contábil ou de custo registrado no estoque/ativo.",
+          "CFOP: 5.915 se a assistência fica no mesmo estado, 6.915 se fica em outro estado.",
+          "Impostos: sem destaque de ICMS (suspensão), com CST/CSOSN compatível e a observação do benefício nos dados complementares, quando a legislação estadual exigir.",
+          "Dados complementares: número da ordem de serviço, defeito relatado, prazo previsto de retorno e, se houver, o número de série do equipamento.",
+          "Transporte: informe quem transporta; o DANFE acompanha o bem até a assistência.",
+        ],
+      },
+      { type: "heading", text: "Como emitir o retorno do conserto" },
+      {
+        type: "list",
+        items: [
+          "Quem emite é a assistência, com natureza \"Retorno de mercadoria ou bem recebido para conserto ou reparo\".",
+          "CFOP 5.916 (mesmo estado) ou 6.916 (outro estado), referenciando a chave de acesso da nota de remessa original.",
+          "Mesmo bem, mesma quantidade e mesmo valor da remessa, sem destaque de ICMS sobre o bem.",
+          "Peças aplicadas e mão de obra faturadas à parte, como explicado acima.",
+          "O dono do bem registra a entrada do retorno (1.916/2.916) e baixa a remessa em aberto no controle de prazos.",
+        ],
+      },
+      { type: "heading", text: "Erros mais comuns na remessa para conserto" },
+      {
+        type: "list",
+        items: [
+          "Emitir a ida como venda (5.102) e pagar ICMS sobre um bem que continua sendo seu.",
+          "Usar 5.949 (outras saídas) tendo CFOP próprio para conserto — a operação fica descaracterizada.",
+          "Não controlar o prazo de 180 dias e descobrir o estouro só numa fiscalização, com ICMS e multa.",
+          "Retorno sem referenciar a chave da remessa, deixando o ciclo aberto no sistema da SEFAZ.",
+          "Incluir peça nova e serviço na nota de retorno, misturando mercadoria do cliente com venda da assistência.",
+          "Mandar o bem sem nota nenhuma \"porque é só um conserto\" — mercadoria sem documento pode ser apreendida no trânsito.",
+        ],
+      },
+      { type: "heading", text: "Perguntas frequentes sobre remessa para conserto" },
+      {
+        type: "paragraph",
+        text: "Qual o CFOP da remessa para conserto? 5.915 dentro do estado e 6.915 para outro estado. O retorno usa 5.916/6.916. Qual o prazo para o bem voltar? Em regra 180 dias contados da saída nas operações interestaduais (Convênio ICM 15/74); nas internas, vale o prazo do regulamento do seu estado — confirme com a contabilidade. Tem ICMS na remessa para conserto? Não há destaque enquanto o bem retorna no prazo: o imposto fica suspenso. Se não voltar, a suspensão cai e o ICMS é devido. Quem emite a nota de retorno? A assistência técnica que fez o conserto, referenciando a nota de remessa. E se trocou peça? A peça nova vai em nota de venda separada, e a mão de obra em NFS-e.",
+      },
+      { type: "heading", text: "Remessa para conserto no EmitaGo" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NF-e de remessa para conserto e a nota de retorno saem com natureza, CFOP e referência certos em segundos — no computador, no celular ou na maquininha, junto com a NFS-e do serviço e a nota das peças. O mesmo sistema emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h. Conheça a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20nota%20de%20remessa%20para%20conserto%20no%20EmitaGo.) para começar a emitir hoje.",
+      },
+      { type: "heading", text: "Fontes oficiais para conferir" },
+      {
+        type: "source",
+        label: "Ajuste SINIEF 03/2024 — Tabela de CFOP (Anexo II do Convênio s/nº de 1970)",
+        href: "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/2b2e6c5ed54869788425671300480214/8cb9fa40a3b4188f03258b11004c7e12?OpenDocument",
+      },
+      {
+        type: "source",
+        label: "SEFAZ-PE — Manual de remessa para conserto (prazos e procedimentos)",
+        href: "https://www.sefaz.pe.gov.br/Publicacoes/Manuais%20de%20Duvidas%20Tributrias%20%20Informativos%20Fiscai/REMESSA%20PARA%20CONSERTO.pdf",
+      },
+    ],
+  },
 ];
