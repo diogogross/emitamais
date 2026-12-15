@@ -16,7 +16,6 @@ import { FloatingActions } from "../components/FloatingActions";
 import { SiteFooter } from "../components/SiteFooter";
 import { SiteHeader } from "../components/SiteHeader";
 import { CookieConsent } from "../components/CookieConsent";
-import { BlogCapturePopup } from "../components/BlogCapturePopup";
 
 const absoluteOgImage = "https://www.emitago.com.br/og-emita.png";
 
@@ -303,7 +302,6 @@ function RootComponent() {
       <SiteFooter />
       <CookieConsent />
       <FloatingActions />
-      <BlogCapturePopup />
     </QueryClientProvider>
   );
 }
