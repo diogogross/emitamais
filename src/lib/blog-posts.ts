@@ -5,6 +5,7 @@ import { contraCteBlogPosts } from "./contra-cte-blog-posts";
 import { sefazSupportBlogPosts } from "./sefaz-support-blog-posts";
 import { nfeOperacoesBlogPosts } from "./nfe-operacoes-blog-posts";
 import { nfceBlogPosts } from "./nfce-blog-posts";
+import { cnpjTecnicoBlogPosts } from "./cnpj-tecnico-blog-posts";
 
 export type BlogSection =
   | { type: "paragraph"; text: string }
@@ -39,6 +40,7 @@ export const blogPosts: BlogPost[] = [
   ...sefazSupportBlogPosts,
   ...nfeOperacoesBlogPosts,
   ...nfceBlogPosts,
+  ...cnpjTecnicoBlogPosts,
 {
   "slug": "como-cancelar-nfse-prazo-e-substituicao",
   "category": "Notas Fiscais",

@@ -11,6 +11,8 @@ const SEFAZ_SUPPORT_BLOG_SOURCE = path.join(ROOT, "src/lib/sefaz-support-blog-po
 const SEFAZ_STATUS_BLOG_SOURCE = path.join(ROOT, "src/lib/sefaz-status-blog-post.ts");
 const SMART_POS_BLOG_SOURCE = path.join(ROOT, "src/lib/smart-pos-blog-post.ts");
 const NFE_OPERACOES_BLOG_SOURCE = path.join(ROOT, "src/lib/nfe-operacoes-blog-posts.ts");
+const NFCE_BLOG_SOURCE = path.join(ROOT, "src/lib/nfce-blog-posts.ts");
+const CNPJ_TECNICO_BLOG_SOURCE = path.join(ROOT, "src/lib/cnpj-tecnico-blog-posts.ts");
 const SITEMAP_PATH = path.join(ROOT, "public/sitemap.xml");
 const SITE_URL = "https://www.emitago.com.br";
 const SITEMAP_NAMESPACE = "http://www.sitemaps.org/schemas/sitemap/0.9";
@@ -154,7 +156,7 @@ function escapeXml(value) {
     .replaceAll("'", "&apos;");
 }
 
-const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSource, sefazStatusBlogSource, smartPosBlogSource, nfeOperacoesBlogSource, existingSitemap] = await Promise.all([
+const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSource, sefazStatusBlogSource, smartPosBlogSource, nfeOperacoesBlogSource, nfceBlogSource, cnpjTecnicoBlogSource, existingSitemap] = await Promise.all([
   readFile(BLOG_SOURCE, "utf8"),
   readFile(TRANSPORT_BLOG_SOURCE, "utf8"),
   readFile(CONTRA_CTE_BLOG_SOURCE, "utf8"),
@@ -162,6 +164,8 @@ const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSou
   readFile(SEFAZ_STATUS_BLOG_SOURCE, "utf8"),
   readFile(SMART_POS_BLOG_SOURCE, "utf8"),
   readFile(NFE_OPERACOES_BLOG_SOURCE, "utf8"),
+  readFile(NFCE_BLOG_SOURCE, "utf8"),
+  readFile(CNPJ_TECNICO_BLOG_SOURCE, "utf8"),
   readFile(SITEMAP_PATH, "utf8"),
 ]);
 
@@ -173,6 +177,8 @@ const posts = [
   ...extractBlogPosts(sefazStatusBlogSource, SEFAZ_STATUS_BLOG_SOURCE, "sefazStatusBlogPosts"),
   ...extractBlogPosts(smartPosBlogSource, SMART_POS_BLOG_SOURCE, "smartPosBlogPosts"),
   ...extractBlogPosts(nfeOperacoesBlogSource, NFE_OPERACOES_BLOG_SOURCE, "nfeOperacoesBlogPosts"),
+  ...extractBlogPosts(nfceBlogSource, NFCE_BLOG_SOURCE, "nfceBlogPosts"),
+  ...extractBlogPosts(cnpjTecnicoBlogSource, CNPJ_TECNICO_BLOG_SOURCE, "cnpjTecnicoBlogPosts"),
 ];
 const staticUrls = readExistingStaticUrls(existingSitemap);
 const blogUrls = posts.map((post) => ({
