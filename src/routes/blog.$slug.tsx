@@ -313,7 +313,7 @@ function ArticlePage() {
   // forcing unrelated certificate or general-interest articles into a sales path.
   const slug = post.slug.toLowerCase();
   const solutionCta = slug.includes("smart-pos")
-    ? { href: "/solucoes/pdv-smart-pos", label: "Conheça o PDV com NFC-e e Smart POS", description: "Veja os recursos de PDV e NFC-e do EmitaGo e confirme a compatibilidade do seu equipamento Smart POS antes de contratar." }
+    ? { href: "/solucoes/pdv-smart-pos", label: "Conheça o PDV mobile com NFC-e — celular e maquininha", description: "Venda e emita NFC-e direto no celular ou no Smart POS por R$ 60/CNPJ/mês. Confirme a compatibilidade do seu equipamento antes de contratar." }
     : slug.includes("sefaz-fora-do-ar")
     ? { href: "/solucoes/sistema-notas-fiscais", label: "Conheça o emissor de notas fiscais EmitaGo", description: "Organize a emissão de NF-e, NFC-e, NFS-e e documentos de transporte em uma plataforma online. Consulte a cobertura e os recursos para sua operação." }
     : slug.includes("contra-nota")
@@ -323,15 +323,15 @@ function ArticlePage() {
       : /nfpe|produtor-rural/.test(slug)
     ? { href: "/solucoes/nfpe", label: "Conheça a solução de NFP-e", description: "Veja informações sobre emissão de nota fiscal do produtor rural e confirme os requisitos aplicáveis à sua operação e ao seu estado." }
     : slug.includes("nfse")
-      ? { href: "/solucoes/nfse", label: "Conheça o emissor de NFS-e", description: "Veja como organizar a emissão de notas de serviço e consulte a cobertura do seu município." }
+      ? { href: "/solucoes/nfse", label: "Conheça o emissor de NFS-e — R$ 60/CNPJ/mês", description: "A gente cadastra sua empresa e você só emite, no padrão nacional e municipal. Consulte a cobertura do seu município." }
       : slug.includes("nfce")
         ? { href: "/solucoes/nfce", label: "Conheça a solução de NFC-e", description: "Veja os recursos de emissão de cupom fiscal e PDV para o varejo." }
         : /nfe|ibs-cbs|checklist-reforma|simples-nacional/.test(slug) && !/mdfe|manifesto|antt|piso-minimo|cte|ciot|transporte|rntrc|damdfe|seguro-carga/.test(slug)
-          ? { href: "/solucoes/nfe", label: "Conheça o emissor de NF-e", description: "Veja como emitir NF-e de produtos e manter DANFE e XML organizados durante a transição tributária." }
+          ? { href: "/solucoes/nfe", label: "Conheça o emissor de NF-e — R$ 60/CNPJ/mês", description: "A gente cadastra sua empresa e você só emite: DANFE e XML organizados, pré-pago e sem fidelidade." }
           : /mdfe|manifesto|antt|piso-minimo/.test(slug)
-            ? { href: "/solucoes/mdfe", label: "Conheça o emissor de manifesto de carga (MDF-e)", description: "Veja como emitir e organizar o manifesto de carga, vincular documentos da viagem e acompanhar autorização e encerramento." }
+            ? { href: "/solucoes/mdfe", label: "Conheça o emissor de MDF-e — R$ 60/CNPJ/mês", description: "Manifesto ilimitado no mês pago, com CT-e incluso e encerramento da viagem. CIOT a R$ 1,50 por emissão." }
             : /cte|ciot|transporte|rntrc|damdfe|seguro-carga/.test(slug)
-              ? { href: "/solucoes/cte", label: "Conheça as soluções para transporte", description: "Conheça os recursos para CT-e, CT-e OS e rotinas relacionadas ao transporte." }
+              ? { href: "/solucoes/cte", label: "Conheça o emissor de CT-e — R$ 60/CNPJ/mês", description: "CT-e e contra-CT-e ilimitados no mês pago, com MDF-e incluso. CIOT a R$ 1,50 por emissão, sem fidelidade." }
             : /certificado|e-cnpj|e-cpf|procuracao/.test(slug)
               ? { href: "/certificado-digital", label: "Conheça o Certificado Digital A1", description: "Veja as opções de certificado digital para CPF e CNPJ e confira as condições de emissão online." }
               : null;
