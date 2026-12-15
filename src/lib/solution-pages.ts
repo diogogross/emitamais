@@ -16,8 +16,8 @@ export const solutionPages: SolutionPage[] = [
   {
     slug: "nfe",
     title: "NFe — Nota Fiscal Eletrônica",
-    seoTitle: "Emissor de NF-e Online a partir de R$ 60/mês | EmitaGo",
-    description: "Emita NF-e modelo 55 online por R$ 60/CNPJ/mês, transmita à SEFAZ e gere DANFE e XML. Pré-pago, sem fidelidade.",
+    seoTitle: "Emissor de NF-e Online R$ 60/mês p/ MEI e Empresas | EmitaGo",
+    description: "Emissor de NF-e modelo 55 online por R$ 60/CNPJ/mês: a gente cadastra sua empresa, você só emite. DANFE e XML, pré-pago, sem fidelidade, suporte humano 07h–00h.",
     h1: "Emissor de NF-e online para sua empresa",
     intro: "Tenha um emissor de NF-e online para a rotina de venda de produtos da sua empresa. Emita Nota Fiscal Eletrônica modelo 55 pelo navegador, organize clientes, produtos e informações tributárias, transmita o documento à SEFAZ e mantenha DANFE e XML disponíveis para a operação e a contabilidade.",
     benefits: ["Emissão de NF-e modelo 55 pelo navegador", "Cadastro de produtos, clientes e informações tributárias", "Geração e acesso ao DANFE em PDF e ao XML da NF-e", "Acesso online por computador, tablet e celular compatíveis", "Assinatura digital e transmissão à SEFAZ conforme a configuração fiscal da empresa"],
@@ -37,7 +37,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "O EmitaGo emite NF-e para MEI?", answer: "O MEI pode emitir NF-e conforme a atividade, o estado e o credenciamento aplicáveis. Confirme com a contabilidade se a sua operação permite a emissão e quais dados fiscais são necessários." },
       { question: "O que acontece se a SEFAZ estiver fora do ar?", answer: "A autorização da NF-e depende do ambiente autorizador da SEFAZ. Durante uma indisponibilidade, o sistema exibe o retorno recebido e você acompanha a situação da nota — sem prometer autorização enquanto o ambiente estiver indisponível." }
     ],
-    relatedSlugs: ["nfe-passo-a-passo", "rejeicao-1115-ibs-cbs-nao-informado", "rejeicao-nfe-como-identificar-e-corrigir", "xml-nfe-o-que-e-como-baixar-e-guardar", "danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "cfop-na-nfe-o-que-e-como-escolher", "nota-fiscal-devolucao-como-emitir-nfe", "carta-correcao-eletronica", "cancelamento-nfe"]
+    relatedSlugs: ["como-emitir-nfe-passo-a-passo-2027", "nfe-produto-mei-loja-virtual", "nfe-passo-a-passo", "rejeicao-1115-ibs-cbs-nao-informado", "rejeicao-nfe-como-identificar-e-corrigir", "xml-nfe-o-que-e-como-baixar-e-guardar", "danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "cfop-na-nfe-o-que-e-como-escolher", "nota-fiscal-devolucao-como-emitir-nfe", "carta-correcao-eletronica", "cancelamento-nfe"]
   },
   {
     slug: "nfce",
@@ -63,15 +63,15 @@ export const solutionPages: SolutionPage[] = [
   },
   {
     slug: "pdv-smart-pos",
-    title: "PDV com NFC-e e Smart POS",
-    seoTitle: "PDV com NFC-e e Smart POS Android | EmitaGo",
-    description: "PDV online com NFC-e e Smart POS Android por R$ 60/CNPJ/mês até 5 CNPJs. Pré-pago, sem fidelidade e sem taxa de implementação.",
-    h1: "PDV com NFC-e e Smart POS para o seu comércio",
-    intro: "Organize as vendas do balcão e a emissão fiscal em um único fluxo. Conheça os recursos de PDV do EmitaGo e confirme a compatibilidade do seu equipamento Smart POS antes de contratar. Não cobramos taxa de implementação.",
+    title: "PDV Mobile com NFC-e — Celular e Smart POS",
+    seoTitle: "PDV Mobile com NFC-e no Celular e Maquininha R$ 60/mês | EmitaGo",
+    description: "PDV mobile com NFC-e no celular, computador ou Smart POS (maquininha) por R$ 60/CNPJ/mês. Venda e cupom fiscal no mesmo fluxo, pré-pago e sem fidelidade.",
+    h1: "PDV mobile com NFC-e no celular e na maquininha",
+    intro: "Transforme o celular ou a maquininha Smart POS no caixa do seu comércio: registre a venda e emita a NFC-e no mesmo fluxo, sem computador no balcão. O PDV mobile do EmitaGo também roda no computador, para quem prefere a tela grande. Confirme a compatibilidade do seu equipamento antes de contratar. Não cobramos taxa de implementação.",
     benefits: [
-      "PDV online integrado à rotina de emissão de NFC-e",
+      "PDV mobile no celular: venda e emita NFC-e de onde estiver",
+      "PDV na maquininha Smart POS Android compatível, após confirmação do modelo",
       "Fluxo de vendas e documentos fiscais centralizados",
-      "Acesso em dispositivos e Smart POS Android compatíveis",
       "Gestão de produtos e informações fiscais conforme os recursos disponíveis",
       "Preço pré-pago por CNPJ ativo, sem fidelidade e sem taxa de implementação"
     ],
@@ -92,15 +92,17 @@ export const solutionPages: SolutionPage[] = [
       { question: "O EmitaGo funciona em qualquer Smart POS?", answer: "A compatibilidade depende do equipamento, do sistema operacional e da configuração da operação. Confirme o modelo com a equipe antes de contratar." },
       { question: "O PDV permite emitir NFC-e?", answer: "O EmitaGo oferece recursos de PDV integrados à emissão de NFC-e, conforme a configuração fiscal e a disponibilidade da integração." },
       { question: "Quanto custa o PDV com NFC-e?", answer: "O preço é R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês para empresas com mais de 5 CNPJs. O mês de uso é pré-pago, sem fidelidade; consulte as condições vigentes. Não cobramos taxa de implementação." },
-      { question: "Há taxa de implementação para usar o PDV ou Smart POS?", answer: "Não cobramos taxa de implementação. Antes de contratar, confirme com a equipe a compatibilidade do modelo Smart POS e a configuração necessária para sua operação." }
+      { question: "Há taxa de implementação para usar o PDV ou Smart POS?", answer: "Não cobramos taxa de implementação. Antes de contratar, confirme com a equipe a compatibilidade do modelo Smart POS e a configuração necessária para sua operação." },
+      { question: "O PDV mobile funciona no celular?", answer: "Sim. O PDV do EmitaGo roda no navegador do celular, no computador e em Smart POS Android compatível. Você registra a venda e emite a NFC-e no mesmo aparelho, sem precisar de um computador no balcão." },
+      { question: "Preciso comprar uma maquininha nova?", answer: "Não necessariamente. Se você já tem um Smart POS Android, confirme o modelo com a equipe para verificar a compatibilidade. Sem maquininha, o PDV mobile funciona direto no celular." }
     ],
-    relatedSlugs: ["nfce-varejo", "nfe-passo-a-passo"]
+    relatedSlugs: ["como-emitir-nfce-na-smart-pos", "nfce-varejo", "nfce-em-contingencia-o-que-fazer-sem-internet", "ibs-cbs-nfce-varejo-pdv-2027"]
   },
   {
     slug: "nfse",
     title: "NFSe — Nota Fiscal de Serviço",
-    seoTitle: "Emissor de NFS-e Online a partir de R$ 60/mês | EmitaGo",
-    description: "Emita NFS-e online por R$ 60/CNPJ/mês, com integração com prefeituras de todo o Brasil. Para empresas, MEI e prestadores de serviço.",
+    seoTitle: "Emissor de NFS-e Online R$ 60/mês p/ Prestadores e MEI | EmitaGo",
+    description: "Emissor de NFS-e online por R$ 60/CNPJ/mês no padrão nacional e municipal: a gente cadastra sua empresa, você só emite. Pré-pago, sem fidelidade, suporte 07h–00h.",
     h1: "Emissor de Nota Fiscal de Serviço (NFS-e) online para empresas",
     intro: "Emita nota fiscal de serviço eletrônica (NFS-e) pela internet e organize a rotina fiscal da sua empresa em um só lugar. Com o EmitaGo, você cadastra clientes, tomadores e serviços, prepara os dados da prestação e acompanha o histórico dos documentos. A plataforma possui integração com prefeituras de todo o Brasil, conforme a cobertura disponível. Antes de contratar, confirme se atendemos seu município, enquadramento e padrão de emissão — municipal ou nacional.",
     benefits: ["Emissão de nota fiscal de serviço (NFS-e) online pelo navegador", "Integração com prefeituras de todo o Brasil, conforme cobertura e padrão disponível", "Cadastro e organização de clientes e tomadores de serviço", "Cadastro de serviços para agilizar o preenchimento das notas", "Histórico das notas emitidas para consulta e organização contábil", "Acesso pelo computador, tablet e celular compatíveis"],
@@ -120,7 +122,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "MEI pode emitir NFS-e pelo EmitaGo?", answer: "Depende da atividade, do município e do padrão nacional aplicável. O MEI emite NFS-e pelo Emissor Nacional ou por sistema integrado conforme as regras — confirme a configuração necessária para o seu CNPJ." },
       { question: "O que é preciso para começar a emitir NFS-e?", answer: "Cadastro da empresa, dados municipais, serviços configurados e informações fiscais validadas com a contabilidade. Depois é só informar o tomador e transmitir a nota." }
     ],
-    relatedSlugs: ["nfse-servicos", "nfse-mei-2027-como-emitir", "emissao-nfse-empresas-padrao-nacional", "reforma-tributaria-cbs-ibs"]
+    relatedSlugs: ["nfse-mei-2027-como-emitir", "emissao-nfse-empresas-padrao-nacional", "como-cancelar-nfse-prazo-e-substituicao", "nfse-nacional-ibs-cbs-simples-2027", "nfse-servicos"]
   },
   {
     slug: "nfpe",
@@ -149,7 +151,7 @@ export const solutionPages: SolutionPage[] = [
     slug: "cte",
     title: "CTe e CTeOS — Documentos de Transporte",
     seoTitle: "Emissor de CT-e Online para Transportadoras a R$ 60/mês | EmitaGo",
-    description: "Emita CT-e e CT-e OS online por R$ 60/CNPJ/mês para transportadoras. Emissão ilimitada no mês pago, com MDF-e e CIOT.",
+    description: "Emissor de CT-e e contra-CT-e online por R$ 60/CNPJ/mês: emissão ilimitada no mês pago, MDF-e incluso e CIOT a R$ 1,50 por emissão. Sem fidelidade.",
     h1: "Emissor de CT-e online para transportadoras",
     intro: "Centralize a emissão de CT-e e CT-e OS, organize os dados da prestação e conecte a rotina com MDF-e e CIOT. No EmitaGo, CT-e e MDF-e têm emissão ilimitada no mês ativo do CNPJ, e a plataforma também oferece recursos relacionados ao CIOT. Não cobramos taxa de implementação.",
     benefits: ["Emissão online de CT-e e CT-e OS", "Emissão de CT-e de subcontratação (contra-CTe)", "CT-e e MDF-e ilimitados no mês ativo do CNPJ", "Cadastro de tomadores e participantes da prestação", "Integração operacional com MDF-e e rotinas de CIOT", "Calculadora da ANTT disponível no sistema", "Organização de documentos fiscais e acesso online para a equipe"],
@@ -159,7 +161,7 @@ export const solutionPages: SolutionPage[] = [
       { question: "O que é CT-e?", answer: "O CT-e é o Conhecimento de Transporte Eletrônico, documento fiscal que registra prestações de serviço de transporte de cargas." },
       { question: "CT-e e MDF-e são a mesma coisa?", answer: "Não. O CT-e documenta a prestação do serviço de transporte; o MDF-e reúne documentos fiscais e informações relacionadas à viagem, conforme a operação." },
       { question: "O CT-e é ilimitado no EmitaGo?", answer: "Sim. A emissão de CT-e e MDF-e é ilimitada durante o mês em que o CNPJ estiver ativo no EmitaGo." },
-      { question: "O EmitaGo também oferece CIOT?", answer: "Sim. O EmitaGo também oferece recursos relacionados ao CIOT. Consulte a equipe para conhecer a disponibilidade para sua operação." },
+      { question: "O EmitaGo também oferece CIOT?", answer: "Sim. O CIOT é emitido pelo EmitaGo a R$ 1,50 por emissão, cobrado à parte do plano de R$ 60/CNPJ/mês. Consulte a equipe para confirmar a disponibilidade para sua operação." },
       { question: "O sistema possui calculadora da ANTT?", answer: "Sim. O EmitaGo disponibiliza uma calculadora da ANTT para apoiar a conferência do piso mínimo de frete. A calculadora não substitui o registro do CIOT nem a consulta às regras oficiais." },
       { question: "Quanto custa o EmitaGo para transportadoras?", answer: "O plano custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs, com pagamento antecipado. Inclui emissão ilimitada de CT-e e MDF-e durante o mês pago. O EmitaGo também oferece recursos relacionados ao CIOT. Não cobramos taxa de implementação." },
       { question: "Há taxa de implementação para começar?", answer: "Não. A contratação do EmitaGo não tem taxa de implementação. O plano é pré-pago por CNPJ ativo e mês de uso." },
@@ -167,13 +169,13 @@ export const solutionPages: SolutionPage[] = [
       { question: "Todo CT-e precisa de MDF-e?", answer: "Nem sempre. O MDF-e é exigido conforme o tipo de operação e as regras aplicáveis. Quando a viagem exige manifesto, o CT-e é vinculado ao MDF-e correspondente." },
       { question: "O que muda no CT-e em 2027?", answer: "A Nota Técnica CT-e 2026.004 cria o campo vPrestLiq e ajusta o total do documento para IBS e CBS a partir de 2027, com implantação em produção prevista para 14/12/2026. Revise os parâmetros fiscais com o contador e use o leiaute vigente." }
     ],
-    relatedSlugs: ["ciot-para-todos-2026-o-que-mudou", "como-emitir-cte-transportadora-passo-a-passo", "mdfe-como-emitir-e-encerrar-manifesto", "calculadora-antt-piso-minimo-frete-como-calcular", "manifesto-de-carga-o-que-e-para-que-serve", "como-emitir-manifesto-de-carga-online", "manifesto-de-carga-encerramento-e-consulta", "emissor-de-manifesto-de-carga-para-transportadora", "cte-transporte", "cte-os-modelo-67", "mdfe-frota"]
+    relatedSlugs: ["como-emitir-cte-transportadora-passo-a-passo", "contra-cte-o-que-e-quem-emite", "como-emitir-cte-subcontratacao-transportadora-2027", "ciot-para-todos-2026-o-que-mudou", "mdfe-como-emitir-e-encerrar-manifesto", "calculadora-antt-piso-minimo-frete-como-calcular", "manifesto-de-carga-o-que-e-para-que-serve", "como-emitir-manifesto-de-carga-online", "manifesto-de-carga-encerramento-e-consulta", "emissor-de-manifesto-de-carga-para-transportadora", "cte-transporte", "cte-os-modelo-67", "mdfe-frota"]
   },
   {
     slug: "mdfe",
     title: "MDF-e — Manifesto de Carga Eletrônico",
     seoTitle: "Emissor de MDF-e Online para Transportadoras a R$ 60/mês | EmitaGo",
-    description: "Emita MDF-e online por R$ 60/CNPJ/mês para transportadoras. Organize documentos, veículos, motoristas e viagens com CT-e e CIOT.",
+    description: "Emissor de MDF-e online por R$ 60/CNPJ/mês: manifesto ilimitado no mês pago, com CT-e incluso, encerramento da viagem e CIOT a R$ 1,50 por emissão.",
     h1: "Emissor de manifesto de carga (MDF-e) online para transportadoras",
     intro: "Emita o manifesto de carga (MDF-e), vincule os documentos fiscais da viagem e acompanhe autorização e encerramento. O EmitaGo oferece emissão ilimitada de MDF-e e CT-e no mês ativo do CNPJ, calculadora da ANTT e recursos relacionados ao CIOT.",
     benefits: ["Emissão ilimitada de MDF-e e CT-e no mês ativo do CNPJ", "Vinculação de NF-e e CT-e conforme a operação", "Cadastro de veículos e condutores", "Organização de viagens e encerramento do manifesto", "Recursos relacionados ao CIOT", "Calculadora da ANTT integrada ao sistema"],
@@ -185,12 +187,12 @@ export const solutionPages: SolutionPage[] = [
       { question: "Posso vincular NF-e e CT-e no MDF-e?", answer: "Sim. Conforme o tipo de operação, o manifesto reúne os documentos fiscais correspondentes à viagem." },
       { question: "O manifesto de carga é ilimitado no EmitaGo?", answer: "Sim. A emissão de MDF-e (manifesto de carga) e CT-e é ilimitada durante o mês em que o CNPJ estiver ativo no EmitaGo." },
       { question: "Preciso encerrar o MDF-e?", answer: "O encerramento comunica ao ambiente fiscal o fim da viagem e deve ser realizado conforme o procedimento e o momento previstos para a operação." },
-      { question: "O EmitaGo oferece recursos relacionados ao CIOT?", answer: "Sim. Consulte a equipe para confirmar a disponibilidade dos recursos de CIOT conforme sua operação." },
+      { question: "O EmitaGo oferece recursos relacionados ao CIOT?", answer: "Sim. O CIOT é emitido pelo EmitaGo a R$ 1,50 por emissão, cobrado à parte do plano de R$ 60/CNPJ/mês. Consulte a equipe para confirmar a disponibilidade conforme sua operação." },
       { question: "O MDF-e precisa de CIOT?", answer: "Quando a operação exige o registro do CIOT, o código deve ser informado e vinculado ao MDF-e. Desde 23/11/2026, o MDF-e rodoviário sem CIOT é rejeitado com o código 684 (NT MDF-e 2026.001)." },
       { question: "Quanto custa emitir MDF-e pelo EmitaGo?", answer: "O EmitaGo custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. O pagamento é antecipado; no mês pago, a emissão de MDF-e e CT-e é ilimitada para aquele CNPJ, sem fidelidade." },
       { question: "Como encerrar o MDF-e?", answer: "O encerramento comunica ao ambiente fiscal o fim da viagem e deve ser feito quando a operação termina, pelo emissor. Veja o passo a passo no guia do blog sobre como emitir e encerrar o MDF-e." }
     ],
-    relatedSlugs: ["ciot-para-todos-2026-o-que-mudou", "mdfe-como-emitir-e-encerrar-manifesto", "manifesto-de-carga-o-que-e-para-que-serve", "como-emitir-manifesto-de-carga-online", "manifesto-de-carga-encerramento-e-consulta", "emissor-de-manifesto-de-carga-para-transportadora", "calculadora-antt-piso-minimo-frete-como-calcular", "cte-transporte", "mdfe-frota"]
+    relatedSlugs: ["mdfe-como-emitir-e-encerrar-manifesto", "como-emitir-ciot-e-vincular-ao-mdfe", "ciot-para-todos-2026-o-que-mudou", "manifesto-de-carga-o-que-e-para-que-serve", "como-emitir-manifesto-de-carga-online", "manifesto-de-carga-encerramento-e-consulta", "emissor-de-manifesto-de-carga-para-transportadora", "calculadora-antt-piso-minimo-frete-como-calcular", "cte-transporte", "mdfe-frota"]
   },
   {
     slug: "ciot",

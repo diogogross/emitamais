@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowRight, Check, FileText } from "lucide-react";
 import { getSolutionBySlug, solutionPages } from "@/lib/solution-pages";
+import { whatsappForSolution } from "@/lib/whatsapp";
 import { blogPosts } from "@/lib/blog-posts";
 import docNfce from "@/assets/docs/nfce.jpg";
 import docNfpe from "@/assets/docs/nfpe.jpg";
@@ -170,12 +171,12 @@ const landingVisuals: Record<string, { image: string; alt: string; eyebrow: stri
   "pdv-smart-pos": {
     image: smartPosFrame,
     alt: "Smart POS Android com o PDV do EmitaGo",
-    eyebrow: "PDV • NFC-e • Smart POS Android",
-    headline: "Venda e cupom fiscal no mesmo equipamento",
-    description: "Integre o PDV à emissão de NFC-e e opere no balcão com um Smart POS Android compatível. Registre a venda, emita o cupom fiscal com QR Code e acompanhe os documentos no sistema — sem taxa de implementação.",
-    points: ["PDV online integrado à emissão de NFC-e", "Fluxo de vendas e documentos fiscais centralizados", "Smart POS Android compatível, após confirmação do modelo", "Preço pré-pago por CNPJ ativo, sem fidelidade e sem taxa de implementação"],
+    eyebrow: "PDV mobile • NFC-e • Celular e Smart POS",
+    headline: "Seu celular ou sua maquininha viram o caixa da loja",
+    description: "Registre a venda e emita a NFC-e com QR Code direto no celular, no computador ou em um Smart POS Android compatível. Sem computador no balcão, sem taxa de implementação e com os documentos organizados no sistema.",
+    points: ["PDV mobile no celular, de onde você estiver", "Maquininha Smart POS Android compatível, após confirmação do modelo", "Venda e cupom fiscal no mesmo fluxo", "Preço pré-pago por CNPJ ativo, sem fidelidade e sem taxa de implementação"],
     useCases: [
-      { title: "Lojas e varejo", text: "Venda e emita a NFC-e no mesmo equipamento, sem retrabalho." },
+      { title: "Lojas e varejo", text: "Venda e emita a NFC-e no celular ou na maquininha, sem retrabalho." },
       { title: "Mercados e minimercados", text: "Agilize o atendimento no balcão com PDV e cupom fiscal integrados." },
       { title: "Restaurantes e balcão", text: "Confira a compatibilidade fiscal e do equipamento antes de contratar." }
     ]
@@ -293,10 +294,10 @@ function SolutionPage() {
               <h1 className="max-w-3xl font-display text-4xl font-bold leading-[1.08] tracking-tight md:text-6xl">{page.h1}</h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">{page.intro}</p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/planos" className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/15 transition hover:-translate-y-0.5 hover:opacity-90">
-                  Começar agora <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link to="/planos" className="inline-flex items-center rounded-full border border-border bg-background/70 px-6 py-3.5 font-semibold transition hover:bg-muted">Ver condições</Link>
+                <a href={whatsappForSolution(page.slug)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/15 transition hover:-translate-y-0.5 hover:opacity-90">
+                  Começar pelo WhatsApp <ArrowRight className="h-4 w-4" />
+                </a>
+                <Link to="/planos" className="inline-flex items-center rounded-full border border-border bg-background/70 px-6 py-3.5 font-semibold transition hover:bg-muted">Ver planos e preços</Link>
                 {page.slug === "nfse" && (
                   <a href="https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20confirmar%20se%20o%20EmitaGo%20atende%20meu%20munic%C3%ADpio%20para%20emitir%20NFS-e." target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-full border border-primary/30 bg-primary/5 px-6 py-3.5 font-semibold text-primary transition hover:bg-primary/10">
                     Consultar meu município
@@ -308,7 +309,7 @@ function SolutionPage() {
                   </Link>
                 )}
               </div>
-              <p className="mt-4 text-xs leading-relaxed text-muted-foreground">Consulte a configuração fiscal e a disponibilidade da operação para o seu CNPJ antes de emitir.</p>
+              <p className="mt-4 text-xs leading-relaxed text-muted-foreground">R$ 60/CNPJ/mês, pré-pago e sem fidelidade. A gente cadastra sua empresa e você só emite — suporte humano das 07h à meia-noite.</p>
             </div>
             <div className="relative">
               <div className="absolute -inset-5 rounded-[2rem] bg-primary/10 blur-2xl" aria-hidden="true" />
@@ -342,7 +343,7 @@ function SolutionPage() {
             <p className="text-xs font-semibold uppercase tracking-wider text-background/60">Precisa confirmar sua operação?</p>
             <h2 className="mt-3 font-display text-2xl font-bold">Veja se o EmitaGo atende seu negócio.</h2>
             <p className="mt-3 text-sm leading-relaxed text-background/70">Confirme requisitos fiscais, município ou configuração antes de começar.</p>
-            <Link to="/planos" className="mt-6 inline-flex items-center gap-2 rounded-full bg-background px-5 py-3 text-sm font-semibold text-foreground hover:opacity-90">Ver planos <ArrowRight className="h-4 w-4" /></Link>
+            <a href={whatsappForSolution(page.slug)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-background px-5 py-3 text-sm font-semibold text-foreground hover:opacity-90">Falar no WhatsApp <ArrowRight className="h-4 w-4" /></a>
           </aside>
         </section>
 
@@ -466,7 +467,7 @@ function SolutionPage() {
                 <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold md:text-4xl">Organize sua emissão fiscal sem complicar a rotina.</h2>
                 <p className="mt-4 max-w-2xl text-sm leading-relaxed text-background/70">R$ 60,00 por CNPJ/mês para até 5 CNPJs ou R$ 40,00 por CNPJ/mês acima de 5. Pré-pago, sem fidelidade e sem cobrança nos meses sem ativação.</p>
               </div>
-              <Link to="/planos" className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-4 font-semibold text-foreground transition hover:opacity-90">Conhecer o EmitaGo <ArrowRight className="h-4 w-4" /></Link>
+              <a href={whatsappForSolution(page.slug)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-7 py-4 font-semibold text-foreground transition hover:opacity-90">Começar pelo WhatsApp <ArrowRight className="h-4 w-4" /></a>
             </div>
           </div>
         </section>
