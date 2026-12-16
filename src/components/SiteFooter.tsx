@@ -1,9 +1,11 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { openCookiePreferences } from "@/components/CookieConsent";
 import { WHATSAPP_URL } from "@/lib/whatsapp";
 
 export function SiteFooter() {
+  const { pathname } = useLocation();
+  const isHome = pathname === "/";
   return (
     <footer className="relative mt-16 border-t border-white/10 bg-[#17152b]">
       <div
@@ -27,6 +29,15 @@ export function SiteFooter() {
           >
             Conhecer os planos <ArrowUpRight className="w-4 h-4" />
           </a>
+          {!isHome && (
+            <p className="mt-4 text-sm leading-relaxed text-white/85 max-w-lg">
+              Prefere resolver na hora?{" "}
+              <a href="https://manual.emitago.com.br/" target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline underline-offset-4 hover:text-white/85 transition">
+                Manual EmitaGo com assistente
+              </a>{" "}
+              — 26 aulas passo a passo e ajuda no erro da nota, com as telas de onde ajustar. Suporte humano continua das 07h às 00h, sem chatbot.
+            </p>
+          )}
           <a
             href="mailto:contato@emitago.com.br"
             className="mt-3 flex items-center gap-2 text-sm text-white/85 hover:text-white transition"
@@ -59,6 +70,9 @@ export function SiteFooter() {
             <li><Link to="/ferramentas/aliquota-simples-nacional" className="hover:text-white transition">Alíquota do Simples Nacional</Link></li>
             <li><Link to="/ferramentas/validador-cpf-cnpj" className="hover:text-white transition">Validador de CPF e CNPJ</Link></li>
             <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
+            {!isHome && (
+              <li><a href="https://manual.emitago.com.br/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">Manual EmitaGo</a></li>
+            )}
           </ul>
         </div>
 
