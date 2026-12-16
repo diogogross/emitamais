@@ -45,6 +45,7 @@ export function SiteFooter() {
             <li><Link to="/para-contadores" className="hover:text-white transition">Para contadores</Link></li>
             <li><Link to="/para-mei" className="hover:text-white transition">Para MEI</Link></li>
             <li><Link to="/certificado-digital" className="hover:text-white transition">Certificado Digital</Link></li>
+            <li><Link to="/ferramentas" className="hover:text-white transition">Ferramentas fiscais gratuitas</Link></li>
             <li><Link to="/ferramentas/consulta-cnpj" className="hover:text-white transition">Consulta de CNPJ e SINTEGRA</Link></li>
             <li><Link to="/ferramentas/consulta-codigos" className="hover:text-white transition">Consulta de códigos fiscais</Link></li>
             <li><Link to="/ferramentas/validador-chave-acesso" className="hover:text-white transition">Validador de chave de acesso</Link></li>

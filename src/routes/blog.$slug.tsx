@@ -10,9 +10,6 @@ import {
 } from "lucide-react";
 import { blogPosts, getPostBySlug, type BlogSection } from "@/lib/blog-posts";
 
-const WHATSAPP_URL =
-  "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20o%20EmitaGo.";
-
 const RELATED_POST_SLUGS: Record<string, string[]> = {
   "nfe-passo-a-passo": ["como-emitir-nfe-passo-a-passo-2027", "nfe-ibs-cbs-novos-campos-2027", "rejeicao-nfe-como-identificar-e-corrigir"],
   "como-emitir-nfe-passo-a-passo-2027": ["nfe-passo-a-passo", "como-emitir-nota-fiscal-simples-nacional-2027", "nfe-ibs-cbs-novos-campos-2027"],
@@ -336,6 +333,40 @@ function ArticlePage() {
               ? { href: "/certificado-digital", label: "Conheça o Certificado Digital A1", description: "Veja as opções de certificado digital para CPF e CNPJ e confira as condições de emissão online." }
               : null;
 
+  // Ferramenta gratuita contextual: o artigo informativo entrega uma
+  // utilidade imediata (sem cadastro) em vez de só pedir o clique comercial.
+  const toolCta = /teto|mei/.test(slug)
+    ? { href: "/ferramentas/teto-mei", label: "Calcule quanto falta para o teto do MEI", description: "Ferramenta gratuita, sem cadastro: informe quanto já faturou e veja o limite de 2027 e o risco de desenquadramento." }
+    : /cfop/.test(slug)
+      ? { href: "/ferramentas/consulta-cfop", label: "Consulte o CFOP certo da operação", description: "Ferramenta gratuita, sem cadastro: busque por código ou pela operação antes de transmitir a nota." }
+      : /xml/.test(slug)
+        ? { href: "/ferramentas/leitor-xml-nfe", label: "Abra o XML da NF-e organizado", description: "Ferramenta gratuita, sem cadastro: veja os dados da nota sem abrir o arquivo bruto." }
+        : /cancelamento|multa/.test(slug)
+          ? { href: "/ferramentas/multa-cancelamento-nota", label: "Simule a multa por cancelar nota em 2027", description: "Ferramenta gratuita, sem cadastro: veja os percentuais e os prazos antes de cancelar." }
+          : /ibs|cbs|reforma/.test(slug)
+            ? { href: "/ferramentas/calculadora-ibs-cbs", label: "Simule IBS e CBS na sua operação", description: "Ferramenta gratuita, sem cadastro: estime o imposto da reforma tributária no seu valor de venda." }
+            : /simples|pgdas|aliquota/.test(slug)
+              ? { href: "/ferramentas/aliquota-simples-nacional", label: "Calcule a alíquota efetiva do Simples", description: "Ferramenta gratuita, sem cadastro: alíquota efetiva e DAS estimado por anexo." }
+              : /chave/.test(slug)
+                ? { href: "/ferramentas/validador-chave-acesso", label: "Valide a chave de acesso da nota", description: "Ferramenta gratuita, sem cadastro: confira os 44 dígitos da NF-e, NFC-e e CT-e." }
+                : /cnpj|sintegra/.test(slug)
+                  ? { href: "/ferramentas/consulta-cnpj", label: "Consulte CNPJ e inscrição estadual", description: "Ferramenta gratuita, sem cadastro: confira os dados do cliente antes de emitir." }
+                  : /ncm|nbs|codigo/.test(slug)
+                    ? { href: "/ferramentas/consulta-codigos", label: "Consulte códigos fiscais (NCM, NBS, LC 116)", description: "Ferramenta gratuita, sem cadastro: encontre o código certo pelo nome que você usa no dia a dia." }
+                    : /recibo|ordem-de-servico/.test(slug)
+                      ? { href: "/ferramentas/recibo-ordem-servico", label: "Gere recibo e ordem de serviço em PDF", description: "Ferramenta gratuita, sem cadastro: documento pronto em A4 para enviar ao cliente." }
+                      : /pix/.test(slug)
+                        ? { href: "/ferramentas/gerador-qr-code-pix", label: "Gere QR Code Pix grátis", description: "Ferramenta gratuita, sem cadastro: Pix copia e cola com ou sem valor." }
+                        : { href: "/ferramentas", label: "Use as ferramentas fiscais gratuitas", description: "12 ferramentas gratuitas e sem cadastro: teto do MEI, consulta de CNPJ e CFOP, validadores, leitor de XML e calculadoras." };
+
+  // Mensagem de WhatsApp identificando a origem (artigo) e o segmento,
+  // para medir qual conteúdo vira conversa — não só clique.
+  const whatsappUrl = `https://wa.me/5554991193146?text=${encodeURIComponent(
+    /contador|parceria|assessoria/.test(slug)
+      ? `Olá, sou contador/assessoria, li o artigo "${post.title}" no blog e quero conhecer a parceria white-label do EmitaGo.`
+      : `Olá, li o artigo "${post.title}" no blog e quero emitir minhas notas com o EmitaGo.`,
+  )}`;
+
   return (
     <div className="min-h-screen text-foreground overflow-x-hidden" style={{ background: "var(--gradient-hero)" }}>
       {/* NAV */}
@@ -388,7 +419,7 @@ function ArticlePage() {
             {post.content.map((section: BlogSection, i: number) => (
               <div key={i}>
                 <SectionRenderer section={section} />
-                {i === midIndex && <MidArticleCta />}
+                {i === midIndex && <MidArticleCta whatsappUrl={whatsappUrl} />}
               </div>
             ))}
           </div>
@@ -409,6 +440,20 @@ function ArticlePage() {
             </div>
           </section>
         )}
+
+        <section className="max-w-3xl mx-auto px-6 pb-16" aria-label="Ferramenta gratuita relacionada">
+          <div className="rounded-2xl border border-[#cdeeda] bg-[#f2fbf6] p-6 md:p-8">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#0a7a4b]">Ferramenta gratuita</p>
+            <h2 className="mt-2 font-display text-2xl font-bold text-[#17152b]">{toolCta.label}</h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#45445a]">{toolCta.description}</p>
+            <a
+              href={toolCta.href}
+              className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#0a7a4b] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#08653e]"
+            >
+              Usar grátis <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+        </section>
       </section>
 
       {/* CTA */}
@@ -432,7 +477,7 @@ function ArticlePage() {
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <a
-              href={WHATSAPP_URL}
+              href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full px-7 py-4 font-semibold text-accent-foreground hover:scale-[1.02] transition"
@@ -441,7 +486,7 @@ function ArticlePage() {
               Começar agora <ArrowUpRight className="w-4 h-4" />
             </a>
             <a
-              href={WHATSAPP_URL}
+              href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full border border-white/15 px-7 py-4 font-medium hover:bg-white/5 transition"
@@ -492,7 +537,7 @@ function ArticlePage() {
   );
 }
 
-function MidArticleCta() {
+function MidArticleCta({ whatsappUrl }: { whatsappUrl: string }) {
   return (
     <aside className="my-10 overflow-hidden rounded-2xl bg-[#17152b] shadow-[0_16px_40px_-16px_rgba(23,21,43,0.6)]">
       <div className="h-1.5 bg-[#E85A2C]" aria-hidden="true" />
@@ -525,7 +570,7 @@ function MidArticleCta() {
         </p>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <a
-            href={WHATSAPP_URL}
+            href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-[#E85A2C] px-6 py-3 text-sm font-semibold text-white hover:scale-[1.02] transition"
