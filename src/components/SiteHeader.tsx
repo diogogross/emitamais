@@ -23,6 +23,7 @@ const docTypes = [
 ];
 
 const tools = [
+  { name: "Todas as ferramentas gratuitas", to: "/ferramentas", desc: "12 ferramentas fiscais grátis, sem cadastro" },
   { name: "Consulta de CNPJ e SINTEGRA", to: "/ferramentas/consulta-cnpj", desc: "Inscrição estadual, endereço e validador em lote" },
   { name: "Consulta de códigos fiscais", to: "/ferramentas/consulta-codigos", desc: "NBS, NCM, LC 116, cIndOp e cClassTrib" },
   { name: "Validador de chave de acesso", to: "/ferramentas/validador-chave-acesso", desc: "Confira os 44 dígitos da NF-e, NFC-e e CT-e" },

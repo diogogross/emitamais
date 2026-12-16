@@ -27,6 +27,10 @@ O EmitaGo reúne emissão de NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e, NFP-e e r
 
 - [Certificado Digital A1](/certificado-digital): certificado para pessoa física ou jurídica, vendido separadamente do sistema emissor. Consulte condições, validação de identidade e compatibilidade antes da compra.
 
+## Ferramentas gratuitas
+
+- [Ferramentas fiscais gratuitas](/ferramentas): 12 ferramentas sem cadastro — teto do MEI, consulta de CNPJ/CFOP/códigos fiscais, validador de chave de acesso e CPF/CNPJ, leitor de XML, gerador de Pix e recibo, calculadora IBS/CBS, alíquota do Simples Nacional e simulador de multa de cancelamento.
+
 ## Conteúdo e orientação
 
 - [Blog Fiscal](/blog): guias sobre NF-e, NFC-e, NFS-e, CT-e, MDF-e, CIOT, certificado digital e Reforma Tributária.

@@ -21,6 +21,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
+import { Route as FerramentasIndexRouteImport } from './routes/ferramentas.index'
 import { Route as FerramentasAliquotaSimplesNacionalRouteImport } from './routes/ferramentas.aliquota-simples-nacional'
 import { Route as FerramentasCalculadoraIbsCbsRouteImport } from './routes/ferramentas.calculadora-ibs-cbs'
 import { Route as FerramentasConsultaCfopRouteImport } from './routes/ferramentas.consulta-cfop'
@@ -95,6 +96,11 @@ const ComparativoEmitagoVsBlingRoute =
 const ComparativoEmitagoVsIobRoute = ComparativoEmitagoVsIobRouteImport.update({
   id: '/comparativo/emitago-vs-iob',
   path: '/comparativo/emitago-vs-iob',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FerramentasIndexRoute = FerramentasIndexRouteImport.update({
+  id: '/ferramentas/',
+  path: '/ferramentas/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FerramentasAliquotaSimplesNacionalRoute =
@@ -197,6 +203,7 @@ export interface FileRoutesByFullPath {
   '/ferramentas/validador-cpf-cnpj': typeof FerramentasValidadorCpfCnpjRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
+  '/ferramentas/': typeof FerramentasIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -224,6 +231,7 @@ export interface FileRoutesByTo {
   '/ferramentas/validador-cpf-cnpj': typeof FerramentasValidadorCpfCnpjRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog': typeof BlogIndexRoute
+  '/ferramentas': typeof FerramentasIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -252,6 +260,7 @@ export interface FileRoutesById {
   '/ferramentas/validador-cpf-cnpj': typeof FerramentasValidadorCpfCnpjRoute
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
+  '/ferramentas/': typeof FerramentasIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -281,6 +290,7 @@ export interface FileRouteTypes {
     | '/ferramentas/validador-cpf-cnpj'
     | '/solucoes/$slug'
     | '/blog/'
+    | '/ferramentas/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -308,6 +318,7 @@ export interface FileRouteTypes {
     | '/ferramentas/validador-cpf-cnpj'
     | '/solucoes/$slug'
     | '/blog'
+    | '/ferramentas'
   id:
     | '__root__'
     | '/'
@@ -335,6 +346,7 @@ export interface FileRouteTypes {
     | '/ferramentas/validador-cpf-cnpj'
     | '/solucoes/$slug'
     | '/blog/'
+    | '/ferramentas/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -363,6 +375,7 @@ export interface RootRouteChildren {
   FerramentasValidadorCpfCnpjRoute: typeof FerramentasValidadorCpfCnpjRoute
   SolucoesSlugRoute: typeof SolucoesSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
+  FerramentasIndexRoute: typeof FerramentasIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -449,6 +462,13 @@ declare module '@tanstack/react-router' {
       path: '/comparativo/emitago-vs-iob'
       fullPath: '/comparativo/emitago-vs-iob'
       preLoaderRoute: typeof ComparativoEmitagoVsIobRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ferramentas/': {
+      id: '/ferramentas/'
+      path: '/ferramentas'
+      fullPath: '/ferramentas/'
+      preLoaderRoute: typeof FerramentasIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ferramentas/aliquota-simples-nacional': {
@@ -573,6 +593,7 @@ const rootRouteChildren: RootRouteChildren = {
   FerramentasValidadorCpfCnpjRoute: FerramentasValidadorCpfCnpjRoute,
   SolucoesSlugRoute: SolucoesSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
+  FerramentasIndexRoute: FerramentasIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
