@@ -4,6 +4,11 @@
       "source": "/blog/ciot-para-todos-2026",
       "destination": "/blog/ciot-para-todos-2026-o-que-mudou",
       "permanent": true
+    },
+    {
+      "source": "/blog/revocacao-certificado",
+      "destination": "/blog/revogacao-certificado",
+      "permanent": true
     }
   ]
 }
