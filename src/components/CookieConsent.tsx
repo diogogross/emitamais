@@ -19,6 +19,20 @@ function loadPrefs(): Prefs | null {
   }
 }
 
+// Diogo 17/12: qualquer decisão no banner de cookies (aceitar, recusar
+// ou fechar) dispara também o convite de inscrição do OneSignal.
+function triggerOneSignalPrompt() {
+  if (typeof window === "undefined") return;
+  const w = window as unknown as { OneSignalDeferred?: Array<(os: any) => void> };
+  w.OneSignalDeferred = w.OneSignalDeferred || [];
+  w.OneSignalDeferred.push(async (OneSignal: any) => {
+    try {
+      if (OneSignal?.Notifications?.permission) return;
+      await OneSignal?.Slidedown?.promptPush?.();
+    } catch {}
+  });
+}
+
 function savePrefs(p: Prefs) {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(p));
@@ -63,6 +77,7 @@ export function CookieConsent() {
     setPrefs(p);
     setOpen(false);
     setShowPrefs(false);
+    triggerOneSignalPrompt();
   };
   const rejectAll = () => {
     const p: Prefs = { necessary: true, analytics: false, marketing: false };
@@ -70,11 +85,13 @@ export function CookieConsent() {
     setPrefs(p);
     setOpen(false);
     setShowPrefs(false);
+    triggerOneSignalPrompt();
   };
   const saveChoice = () => {
     savePrefs(prefs);
     setOpen(false);
     setShowPrefs(false);
+    triggerOneSignalPrompt();
   };
 
   if (!open) return null;
