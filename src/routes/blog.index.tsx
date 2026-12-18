@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, Clock, MessageCircle, Search, ShieldCheck, UserRound } from "lucide-react";
+import { ArrowRight, Clock, MessageCircle, Search } from "lucide-react";
 import { blogPosts, type BlogPost } from "@/lib/blog-posts";
+import { fetchPosts, fetchServices, portalConfigured, type CommunityPost, type Service } from "@/lib/portal-supabase";
 import imgNfe from "@/assets/blog/nfe-guia.jpg";
 import imgNfce from "@/assets/blog/nfce-varejo.jpg";
 import imgCte from "@/assets/blog/cte-transporte.jpg";
@@ -71,12 +72,11 @@ const months: Record<string, number> = { Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul
 const stamp = (p: BlogPost) => { const [d,m,y] = p.date.split(" "); return new Date(+y, months[m] ?? 0, +d).getTime(); };
 const sorted = [...blogPosts].sort((a,b) => stamp(b)-stamp(a));
 
-type Question = { id: string; name: string; city: string; editorial: string; title: string; body: string; createdAt: string; status: "published"|"pending"; answers: number };
+type Question = { id: string; name: string; city: string; editorial: string; title: string; body: string };
 const seed: Question[] = [
-  { id:"seed-1", name:"Redação EmitaGo", city:"Comunidade", editorial:"NFS-e", title:"Psicólogo precisa emitir nota para todo atendimento?", body:"Veja o guia da profissão e conte como você emite hoje.", createdAt:"", status:"published", answers:0 },
-  { id:"seed-2", name:"Redação EmitaGo", city:"Comunidade", editorial:"CT-e", title:"Rejeição 684 no MDF-e: onde entra o CIOT?", body:"Dúvida frequente de transportador e contador.", createdAt:"", status:"published", answers:0 },
+  { id:"seed-1", name:"Redação EmitaGo", city:"Comunidade", editorial:"NFS-e", title:"Psicólogo precisa emitir nota para todo atendimento?", body:"Veja o guia da profissão e conte como você emite hoje.",  },
+  { id:"seed-2", name:"Redação EmitaGo", city:"Comunidade", editorial:"CT-e", title:"Rejeição 684 no MDF-e: onde entra o CIOT?", body:"Dúvida frequente de transportador e contador.",  },
 ];
-const blocked = /(https?:\/\/|www\.|\b\d{2}\.?\d{3}\.?\d{3}\/?\d{4}-?\d{2}\b|\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b|whatsapp|pix)/i;
 
 function PortalPage() {
   const [editorial, setEditorial] = useState<Editorial>("Últimas");
@@ -94,10 +94,10 @@ function PortalPage() {
       <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-5 sm:px-6">
         <Link to="/blog" className="shrink-0"><span className="block text-3xl font-black tracking-tight">Emita<span className="text-emerald-400">Go</span></span><span className="text-xs font-bold uppercase tracking-[.25em] text-slate-300">Notícias Fiscais</span></Link>
         <label className="ml-auto hidden w-full max-w-md items-center gap-2 rounded-full bg-white px-4 py-2.5 text-slate-700 md:flex"><Search className="h-5 w-5"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar notícia, documento ou profissão" className="w-full bg-transparent text-sm outline-none"/></label>
-        <a href="#comunidade" className="ml-auto shrink-0 rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-black text-[#071b3a] md:ml-0">Entrar na comunidade</a>
+        <Link to="/blog/painel" className="ml-auto shrink-0 rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-black text-[#071b3a] md:ml-0">Entrar</Link>
       </div>
       <nav className="border-t border-white/15"><div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
-        {editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
+        <Link to="/blog/servicos" className="whitespace-nowrap bg-emerald-500 px-3 py-3 text-sm font-black text-[#071b3a]">Serviços</Link>{editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
       </div></nav>
     </div>
 
@@ -117,7 +117,7 @@ function PortalPage() {
         </aside>
       </section>
 
-      <Community/>
+      <Community/><ServicesPreview/>
 
       <section className="py-10"><div className="flex items-end justify-between gap-4"><h2 className="text-3xl font-black">{editorial==="Últimas"?"Últimas notícias fiscais":editorial}</h2><span className="text-sm text-slate-500">{visible.length} matérias</span></div>
         {rest.length ? <div className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">{rest.slice(0,18).map(p=><Card key={p.slug} p={p}/>)}</div>
@@ -143,42 +143,40 @@ function Card({p,compact=false}:{p:BlogPost;compact?:boolean}){return <Link to="
   {!compact&&<p className="mt-2 line-clamp-3 text-slate-600">{p.excerpt}</p>}<Meta p={p}/></Link>}
 
 function Community(){
-  const [questions,setQuestions]=useState<Question[]>(seed);
-  const [user,setUser]=useState<{name:string;email:string;city:string}|null>(null);
-  const [form,setForm]=useState({name:"",email:"",city:"",editorial:"NFS-e",title:"",body:""});
-  const [msg,setMsg]=useState("");
-  useEffect(()=>{try{const q=JSON.parse(localStorage.getItem("emitago-community-questions")||"[]");const u=JSON.parse(localStorage.getItem("emitago-community-user")||"null");if(Array.isArray(q))setQuestions([...q,...seed]);if(u)setUser(u)}catch{}},[]);
-  const submit=(e:React.FormEvent)=>{e.preventDefault();
-    const name=user?.name||form.name.trim(), email=user?.email||form.email.trim(), city=user?.city||form.city.trim();
-    if(!name||!email.includes("@")||form.title.trim().length<12||form.body.trim().length<20){setMsg("Preencha nome, e-mail, título e detalhe a dúvida.");return}
-    const pending=blocked.test(`${form.title} ${form.body}`);
-    const q:Question={id:crypto.randomUUID(),name,city:city||"Brasil",editorial:form.editorial,title:form.title.trim(),body:form.body.trim(),createdAt:new Date().toISOString(),status:pending?"pending":"published",answers:0};
-    const mine=questions.filter(x=>!x.id.startsWith("seed-")); const next=[q,...mine];
-    localStorage.setItem("emitago-community-questions",JSON.stringify(next));
-    localStorage.setItem("emitago-community-user",JSON.stringify({name,email,city}));
-    setUser({name,email,city}); setQuestions([...next,...seed]);
-    setForm({...form,title:"",body:""});
-    setMsg(pending?"Dúvida enviada para moderação: removemos links e dados pessoais antes de publicar.":"Publicado! Sua dúvida já aparece aqui na página principal do portal.");
-  };
+  const [posts,setPosts]=useState<CommunityPost[]>([]);
+  useEffect(()=>{fetchPosts().then(setPosts).catch(()=>{})},[]);
+  const shown = posts.length ? posts.slice(0,6).map(q=>({id:q.id,href:`/blog/comunidade/${q.id}`,cat:q.category,city:[q.city,q.uf].filter(Boolean).join("/"),title:q.title,body:q.body,author:q.author_name,img:q.image_url}))
+    : seed.map(q=>({id:q.id,href:"/blog/painel",cat:q.editorial,city:q.city,title:q.title,body:q.body,author:q.name,img:undefined as string|undefined}));
   return <section id="comunidade" className="border-b py-10">
-    <div className="flex flex-wrap items-end justify-between gap-3"><div><p className="text-sm font-black uppercase tracking-widest text-emerald-700">Comunidade</p><h2 className="text-3xl font-black">Contadores e empresas perguntam</h2><p className="mt-1 text-slate-600">Postou, aparece direto na página principal. Moderação automática segura link, documento e dado pessoal.</p></div>
-    {user&&<p className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-4 py-2 font-bold text-emerald-800"><UserRound className="h-4 w-4"/> {user.name}</p>}</div>
-    <div className="mt-6 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
-      <div className="divide-y border-y">{questions.filter(q=>q.status==="published").slice(0,6).map(q=><article key={q.id} className="py-5">
-        <p className="text-xs font-black uppercase tracking-widest text-emerald-700">{q.editorial} · {q.city}</p>
-        <h3 className="mt-1 text-2xl font-black leading-tight">{q.title}</h3><p className="mt-2 text-slate-600">{q.body}</p>
-        <p className="mt-3 flex items-center gap-2 text-sm font-semibold text-slate-500"><MessageCircle className="h-4 w-4"/> {q.answers} respostas · {q.name}</p></article>)}</div>
-      <form onSubmit={submit} className="h-fit bg-slate-100 p-5">
-        <h3 className="flex items-center gap-2 text-xl font-black"><ShieldCheck className="h-5 w-5 text-emerald-700"/> {user?"Nova dúvida":"Entrar e postar dúvida"}</h3>
-        {!user&&<><input required value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="Seu nome ou escritório" className="mt-4 w-full border bg-white px-3 py-2.5"/>
-        <input required type="email" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} placeholder="Seu e-mail" className="mt-3 w-full border bg-white px-3 py-2.5"/>
-        <input value={form.city} onChange={e=>setForm({...form,city:e.target.value})} placeholder="Cidade/UF" className="mt-3 w-full border bg-white px-3 py-2.5"/></>}
-        <select value={form.editorial} onChange={e=>setForm({...form,editorial:e.target.value})} className="mt-3 w-full border bg-white px-3 py-2.5">{editorias.slice(1).map(e=><option key={e}>{e}</option>)}</select>
-        <input required value={form.title} onChange={e=>setForm({...form,title:e.target.value})} placeholder="Qual é a dúvida?" className="mt-3 w-full border bg-white px-3 py-2.5"/>
-        <textarea required value={form.body} onChange={e=>setForm({...form,body:e.target.value})} placeholder="Conte o caso, sem CNPJ, CPF, telefone ou dados de cliente." rows={4} className="mt-3 w-full border bg-white px-3 py-2.5"/>
-        <button className="mt-4 w-full bg-[#071b3a] px-4 py-3 font-black text-white">Publicar na página principal</button>
-        {msg&&<p className="mt-3 text-sm font-semibold text-emerald-800">{msg}</p>}
-      </form>
+    <div className="flex flex-wrap items-end justify-between gap-3"><div>
+      <p className="text-sm font-black uppercase tracking-widest text-emerald-700">Comunidade</p>
+      <h2 className="text-3xl font-black">Contadores e empresas postam aqui</h2>
+      <p className="mt-1 text-slate-600">Postou no painel, aparece direto nesta página principal, na categoria escolhida.</p></div>
+      <Link to="/blog/painel" className="rounded-full bg-[#071b3a] px-5 py-3 font-black text-white">Entrar e postar</Link></div>
+    <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {shown.map(q=><a key={q.id} href={q.href} className="group border">
+        {q.img && <img src={q.img} alt="" loading="lazy" className="aspect-[16/9] w-full object-cover"/>}
+        <div className="p-5"><p className="text-xs font-black uppercase tracking-widest text-emerald-700">{q.cat} · {q.city}</p>
+        <h3 className="mt-1 text-xl font-black leading-tight group-hover:text-[#0b3d91]">{q.title}</h3>
+        <p className="mt-2 line-clamp-3 text-slate-600">{q.body}</p>
+        <p className="mt-3 flex items-center gap-2 text-sm font-semibold text-slate-500"><MessageCircle className="h-4 w-4"/> {q.author}</p></div></a>)}
     </div>
+    {!portalConfigured && <p className="mt-4 text-sm font-semibold text-slate-500">Login da comunidade em configuração final.</p>}
+  </section>;
+}
+function ServicesPreview(){
+  const [items,setItems]=useState<Service[]>([]);
+  useEffect(()=>{fetchServices().then(r=>setItems(r.slice(0,3))).catch(()=>{})},[]);
+  return <section className="border-b py-10">
+    <div className="flex flex-wrap items-end justify-between gap-3"><div>
+      <p className="text-sm font-black uppercase tracking-widest text-emerald-700">Serviços</p>
+      <h2 className="text-3xl font-black">Precisa de contador? Busque por estado e cidade</h2></div>
+      <Link to="/blog/servicos" className="font-bold text-[#0b3d91]">Ver todos os serviços <ArrowRight className="inline h-4 w-4"/></Link></div>
+    {items.length ? <div className="mt-6 grid gap-6 md:grid-cols-3">{items.map(v=><article key={v.id} className="border p-5">
+      {v.is_partner && <p className="text-xs font-black uppercase text-emerald-700">Parceiro EmitaGo</p>}
+      <h3 className="text-xl font-black">{v.office}</h3><p className="font-bold text-slate-700">{v.title}</p>
+      <p className="mt-1 text-sm text-slate-500">{v.city}/{v.uf} · {v.specialties}</p>
+      <Link to="/blog/servicos" className="mt-4 inline-block bg-emerald-500 px-4 py-2 font-black text-[#071b3a]">Pedir contato</Link></article>)}</div>
+    : <p className="mt-4 text-slate-600">Contador: <Link to="/blog/painel" className="font-bold text-[#0b3d91]">crie seu card grátis</Link> e apareça aqui para quem procura serviço na sua cidade.</p>}
   </section>;
 }

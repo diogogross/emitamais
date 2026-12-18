@@ -19,7 +19,9 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as BlogPainelRouteImport } from './routes/blog.painel'
 import { Route as BlogProfissoesRouteImport } from './routes/blog.profissoes'
+import { Route as BlogServicosRouteImport } from './routes/blog.servicos'
 import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
 import { Route as FerramentasIndexRouteImport } from './routes/ferramentas.index'
@@ -36,6 +38,7 @@ import { Route as FerramentasTetoMeiRouteImport } from './routes/ferramentas.tet
 import { Route as FerramentasValidadorChaveAcessoRouteImport } from './routes/ferramentas.validador-chave-acesso'
 import { Route as FerramentasValidadorCpfCnpjRouteImport } from './routes/ferramentas.validador-cpf-cnpj'
 import { Route as SolucoesSlugRouteImport } from './routes/solucoes.$slug'
+import { Route as BlogComunidadeIdRouteImport } from './routes/blog.comunidade.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -88,9 +91,19 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogPainelRoute = BlogPainelRouteImport.update({
+  id: '/blog/painel',
+  path: '/blog/painel',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogProfissoesRoute = BlogProfissoesRouteImport.update({
   id: '/blog/profissoes',
   path: '/blog/profissoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogServicosRoute = BlogServicosRouteImport.update({
+  id: '/blog/servicos',
+  path: '/blog/servicos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ComparativoEmitagoVsBlingRoute =
@@ -182,6 +195,11 @@ const SolucoesSlugRoute = SolucoesSlugRouteImport.update({
   path: '/solucoes/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogComunidadeIdRoute = BlogComunidadeIdRouteImport.update({
+  id: '/blog/comunidade/$id',
+  path: '/blog/comunidade/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -193,7 +211,9 @@ export interface FileRoutesByFullPath {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
+  '/blog/servicos': typeof BlogServicosRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -211,6 +231,7 @@ export interface FileRoutesByFullPath {
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/ferramentas/': typeof FerramentasIndexRoute
+  '/blog/comunidade/$id': typeof BlogComunidadeIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -222,7 +243,9 @@ export interface FileRoutesByTo {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
+  '/blog/servicos': typeof BlogServicosRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -240,6 +263,7 @@ export interface FileRoutesByTo {
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog': typeof BlogIndexRoute
   '/ferramentas': typeof FerramentasIndexRoute
+  '/blog/comunidade/$id': typeof BlogComunidadeIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -252,7 +276,9 @@ export interface FileRoutesById {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
+  '/blog/servicos': typeof BlogServicosRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -270,6 +296,7 @@ export interface FileRoutesById {
   '/solucoes/$slug': typeof SolucoesSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/ferramentas/': typeof FerramentasIndexRoute
+  '/blog/comunidade/$id': typeof BlogComunidadeIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -283,7 +310,9 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/painel'
     | '/blog/profissoes'
+    | '/blog/servicos'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -301,6 +330,7 @@ export interface FileRouteTypes {
     | '/solucoes/$slug'
     | '/blog/'
     | '/ferramentas/'
+    | '/blog/comunidade/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -312,7 +342,9 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/painel'
     | '/blog/profissoes'
+    | '/blog/servicos'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -330,6 +362,7 @@ export interface FileRouteTypes {
     | '/solucoes/$slug'
     | '/blog'
     | '/ferramentas'
+    | '/blog/comunidade/$id'
   id:
     | '__root__'
     | '/'
@@ -341,7 +374,9 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/painel'
     | '/blog/profissoes'
+    | '/blog/servicos'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -359,6 +394,7 @@ export interface FileRouteTypes {
     | '/solucoes/$slug'
     | '/blog/'
     | '/ferramentas/'
+    | '/blog/comunidade/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -371,7 +407,9 @@ export interface RootRouteChildren {
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  BlogPainelRoute: typeof BlogPainelRoute
   BlogProfissoesRoute: typeof BlogProfissoesRoute
+  BlogServicosRoute: typeof BlogServicosRoute
   ComparativoEmitagoVsBlingRoute: typeof ComparativoEmitagoVsBlingRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
   FerramentasAliquotaSimplesNacionalRoute: typeof FerramentasAliquotaSimplesNacionalRoute
@@ -389,6 +427,7 @@ export interface RootRouteChildren {
   SolucoesSlugRoute: typeof SolucoesSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   FerramentasIndexRoute: typeof FerramentasIndexRoute
+  BlogComunidadeIdRoute: typeof BlogComunidadeIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -463,11 +502,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/painel': {
+      id: '/blog/painel'
+      path: '/blog/painel'
+      fullPath: '/blog/painel'
+      preLoaderRoute: typeof BlogPainelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/profissoes': {
       id: '/blog/profissoes'
       path: '/blog/profissoes'
       fullPath: '/blog/profissoes'
       preLoaderRoute: typeof BlogProfissoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/servicos': {
+      id: '/blog/servicos'
+      path: '/blog/servicos'
+      fullPath: '/blog/servicos'
+      preLoaderRoute: typeof BlogServicosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/comparativo/emitago-vs-bling': {
@@ -582,6 +635,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SolucoesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/comunidade/$id': {
+      id: '/blog/comunidade/$id'
+      path: '/blog/comunidade/$id'
+      fullPath: '/blog/comunidade/$id'
+      preLoaderRoute: typeof BlogComunidadeIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -596,7 +656,9 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
+  BlogPainelRoute: BlogPainelRoute,
   BlogProfissoesRoute: BlogProfissoesRoute,
+  BlogServicosRoute: BlogServicosRoute,
   ComparativoEmitagoVsBlingRoute: ComparativoEmitagoVsBlingRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
   FerramentasAliquotaSimplesNacionalRoute:
@@ -615,6 +677,7 @@ const rootRouteChildren: RootRouteChildren = {
   SolucoesSlugRoute: SolucoesSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   FerramentasIndexRoute: FerramentasIndexRoute,
+  BlogComunidadeIdRoute: BlogComunidadeIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
