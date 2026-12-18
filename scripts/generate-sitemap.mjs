@@ -140,7 +140,7 @@ function readExistingStaticUrls(xml) {
     }
 
     // The blog detail URLs are rebuilt from the source of truth below.
-    if (parsed.pathname.startsWith("/blog/") && parsed.pathname !== "/blog/profissoes") continue;
+    if (parsed.pathname.startsWith("/blog/") && !["/blog/profissoes", "/blog/servicos"].includes(parsed.pathname)) continue;
 
     const lastmod = block.match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
     urls.push({ location, lastmod });

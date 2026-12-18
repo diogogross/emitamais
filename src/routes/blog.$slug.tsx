@@ -9,6 +9,7 @@ import {
   User,
 } from "lucide-react";
 import { blogPosts, getPostBySlug, type BlogSection } from "@/lib/blog-posts";
+import { PortalComments } from "@/components/PortalComments";
 
 const RELATED_POST_SLUGS: Record<string, string[]> = {
   "nfe-passo-a-passo": ["como-emitir-nfe-passo-a-passo-2027", "nfe-ibs-cbs-novos-campos-2027", "rejeicao-nfe-como-identificar-e-corrigir"],
@@ -495,6 +496,10 @@ function ArticlePage() {
             </a>
           </div>
         </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-6 pb-16">
+        <PortalComments postRef={post.slug} dark />
       </section>
 
       {/* RELATED */}
