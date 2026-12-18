@@ -324,7 +324,7 @@ function ArticlePage() {
       : slug.includes("nfce")
         ? { href: "/solucoes/nfce", label: "Conheça a solução de NFC-e", description: "Veja os recursos de emissão de cupom fiscal e PDV para o varejo." }
         : /nfe|ibs-cbs|checklist-reforma|simples-nacional/.test(slug) && !/mdfe|manifesto|antt|piso-minimo|cte|ciot|transporte|rntrc|damdfe|seguro-carga/.test(slug)
-          ? { href: "/solucoes/nfe", label: "Conheça o emissor de NF-e — R$ 60/CNPJ/mês", description: "A gente cadastra sua empresa e você só emite: DANFE e XML organizados, pré-pago e sem fidelidade." }
+          ? { href: "/solucoes/nfe", label: "Sistema de emissão de NF-e — R$ 60/CNPJ/mês", description: "A gente cadastra sua empresa e você só emite: DANFE e XML organizados, pré-pago e sem fidelidade." }
           : /mdfe|manifesto|antt|piso-minimo/.test(slug)
             ? { href: "/solucoes/mdfe", label: "Conheça o emissor de MDF-e — R$ 60/CNPJ/mês", description: "Manifesto ilimitado no mês pago, com CT-e incluso e encerramento da viagem. CIOT a R$ 1,50 por emissão." }
             : /cte|ciot|transporte|rntrc|damdfe|seguro-carga/.test(slug)
