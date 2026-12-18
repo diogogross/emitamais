@@ -16,10 +16,10 @@ export const solutionPages: SolutionPage[] = [
   {
     slug: "nfe",
     title: "NFe — Nota Fiscal Eletrônica",
-    seoTitle: "Emissor de NF-e Online R$ 60/mês p/ MEI e Empresas | EmitaGo",
-    description: "Emissor de NF-e modelo 55 online por R$ 60/CNPJ/mês: a gente cadastra sua empresa, você só emite. DANFE e XML, pré-pago, sem fidelidade, suporte humano 07h–00h.",
-    h1: "Emissor de NF-e online para sua empresa",
-    intro: "Tenha um emissor de NF-e online para a rotina de venda de produtos da sua empresa. Emita Nota Fiscal Eletrônica modelo 55 pelo navegador, organize clientes, produtos e informações tributárias, transmita o documento à SEFAZ e mantenha DANFE e XML disponíveis para a operação e a contabilidade.",
+    seoTitle: "Sistema de Emissão de NF-e Online R$ 60/mês | EmitaGo",
+    description: "Sistema de emissão de NF-e online para MEI e empresas: nota fiscal eletrônica modelo 55 por R$ 60/CNPJ/mês, DANFE e XML, pré-pago, sem fidelidade, suporte humano 07h–00h.",
+    h1: "Sistema de emissão de NF-e online para MEI e empresas",
+    intro: "O EmitaGo é um sistema de emissão de NF-e online para MEI, pequenas empresas e contadores: a gente cadastra sua empresa e você só emite, sem instalar programa. Tenha um emissor de NF-e online para a rotina de venda de produtos da sua empresa. Emita Nota Fiscal Eletrônica modelo 55 pelo navegador, organize clientes, produtos e informações tributárias, transmita o documento à SEFAZ e mantenha DANFE e XML disponíveis para a operação e a contabilidade.",
     benefits: ["Emissão de NF-e modelo 55 pelo navegador", "Cadastro de produtos, clientes e informações tributárias", "Geração e acesso ao DANFE em PDF e ao XML da NF-e", "Acesso online por computador, tablet e celular compatíveis", "Assinatura digital e transmissão à SEFAZ conforme a configuração fiscal da empresa"],
     audience: ["Comércio e distribuição", "Indústrias", "Empresas do Simples Nacional", "Escritórios contábeis e operações multiempresa"],
     steps: ["Cadastre a empresa e configure os dados fiscais.", "Cadastre produtos, clientes e regras tributárias.", "Preencha a operação e assine a NFe com o certificado digital.", "Transmita à SEFAZ e acompanhe a autorização.", "Baixe ou envie DANFE e XML ao destinatário."],
@@ -35,7 +35,10 @@ export const solutionPages: SolutionPage[] = [
       { question: "Qual a diferença entre um emissor gratuito e um sistema emissor de NF-e?", answer: "A diferença depende dos recursos oferecidos. Ao comparar, avalie cadastro de produtos e clientes, regras fiscais, transmissão, consulta de autorização, geração de DANFE e XML, suporte, organização de documentos e custo total da operação." },
             { question: "Quanto custa emitir NF-e pelo EmitaGo?", answer: "O EmitaGo custa R$ 60,00 por CNPJ ativo/mês para até 5 CNPJs e R$ 40,00 por CNPJ ativo/mês acima de 5 CNPJs. O pagamento é antecipado; no mês pago, a emissão é ilimitada para aquele CNPJ, sem fidelidade." },
       { question: "O EmitaGo emite NF-e para MEI?", answer: "O MEI pode emitir NF-e conforme a atividade, o estado e o credenciamento aplicáveis. Confirme com a contabilidade se a sua operação permite a emissão e quais dados fiscais são necessários." },
-      { question: "O que acontece se a SEFAZ estiver fora do ar?", answer: "A autorização da NF-e depende do ambiente autorizador da SEFAZ. Durante uma indisponibilidade, o sistema exibe o retorno recebido e você acompanha a situação da nota — sem prometer autorização enquanto o ambiente estiver indisponível." }
+      { question: "O que acontece se a SEFAZ estiver fora do ar?", answer: "A autorização da NF-e depende do ambiente autorizador da SEFAZ. Durante uma indisponibilidade, o sistema exibe o retorno recebido e você acompanha a situação da nota — sem prometer autorização enquanto o ambiente estiver indisponível." },
+      { question: "Qual o melhor sistema para emissão de NF-e?", answer: "O melhor sistema de emissão de NF-e é o que emite a nota modelo 55 sem travar sua rotina: cadastro de produtos e clientes, transmissão à SEFAZ, DANFE e XML organizados e suporte quando a nota rejeita. No EmitaGo, a gente cadastra sua empresa, você emite pelo computador ou celular por R$ 60/CNPJ/mês (R$ 40 acima de 5 CNPJs), pré-pago, sem fidelidade e com suporte humano das 07h à meia-noite." },
+      { question: "Qual sistema gratuito posso usar para emitir NF-e?", answer: "Existem emissores gratuitos com limites de notas, recursos ou suporte. Se você emite todo mês, compare o custo total: no EmitaGo são R$ 60/CNPJ/mês com emissão ilimitada no mês pago, sem fidelidade — e nos meses em que não emitir, você não paga por aquele CNPJ." },
+      { question: "O sistema de emissão de NF-e do EmitaGo funciona no celular?", answer: "Sim. Você emite NF-e pelo navegador no computador ou no celular, sem instalar programa. O mesmo sistema emite NFC-e, NFS-e, CT-e e MDF-e no mesmo painel multi-CNPJ." }
     ],
     relatedSlugs: ["como-emitir-nfe-passo-a-passo-2027", "nfe-produto-mei-loja-virtual", "nfe-passo-a-passo", "rejeicao-1115-ibs-cbs-nao-informado", "rejeicao-nfe-como-identificar-e-corrigir", "xml-nfe-o-que-e-como-baixar-e-guardar", "danfe-nfe-o-que-e-para-que-serve-e-como-consultar", "cfop-na-nfe-o-que-e-como-escolher", "nota-fiscal-devolucao-como-emitir-nfe", "carta-correcao-eletronica", "cancelamento-nfe"]
   },

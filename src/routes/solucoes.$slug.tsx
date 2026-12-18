@@ -103,6 +103,23 @@ export const Route = createFileRoute("/solucoes/$slug")({
                 url
               },
               {
+                "@type": "SoftwareApplication",
+                "@id": `${url}#software`,
+                name: `EmitaGo — ${page.title}`,
+                description: page.description,
+                applicationCategory: "BusinessApplication",
+                operatingSystem: "Web",
+                url,
+                offers: {
+                  "@type": "Offer",
+                  price: 60.00,
+                  priceCurrency: "BRL",
+                  description: "R$ 60,00 por CNPJ/mês para até 5 CNPJs; R$ 40,00 por CNPJ/mês acima de 5 CNPJs. Pré-pago, emissão ilimitada no mês pago, sem fidelidade.",
+                  url: `${BASE_URL}/planos`,
+                },
+                provider: { "@type": "Organization", name: "EmitaGo", url: BASE_URL }
+              },
+              {
                 "@type": "BreadcrumbList",
                 itemListElement: [
                   { "@type": "ListItem", position: 1, name: "Início", item: `${BASE_URL}/` },
