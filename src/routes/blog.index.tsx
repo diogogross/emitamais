@@ -113,7 +113,7 @@ function BlogPage() {
             Conteúdo <span className="gradient-text">fiscal</span> que acelera sua operação
           </h1>
           <p className="mt-4 text-muted-foreground text-lg">
-            Guias, novidades e boas práticas sobre notas fiscais, transporte e certificado digital.
+            Guias, novidades e boas práticas sobre notas fiscais, transporte e certificado digital. Veja também o guia de <Link to="/blog/profissoes" className="underline">nota fiscal por profissão</Link>.
           </p>
         </div>
       </section>
