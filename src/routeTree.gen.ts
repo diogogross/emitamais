@@ -19,6 +19,7 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as BlogProfissoesRouteImport } from './routes/blog.profissoes'
 import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
 import { Route as FerramentasIndexRouteImport } from './routes/ferramentas.index'
@@ -85,6 +86,11 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
 const BlogSlugRoute = BlogSlugRouteImport.update({
   id: '/blog/$slug',
   path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogProfissoesRoute = BlogProfissoesRouteImport.update({
+  id: '/blog/profissoes',
+  path: '/blog/profissoes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ComparativoEmitagoVsBlingRoute =
@@ -187,6 +193,7 @@ export interface FileRoutesByFullPath {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/profissoes': typeof BlogProfissoesRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -215,6 +222,7 @@ export interface FileRoutesByTo {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/profissoes': typeof BlogProfissoesRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -244,6 +252,7 @@ export interface FileRoutesById {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/profissoes': typeof BlogProfissoesRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -274,6 +283,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/profissoes'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -302,6 +312,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/profissoes'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -330,6 +341,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/profissoes'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -359,6 +371,7 @@ export interface RootRouteChildren {
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  BlogProfissoesRoute: typeof BlogProfissoesRoute
   ComparativoEmitagoVsBlingRoute: typeof ComparativoEmitagoVsBlingRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
   FerramentasAliquotaSimplesNacionalRoute: typeof FerramentasAliquotaSimplesNacionalRoute
@@ -448,6 +461,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/profissoes': {
+      id: '/blog/profissoes'
+      path: '/blog/profissoes'
+      fullPath: '/blog/profissoes'
+      preLoaderRoute: typeof BlogProfissoesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/comparativo/emitago-vs-bling': {
@@ -576,6 +596,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
+  BlogProfissoesRoute: BlogProfissoesRoute,
   ComparativoEmitagoVsBlingRoute: ComparativoEmitagoVsBlingRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
   FerramentasAliquotaSimplesNacionalRoute:
