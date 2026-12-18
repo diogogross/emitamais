@@ -5,6 +5,71 @@ import cteTransporteImage from "../assets/blog/cte-transporte.jpg";
 // Conteúdo editorial focado nas dúvidas que cresceram após a ampliação das regras do CIOT em 2026.
 export const transportBlogPosts: BlogPost[] = [
   {
+    slug: "rejeicao-684-mdfe-ciot-devera-ser-informado",
+    category: "Transporte",
+    title: "Rejeição 684 no MDF-e: CIOT deverá ser informado",
+    seoTitle: "Rejeição 684 no MDF-e: CIOT deverá ser informado | EmitaGo",
+    excerpt: "MDF-e voltou com a rejeição 684, CIOT deverá ser informado? Veja quem cai na regra desde 23/11/2026, como gerar e vincular o CIOT e retransmitir sem travar a viagem.",
+    date: "18 Dec 2026",
+    updatedAt: "18 Dec 2026",
+    readMin: 7,
+    image: mdfeFrotaImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhões de uma frota de transporte rodoviário de cargas",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "O MDF-e voltou com a rejeição 684 — “CIOT deverá ser informado” — e o caminhão ficou esperando no pátio? Desde 23 de novembro de 2026, a SEFAZ recusa em produção o manifesto rodoviário enviado sem o grupo do CIOT nos casos previstos na Nota Técnica MDF-e 2026.001, que aplica o Ajuste SINIEF nº 3/2026. Não é erro de digitação nem instabilidade: é validação automática. A correção é gerar (ou localizar) o CIOT daquela operação, informar o código no MDF-e e transmitir de novo. Neste guia você vê exatamente quem cai na regra, o passo a passo para destravar e os erros que fazem a 684 voltar mesmo depois de “preencher o CIOT”. Para gerar o código do zero, veja antes [como emitir o CIOT e vincular ao MDF-e](https://www.emitago.com.br/blog/como-emitir-ciot-e-vincular-ao-mdfe)." },
+      { type: "quote", text: "Rejeição 684 não se cancela: manifesto rejeitado nunca foi autorizado. Gere o CIOT da operação, informe no MDF-e e retransmita." },
+      { type: "heading", text: "O que significa a rejeição 684 no MDF-e" },
+      { type: "paragraph", text: "A 684 confere uma coisa só: se o grupo de informações do CIOT está presente no MDF-e rodoviário quando a operação exige o registro. Ela não confere o valor do frete — o piso mínimo é conferido antes, na geração do CIOT na ANTT. O campo do CIOT já existia no leiaute do manifesto; o que mudou em 2026 foi a obrigação de preenchê-lo, primeiro no Ajuste SINIEF nº 3/2026 e depois na validação eletrônica da Nota Técnica 2026.001, em homologação desde 21 de setembro de 2026 e em produção desde 23 de novembro de 2026. Do lado da ANTT, a Resolução nº 5.862/2019, com a redação da Resolução nº 6.078/2026, determina no art. 1º-C que o CIOT seja informado e vinculado ao MDF-e da operação correspondente." },
+      { type: "paragraph", text: "Atenção à mensagem completa que o seu sistema mostra, porque o código 684 aparece com duas redações: “CIOT deverá ser informado”, a regra nova da Nota Técnica 2026.001, e “CIOT obrigatório para RNTRC informado”, ligada ao RNTRC informado no manifesto. Nos dois casos o conserto é o mesmo — CIOT da operação informado no manifesto —, mas a segunda redação é a pista de que o RNTRC do emitente ou do proprietário do veículo está no XML sem o grupo do CIOT acompanhando." },
+      { type: "heading", text: "Quem cai na rejeição 684: o tipo de emitente decide" },
+      { type: "paragraph", text: "A validação olha o modal e o tipo de emitente (tpEmit) do MDF-e. Ela vale só para o modal rodoviário e dispara quando o grupo do CIOT está ausente e o emitente é:" },
+      { type: "list", items: [
+        "Tipo 1 — Prestador de serviço de transporte: a transportadora que emite CT-e. Todo MDF-e rodoviário dela precisa do CIOT informado.",
+        "Tipo 3 — Transportador que emitirá CT-e globalizado: também precisa do CIOT em todo manifesto rodoviário.",
+        "Tipo 2 — Transportador de carga própria, quando o tipo de transportador (tpTransp: ETC, TAC ou CTC) está informado no manifesto — é o sinal de que há transportador contratado na operação, como carga própria em caminhão de terceiro."
+      ]},
+      { type: "paragraph", text: "E quem não cai: carga própria em veículo próprio, sem frete pago a terceiro e sem tipo de transportador informado, não gera CIOT, porque não há transporte remunerado — o MDF-e pode continuar obrigatório por outras regras, mas a 684 não é o problema dele. Os modais aquaviário, aéreo e ferroviário também ficam fora desta validação. Se a sua operação é remunerada e de terceiros, não tente “escapar” trocando o tipo de emitente: além de a rejeição poder voltar por outro caminho, rodar sem o registro expõe a empresa à multa de R$ 10.500 por operação — o detalhe está no artigo sobre a [multa do CIOT](https://www.emitago.com.br/blog/multa-do-ciot-quem-paga-e-como-evitar)." },
+      { type: "heading", text: "Como resolver a rejeição 684 passo a passo" },
+      { type: "list", items: [
+        "Confirme que a operação exige CIOT: há frete remunerado e carga de terceiros, ou veículo de outro CPF/CNPJ na viagem? Se sim, exige — e o código precisa existir antes do manifesto.",
+        "Defina quem gera: contratou TAC ou TAC equiparado, quem gera é o contratante (ou subcontratante), por instituição de pagamento autorizada pela ANTT; transportadora com frota própria, sem subcontratar autônomo, registra a própria operação. Se o CIOT é de outra empresa, peça o número antes de transmitir — não depois da rejeição.",
+        "Confira o frete contra o piso mínimo antes de gerar: na carga lotação, valor abaixo do piso aplicável bloqueia o cadastramento na ANTT e o CIOT simplesmente não sai — sem código, não há o que informar no manifesto.",
+        "Gere o CIOT com os dados reais da viagem: contratante, transportador com RNTRC ativo, veículo, origem, destino, carga, valor e forma de pagamento do frete. Dado divergente da contratação real é infração própria, também de R$ 10.500.",
+        "Informe o CIOT no grupo próprio do MDF-e, com o código da operação e o CPF ou CNPJ de quem gerou, conferindo se contratante, transportador e veículo batem com os do registro.",
+        "Retransmita o manifesto corrigido. Como o rejeitado nunca foi autorizado, não há nada para cancelar: corrija e envie de novo, e só libere a viagem com o MDF-e autorizado e o DAMDFE emitido."
+      ]},
+      { type: "heading", text: "Preenchi o CIOT e a 684 voltou: o que conferir" },
+      { type: "list", items: [
+        "CIOT de outra operação: o código tem de ser o daquela viagem — contratante, veículo e trajeto correspondentes. Reaproveitar código de viagem anterior não vincula a operação e pode caracterizar dado divergente.",
+        "Só o CPF/CNPJ de quem gerou, sem o número: a validação da SEFAZ pode até aceitar o grupo assim, mas a ANTT exige o CIOT informado e vinculado ao manifesto. Passar na rejeição não encerra a obrigação — informe o código completo.",
+        "Sistema que não manda o grupo: se o CIOT está preenchido na tela e a 684 persiste, o emissor pode não estar incluindo o grupo no XML. Peça um teste em homologação ao fornecedor — a regra roda lá também — antes de mexer em cadastro ou trocar de operadora.",
+        "RNTRC ou veículo divergente: transportador inativo no RNTRC ou veículo fora da frota registrada trava a geração do CIOT antes mesmo do manifesto. Confira o cadastro na ANTT.",
+        "Módulo CIOT bloqueado no sistema: no EmitaGo, o CIOT é módulo à parte, a R$ 1,50 por emissão, separado do plano. Se ele não estiver liberado para o CNPJ ou o saldo tiver acabado, a geração não conclui — chame a equipe no WhatsApp para liberar, em vez de tentar sair sem o código."
+      ]},
+      { type: "paragraph", text: "Um cuidado final: não fique retransmitindo o mesmo manifesto rejeitado dezenas de vezes sem corrigir nada. Rejeições repetidas em sequência podem levar a SEFAZ a responder por consumo indevido e bloquear temporariamente os envios da empresa — corrija primeiro, transmita uma vez." },
+      { type: "heading", text: "A ordem que evita a 684 em toda viagem" },
+      { type: "paragraph", text: "Quem adotou o fluxo fixo parou de ver a 684: primeiro o CT-e, com frete, partes e carga corretos; depois o CIOT, registrado com os dados da operação; por último o MDF-e, já com o código informado. Gerar o CIOT só depois da rejeição custa o tempo do motorista parado e da carga esperando. E no fim da viagem, feche os dois: encerre o MDF-e ao término do último descarregamento e encerre o CIOT no prazo da ANTT — manifesto esquecido em aberto trava a próxima emissão por outras rejeições. O ciclo completo está no guia [como emitir e encerrar o MDF-e](https://www.emitago.com.br/blog/mdfe-como-emitir-e-encerrar-manifesto)." },
+      { type: "heading", text: "Perguntas frequentes sobre a rejeição 684" },
+      { type: "heading", text: "O que fazer quando o MDF-e está com status de rejeição?" },
+      { type: "paragraph", text: "Leia o código e a mensagem da rejeição, corrija a causa no manifesto e retransmita. Documento rejeitado não foi autorizado, não vale para acompanhar a carga e não precisa ser cancelado. No caso da 684, a causa é a ausência do CIOT informado numa operação que exige o registro." },
+      { type: "heading", text: "Carga própria também toma rejeição 684?" },
+      { type: "paragraph", text: "Só quando o manifesto de carga própria (tipo de emitente 2) informa o tipo de transportador — situação típica de carga própria em caminhão de terceiro. Carga própria em veículo próprio, sem frete a terceiro, não gera CIOT e não cai nesta validação." },
+      { type: "heading", text: "Posso emitir o MDF-e agora e informar o CIOT depois?" },
+      { type: "paragraph", text: "Não nos casos da regra: sem o grupo do CIOT, o manifesto rodoviário de prestador de serviço, de CT-e globalizado ou de carga própria com transportador informado volta rejeitado em produção desde 23 de novembro de 2026. O CIOT vem antes do MDF-e, sempre." },
+      { type: "heading", text: "Quanto custa gerar o CIOT para destravar o manifesto?" },
+      { type: "paragraph", text: "O cadastramento da operação e a geração do CIOT na ANTT são gratuitos. No EmitaGo, o módulo CIOT custa R$ 1,50 por emissão, cobrado à parte do plano de R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), que já inclui CT-e e MDF-e ilimitados no mês ativo. Uma única multa de R$ 10.500 por operar sem o registro paga milhares de emissões." },
+      { type: "heading", text: "Emita MDF-e e CIOT no mesmo sistema, sem travar na 684" },
+      { type: "paragraph", text: "No EmitaGo, sua transportadora emite MDF-e e CT-e de forma ilimitada no mês ativo do CNPJ e gera o CIOT pelo módulo próprio, a R$ 1,50 por emissão, já vinculado ao manifesto. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h: a gente cadastra sua empresa, você confere os dados fiscais e já emite. Conheça o [emissor de MDF-e](https://www.emitago.com.br/solucoes/mdfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20meu%20MDF-e%20voltou%20com%20a%20rejei%C3%A7%C3%A3o%20684%20e%20quero%20emitir%20MDF-e%20e%20CIOT%20no%20EmitaGo.) para liberar o módulo CIOT e tirar a dúvida da sua operação." },
+      { type: "heading", text: "Fontes oficiais para consulta" },
+      { type: "source", label: "ANTT — Resolução nº 5.862/2019 (redação da Resolução nº 6.078/2026): CIOT informado e vinculado ao MDF-e", href: "https://anttlegis.antt.gov.br/action/TematicaAction.php?acao=abrirVinculos&cotematica=7672790&cod_menu=7144&cod_modulo=421" },
+      { type: "source", label: "ANTT — Perguntas frequentes do CIOT", href: "https://www.gov.br/antt/pt-br/assuntos/cargas/ciot-para-todos-1/perguntas-frequentes" },
+      { type: "source", label: "Portal Nacional do MDF-e — notas técnicas do manifesto", href: "https://www.mdfe.fazenda.gov.br/" }
+    ]
+  },
+  {
     slug: "multa-do-ciot-quem-paga-e-como-evitar",
     category: "Transporte",
     title: "Multa do CIOT: R$ 10.500 por operação, quem paga",
