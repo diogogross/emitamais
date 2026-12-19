@@ -391,7 +391,7 @@ function CityPageComponent() {
           </Link>
           {" · "}
           <Link to="/blog" className="underline">
-            Blog fiscal
+            Portal fiscal
           </Link>
         </p>
       </section>

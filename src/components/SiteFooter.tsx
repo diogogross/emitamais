@@ -69,7 +69,7 @@ export function SiteFooter() {
             <li><Link to="/ferramentas/teto-mei" className="hover:text-white transition">Calculadora do teto do MEI</Link></li>
             <li><Link to="/ferramentas/aliquota-simples-nacional" className="hover:text-white transition">Alíquota do Simples Nacional</Link></li>
             <li><Link to="/ferramentas/validador-cpf-cnpj" className="hover:text-white transition">Validador de CPF e CNPJ</Link></li>
-            <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
+            <li><Link to="/blog" className="hover:text-white transition">Portal</Link></li>
             {!isHome && (
               <li><a href="https://manual.emitago.com.br/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">Manual EmitaGo</a></li>
             )}
