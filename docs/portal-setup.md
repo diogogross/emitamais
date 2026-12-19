@@ -50,16 +50,23 @@ SEO/redes da nova fase:
   como R7, CNN Brasil e G1 (só pauta/fonte — nunca copiar texto ou imagem
   deles; conteúdo sempre original, conferindo a norma na fonte oficial).
 
-### Ativar Google AdSense (quando a conta for aprovada)
-1. Criar conta em adsense.google.com com o domínio emitago.com.br e
-   aguardar a aprovação do site pelo Google.
-2. No AdSense, criar 2 blocos de anúncio responsivos (topo e meio).
-3. Na Vercel (projeto do site) > Environment Variables, adicionar:
-   - `VITE_ADSENSE_CLIENT` = `ca-pub-XXXXXXXXXXXXXXXX` (ID do editor)
+### Google AdSense (conta criada em 19/12/2026)
+Conta criada na dalprapf1@gmail.com para emitago.com.br;
+publisher `ca-pub-1134732688789992`. Verificação publicada no site:
+`public/ads.txt`, metatag `google-adsense-account` e script adsbygoogle
+async no head (`src/routes/__root.tsx`). Concorrentes já bloqueados no
+painel (15 domínios, ver seção abaixo).
+1. No AdSense > Sites > emitago.com.br: marcar "Concluí as etapas",
+   clicar **Verificar** e depois **Pedir revisão**.
+2. Diogo preenche Pagamentos ("Conte sobre você"), dados bancários e
+   informações fiscais/identidade quando o Google pedir.
+3. Após a aprovação, criar 2 blocos de anúncio responsivos (topo e meio)
+   e pôr na Vercel (Production):
+   - `VITE_ADSENSE_CLIENT` = `ca-pub-1134732688789992`
    - `VITE_ADSENSE_SLOT_TOP` = ID do bloco do topo
    - `VITE_ADSENSE_SLOT_MID` = ID do bloco do meio
-4. Redeploy. Sem essas variáveis, o espaço mostra o anúncio da própria
-   EmitaGo (R$ 60/CNPJ) — nunca inventar publisher ID.
+4. Redeploy. Sem os slots, o espaço mostra o anúncio da própria
+   EmitaGo (R$ 60/CNPJ) — nunca inventar slot ID.
 
 ## Bloqueio de concorrentes (regra do Diogo, 19/12/2026)
 Nada de concorrência dentro do próprio site: nenhum anúncio nem postagem de
