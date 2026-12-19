@@ -1,0 +1,21 @@
+{
+  "name": "EmitaGo Portal",
+  "short_name": "EmitaGo",
+  "description": "Portal de notícias fiscais da EmitaGo: MEI, NF-e, NFS-e, CT-e, MDF-e, CIOT e Reforma Tributária.",
+  "lang": "pt-BR",
+  "start_url": "/blog",
+  "scope": "/blog",
+  "display": "standalone",
+  "background_color": "#071b3a",
+  "theme_color": "#071b3a",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon-48x48.png", "sizes": "48x48", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Serviços e contadores", "url": "/blog/servicos" },
+    { "name": "Indicadores", "url": "/blog/indicadores" },
+    { "name": "Calculadoras", "url": "/blog/calculadoras" }
+  ]
+}

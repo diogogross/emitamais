@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Clock } from "lucide-react";
 import { blogPosts, type BlogPost } from "@/lib/blog-posts";
@@ -13,6 +14,7 @@ import { portalImage } from "@/lib/portal-images";
 import { PortalSearch } from "@/components/portal-search";
 import { PortalIndicadoresResumo } from "@/components/portal-indicadores";
 import { postStamp } from "@/lib/portal-dates";
+import { PortalInstallButton, PortalPoll, SavedArticles, WeeklyDigestBlock } from "@/components/portal-engagement";
 
 const blogCoverImage = "https://www.emitago.com.br/og-emita.png";
 export const Route = createFileRoute("/blog/")({
@@ -30,7 +32,7 @@ export const Route = createFileRoute("/blog/")({
       { name: "twitter:description", content: "Notícias, guias e dúvidas da comunidade sobre emissão fiscal." },
       { name: "twitter:image", content: blogCoverImage },
     ],
-    links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog" }],
+    links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog" }, portalManifestLink],
     scripts: [adsenseHeadScript,{ type: "application/ld+json", children: JSON.stringify({
       "@context": "https://schema.org", "@type": "CollectionPage", name: "EmitaGo Notícias Fiscais",
       url: "https://www.emitago.com.br/blog", inLanguage: "pt-BR",
@@ -89,6 +91,7 @@ function PortalPage() {
 
     <main className="mx-auto max-w-7xl px-4 sm:px-6">
       <PortalSearch variant="mobile"/>
+      <div className="pt-4"><PortalInstallButton/></div>
       <PortalAd slot="top"/>
       <section className="grid gap-8 border-b py-8 lg:grid-cols-[2fr_1fr]">
         <Link to="/blog/$slug" params={{slug:lead.slug}} className="group">
@@ -104,6 +107,7 @@ function PortalPage() {
         </aside>
       </section>
 
+      <SavedArticles/>
       <PortalUtility/>
       <PortalIndicadoresResumo/>
       <Community/><ServicesPreview/>
@@ -116,6 +120,11 @@ function PortalPage() {
 
       <section className="border-y py-10"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="text-sm font-black uppercase tracking-widest text-emerald-700">Guia por profissão</p><h2 className="text-3xl font-black">Sua profissão precisa emitir nota?</h2></div><Link to="/blog/profissoes" className="font-bold text-[#0b3d91]">Ver todas as profissões <ArrowRight className="inline h-4 w-4"/></Link></div>
         <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{professions.map(p=><Card key={p.slug} p={p} compact/>)}</div>
+      </section>
+
+      <section className="grid gap-6 py-10 lg:grid-cols-[1fr_2fr]">
+        <PortalPoll/>
+        <WeeklyDigestBlock/>
       </section>
 
       <section className="my-10 grid items-center gap-6 bg-[#071b3a] p-6 text-white md:grid-cols-[1fr_auto] md:p-10">

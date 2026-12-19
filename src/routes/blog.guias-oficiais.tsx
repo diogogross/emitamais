@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ExternalLink, ShieldCheck } from "lucide-react";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
 import { officialGuideGroups, officialGuides } from "@/lib/official-guides";
 import { PortalAd } from "@/components/portal-ad";
 
@@ -50,7 +51,7 @@ export const Route = createFileRoute("/blog/guias-oficiais")({
       { name: "twitter:description", content: PAGE_DESCRIPTION },
       { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
     ],
-    links: [{ rel: "canonical", href: PAGE_URL }],
+    links: [{ rel: "canonical", href: PAGE_URL }, portalManifestLink],
     scripts: [
       adsenseHeadScript,
       {

@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
 import { PortalAd } from "@/components/portal-ad";
 
 // Shell compartilhado das páginas de ferramenta do portal (Leva 3):
@@ -35,7 +36,7 @@ export function toolHead(opts: {
       { name: "twitter:description", content: opts.description },
       { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
     ],
-    links: [{ rel: "canonical", href: opts.url }],
+    links: [{ rel: "canonical", href: opts.url }, portalManifestLink],
     scripts: [
       adsenseHeadScript,
       {

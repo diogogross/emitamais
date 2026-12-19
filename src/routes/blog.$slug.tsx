@@ -1,5 +1,7 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
+import { ArticleReactions } from "@/components/portal-engagement";
 import type { ReactNode } from "react";
 import {
   ArrowLeft,
@@ -204,6 +206,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { name: "twitter:image:alt", content: post.imageAlt ?? post.title },
       ],
       links: [
+        portalManifestLink,
         { rel: "canonical", href: url },
         { rel: "alternate", hrefLang: "pt-BR", href: url },
         { rel: "alternate", hrefLang: "x-default", href: url },
@@ -430,6 +433,10 @@ function ArticlePage() {
             ))}
           </div>
         </article>
+
+        <section className="max-w-3xl mx-auto px-6 pb-10" aria-label="Reação e salvar matéria">
+          <ArticleReactions slug={post.slug} title={post.title} />
+        </section>
 
         {solutionCta && (
           <section className="max-w-3xl mx-auto px-6 pb-16" aria-label="Solução fiscal relacionada">
