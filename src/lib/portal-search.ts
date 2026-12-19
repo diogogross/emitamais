@@ -34,7 +34,13 @@ const FERRAMENTAS: { nome: string; to: string; desc: string }[] = [
   { nome: "Calculadora IBS e CBS", to: "/ferramentas/calculadora-ibs-cbs", desc: "Simule o imposto da reforma tributária na sua operação." },
   { nome: "Alíquota do Simples Nacional", to: "/ferramentas/aliquota-simples-nacional", desc: "Alíquota efetiva e DAS estimado por anexo." },
   { nome: "Multa por cancelar nota em 2027", to: "/ferramentas/multa-cancelamento-nota", desc: "Simule os 33% e 66% e veja os prazos de cancelamento." },
-  { nome: "Todas as ferramentas fiscais gratuitas", to: "/ferramentas", desc: "12 ferramentas gratuitas e sem cadastro para MEI, empresa e contador." },
+  { nome: "Busca de rejeição/erro SEFAZ", to: "/blog/rejeicoes-sefaz", desc: "Código 204, 209, 217, 539, 684, 696, 778: significado, causa e passo a passo." },
+  { nome: "Tabelas INSS, IRRF e Simples 2026", to: "/blog/tabelas-inss-irrf-simples", desc: "Faixas oficiais vigentes, isenção do IR até R$ 5.000 e anexos do Simples." },
+  { nome: "Calculadora de salário líquido CLT", to: "/blog/calculadoras#salario-liquido", desc: "INSS e IRRF de 2026 com a redução até R$ 7.350 e memória de cálculo." },
+  { nome: "Calculadora de férias + 1/3", to: "/blog/calculadoras#ferias", desc: "Férias com ou sem abono pecuniário, descontos e líquido." },
+  { nome: "Calculadora de 13º salário", to: "/blog/calculadoras#decimo-terceiro", desc: "Primeira e segunda parcela com INSS e IRRF de 2026." },
+  { nome: "Calculadora de preço de venda", to: "/blog/calculadoras#preco-venda", desc: "Markup por dentro com imposto do Simples, taxas e margem." },
+  { nome: "Todas as ferramentas fiscais gratuitas", to: "/ferramentas", desc: "Ferramentas gratuitas e sem cadastro para MEI, empresa e contador." },
 ];
 
 export const portalSearchIndex: SearchItem[] = [
@@ -48,7 +54,7 @@ export const portalSearchIndex: SearchItem[] = [
   })),
   ...FERRAMENTAS.map((f) => ({
     kind: "Ferramenta" as const, title: f.nome, desc: f.desc, href: f.to,
-    keywords: "ferramenta gratis calculadora consulta", stamp: 0,
+    keywords: "ferramenta gratis calculadora consulta rejeicao erro sefaz inss irrf simples salario ferias decimo terceiro preco venda", stamp: 0,
   })),
   ...officialGuides.map((g) => ({
     kind: "Guia oficial" as const, title: g.name, desc: g.desc, href: g.href,

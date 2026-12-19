@@ -19,11 +19,14 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as BlogCalculadorasRouteImport } from './routes/blog.calculadoras'
 import { Route as BlogGuiasOficiaisRouteImport } from './routes/blog.guias-oficiais'
 import { Route as BlogIndicadoresRouteImport } from './routes/blog.indicadores'
 import { Route as BlogPainelRouteImport } from './routes/blog.painel'
 import { Route as BlogProfissoesRouteImport } from './routes/blog.profissoes'
+import { Route as BlogRejeicoesSefazRouteImport } from './routes/blog.rejeicoes-sefaz'
 import { Route as BlogServicosRouteImport } from './routes/blog.servicos'
+import { Route as BlogTabelasInssIrrfSimplesRouteImport } from './routes/blog.tabelas-inss-irrf-simples'
 import { Route as ComparativoEmitagoVsBlingRouteImport } from './routes/comparativo.emitago-vs-bling'
 import { Route as ComparativoEmitagoVsIobRouteImport } from './routes/comparativo.emitago-vs-iob'
 import { Route as FerramentasIndexRouteImport } from './routes/ferramentas.index'
@@ -93,6 +96,11 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogCalculadorasRoute = BlogCalculadorasRouteImport.update({
+  id: '/blog/calculadoras',
+  path: '/blog/calculadoras',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogGuiasOficiaisRoute = BlogGuiasOficiaisRouteImport.update({
   id: '/blog/guias-oficiais',
   path: '/blog/guias-oficiais',
@@ -113,11 +121,22 @@ const BlogProfissoesRoute = BlogProfissoesRouteImport.update({
   path: '/blog/profissoes',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogRejeicoesSefazRoute = BlogRejeicoesSefazRouteImport.update({
+  id: '/blog/rejeicoes-sefaz',
+  path: '/blog/rejeicoes-sefaz',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogServicosRoute = BlogServicosRouteImport.update({
   id: '/blog/servicos',
   path: '/blog/servicos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogTabelasInssIrrfSimplesRoute =
+  BlogTabelasInssIrrfSimplesRouteImport.update({
+    id: '/blog/tabelas-inss-irrf-simples',
+    path: '/blog/tabelas-inss-irrf-simples',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ComparativoEmitagoVsBlingRoute =
   ComparativoEmitagoVsBlingRouteImport.update({
     id: '/comparativo/emitago-vs-bling',
@@ -223,11 +242,14 @@ export interface FileRoutesByFullPath {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/calculadoras': typeof BlogCalculadorasRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
   '/blog/indicadores': typeof BlogIndicadoresRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
+  '/blog/rejeicoes-sefaz': typeof BlogRejeicoesSefazRoute
   '/blog/servicos': typeof BlogServicosRoute
+  '/blog/tabelas-inss-irrf-simples': typeof BlogTabelasInssIrrfSimplesRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -257,11 +279,14 @@ export interface FileRoutesByTo {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/calculadoras': typeof BlogCalculadorasRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
   '/blog/indicadores': typeof BlogIndicadoresRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
+  '/blog/rejeicoes-sefaz': typeof BlogRejeicoesSefazRoute
   '/blog/servicos': typeof BlogServicosRoute
+  '/blog/tabelas-inss-irrf-simples': typeof BlogTabelasInssIrrfSimplesRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -292,11 +317,14 @@ export interface FileRoutesById {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/calculadoras': typeof BlogCalculadorasRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
   '/blog/indicadores': typeof BlogIndicadoresRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
+  '/blog/rejeicoes-sefaz': typeof BlogRejeicoesSefazRoute
   '/blog/servicos': typeof BlogServicosRoute
+  '/blog/tabelas-inss-irrf-simples': typeof BlogTabelasInssIrrfSimplesRoute
   '/comparativo/emitago-vs-bling': typeof ComparativoEmitagoVsBlingRoute
   '/comparativo/emitago-vs-iob': typeof ComparativoEmitagoVsIobRoute
   '/ferramentas/aliquota-simples-nacional': typeof FerramentasAliquotaSimplesNacionalRoute
@@ -328,11 +356,14 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/calculadoras'
     | '/blog/guias-oficiais'
     | '/blog/indicadores'
     | '/blog/painel'
     | '/blog/profissoes'
+    | '/blog/rejeicoes-sefaz'
     | '/blog/servicos'
+    | '/blog/tabelas-inss-irrf-simples'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -362,11 +393,14 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/calculadoras'
     | '/blog/guias-oficiais'
     | '/blog/indicadores'
     | '/blog/painel'
     | '/blog/profissoes'
+    | '/blog/rejeicoes-sefaz'
     | '/blog/servicos'
+    | '/blog/tabelas-inss-irrf-simples'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -396,11 +430,14 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/calculadoras'
     | '/blog/guias-oficiais'
     | '/blog/indicadores'
     | '/blog/painel'
     | '/blog/profissoes'
+    | '/blog/rejeicoes-sefaz'
     | '/blog/servicos'
+    | '/blog/tabelas-inss-irrf-simples'
     | '/comparativo/emitago-vs-bling'
     | '/comparativo/emitago-vs-iob'
     | '/ferramentas/aliquota-simples-nacional'
@@ -431,11 +468,14 @@ export interface RootRouteChildren {
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  BlogCalculadorasRoute: typeof BlogCalculadorasRoute
   BlogGuiasOficiaisRoute: typeof BlogGuiasOficiaisRoute
   BlogIndicadoresRoute: typeof BlogIndicadoresRoute
   BlogPainelRoute: typeof BlogPainelRoute
   BlogProfissoesRoute: typeof BlogProfissoesRoute
+  BlogRejeicoesSefazRoute: typeof BlogRejeicoesSefazRoute
   BlogServicosRoute: typeof BlogServicosRoute
+  BlogTabelasInssIrrfSimplesRoute: typeof BlogTabelasInssIrrfSimplesRoute
   ComparativoEmitagoVsBlingRoute: typeof ComparativoEmitagoVsBlingRoute
   ComparativoEmitagoVsIobRoute: typeof ComparativoEmitagoVsIobRoute
   FerramentasAliquotaSimplesNacionalRoute: typeof FerramentasAliquotaSimplesNacionalRoute
@@ -528,6 +568,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/calculadoras': {
+      id: '/blog/calculadoras'
+      path: '/blog/calculadoras'
+      fullPath: '/blog/calculadoras'
+      preLoaderRoute: typeof BlogCalculadorasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/guias-oficiais': {
       id: '/blog/guias-oficiais'
       path: '/blog/guias-oficiais'
@@ -556,11 +603,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogProfissoesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/rejeicoes-sefaz': {
+      id: '/blog/rejeicoes-sefaz'
+      path: '/blog/rejeicoes-sefaz'
+      fullPath: '/blog/rejeicoes-sefaz'
+      preLoaderRoute: typeof BlogRejeicoesSefazRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/servicos': {
       id: '/blog/servicos'
       path: '/blog/servicos'
       fullPath: '/blog/servicos'
       preLoaderRoute: typeof BlogServicosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/tabelas-inss-irrf-simples': {
+      id: '/blog/tabelas-inss-irrf-simples'
+      path: '/blog/tabelas-inss-irrf-simples'
+      fullPath: '/blog/tabelas-inss-irrf-simples'
+      preLoaderRoute: typeof BlogTabelasInssIrrfSimplesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/comparativo/emitago-vs-bling': {
@@ -696,11 +757,14 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
+  BlogCalculadorasRoute: BlogCalculadorasRoute,
   BlogGuiasOficiaisRoute: BlogGuiasOficiaisRoute,
   BlogIndicadoresRoute: BlogIndicadoresRoute,
   BlogPainelRoute: BlogPainelRoute,
   BlogProfissoesRoute: BlogProfissoesRoute,
+  BlogRejeicoesSefazRoute: BlogRejeicoesSefazRoute,
   BlogServicosRoute: BlogServicosRoute,
+  BlogTabelasInssIrrfSimplesRoute: BlogTabelasInssIrrfSimplesRoute,
   ComparativoEmitagoVsBlingRoute: ComparativoEmitagoVsBlingRoute,
   ComparativoEmitagoVsIobRoute: ComparativoEmitagoVsIobRoute,
   FerramentasAliquotaSimplesNacionalRoute:

@@ -143,7 +143,7 @@ function readExistingStaticUrls(xml) {
     }
 
     // The blog detail URLs are rebuilt from the source of truth below.
-    if (parsed.pathname.startsWith("/blog/") && !["/blog/profissoes", "/blog/servicos", "/blog/guias-oficiais", "/blog/indicadores"].includes(parsed.pathname)) continue;
+    if (parsed.pathname.startsWith("/blog/") && !["/blog/profissoes", "/blog/servicos", "/blog/guias-oficiais", "/blog/indicadores", "/blog/calculadoras", "/blog/rejeicoes-sefaz", "/blog/tabelas-inss-irrf-simples"].includes(parsed.pathname)) continue;
 
     const lastmod = block.match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
     urls.push({ location, lastmod });
@@ -194,11 +194,11 @@ const staticUrls = readExistingStaticUrls(existingSitemap);
 // vitrine de ferramentas, calendário, cotações/clima, AdSense só no portal):
 // lastmod atualizado para o Google recrawlear. Guias oficiais entra se faltar.
 const PORTAL_UPDATED = "2026-12-19";
-const PORTAL_PATHS = ["/blog", "/blog/servicos", "/blog/profissoes", "/blog/guias-oficiais", "/blog/indicadores", "/ferramentas"];
+const PORTAL_PATHS = ["/blog", "/blog/servicos", "/blog/profissoes", "/blog/guias-oficiais", "/blog/indicadores", "/blog/calculadoras", "/blog/rejeicoes-sefaz", "/blog/tabelas-inss-irrf-simples", "/ferramentas"];
 for (const item of staticUrls) {
   if (PORTAL_PATHS.includes(new URL(item.location).pathname)) item.lastmod = PORTAL_UPDATED;
 }
-for (const portalPage of ["/blog/guias-oficiais", "/blog/indicadores"]) {
+for (const portalPage of ["/blog/guias-oficiais", "/blog/indicadores", "/blog/calculadoras", "/blog/rejeicoes-sefaz", "/blog/tabelas-inss-irrf-simples"]) {
   if (!staticUrls.some((item) => new URL(item.location).pathname === portalPage)) {
     staticUrls.push({ location: `${SITE_URL}${portalPage}`, lastmod: PORTAL_UPDATED });
   }
