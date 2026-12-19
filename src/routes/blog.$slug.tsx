@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
+import { adsenseHeadScript } from "@/lib/adsense";
 import type { ReactNode } from "react";
 import {
   ArrowLeft,
@@ -206,7 +207,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { rel: "alternate", hrefLang: "pt-BR", href: url },
         { rel: "alternate", hrefLang: "x-default", href: url },
       ],
-      scripts: [
+      scripts: [adsenseHeadScript,
         {
           type: "application/ld+json",
           children: JSON.stringify({
