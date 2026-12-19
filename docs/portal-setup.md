@@ -60,3 +60,40 @@ SEO/redes da nova fase:
    - `VITE_ADSENSE_SLOT_MID` = ID do bloco do meio
 4. Redeploy. Sem essas variáveis, o espaço mostra o anúncio da própria
    EmitaGo (R$ 60/CNPJ) — nunca inventar publisher ID.
+
+## Bloqueio de concorrentes (regra do Diogo, 19/12/2026)
+Nada de concorrência dentro do próprio site: nenhum anúncio nem postagem de
+outro emissor fiscal no portal EmitaGo.
+
+### Portal (comunidade, serviços e comentários)
+- Rodar `docs/portal-migracao-bloqueio-concorrentes.sql` no SQL Editor do
+  projeto emitago-portal: post/serviço/comentário de usuário citando marca
+  concorrente (Conta Azul, Bling, Omie, IOB, VHSYS, Emitte, eNotas, NFe.io,
+  TecnoSpeed, NotaNet, Mainô, GestãoClick, MarketUP, Tiny ERP/Olist, Lexos,
+  Granatum, Nibo — com variações sem espaço) cai em `pending` e nunca
+  publica direto. Matéria nossa citando o mercado não é afetada: a trava é
+  só para conteúdo de usuário.
+- O painel já recusa antes de enviar, com o aviso direto "Conteúdo não
+  permitido. Não é permitido divulgar outros emissores fiscais no portal
+  EmitaGo. Sua conta pode ser banida."
+  (`src/lib/portal-concorrentes.ts` — manter a lista em sincronia com o SQL).
+- Cada tentativa recusada é registrada em `portal_moderation_attempts`
+  (user_id, tipo, data) para controle de reincidência. Ninguém é banido
+  automaticamente por enquanto — banimento é decisão manual do Diogo.
+
+### AdSense — bloquear anunciantes concorrentes
+Assim que a conta AdSense for aprovada, ANTES de ligar os blocos no site:
+1. AdSense > Controles de bloqueio (Blocking controls) > Proteção de marca /
+   URLs de anunciantes (Advertiser URLs).
+2. Bloquear os domínios concorrentes, um por um:
+   contaazul.com, bling.com.br, omie.com.br, iob.com.br, vhsys.com.br,
+   emitte.com.br, enotas.com.br, nfe.io, tecnospeed.com.br, olist.com,
+   tiny.com.br, gestaoclick.com.br, marketup.com, nibo.com.br,
+   granatum.com.br, maino.com.br, notanet.com.br, lexos.com.br.
+3. Em Controles de bloqueio > Categorias gerais/sensíveis, revisar e bloquear
+   categorias de software fiscal/contábil e ERP para PMEs quando o painel
+   oferecer essa opção, sem matar categorias genéricas de negócios que pagam
+   bem e não concorrem (ex.: bancos, telecom).
+4. Conferir periodicamente em AdSense > Controles de bloqueio > Central de
+   revisão de anúncios: se aparecer anúncio de emissor/sistema concorrente,
+   bloquear o anunciante na hora e adicionar o domínio à lista acima.

@@ -11,6 +11,7 @@ import {
   UserRound,
 } from "lucide-react";
 import { PortalAvatar } from "@/components/portal-avatar";
+import { MENSAGEM_CONCORRENTE, mencionaConcorrente } from "@/lib/portal-concorrentes";
 import {
   PORTAL_CATEGORIES,
   UFS,
@@ -22,6 +23,7 @@ import {
   fetchMyPosts,
   fetchMyServices,
   fetchProfile,
+  logCompetitorAttempt,
   formatPhoneBR,
   pingIndexNow,
   portalConfigured,
@@ -643,6 +645,11 @@ function PostarSection({ session, profile }: { session: Session; profile: Profil
       setError("Conte um pouco mais no texto (pelo menos 20 caracteres).");
       return;
     }
+    if (mencionaConcorrente(title, body)) {
+      void logCompetitorAttempt(session, "post");
+      setError(MENSAGEM_CONCORRENTE);
+      return;
+    }
     if (imageUrl.trim() && !/^https?:\/\//i.test(imageUrl.trim())) {
       setError("A imagem precisa ser um link começando com http:// ou https://.");
       return;
@@ -1015,6 +1022,11 @@ function ServicosSection({ session, profile }: { session: Session; profile: Prof
     }
     if (email.trim() && !validEmail(email)) {
       setError("Confira o e-mail de contato.");
+      return;
+    }
+    if (mencionaConcorrente(office, title, description, specialties)) {
+      void logCompetitorAttempt(session, "service");
+      setError(MENSAGEM_CONCORRENTE);
       return;
     }
     setBusy(true);

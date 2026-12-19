@@ -256,3 +256,12 @@ export async function createContactRequest(serviceId: string, name: string, cont
 export async function pingIndexNow(url: string) {
   try { await fetch(`https://www.bing.com/indexnow?url=${encodeURIComponent(url)}`, { mode: "no-cors" }); } catch { /* best-effort */ }
 }
+
+// Registro de tentativa de divulgar concorrente (reincidência futura).
+// Fire-and-forget: se a tabela ainda não existir, ignora sem travar o aviso.
+export async function logCompetitorAttempt(s: Session, kind: "post" | "service") {
+  try {
+    await req("/rest/v1/portal_moderation_attempts", { method: "POST",
+      body: JSON.stringify({ user_id: s.user.id, kind, reason: "concorrente" }) }, s.access_token);
+  } catch { /* aviso ao usuário não depende do registro */ }
+}
