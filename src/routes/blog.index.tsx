@@ -4,17 +4,10 @@ import { ArrowRight, Clock, MessageCircle, Search } from "lucide-react";
 import { blogPosts, type BlogPost } from "@/lib/blog-posts";
 import { fetchPosts, fetchServices, portalConfigured, type CommunityPost, type Service } from "@/lib/portal-supabase";
 import { PortalAvatar } from "@/components/portal-avatar";
-import imgNfe from "@/assets/blog/nfe-guia.jpg";
-import imgNfce from "@/assets/blog/nfce-varejo.jpg";
-import imgCte from "@/assets/blog/cte-transporte.jpg";
-import imgMdfe from "@/assets/blog/mdfe-frota.jpg";
-import imgCert from "@/assets/blog/certificado-guia.jpg";
-import imgNfse from "@/assets/docs/nfse.jpg";
-import imgCiot from "@/assets/docs/ciot.jpg";
-import imgMei from "@/assets/hero-person.webp";
-import imgContador from "@/assets/hero-person-2.webp";
-import imgLoja from "@/assets/emissao-onde-vende.webp";
-import imgPdv from "@/assets/smart-pos.webp";
+import { PortalTicker } from "@/components/portal-ticker";
+import { PortalWeather } from "@/components/portal-weather";
+import { PortalAd } from "@/components/portal-ad";
+import { portalImage } from "@/lib/portal-images";
 
 const blogCoverImage = "https://www.emitago.com.br/og-emita.png";
 export const Route = createFileRoute("/blog/")({
@@ -59,16 +52,6 @@ function editorialOf(p: BlogPost): Editorial {
   if (/contador|contabil/.test(t)) return "Contadores";
   return "NF-e";
 }
-function imageOf(p: BlogPost) {
-  const e = editorialOf(p); const t = `${p.slug} ${p.title}`.toLowerCase();
-  if (/psicolog|psiquiatr|terapeut|fonoaudiolog|nutricion|fisioterap|dentista|medico|veterinari|massoterap/.test(t)) return imgNfse;
-  if (/cabeleireir|barbeir|manicure|esteticista|tatuador|personal|fotograf/.test(t)) return imgLoja;
-  if (/eletricista|encanador|pedreiro|pintor|marceneiro|mecanico|borracheir|confeiteir|costureira|artesao/.test(t)) return imgMei;
-  if (/advogad|contador|arquitet|engenheir|corretor|professor|designer|programador|social-media/.test(t)) return imgContador;
-  return ({ "NF-e": imgNfe, "NFS-e": imgNfse, "NFC-e": /pdv|maquininha/.test(t) ? imgPdv : imgNfce,
-    "CT-e": imgCte, "MDF-e": imgMdfe, "CIOT": imgCiot, "Certificado A1": imgCert,
-    "MEI": imgMei, "Reforma 2027": imgContador, "Profissões": imgNfse, "Contadores": imgContador, "Últimas": imgNfe } as Record<Editorial, string>)[e];
-}
 const months: Record<string, number> = { Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11 };
 const stamp = (p: BlogPost) => { const [d,m,y] = p.date.split(" "); return new Date(+y, months[m] ?? 0, +d).getTime(); };
 const sorted = [...blogPosts].sort((a,b) => stamp(b)-stamp(a));
@@ -101,13 +84,15 @@ function PortalPage() {
         <Link to="/blog/servicos" className="whitespace-nowrap bg-emerald-500 px-3 py-3 text-sm font-black text-[#071b3a]">Serviços</Link>{editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
       </div></nav>
     </div>
+    <PortalTicker/>
 
     <main className="mx-auto max-w-7xl px-4 sm:px-6">
       <label className="mt-4 flex items-center gap-2 rounded-full border px-4 py-3 md:hidden"><Search className="h-5 w-5"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar no portal" className="w-full outline-none"/></label>
 
+      <PortalAd slot="top"/>
       <section className="grid gap-8 border-b py-8 lg:grid-cols-[2fr_1fr]">
         <Link to="/blog/$slug" params={{slug:lead.slug}} className="group">
-          <img src={imageOf(lead)} alt={lead.imageAlt ?? lead.title} className="aspect-[16/9] w-full object-cover" fetchPriority="high"/>
+          <img src={portalImage(lead, 1200)} alt={lead.imageAlt ?? lead.title} className="aspect-[16/9] w-full object-cover" fetchPriority="high"/>
           <p className="mt-5 text-sm font-black uppercase tracking-widest text-emerald-700">{editorialOf(lead)}</p>
           <h1 className="mt-2 text-4xl font-black leading-[1.05] tracking-tight group-hover:text-[#0b3d91] md:text-6xl">{lead.title}</h1>
           <p className="mt-4 max-w-3xl text-lg text-slate-600">{lead.excerpt}</p>
@@ -115,11 +100,13 @@ function PortalPage() {
         </Link>
         <aside><h2 className="border-b-4 border-emerald-500 pb-2 text-2xl font-black">Mais lidas</h2>
           <ol>{mostRead.map((p,i)=><li key={p.slug} className="border-b py-4"><Link to="/blog/$slug" params={{slug:p.slug}} className="flex gap-4"><span className="text-4xl font-black text-slate-300">{i+1}</span><span><span className="text-xs font-black uppercase text-emerald-700">{editorialOf(p)}</span><span className="block font-bold leading-snug hover:text-[#0b3d91]">{p.title}</span></span></Link></li>)}</ol>
+          <PortalWeather/>
         </aside>
       </section>
 
       <Community/><ServicesPreview/>
 
+      <PortalAd slot="mid"/>
       <section className="py-10"><div className="flex items-end justify-between gap-4"><h2 className="text-3xl font-black">{editorial==="Últimas"?"Últimas notícias fiscais":editorial}</h2><span className="text-sm text-slate-500">{visible.length} matérias</span></div>
         {rest.length ? <div className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">{rest.slice(0,18).map(p=><Card key={p.slug} p={p}/>)}</div>
         : <p className="mt-6 rounded-xl bg-slate-100 p-6">Nenhuma matéria encontrada. Tente outra busca ou editoria.</p>}
@@ -138,7 +125,7 @@ function PortalPage() {
 }
 function Meta({p}:{p:BlogPost}){return <p className="mt-3 flex items-center gap-3 text-xs font-semibold uppercase tracking-wide text-slate-500"><span>{p.date}</span><span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5"/>{p.readMin} min</span></p>}
 function Card({p,compact=false}:{p:BlogPost;compact?:boolean}){return <Link to="/blog/$slug" params={{slug:p.slug}} className="group block">
-  <img src={imageOf(p)} alt={p.imageAlt ?? p.title} loading="lazy" className="aspect-[16/10] w-full object-cover"/>
+  <img src={portalImage(p, 800)} alt={p.imageAlt ?? p.title} loading="lazy" className="aspect-[16/10] w-full object-cover"/>
   <p className="mt-3 text-xs font-black uppercase tracking-widest text-emerald-700">{editorialOf(p)}</p>
   <h3 className={`mt-1 font-black leading-tight group-hover:text-[#0b3d91] ${compact?"text-lg":"text-2xl"}`}>{p.title}</h3>
   {!compact&&<p className="mt-2 line-clamp-3 text-slate-600">{p.excerpt}</p>}<Meta p={p}/></Link>}
