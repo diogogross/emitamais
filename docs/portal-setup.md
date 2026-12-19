@@ -104,3 +104,48 @@ Assim que a conta AdSense for aprovada, ANTES de ligar os blocos no site:
 4. Conferir periodicamente em AdSense > Controles de bloqueio > Central de
    revisão de anúncios: se aparecer anúncio de emissor/sistema concorrente,
    bloquear o anunciante na hora e adicionar o domínio à lista acima.
+
+## Ideias dos portais grandes — pesquisa 19/12/2026 (Diogo pediu)
+O que G1/CNN/R7/Contábeis/Sebrae/Receita têm além de notícia, e o que vale
+para empresa/contador/prestador. Priorizado por impacto × esforço.
+
+### Já entrou nesta leva
+- Vitrine das 12 ferramentas grátis existentes (/ferramentas) na principal
+  do portal + item "Ferramentas" no menu (G1 e Contábeis vivem de
+  calculadora/consulta; as nossas já existiam, faltava vitrine).
+- Bloco "Serviços e guias oficiais": links diretos verificados para DAS do
+  MEI (PGMEI), DAS Simples (PGDAS-D), e-CAC, Portal do Empreendedor,
+  comprovante CNPJ, consulta optante, Emissor Nacional NFS-e, Portal NF-e,
+  eSocial, FGTS Digital, Conectividade Social e gov.br Empresas.
+- Mini calendário fiscal com próximos vencimentos (DAS/FGTS dia 20,
+  DCTFWeb/eSocial dia 15), calculado no navegador.
+
+### Próximas da fila (priorizadas)
+1. Busca de rejeição/erro SEFAZ (código -> causa -> correção): Contábeis tem
+   consulta de rejeições; já temos matérias disso performando. Alto impacto,
+   esforço médio. Vira ferramenta + páginas indexáveis por código.
+2. Tabelas vivas: salário mínimo, teto/tabela INSS, IRRF, faixas do Simples,
+   limites MEI — página única atualizada, muito buscada (Contábeis/Sebrae).
+3. Diretório de contadores por cidade a partir de /blog/servicos: página
+   SEO por cidade/UF com os cards cadastrados. Depende de volume de cards.
+4. Vagas contábeis/fiscais (Contábeis e G1 têm classificados/emprego):
+   empresa anuncia, contador procura — lead quente de parceria. Esforço
+   médio (moderação + expiração).
+5. Newsletter/resumo semanal via OneSignal (CNN tem newsletters por tema):
+   "Semana fiscal em 5 minutos" empurrando para o portal.
+6. Calculadoras novas que faltam: custo de funcionário CLT, férias/13º,
+   preço de venda com impostos, comparador MEI x ME (Contábeis tem ~140
+   ferramentas; escolher só as de busca alta e ligação com emissão).
+7. Modelos/checklists baixáveis por DM (contrato, abertura de empresa,
+   admissão) — material grátis só por DM, como já é a regra.
+8. Cursos/guias curtos estilo Sebrae (MEI na prática, fluxo de caixa):
+   série de matérias-guia no portal, sem virar escola.
+
+### Descartado (e por quê)
+- Loteria, horóscopo, entretenimento (G1/R7): tráfego sem intenção de
+  compra, dilui o nicho fiscal e o AdSense paga pouco.
+- Plataforma de investimentos/dashboard personalizável (CNN Stocks):
+  caro de manter, público investidor não é nosso cliente.
+- Vídeo ao vivo/streaming: custo e operação altos; Reel/motion já cobre.
+- Fórum aberto sem moderação forte: já temos comunidade com moderação;
+  ampliar só com volume real de usuários.
