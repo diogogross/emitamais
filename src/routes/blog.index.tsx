@@ -8,10 +8,9 @@ import { PortalAvatar } from "@/components/portal-avatar";
 import { PortalTicker } from "@/components/portal-ticker";
 import { PortalWeather } from "@/components/portal-weather";
 import { PortalAd } from "@/components/portal-ad";
-import { OfficialGuidesStrip, PortalUtility } from "@/components/portal-utility";
+import { PortalUtility } from "@/components/portal-utility";
 import { portalImage } from "@/lib/portal-images";
 import { PortalSearch } from "@/components/portal-search";
-import { PortalUpdates } from "@/components/portal-updates";
 import { PortalIndicadoresResumo } from "@/components/portal-indicadores";
 import { postStamp } from "@/lib/portal-dates";
 
@@ -90,9 +89,6 @@ function PortalPage() {
 
     <main className="mx-auto max-w-7xl px-4 sm:px-6">
       <PortalSearch variant="mobile"/>
-      <PortalUpdates/>
-
-      <OfficialGuidesStrip/>
       <PortalAd slot="top"/>
       <section className="grid gap-8 border-b py-8 lg:grid-cols-[2fr_1fr]">
         <Link to="/blog/$slug" params={{slug:lead.slug}} className="group">
