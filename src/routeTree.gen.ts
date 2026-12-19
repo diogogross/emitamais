@@ -20,6 +20,7 @@ import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as BlogGuiasOficiaisRouteImport } from './routes/blog.guias-oficiais'
+import { Route as BlogIndicadoresRouteImport } from './routes/blog.indicadores'
 import { Route as BlogPainelRouteImport } from './routes/blog.painel'
 import { Route as BlogProfissoesRouteImport } from './routes/blog.profissoes'
 import { Route as BlogServicosRouteImport } from './routes/blog.servicos'
@@ -95,6 +96,11 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
 const BlogGuiasOficiaisRoute = BlogGuiasOficiaisRouteImport.update({
   id: '/blog/guias-oficiais',
   path: '/blog/guias-oficiais',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndicadoresRoute = BlogIndicadoresRouteImport.update({
+  id: '/blog/indicadores',
+  path: '/blog/indicadores',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogPainelRoute = BlogPainelRouteImport.update({
@@ -218,6 +224,7 @@ export interface FileRoutesByFullPath {
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
+  '/blog/indicadores': typeof BlogIndicadoresRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
   '/blog/servicos': typeof BlogServicosRoute
@@ -251,6 +258,7 @@ export interface FileRoutesByTo {
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
+  '/blog/indicadores': typeof BlogIndicadoresRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
   '/blog/servicos': typeof BlogServicosRoute
@@ -285,6 +293,7 @@ export interface FileRoutesById {
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
+  '/blog/indicadores': typeof BlogIndicadoresRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
   '/blog/servicos': typeof BlogServicosRoute
@@ -320,6 +329,7 @@ export interface FileRouteTypes {
     | '/termos'
     | '/blog/$slug'
     | '/blog/guias-oficiais'
+    | '/blog/indicadores'
     | '/blog/painel'
     | '/blog/profissoes'
     | '/blog/servicos'
@@ -353,6 +363,7 @@ export interface FileRouteTypes {
     | '/termos'
     | '/blog/$slug'
     | '/blog/guias-oficiais'
+    | '/blog/indicadores'
     | '/blog/painel'
     | '/blog/profissoes'
     | '/blog/servicos'
@@ -386,6 +397,7 @@ export interface FileRouteTypes {
     | '/termos'
     | '/blog/$slug'
     | '/blog/guias-oficiais'
+    | '/blog/indicadores'
     | '/blog/painel'
     | '/blog/profissoes'
     | '/blog/servicos'
@@ -420,6 +432,7 @@ export interface RootRouteChildren {
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogGuiasOficiaisRoute: typeof BlogGuiasOficiaisRoute
+  BlogIndicadoresRoute: typeof BlogIndicadoresRoute
   BlogPainelRoute: typeof BlogPainelRoute
   BlogProfissoesRoute: typeof BlogProfissoesRoute
   BlogServicosRoute: typeof BlogServicosRoute
@@ -520,6 +533,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/guias-oficiais'
       fullPath: '/blog/guias-oficiais'
       preLoaderRoute: typeof BlogGuiasOficiaisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/indicadores': {
+      id: '/blog/indicadores'
+      path: '/blog/indicadores'
+      fullPath: '/blog/indicadores'
+      preLoaderRoute: typeof BlogIndicadoresRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/painel': {
@@ -677,6 +697,7 @@ const rootRouteChildren: RootRouteChildren = {
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogGuiasOficiaisRoute: BlogGuiasOficiaisRoute,
+  BlogIndicadoresRoute: BlogIndicadoresRoute,
   BlogPainelRoute: BlogPainelRoute,
   BlogProfissoesRoute: BlogProfissoesRoute,
   BlogServicosRoute: BlogServicosRoute,
