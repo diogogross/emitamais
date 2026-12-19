@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { WHATSAPP_CERTIFICADO_URL } from "@/lib/whatsapp";
+import { CERTIFICADO_A1_CPF_URL, CERTIFICADO_A1_CNPJ_URL } from "@/lib/certificado";
 import type { ReactNode } from "react";
 import {
   ArrowUpRight,
@@ -28,7 +29,7 @@ const faqs: { q: string; a: string; link?: { label: string; to: string } }[] = [
   },
   {
     q: "Como funciona a emissão por videoconferência?",
-    a: "Você chama no WhatsApp, agenda a videochamada no melhor horário e entra na reunião com o RG em mãos. Um agente credenciado valida os seus dados em minutos e o arquivo A1 é liberado na hora, pronto para instalar.",
+    a: "Você compra pelo botão Comprar A1 CPF ou Comprar A1 CNPJ, agenda a videochamada no melhor horário e entra na reunião com o RG em mãos. Um agente credenciado valida os seus dados em minutos e o arquivo A1 é liberado na hora, pronto para instalar. Se preferir, também pode chamar no WhatsApp.",
   },
   {
     q: "Qual a diferença entre o A1 para CPF e para CNPJ?",
@@ -141,6 +142,8 @@ const models = [
   {
     tag: "Pessoa Jurídica",
     title: "A1 CNPJ",
+    href: CERTIFICADO_A1_CNPJ_URL,
+    cta: "Comprar A1 CNPJ",
     subtitle: "Para sua empresa, MEI ou escritório contábil.",
     icon: Building2,
     accent: "var(--gradient-primary)",
@@ -154,6 +157,8 @@ const models = [
   {
     tag: "Pessoa Física",
     title: "A1 CPF",
+    href: CERTIFICADO_A1_CPF_URL,
+    cta: "Comprar A1 CPF",
     subtitle: "Para você, autônomo, profissional ou MEI.",
     icon: User,
     accent: "linear-gradient(135deg, #2859bd, #E85A2C)",
@@ -204,11 +209,24 @@ function CertificadoDigital() {
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
-                href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
+                href={CERTIFICADO_A1_CPF_URL} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.02] transition"
                 style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
               >
-                Quero emitir agora <ArrowUpRight className="w-4 h-4" />
+                Comprar A1 CPF <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={CERTIFICADO_A1_CNPJ_URL} target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CNPJ <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
+                className="text-sm font-medium text-primary-glow underline underline-offset-2 hover:opacity-80"
+              >
+                Prefere pelo WhatsApp?
               </a>
               <div className="text-sm text-muted-foreground flex items-center gap-2">
                 <Video className="w-4 h-4 text-primary-glow" /> Validação por videoconferência
@@ -257,13 +275,28 @@ function CertificadoDigital() {
               ))}
             </ul>
 
-            <a
-              href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
-              className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-semibold text-accent-foreground hover:scale-[1.02] transition"
-              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
-            >
-              Emitir por R$ 129,90 <ArrowUpRight className="w-4 h-4" />
-            </a>
+            <div className="mt-8 grid gap-3">
+              <a
+                href={CERTIFICADO_A1_CPF_URL} target="_blank" rel="noopener noreferrer"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CPF — R$ 129,90 <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={CERTIFICADO_A1_CNPJ_URL} target="_blank" rel="noopener noreferrer"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full py-3.5 font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CNPJ — R$ 129,90 <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
+                className="text-center text-sm font-medium text-primary-glow underline underline-offset-2 hover:opacity-80"
+              >
+                Prefere comprar pelo WhatsApp?
+              </a>
+            </div>
             <p className="mt-4 text-center text-xs text-muted-foreground">
               Emissão em parceria com a{" "}
               <a
@@ -310,7 +343,7 @@ function CertificadoDigital() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
-          {models.map(({ tag, title, subtitle, icon: Icon, accent, bullets }) => (
+          {models.map(({ tag, title, subtitle, icon: Icon, accent, bullets, href, cta }) => (
             <div key={title} className="glass-card p-8 flex flex-col hover:-translate-y-1 transition">
               <div className="flex items-center gap-4 mb-6">
                 <span
@@ -342,10 +375,10 @@ function CertificadoDigital() {
                   <span className="text-xs text-muted-foreground ml-1">/ 12 meses</span>
                 </div>
                 <a
-                  href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
+                  href={href} target="_blank" rel="noopener noreferrer"
                   className="text-sm font-medium text-primary-glow inline-flex items-center gap-1 hover:gap-2 transition-all"
                 >
-                  Quero esse <ArrowRight className="w-4 h-4" />
+                  {cta} <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
             </div>
@@ -481,11 +514,26 @@ function CertificadoDigital() {
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
-              href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
+              href={CERTIFICADO_A1_CPF_URL} target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full px-9 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.02] transition"
               style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
             >
-              Emitir por R$ 129,90 <ArrowUpRight className="w-4 h-4" />
+              Comprar A1 CPF — R$ 129,90 <ArrowUpRight className="w-4 h-4" />
+            </a>
+            <a
+              href={CERTIFICADO_A1_CNPJ_URL} target="_blank" rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full px-9 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.02] transition"
+              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+            >
+              Comprar A1 CNPJ — R$ 129,90 <ArrowUpRight className="w-4 h-4" />
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-6">
+            <a
+              href={WHATSAPP_CERTIFICADO_URL} target="_blank" rel="noopener noreferrer"
+              className="text-sm font-medium text-primary-glow underline underline-offset-2 hover:opacity-80"
+            >
+              Prefere comprar pelo WhatsApp?
             </a>
             <Link to="/" className="text-sm font-medium hover:text-primary-glow transition">
               Voltar ao início

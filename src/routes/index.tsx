@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { WHATSAPP_URL, WHATSAPP_CERTIFICADO_URL } from "@/lib/whatsapp";
+import { CERTIFICADO_A1_CPF_URL, CERTIFICADO_A1_CNPJ_URL } from "@/lib/certificado";
 import {
   ArrowUpRight,
   FileText,
@@ -756,16 +757,36 @@ function Index() {
                 <span className="font-display text-3xl font-bold gradient-text leading-none">129,90</span>
               </div>
             </div>
-            <a
-              href={WHATSAPP_CERTIFICADO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.03] transition shrink-0"
-              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
-            >
-              Emitir agora
-              <ArrowUpRight className="w-5 h-5 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+            <div className="flex flex-col gap-3 shrink-0">
+              <a
+                href={CERTIFICADO_A1_CPF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.03] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CPF
+                <ArrowUpRight className="w-5 h-5 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
+              <a
+                href={CERTIFICADO_A1_CNPJ_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-accent-foreground hover:scale-[1.03] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CNPJ
+                <ArrowUpRight className="w-5 h-5 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
+              <a
+                href={WHATSAPP_CERTIFICADO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center text-sm font-medium text-primary-glow underline underline-offset-2 hover:opacity-80"
+              >
+                Prefere pelo WhatsApp?
+              </a>
+            </div>
           </div>
         </div>
       </div></section>
@@ -914,16 +935,36 @@ function Index() {
                 </li>
               ))}
             </ul>
-            <a
-              href={WHATSAPP_CERTIFICADO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-8 inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
-              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
-            >
-              Adquirir certificado
-              <ArrowUpRight className="w-4 h-4" />
-            </a>
+            <div className="mt-8 grid gap-3">
+              <a
+                href={CERTIFICADO_A1_CPF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CPF
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={CERTIFICADO_A1_CNPJ_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CNPJ
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={WHATSAPP_CERTIFICADO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center text-sm font-medium text-primary-glow underline underline-offset-2 hover:opacity-80"
+              >
+                Prefere pelo WhatsApp?
+              </a>
+            </div>
           </div>
         </div>
 
@@ -1373,7 +1414,7 @@ function HeroSlide2() {
       titleAccent="por apenas R$ 129,90."
       description="Emissão A1 CPF ou CNPJ 100% online por videoconferência, sem token, sem cartão e sem leitora. Pronto em minutos."
       ctaLabel="Emitir por R$ 129,90"
-      ctaHref={WHATSAPP_CERTIFICADO_URL}
+      ctaHref="/certificado-digital"
       secondaryLabel="Ver todos os modelos"
       secondaryHref="/certificado-digital"
       stats={[
