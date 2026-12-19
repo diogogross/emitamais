@@ -12,6 +12,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>DAS do MEI em 2027: guia sobe R$ 7,10 com salário mínimo de R$ 1.743 e R$ 1 de IBS/CBS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>Nota fiscal do produtor rural: transição mantém nota consolidada até 2027 e dispensas até 2028</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027</loc>
     <news:news>
       <news:publication>

@@ -4,6 +4,220 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
   {
+    slug: "das-mei-2027-novo-valor-salario-minimo-1743",
+    category: "Notas Fiscais",
+    title: "DAS do MEI em 2027: guia sobe R$ 7,10 com salário mínimo de R$ 1.743 e R$ 1 de IBS/CBS",
+    seoTitle: "DAS MEI 2027: novo valor R$ 89,15 a R$ 94,15 | EmitaGo",
+    excerpt:
+      "Com o salário mínimo de R$ 1.743 confirmado para 2027, o DAS do MEI passa a R$ 89,15 no comércio, R$ 93,15 em serviços e R$ 94,15 nas atividades mistas — já com R$ 1 fixo de CBS e IBS. Veja a conta e quando a guia nova vence.",
+    date: "19 Dec 2026",
+    updatedAt: "19 Dec 2026",
+    readMin: 5,
+    image: "/images/blog/das-mei-2027-novo-valor.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Guia DAS do MEI em 2027 com os novos valores de R$ 89,15, R$ 93,15 e R$ 94,15",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "O MEI já pode fechar a conta da guia mensal de 2027. O governo confirmou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027 — R$ 122 acima dos R$ 1.621 atuais — e o valor foi fixado no Orçamento de 2027 aprovado pelo Congresso em 18 de dezembro. Como a contribuição previdenciária do MEI é 5% do salário mínimo, ela sobe de R$ 81,05 para R$ 87,15. Somando o R$ 1 fixo de CBS e IBS que a reforma tributária coloca dentro do DAS a partir de 2027, a guia aumenta R$ 7,10 por mês em todas as atividades.",
+      },
+      {
+        type: "heading",
+        text: "Quanto fica o DAS do MEI em 2027, por atividade",
+      },
+      {
+        type: "list",
+        items: [
+          "Comércio ou indústria (com ICMS de R$ 1): de R$ 82,05 para R$ 89,15 por mês.",
+          "Prestação de serviços (com ISS de R$ 5): de R$ 86,05 para R$ 93,15 por mês.",
+          "Comércio e serviços (ICMS + ISS): de R$ 87,05 para R$ 94,15 por mês.",
+          "A conta é a mesma para todo MEI comum: R$ 87,15 de INSS + R$ 1 de CBS/IBS + ICMS e/ou ISS conforme a atividade. O MEI caminhoneiro, que recolhe 12% do salário mínimo, segue regra própria e paga mais.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "De onde vem o R$ 1 a mais da reforma tributária",
+      },
+      {
+        type: "paragraph",
+        text: "A Lei Complementar nº 214/2025 incluiu na lei do Simples Nacional uma tabela de valores fixos para o MEI: em 2027 e 2028, a guia leva R$ 0,994 de CBS e R$ 0,006 de IBS — exatamente R$ 1 no total, qualquer que seja o faturamento do mês. Ou seja: o MEI não passa a calcular CBS e IBS sobre cada venda; ele continua pagando valor fixo, e o nanoempreendedor segue sem pagar CBS/IBS e dispensado de emitir nota até 31 de dezembro de 2028. O ICMS de R$ 1 e o ISS de R$ 5 continuam nos mesmos valores em 2027 e 2028 e só diminuem a partir de 2029, quando a parcela de IBS cresce.",
+      },
+      {
+        type: "heading",
+        text: "Quando a guia nova começa a vencer",
+      },
+      {
+        type: "paragraph",
+        text: "O DAS vence no dia 20 do mês seguinte ao da competência. Por isso, a guia de dezembro de 2026, que vence em 20 de janeiro de 2027, ainda sai pelo valor antigo. A primeira guia com o valor novo é a da competência de janeiro de 2027, com vencimento em 20 de fevereiro de 2027. Um cuidado: até a publicação desta matéria, o decreto presidencial que oficializa o salário mínimo ainda era aguardado para antes do Natal — confira o valor exato no PGMEI, o programa oficial que gera a guia, antes de pagar. O passo a passo completo está no guia [DAS MEI 2027: quanto vai pagar e como calcular](https://www.emitago.com.br/blog/das-mei-2027-valor-contribuicao).",
+      },
+      {
+        type: "heading",
+        text: "O que o MEI deve fazer agora",
+      },
+      {
+        type: "list",
+        items: [
+          "Reajuste o custo fixo mensal em R$ 7,10 (R$ 85,20 no ano) no preço do produto ou do serviço — é pouco por mês, mas é custo certo.",
+          "Quem tem funcionário: em 2027 o MEI pode ter até dois empregados, e cada um recebe pelo menos o salário mínimo de R$ 1.743 ou o piso da categoria.",
+          "Mantenha o DAS em dia: guia atrasada gera multa e juros e pode travar benefícios do INSS e a regularidade do CNPJ.",
+          "Com o teto de faturamento subindo para R$ 110 mil em 2027, mais vendas passam pelo MEI — nota emitida certa é o que comprova esse faturamento. Veja também [MEI desenquadrado em 2026 pode voltar em janeiro de 2027](https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Precisa emitir nota fiscal como MEI, empresa ou prestador em 2027? O EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e as páginas de [NF-e](https://www.emitago.com.br/solucoes/nfe) e [NFS-e](https://www.emitago.com.br/solucoes/nfse).",
+      },
+      {
+        type: "heading",
+        text: "Perguntas frequentes",
+      },
+      {
+        type: "heading",
+        text: "O DAS do MEI de janeiro de 2027 já vem com o valor novo?",
+      },
+      {
+        type: "paragraph",
+        text: "A competência de janeiro de 2027 já usa o salário mínimo de R$ 1.743 e o R$ 1 de CBS/IBS, mas o vencimento é em 20 de fevereiro de 2027. A guia que vence em 20 de janeiro é a de dezembro de 2026, ainda pelo valor antigo.",
+      },
+      {
+        type: "heading",
+        text: "O MEI vai calcular CBS e IBS sobre cada venda?",
+      },
+      {
+        type: "paragraph",
+        text: "Não. Para o MEI, CBS e IBS entram como valor fixo dentro do DAS: R$ 0,994 + R$ 0,006 = R$ 1 por mês em 2027 e 2028, independentemente do faturamento.",
+      },
+      {
+        type: "heading",
+        text: "O valor já está oficializado?",
+      },
+      {
+        type: "paragraph",
+        text: "O salário mínimo de R$ 1.743 foi confirmado pelo Ministério do Planejamento e Orçamento e fixado no Orçamento de 2027 aprovado pelo Congresso; o decreto presidencial que oficializa o piso era aguardado para antes do Natal. Antes de pagar, confira o valor gerado no PGMEI oficial.",
+      },
+      {
+        type: "heading",
+        text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "UOL Economia — Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono? (18/12/2026)",
+        href: "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm",
+      },
+      {
+        type: "source",
+        label: "Receita Federal — PGMEI e cálculo do DAS do MEI",
+        href: "https://www8.receita.fazenda.gov.br/SIMPLESNACIONAL/Servicos/Grupo.aspx?grp=8",
+      },
+    ],
+  },
+  {
+    slug: "nota-fiscal-produtor-rural-transicao-2027-2028-ato-12",
+    category: "Notas Fiscais",
+    title: "Nota fiscal do produtor rural: transição mantém nota consolidada até 2027 e dispensas até 2028",
+    seoTitle: "Nota do produtor rural 2027/2028: Ato 12 explicado | EmitaGo",
+    excerpt:
+      "O Ato Conjunto RFB/CGIBS nº 12/2026 preserva o modelo de cada estado na reforma tributária: NF-e consolidada mensal até 31/12/2027 e dispensas específicas até 31/12/2028. Veja quem emite a nota na venda da produção.",
+    date: "19 Dec 2026",
+    updatedAt: "19 Dec 2026",
+    readMin: 6,
+    image: "/images/blog/nota-produtor-rural-transicao.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Produtor rural emitindo nota fiscal eletrônica da produção com prazos de transição até 2027 e 2028",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "Quem vende produção rural ganhou um mapa de transição para a reforma tributária. O Ato Conjunto RFB/CGIBS nº 12/2026, publicado no Diário Oficial da União em 14 de dezembro de 2026, define como ficam os documentos fiscais eletrônicos com IBS e CBS — e, nos artigos 13 a 16, trata especificamente do produtor rural. A lógica é preservar, por tempo limitado, o modelo que cada estado já praticava em 31 de outubro de 2026, em vez de impor uma virada única para o campo em janeiro de 2027.",
+      },
+      {
+        type: "heading",
+        text: "Nota consolidada mensal continua até o fim de 2027",
+      },
+      {
+        type: "paragraph",
+        text: "Nos estados cuja legislação já permitia a emissão consolidada em 31 de outubro de 2026, o produtor rural pode continuar emitindo uma NF-e consolidada dos fornecimentos do mês até 31 de dezembro de 2027. As condições: pelo menos uma NF-e por mês-calendário, transmitida até o quinto dia do mês seguinte, sem misturar operações de municípios de origem e destino diferentes. A mesma autorização vale para a nota de entrada consolidada emitida pelo comprador, quando a lei estadual já permitia — nesse caso, sem consolidar fornecedores diferentes.",
+      },
+      {
+        type: "heading",
+        text: "Dispensas específicas valem até o fim de 2028 — conforme o estado",
+      },
+      {
+        type: "list",
+        items: [
+          "Se a lei estadual dispensava o produtor rural não contribuinte de emitir a NF-e e exigia a nota de entrada do comprador, esse modelo continua até 31 de dezembro de 2028 nas operações dentro do estado — e o evento de solicitação de apropriação de crédito presumido é registrado na nota do comprador.",
+          "Se a lei estadual atribuía a emissão ao produtor e não exigia nota de entrada do comprador, a nota de entrada do adquirente fica dispensada até 31 de dezembro de 2028.",
+          "Não é dispensa geral: o que vale depende da regra estadual vigente em 31 de outubro de 2026. Produtor e comprador precisam confirmar qual procedimento se aplica às operações de cada estado.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "CNPJ do produtor pessoa física também tem transição",
+      },
+      {
+        type: "paragraph",
+        text: "O Ato Conjunto RFB/CGIBS nº 8/2026 já havia dispensado, de 1º de janeiro de 2027 a 31 de dezembro de 2028, a inscrição no CNPJ do produtor rural pessoa física que não é contribuinte do IBS e da CBS. Pela Lei Complementar nº 214/2025, o produtor com receita bruta anual inferior a R$ 3,6 milhões (valor corrigido pelo IPCA) não é contribuinte dos novos tributos, desde que não opte pelo regime regular. Quem compra desse produtor no regime regular apropria crédito presumido, com percentuais fixados anualmente — por isso a nota, de quem quer que a emita, continua sendo a peça que sustenta o crédito de quem compra.",
+      },
+      {
+        type: "heading",
+        text: "O que produtor, comprador e contador devem fazer",
+      },
+      {
+        type: "list",
+        items: [
+          "Confira a regra do seu estado: é ela, na foto de 31/10/2026, que decide quem emite a nota e se a consolidação mensal é permitida.",
+          "Se usa nota consolidada, organize o fechamento mensal: uma NF-e por mês, até o dia 5 do mês seguinte, separando municípios de origem e destino.",
+          "Comprador que emite nota de entrada: registre o evento de crédito presumido quando aplicável e referencie a nota do produtor.",
+          "Transporte da produção continua exigindo documento: CT-e, MDF-e e CIOT seguem as regras próprias — veja as páginas de [CT-e](https://www.emitago.com.br/solucoes/cte) e [MDF-e](https://www.emitago.com.br/solucoes/mdfe) e o guia de [nota fiscal do produtor rural](https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-rs-2027).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Precisa emitir NF-e da produção, CT-e ou MDF-e do transporte sem depender de talão e de ida ao sindicato? O EmitaGo emite por R$ 60/CNPJ/mês, com CIOT a R$ 1,50 por emissão, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe).",
+      },
+      {
+        type: "heading",
+        text: "Perguntas frequentes",
+      },
+      {
+        type: "heading",
+        text: "O produtor rural está dispensado de nota fiscal até 2028?",
+      },
+      {
+        type: "paragraph",
+        text: "Não de forma geral. As dispensas até 31/12/2028 só preservam o modelo que a lei estadual já tinha em 31/10/2026: em alguns estados quem emite é o comprador, em outros é o produtor. A operação continua documentada — muda quem emite.",
+      },
+      {
+        type: "heading",
+        text: "Até quando vale a nota consolidada mensal?",
+      },
+      {
+        type: "paragraph",
+        text: "Até 31 de dezembro de 2027, nos estados que já permitiam a consolidação, com pelo menos uma NF-e por mês transmitida até o quinto dia do mês seguinte e sem misturar municípios de origem e destino.",
+      },
+      {
+        type: "heading",
+        text: "Produtor pessoa física precisa tirar CNPJ em 2027?",
+      },
+      {
+        type: "paragraph",
+        text: "O produtor rural pessoa física não contribuinte do IBS/CBS está dispensado da inscrição no CNPJ de 01/01/2027 a 31/12/2028 pelo Ato Conjunto nº 8/2026. Quem fatura R$ 3,6 milhões ou mais por ano, ou opta pelo regime regular, entra nas regras gerais.",
+      },
+      {
+        type: "heading",
+        text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Contábeis — Nota do produtor rural terá regras de transição até 2027 e 2028 (Ato Conjunto RFB/CGIBS nº 12/2026, 14/12/2026)",
+        href: "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028",
+      },
+    ],
+  },
+  {
     slug: "cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027",
     category: "Notas Fiscais",
     title: "Cartilha da CBS: Receita desmente boatos e confirma o que muda para MEI, Simples e autônomo em 2027",
