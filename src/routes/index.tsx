@@ -373,7 +373,11 @@ function Index() {
 
 
       <main id="main-content">
-      {/* HERO NOVA (branch de teste) */}
+      {/* HERO NOVA (19/12/2026, aprovada pelo Diogo).
+          Slides antigos preservados: componente HeroSlider logo abaixo,
+          intacto e sem uso. Para voltar aos slides, trocar <HeroNova />
+          por <HeroSlider />. Backup da home anterior: branch
+          backup-home-slides-2026-12-19. */}
       <HeroNova />
 
 
