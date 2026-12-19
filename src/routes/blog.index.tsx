@@ -7,6 +7,7 @@ import { PortalAvatar } from "@/components/portal-avatar";
 import { PortalTicker } from "@/components/portal-ticker";
 import { PortalWeather } from "@/components/portal-weather";
 import { PortalAd } from "@/components/portal-ad";
+import { PortalUtility } from "@/components/portal-utility";
 import { portalImage } from "@/lib/portal-images";
 
 const blogCoverImage = "https://www.emitago.com.br/og-emita.png";
@@ -81,7 +82,7 @@ function PortalPage() {
         <Link to="/blog/painel" className="ml-auto shrink-0 rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-black text-[#071b3a] md:ml-0">Entrar</Link>
       </div>
       <nav className="border-t border-white/15"><div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
-        <Link to="/blog/servicos" className="whitespace-nowrap bg-emerald-500 px-3 py-3 text-sm font-black text-[#071b3a]">Serviços</Link>{editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
+        <Link to="/blog/servicos" className="whitespace-nowrap bg-emerald-500 px-3 py-3 text-sm font-black text-[#071b3a]">Serviços</Link><Link to="/ferramentas" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Ferramentas</Link>{editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
       </div></nav>
     </div>
     <PortalTicker/>
@@ -104,6 +105,7 @@ function PortalPage() {
         </aside>
       </section>
 
+      <PortalUtility/>
       <Community/><ServicesPreview/>
 
       <PortalAd slot="mid"/>
