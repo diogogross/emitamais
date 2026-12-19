@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { adsenseHeadScript } from "@/lib/adsense";
 import { useEffect, useRef, useState } from "react";
 import { BriefcaseBusiness, Mail, MapPin, Phone, Search, ShieldCheck, Sparkles } from "lucide-react";
 import { PortalAvatar } from "@/components/portal-avatar";
@@ -45,7 +46,7 @@ export const Route = createFileRoute("/blog/servicos")({
         { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
       ],
       links: [{ rel: "canonical", href: PAGE_URL }],
-      scripts: [
+      scripts: [adsenseHeadScript,
         {
           type: "application/ld+json",
           children: JSON.stringify({
