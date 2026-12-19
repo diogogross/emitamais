@@ -1,5 +1,7 @@
 -- EmitaGo Notícias Fiscais — banco do portal (projeto Supabase NOVO, só do portal)
--- Rodar inteiro no SQL Editor do projeto novo. Depois ligar na Vercel:
+-- Rodar inteiro no SQL Editor do projeto novo e, em seguida,
+-- docs/portal-migracao-editar-excluir-contato.sql (editar/excluir, contato, logo).
+-- Depois ligar na Vercel:
 -- VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY (Settings > API do projeto).
 create extension if not exists pgcrypto;
 

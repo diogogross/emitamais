@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, Calendar, MapPin, Sparkles, UserRound } from "lucide-react";
 import { PortalComments } from "@/components/PortalComments";
+import { PortalAvatar } from "@/components/portal-avatar";
 import {
   fetchPost,
   portalConfigured,
@@ -205,8 +206,9 @@ function ComunidadePostPage() {
             <h1 className="mt-2 text-4xl font-black leading-[1.08] md:text-5xl">{post.title}</h1>
 
             <p className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold text-slate-500">
-              <span className="inline-flex items-center gap-1.5">
-                <UserRound className="h-4 w-4" /> {post.author_name}
+              <span className="inline-flex items-center gap-2">
+                <PortalAvatar name={post.author_name} logoUrl={post.author_logo_url} className="h-9 w-9 text-xs" />
+                <span className="font-bold text-slate-700">{post.author_name}</span>
               </span>
               {(post.city || post.uf) && (
                 <span className="inline-flex items-center gap-1.5">
