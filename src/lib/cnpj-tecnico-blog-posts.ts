@@ -87,7 +87,7 @@ export const cnpjTecnicoBlogPosts: BlogPost[] = [
       { type: "heading", text: "Certificado digital A1 para o CNPJ técnico" },
       {
         type: "paragraph",
-        text: "Com o CNPJ técnico nasce também uma nova demanda de certificado digital: é ele que assina o documento fiscal e identifica o profissional nos sistemas do fisco. Quem já tem e-CPF deve verificar a validade e a vinculação ao novo cadastro; quem não tem, precisa emitir. Na EmitaGo, o certificado digital A1 custa R$ 129,90, vale por 12 meses e é emitido online, por videoconferência, com o parceiro Rede Certi — sem sair do consultório ou do escritório. Veja os detalhes na página de [certificado digital A1](https://www.emitago.com.br/certificado-digital).",
+        text: "Com o CNPJ técnico nasce também uma nova demanda de certificado digital: é ele que assina o documento fiscal e identifica o profissional nos sistemas do fisco. Quem já tem e-CPF deve verificar a validade e a vinculação ao novo cadastro; quem não tem, precisa emitir. Na EmitaGo, o certificado digital A1 custa R$ 129,90, vale por 12 meses e é emitido online, por videoconferência, com a parceira Autêntica Autoridade Certificadora (Grupo Raizato) — sem sair do consultório ou do escritório. Veja os detalhes na página de [certificado digital A1](https://www.emitago.com.br/certificado-digital).",
       },
       { type: "heading", text: "Emitir nota com CNPJ técnico no EmitaGo" },
       {

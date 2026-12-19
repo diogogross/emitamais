@@ -41,12 +41,25 @@ const faqs: { q: string; a: string; link?: { label: string; to: string } }[] = [
   },
   {
     q: "Quem emite o certificado digital A1?",
-    a: "A emissão é feita em parceria com a Rede Certi, com validação 100% online por videoconferência, dentro dos padrões ICP-Brasil.",
+    a: "A emissão é feita em parceria com a Autêntica Autoridade Certificadora (Grupo Raizato), com validação 100% online por videoconferência, dentro dos padrões ICP-Brasil.",
   },
   {
     q: "Quem compra o certificado ganha o 1º mês grátis do EmitaGo?",
     a: "Sim. Quem emite o A1 com a gente ganha o primeiro mês do emissor EmitaGo grátis. Depois, o plano é R$ 60 por CNPJ ativo por mês até 5 CNPJs (R$ 40 por CNPJ acima de 5), sem fidelidade.",
     link: { label: "Conhecer os planos", to: "/planos" },
+  },
+  {
+    q: "Como renovar o certificado digital A1 vencido ou perto de vencer?",
+    a: "É só comprar um novo A1 CPF ou CNPJ por R$ 129,90 e fazer a validação por videoconferência: o novo certificado sai com 12 meses de validade e você instala no lugar do antigo. Não precisa esperar vencer — renovar antes evita parar a emissão de notas.",
+  },
+  {
+    q: "MEI precisa de certificado digital A1?",
+    a: "Para emitir NF-e de produto, sim: o MEI usa o A1 CNPJ (e-CNPJ) para assinar a nota na SEFAZ. Para NFS-e de serviço pelo Emissor Nacional, o login gov.br costuma bastar. Se você vende mercadoria, o A1 CNPJ de R$ 129,90 resolve.",
+  },
+  {
+    q: "O certificado A1 serve para emitir NF-e, NFC-e, NFS-e, CT-e e MDF-e?",
+    a: "Sim. O A1 CNPJ assina NF-e, NFC-e, NFS-e, CT-e e MDF-e nos sistemas emissores, incluindo o EmitaGo (R$ 60 por CNPJ/mês, pré-pago, sem fidelidade). Quem emite o A1 com a gente ainda ganha o 1º mês do emissor grátis.",
+    link: { label: "Ver planos do emissor", to: "/planos" },
   },
   {
     q: "E se eu precisar de ajuda para instalar o certificado?",
@@ -57,18 +70,18 @@ const faqs: { q: string; a: string; link?: { label: string; to: string } }[] = [
 export const Route = createFileRoute("/certificado-digital")({
   head: () => ({
     meta: [
-      { title: "Comprar Certificado Digital A1 por R$ 129,90 | EmitaGo" },
+      { title: "Certificado Digital A1 Online CPF e CNPJ R$ 129,90 | EmitaGo" },
       {
         name: "description",
         content:
-          "Comprar certificado digital A1 CPF ou CNPJ por R$ 129,90. Emissão 100% online por videoconferência, sem token, com 12 meses de validade e suporte na instalação.",
+          "R$ 129,90 — certificado digital A1 online CPF ou CNPJ. Comprar ou renovar com emissão por videoconferência em minutos, 12 meses de validade. Para MEI, empresa e NF-e.",
       },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:locale", content: "pt_BR" },
       { property: "og:site_name", content: "EmitaGo" },
       { property: "og:type", content: "product" },
       { property: "og:url", content: "https://www.emitago.com.br/certificado-digital" },
-      { property: "og:title", content: "Comprar Certificado Digital A1 por R$ 129,90" },
+      { property: "og:title", content: "Certificado Digital A1 Online CPF e CNPJ — R$ 129,90" },
       {
         property: "og:description",
         content:
@@ -79,7 +92,7 @@ export const Route = createFileRoute("/certificado-digital")({
       { property: "og:image:height", content: "675" },
       { property: "og:image:alt", content: "EmitaGo — Certificado Digital A1 para CPF e CNPJ" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Comprar Certificado Digital A1 por R$ 129,90" },
+      { name: "twitter:title", content: "Certificado Digital A1 Online CPF e CNPJ — R$ 129,90" },
       { name: "twitter:description", content: "Emissão 100% online por videoconferência. 12 meses de validade." },
       { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
       { name: "twitter:image:alt", content: "EmitaGo — Certificado Digital A1 para CPF e CNPJ" },
@@ -101,13 +114,30 @@ export const Route = createFileRoute("/certificado-digital")({
           brand: { "@type": "Brand", name: "EmitaGo" },
           category: "Certificado Digital ICP-Brasil",
           image: ["https://www.emitago.com.br/og-emita.png"],
-          offers: {
-            "@type": "Offer",
-            price: "129.90",
-            priceCurrency: "BRL",
-            availability: "https://schema.org/InStock",
-            url: "https://www.emitago.com.br/certificado-digital",
-          },
+          offers: [
+            {
+              "@type": "Offer",
+              name: "Certificado Digital A1 CPF (e-CPF) 12 meses",
+              sku: "A1-CPF",
+              price: "129.90",
+              priceCurrency: "BRL",
+              priceValidUntil: "2027-12-31",
+              availability: "https://schema.org/InStock",
+              url: CERTIFICADO_A1_CPF_URL,
+              seller: { "@type": "Organization", name: "EmitaGo" },
+            },
+            {
+              "@type": "Offer",
+              name: "Certificado Digital A1 CNPJ (e-CNPJ) 12 meses",
+              sku: "A1-CNPJ",
+              price: "129.90",
+              priceCurrency: "BRL",
+              priceValidUntil: "2027-12-31",
+              availability: "https://schema.org/InStock",
+              url: CERTIFICADO_A1_CNPJ_URL,
+              seller: { "@type": "Organization", name: "EmitaGo" },
+            },
+          ],
         }),
       },
       {
@@ -299,14 +329,9 @@ function CertificadoDigital() {
             </div>
             <p className="mt-4 text-center text-xs text-muted-foreground">
               Emissão em parceria com a{" "}
-              <a
-                href="https://redecerti.com.br/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-glow underline underline-offset-2 hover:opacity-80"
-              >
-                Rede Certi
-              </a>
+              <span className="text-primary-glow font-medium">
+                Autêntica Autoridade Certificadora (Grupo Raizato)
+              </span>
             </p>
           </div>
         </div>
@@ -450,6 +475,33 @@ function CertificadoDigital() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* COMPRAR / RENOVAR / MEI / NF-e */}
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="max-w-3xl">
+          <h2 className="font-display text-3xl md:text-4xl font-bold">
+            Comprar ou renovar <span className="gradient-text">certificado digital A1 online</span>
+          </h2>
+          <p className="mt-5 text-muted-foreground leading-relaxed">
+            Precisa comprar o primeiro certificado ou renovar o A1 que está vencendo? O processo é o mesmo: escolha
+            CPF ou CNPJ, pague online R$ 129,90, envie os documentos e faça a validação por videoconferência. Em
+            minutos o arquivo A1 está liberado, com 12 meses de validade — sem token, sem cartório e sem sair de casa.
+          </p>
+          <p className="mt-4 text-muted-foreground leading-relaxed">
+            Para <strong className="text-foreground">MEI e empresa que emite NF-e</strong>, o certificado certo é o A1
+            CNPJ (e-CNPJ): ele assina NF-e, NFC-e, NFS-e, CT-e e MDF-e. Combinando com o emissor EmitaGo, quem emite
+            o A1 ganha o 1º mês do emissor grátis; depois são R$ 60 por CNPJ/mês, pré-pago e sem fidelidade, com
+            suporte humano das 07h às 00h.
+          </p>
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <Link to="/planos" className="text-primary-glow font-medium underline underline-offset-2 hover:opacity-80">Planos do emissor</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "nfe" }} className="text-primary-glow font-medium underline underline-offset-2 hover:opacity-80">Sistema de emissão de NF-e</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "nfce" }} className="text-primary-glow font-medium underline underline-offset-2 hover:opacity-80">Sistema de emissão de NFC-e</Link>
+            <Link to="/solucoes/$slug" params={{ slug: "nfse" }} className="text-primary-glow font-medium underline underline-offset-2 hover:opacity-80">Sistema de emissão de NFS-e</Link>
+            <Link to="/para-mei" className="text-primary-glow font-medium underline underline-offset-2 hover:opacity-80">EmitaGo para MEI</Link>
+          </div>
         </div>
       </section>
 
