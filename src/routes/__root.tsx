@@ -125,13 +125,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     scripts: [
-      {
-        // Google AdSense (conta criada em 19/12/2026): verificação de
-        // propriedade + anúncios do portal. Async, sem bloquear a página.
-        async: true,
-        src: "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1134732688789992",
-        crossOrigin: "anonymous",
-      },
+      // AdSense: script SOMENTE nas rotas do portal (/blog/*), via
+      // adsenseHeadScript (src/lib/adsense.ts). Nunca no site principal
+      // (regra do Diogo, 19/12/2026). A metatag acima é só verificação.
       {
         type: "application/ld+json",
         children: JSON.stringify({
