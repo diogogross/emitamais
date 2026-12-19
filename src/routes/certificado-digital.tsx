@@ -41,7 +41,7 @@ const faqs: { q: string; a: string; link?: { label: string; to: string } }[] = [
   },
   {
     q: "Quem emite o certificado digital A1?",
-    a: "A emissão é feita em parceria com a Rede Certi, com validação 100% online por videoconferência, dentro dos padrões ICP-Brasil.",
+    a: "A emissão é feita em parceria com a Autêntica Autoridade Certificadora (Grupo Raizato), com validação 100% online por videoconferência, dentro dos padrões ICP-Brasil.",
   },
   {
     q: "Quem compra o certificado ganha o 1º mês grátis do EmitaGo?",
@@ -329,14 +329,9 @@ function CertificadoDigital() {
             </div>
             <p className="mt-4 text-center text-xs text-muted-foreground">
               Emissão em parceria com a{" "}
-              <a
-                href="https://redecerti.com.br/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-glow underline underline-offset-2 hover:opacity-80"
-              >
-                Rede Certi
-              </a>
+              <span className="text-primary-glow font-medium">
+                Autêntica Autoridade Certificadora (Grupo Raizato)
+              </span>
             </p>
           </div>
         </div>

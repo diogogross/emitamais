@@ -1,4 +1,4 @@
-// Links de compra do Certificado Digital A1 (CertControl / Rede Certi).
+// Links de compra do Certificado Digital A1 (CertControl / Autêntica Autoridade Certificadora).
 // Compra + agendamento da videoconferência direto no link, R$ 129,90 cada.
 export const CERTIFICADO_A1_CPF_URL =
   "https://certcontrol.com.br/web/venda-rapida/01a29013-1315-729a-8135-a1c96d355ff7";
