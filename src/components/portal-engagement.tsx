@@ -237,21 +237,94 @@ export function PortalPoll() {
 
 /* ---------- Resumo semanal sem tabela (OneSignal + mailto/WhatsApp) ---------- */
 
-function promptOneSignal() {
-  const w = window as unknown as { OneSignalDeferred?: Array<(os: any) => void> };
-  w.OneSignalDeferred = w.OneSignalDeferred || [];
-  w.OneSignalDeferred.push(async (OneSignal: any) => {
-    try {
-      if (OneSignal?.Notifications?.permission) return;
-      await OneSignal?.Slidedown?.promptPush?.();
-    } catch {
-      /* convite é o mesmo do site; se já negou, mailto/WhatsApp seguem valendo */
-    }
+type OneSignalState = "checking" | "idle" | "prompting" | "subscribed" | "denied" | "unsupported" | "error";
+
+function withOneSignal<T>(fn: (oneSignal: any) => Promise<T> | T): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const w = window as unknown as { OneSignalDeferred?: Array<(os: any) => void> };
+    w.OneSignalDeferred = w.OneSignalDeferred || [];
+    const timer = window.setTimeout(() => reject(new Error("OneSignal não carregou")), 15000);
+    w.OneSignalDeferred.push(async (OneSignal: any) => {
+      try {
+        resolve(await fn(OneSignal));
+      } catch (error) {
+        reject(error);
+      } finally {
+        window.clearTimeout(timer);
+      }
+    });
   });
 }
 
+function readOneSignalState(OneSignal: any): OneSignalState {
+  if (!OneSignal?.Notifications?.isPushSupported?.()) return "unsupported";
+  if (OneSignal.User?.PushSubscription?.optedIn) return "subscribed";
+  if (OneSignal.Notifications.permissionNative === "denied") return "denied";
+  return "idle";
+}
+
 export function WeeklyDigestBlock() {
-  const [asked, setAsked] = useState(false);
+  const [pushState, setPushState] = useState<OneSignalState>("checking");
+  const [message, setMessage] = useState("");
+
+  useEffect(() => {
+    let mounted = true;
+    let oneSignalRef: any;
+    const sync = () => {
+      if (mounted && oneSignalRef) setPushState(readOneSignalState(oneSignalRef));
+    };
+    withOneSignal((OneSignal) => {
+      oneSignalRef = OneSignal;
+      OneSignal.User?.PushSubscription?.addEventListener?.("change", sync);
+      OneSignal.Notifications?.addEventListener?.("permissionChange", sync);
+      return readOneSignalState(OneSignal);
+    })
+      .then((state) => {
+        if (mounted) setPushState(state);
+      })
+      .catch(() => {
+        if (mounted) setPushState("error");
+      });
+    return () => {
+      mounted = false;
+      oneSignalRef?.User?.PushSubscription?.removeEventListener?.("change", sync);
+      oneSignalRef?.Notifications?.removeEventListener?.("permissionChange", sync);
+    };
+  }, []);
+
+  async function activateNotifications() {
+    if (pushState === "subscribed" || pushState === "prompting" || pushState === "checking") return;
+    if (pushState === "unsupported") {
+      setMessage("Este navegador não suporta notificações push. Peça o resumo por e-mail ou WhatsApp.");
+      return;
+    }
+    if (pushState === "denied") {
+      setMessage("As notificações estão bloqueadas neste navegador. Libere nas configurações do site ou peça por e-mail/WhatsApp.");
+      return;
+    }
+    setPushState("prompting");
+    setMessage("");
+    try {
+      const state = await withOneSignal(async (OneSignal) => {
+        const current = readOneSignalState(OneSignal);
+        if (current !== "idle") return current;
+        if (OneSignal.Notifications.permission) {
+          await OneSignal.User.PushSubscription.optIn();
+        } else {
+          // Clique explícito: force ignora o backoff de um convite dispensado.
+          await OneSignal.Slidedown.promptPush({ force: true });
+        }
+        return readOneSignalState(OneSignal);
+      });
+      setPushState(state);
+      if (state === "idle") setMessage("Aceite o convite do OneSignal para concluir a inscrição.");
+      if (state === "denied") setMessage("Permissão negada. Você pode liberar depois nas configurações do navegador ou pedir por e-mail/WhatsApp.");
+      if (state === "unsupported") setMessage("Este navegador não suporta notificações push. Peça o resumo por e-mail ou WhatsApp.");
+    } catch {
+      setPushState("error");
+      setMessage("Não foi possível abrir a inscrição agora. Tente de novo ou peça por e-mail/WhatsApp.");
+    }
+  }
   const mailto =
     "mailto:contato@emitago.com.br?subject=" +
     encodeURIComponent("Quero o resumo fiscal semanal do portal EmitaGo") +
@@ -269,22 +342,33 @@ export function WeeklyDigestBlock() {
           Ative as notificações para ser avisado das matérias novas, ou peça o resumo por e-mail/WhatsApp.
           Sem formulário e sem cadastro novo.
         </p>
-        {asked && (
-          <p className="mt-2 text-sm font-semibold text-emerald-300" role="status">
-            Se o convite de notificação não aparecer, seu navegador já decidiu antes — peça pelo e-mail ou WhatsApp ao lado.
+        {(message || pushState === "subscribed" || pushState === "denied" || pushState === "unsupported") && (
+          <p className="mt-2 text-sm font-semibold text-emerald-300" role="status" aria-live="polite">
+            {message ||
+              (pushState === "subscribed"
+                ? "Notificações ativadas neste aparelho."
+                : pushState === "denied"
+                  ? "As notificações estão bloqueadas neste navegador. Libere nas configurações do site ou peça por e-mail/WhatsApp."
+                  : "Este navegador não suporta notificações push. Peça o resumo por e-mail ou WhatsApp.")}
           </p>
         )}
       </div>
       <div className="flex flex-col gap-2.5">
         <button
           type="button"
-          onClick={() => {
-            promptOneSignal();
-            setAsked(true);
-          }}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-6 py-3 font-black text-[#071b3a]"
+          onClick={activateNotifications}
+          disabled={pushState === "checking" || pushState === "prompting" || pushState === "subscribed"}
+          aria-pressed={pushState === "subscribed"}
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-6 py-3 font-black text-[#071b3a] disabled:cursor-default disabled:opacity-80"
         >
-          <Bell className="h-5 w-5" /> Ativar notificações
+          <Bell className="h-5 w-5" />{" "}
+          {pushState === "subscribed"
+            ? "Notificações ativadas"
+            : pushState === "prompting"
+              ? "Abrindo inscrição…"
+              : pushState === "checking"
+                ? "Verificando…"
+                : "Ativar notificações"}
         </button>
         <a href={mailto} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-6 py-3 font-bold text-white hover:bg-white/10">
           <Mail className="h-5 w-5" /> Pedir por e-mail
