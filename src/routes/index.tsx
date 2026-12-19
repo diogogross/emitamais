@@ -47,8 +47,8 @@ const heroProduto = "https://images.pexels.com/photos/4487383/pexels-photo-44873
 
 
 import womanPointing from "@/assets/hero-person.webp";
-import dashboardMock from "@/assets/dashboard-emitago-demo.svg";
-import dashboardList from "@/assets/pdv-emitago-demo.svg";
+import dashboardMock from "@/assets/dashboard-real.jpg";
+import dashboardList from "@/assets/dashboard-list.jpg";
 import emissaoOndeVende from "@/assets/emissao-onde-vende.webp";
 import dashEmpresa from "@/assets/screens/dash-empresa.png";
 import pdvScreen from "@/assets/screens/pdv.png";
@@ -59,8 +59,7 @@ import docNfse from "@/assets/docs/nfse.jpg";
 import docCte from "@/assets/docs/cte.jpg";
 import docMdfe from "@/assets/docs/mdfe.jpg";
 import docNfpe from "@/assets/docs/nfpe.jpg";
-import { heroNovaPessoa, heroNovaCelular } from "@/assets/hero-nova-images";
-import heroNovaDashboard from "@/assets/dashboard-emitago-demo.svg";
+import { heroMockup, heroMockupMobile } from "@/assets/hero-mockup-images";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -114,7 +113,7 @@ export const Route = createFileRoute("/")({
       { rel: "canonical", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "x-default", href: "https://www.emitago.com.br/" },
-      { rel: "preload", as: "image", href: heroNovaPessoa, fetchpriority: "high" },
+      { rel: "preload", as: "image", href: heroMockup, fetchpriority: "high" },
     ],
     scripts: [
       {
@@ -1121,74 +1120,45 @@ const HERO_DOCS = ["NF-e", "NFC-e", "NFS-e", "CT-e", "CT-e OS", "MDF-e", "NFP-e"
 
 function HeroNova() {
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(180deg,#fbfcfe_0%,#eef4fb_72%,#e7f0f8_100%)] text-[#0b2a52]">
-      {/* Tipografia gigante atrás */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-[16%] sm:bottom-[10%] z-0 text-center font-display font-black leading-none tracking-tight whitespace-nowrap select-none text-[19vw] lg:text-[15.5rem]">
-        {"Emita".split("").map((l, i) => (
-          <span key={i} className="hero-nova-letter inline-block text-[#0b3d91]" style={{ animationDelay: `${i * 70}ms` }}>{l}</span>
-        ))}
-        {"Go".split("").map((l, i) => (
-          <span key={i} className="hero-nova-letter inline-block text-[#16a34a]" style={{ animationDelay: `${350 + i * 70}ms` }}>{l}</span>
-        ))}
+    <section className="relative overflow-hidden bg-white text-[#0b2a52]">
+      {/* Texto legível no mobile (a imagem entra logo abaixo, sem corte da pessoa) */}
+      <div className="md:hidden px-5 pt-8 pb-5">
+        <h1 className="font-display text-[2rem] font-extrabold leading-[1.08]">
+          Emita nota fiscal<br />sem complicação.
+        </h1>
+        <p className="mt-3 text-base text-[#33506f]">No computador, no celular e na maquininha.</p>
+        <ul aria-label="Documentos que o EmitaGo emite" className="mt-4 flex flex-wrap gap-1.5">
+          {HERO_DOCS.map((d) => (
+            <li key={d} className="rounded-full bg-[#eef4fb] ring-1 ring-[#0b3d91]/15 px-2.5 py-1 text-[11px] font-bold text-[#0b3d91]">{d}</li>
+          ))}
+        </ul>
+        <div className="mt-6 flex items-center gap-5">
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-[#16a34a] px-6 py-3.5 font-bold text-white">
+            Começar agora <ArrowRight className="w-4 h-4" />
+          </a>
+          <div className="leading-none">
+            <div className="font-display text-3xl font-black">R$ 60</div>
+            <div className="text-sm font-semibold text-[#33506f]">/CNPJ/mês</div>
+            <div className="mt-1 text-[10px] uppercase tracking-widest text-[#5b7694]">sem fidelidade</div>
+          </div>
+        </div>
       </div>
-
-      <div className="relative z-10 mx-auto max-w-7xl px-5 md:px-10 pt-10 md:pt-14 pb-0 grid lg:grid-cols-12 gap-6 items-end min-h-[620px] md:min-h-[680px]">
-        {/* Texto */}
-        <div className="lg:col-span-5 relative z-20 pb-4 lg:pb-24 hero-nova-rise">
-          <h1 className="font-display text-4xl md:text-5xl font-extrabold leading-[1.05]">
-            Emita nota fiscal<br />sem complicação.
-          </h1>
-          <p className="mt-4 text-base md:text-lg text-[#33506f] max-w-md">
-            No computador, no celular e na maquininha.
-          </p>
-          {/* Todos os documentos, embaixo do título */}
-          <ul aria-label="Documentos que o EmitaGo emite" className="mt-5 flex flex-wrap gap-1.5 max-w-md">
-            {HERO_DOCS.map((d, i) => (
-              <li key={d} className="hero-nova-chip rounded-full bg-white/85 ring-1 ring-[#0b3d91]/15 px-2.5 py-1 text-[11px] md:text-xs font-bold text-[#0b3d91] shadow-sm" style={{ animationDelay: `${600 + i * 90}ms` }}>
-                {d}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-7 flex flex-wrap items-center gap-5">
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-[#16a34a] px-6 py-3.5 font-bold text-white shadow-[0_16px_35px_-12px_rgba(22,163,74,0.7)] transition hover:scale-[1.03]">
-              Começar agora <ArrowRight className="w-4 h-4" />
-            </a>
-            <div className="leading-none">
-              <div className="font-display text-3xl font-black">R$ 60</div>
-              <div className="text-sm font-semibold text-[#33506f]">/CNPJ/mês</div>
-              <div className="mt-1 text-[10px] uppercase tracking-widest text-[#5b7694]">sem fidelidade</div>
-            </div>
-          </div>
-        </div>
-
-        {/* Pessoa + aparelhos */}
-        <div className="lg:col-span-7 relative h-[430px] sm:h-[520px] lg:h-[640px]">
+      <h1 className="sr-only">Emita nota fiscal sem complicação. No computador, no celular e na maquininha. NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e, NFP-e, CIOT e Contra-CTE por R$ 60/CNPJ/mês.</h1>
+      <div className="relative">
+        <picture>
+          <source media="(max-width: 767px)" srcSet={heroMockupMobile} />
           <img
-            src={heroNovaPessoa}
-            alt="Empresária sorrindo para a câmera e mostrando a maquininha com o PDV EmitaGo aberto, NFC-e emitida"
-            width={660} height={685} fetchPriority="high" decoding="async"
-            className="hero-nova-person absolute bottom-[19%] sm:bottom-[16%] left-1/2 w-[330px] sm:w-[430px] lg:w-[500px] max-w-none drop-shadow-[0_24px_30px_rgba(11,42,82,0.25)]"
+            src={heroMockup}
+            alt="Empresária sorrindo para a câmera e mostrando a maquininha com o PDV EmitaGo aberto, ao lado de notebook e celular com o emissor, em frente à marca EmitaGo gigante"
+            width={1920} height={944} fetchPriority="high" decoding="async"
+            className="block w-full h-auto"
           />
-          {/* Card NFC-e emitida com pop elástico */}
-          <div className="hero-nova-pop absolute z-20 right-[2%] sm:right-[8%] top-[16%] sm:top-[20%] rounded-2xl bg-white px-4 py-3 shadow-[0_20px_45px_-15px_rgba(11,42,82,0.45)] ring-1 ring-black/5 text-center">
-            <div className="mx-auto grid place-items-center w-8 h-8 rounded-full bg-[#16a34a] text-white"><Check className="w-5 h-5" strokeWidth={3} /></div>
-            <div className="mt-1 text-[11px] font-bold text-[#16a34a]">NFC-e emitida</div>
-            <div className="font-display text-xl font-black">R$ 54,90</div>
-          </div>
-          {/* Notebook com dashboard real */}
-          <div className="hero-nova-device absolute z-10 bottom-0 left-0 sm:left-[4%] w-[68%] sm:w-[62%]">
-            <div className="rounded-t-xl bg-[#111827] p-1.5 pb-0 shadow-[0_30px_50px_-20px_rgba(11,42,82,0.5)]">
-              <img src={heroNovaDashboard} alt="Dashboard do emissor EmitaGo no computador" width={1100} height={527} loading="eager" decoding="async" className="rounded-t-lg w-full h-auto" />
-            </div>
-            <div className="h-2.5 rounded-b-xl bg-gradient-to-b from-[#cbd5e1] to-[#94a3b8]" />
-          </div>
-          {/* Celular com tela real */}
-          <div className="hero-nova-device2 absolute z-10 bottom-0 right-0 sm:right-[2%] w-[27%] sm:w-[24%] max-w-[170px]">
-            <div className="rounded-[1.6rem] bg-[#111827] p-1.5 shadow-[0_30px_50px_-18px_rgba(11,42,82,0.55)]">
-              <img src={heroNovaCelular} alt="Emissor EmitaGo no celular" width={520} height={960} loading="eager" decoding="async" className="rounded-[1.3rem] w-full h-auto" />
-            </div>
-          </div>
-        </div>
+        </picture>
+        {/* Link real sobre o botão da imagem (desktop) */}
+        <a
+          href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="Começar agora pelo WhatsApp"
+          className="hidden md:block absolute left-[3.4%] top-[72%] w-[17.2%] h-[8%] rounded-2xl"
+        />
       </div>
     </section>
   );
