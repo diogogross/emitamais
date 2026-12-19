@@ -85,9 +85,11 @@ export const Route = createFileRoute("/ferramentas/")({
       { property: "og:url", content: PAGE_URL },
       { property: "og:title", content: PAGE_TITLE },
       { property: "og:description", content: PAGE_DESCRIPTION },
+      { property: "og:image", content: "https://www.emitago.com.br/og-emita.png" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: PAGE_TITLE },
       { name: "twitter:description", content: PAGE_DESCRIPTION },
+      { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
     ],
     links: [
       { rel: "canonical", href: PAGE_URL },
@@ -208,6 +210,25 @@ function FerramentasPage() {
             <MessageCircle className="h-4 w-4" /> Conhecer a parceria
           </a>
         </div>
+      </section>
+
+      <section className="mt-14 rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+        <h2 className="text-xl font-bold text-foreground sm:text-2xl">Guias e serviços oficiais do governo</h2>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          Precisa emitir a guia DAS do MEI ou do Simples, entrar no e-CAC ou abrir MEI? Veja os{" "}
+          <Link to="/blog/guias-oficiais" className="font-semibold text-emerald-400 underline">
+            links oficiais do governo, sem golpe
+          </Link>
+          , os{" "}
+          <Link to="/blog/servicos" className="font-semibold text-emerald-400 underline">
+            serviços de contadores por cidade
+          </Link>{" "}
+          e os{" "}
+          <Link to="/blog/profissoes" className="font-semibold text-emerald-400 underline">
+            guias de nota fiscal por profissão
+          </Link>{" "}
+          no portal EmitaGo.
+        </p>
       </section>
 
       <section className="mt-14">

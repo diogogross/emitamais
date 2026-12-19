@@ -19,6 +19,7 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as BlogGuiasOficiaisRouteImport } from './routes/blog.guias-oficiais'
 import { Route as BlogPainelRouteImport } from './routes/blog.painel'
 import { Route as BlogProfissoesRouteImport } from './routes/blog.profissoes'
 import { Route as BlogServicosRouteImport } from './routes/blog.servicos'
@@ -89,6 +90,11 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
 const BlogSlugRoute = BlogSlugRouteImport.update({
   id: '/blog/$slug',
   path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogGuiasOficiaisRoute = BlogGuiasOficiaisRouteImport.update({
+  id: '/blog/guias-oficiais',
+  path: '/blog/guias-oficiais',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogPainelRoute = BlogPainelRouteImport.update({
@@ -211,6 +217,7 @@ export interface FileRoutesByFullPath {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
   '/blog/servicos': typeof BlogServicosRoute
@@ -243,6 +250,7 @@ export interface FileRoutesByTo {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
   '/blog/servicos': typeof BlogServicosRoute
@@ -276,6 +284,7 @@ export interface FileRoutesById {
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
   '/blog/painel': typeof BlogPainelRoute
   '/blog/profissoes': typeof BlogProfissoesRoute
   '/blog/servicos': typeof BlogServicosRoute
@@ -310,6 +319,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/guias-oficiais'
     | '/blog/painel'
     | '/blog/profissoes'
     | '/blog/servicos'
@@ -342,6 +352,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/guias-oficiais'
     | '/blog/painel'
     | '/blog/profissoes'
     | '/blog/servicos'
@@ -374,6 +385,7 @@ export interface FileRouteTypes {
     | '/privacidade'
     | '/termos'
     | '/blog/$slug'
+    | '/blog/guias-oficiais'
     | '/blog/painel'
     | '/blog/profissoes'
     | '/blog/servicos'
@@ -407,6 +419,7 @@ export interface RootRouteChildren {
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  BlogGuiasOficiaisRoute: typeof BlogGuiasOficiaisRoute
   BlogPainelRoute: typeof BlogPainelRoute
   BlogProfissoesRoute: typeof BlogProfissoesRoute
   BlogServicosRoute: typeof BlogServicosRoute
@@ -500,6 +513,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/guias-oficiais': {
+      id: '/blog/guias-oficiais'
+      path: '/blog/guias-oficiais'
+      fullPath: '/blog/guias-oficiais'
+      preLoaderRoute: typeof BlogGuiasOficiaisRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/painel': {
@@ -656,6 +676,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
+  BlogGuiasOficiaisRoute: BlogGuiasOficiaisRoute,
   BlogPainelRoute: BlogPainelRoute,
   BlogProfissoesRoute: BlogProfissoesRoute,
   BlogServicosRoute: BlogServicosRoute,

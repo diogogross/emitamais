@@ -140,7 +140,7 @@ function readExistingStaticUrls(xml) {
     }
 
     // The blog detail URLs are rebuilt from the source of truth below.
-    if (parsed.pathname.startsWith("/blog/") && !["/blog/profissoes", "/blog/servicos"].includes(parsed.pathname)) continue;
+    if (parsed.pathname.startsWith("/blog/") && !["/blog/profissoes", "/blog/servicos", "/blog/guias-oficiais"].includes(parsed.pathname)) continue;
 
     const lastmod = block.match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
     urls.push({ location, lastmod });
@@ -187,6 +187,17 @@ const posts = [
   ...extractBlogPosts(profissaoBlogSource, PROFISSAO_BLOG_SOURCE, "profissaoBlogPosts"),
 ];
 const staticUrls = readExistingStaticUrls(existingSitemap);
+// Páginas do portal alteradas em 19/12/2026 (guias oficiais no topo,
+// vitrine de ferramentas, calendário, cotações/clima, AdSense só no portal):
+// lastmod atualizado para o Google recrawlear. Guias oficiais entra se faltar.
+const PORTAL_UPDATED = "2026-12-19";
+const PORTAL_PATHS = ["/blog", "/blog/servicos", "/blog/profissoes", "/blog/guias-oficiais", "/ferramentas"];
+for (const item of staticUrls) {
+  if (PORTAL_PATHS.includes(new URL(item.location).pathname)) item.lastmod = PORTAL_UPDATED;
+}
+if (!staticUrls.some((item) => new URL(item.location).pathname === "/blog/guias-oficiais")) {
+  staticUrls.push({ location: `${SITE_URL}/blog/guias-oficiais`, lastmod: PORTAL_UPDATED });
+}
 const blogUrls = posts.map((post) => ({
   location: `${SITE_URL}/blog/${post.slug}`,
   // Toda URL de artigo passa a ter lastmod: data de atualização quando houver,

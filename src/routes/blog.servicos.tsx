@@ -170,6 +170,9 @@ function ServicosPage() {
               Portal
             </Link>
             <span className="rounded-full bg-white px-3 py-2 text-[#071b3a]">Serviços</span>
+            <Link to="/ferramentas" className="rounded-full px-3 py-2 hover:bg-white/10">Ferramentas</Link>
+            <Link to="/blog/guias-oficiais" className="rounded-full px-3 py-2 hover:bg-white/10">Guias oficiais</Link>
+            <Link to="/blog/profissoes" className="rounded-full px-3 py-2 hover:bg-white/10">Profissões</Link>
             <a
               href="/blog/painel"
               className="rounded-full bg-emerald-500 px-4 py-2 font-black text-[#071b3a]"

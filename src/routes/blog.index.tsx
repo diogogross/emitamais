@@ -8,7 +8,7 @@ import { PortalAvatar } from "@/components/portal-avatar";
 import { PortalTicker } from "@/components/portal-ticker";
 import { PortalWeather } from "@/components/portal-weather";
 import { PortalAd } from "@/components/portal-ad";
-import { PortalUtility } from "@/components/portal-utility";
+import { OfficialGuidesStrip, PortalUtility } from "@/components/portal-utility";
 import { portalImage } from "@/lib/portal-images";
 
 const blogCoverImage = "https://www.emitago.com.br/og-emita.png";
@@ -16,7 +16,7 @@ export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
       { title: "EmitaGo Notícias Fiscais | MEI, NF-e, NFS-e, CT-e e Reforma" },
-      { name: "description", content: "Portal de notícias fiscais para MEI, empresas, transportadores e contadores: NF-e, NFC-e, NFS-e, CT-e, MDF-e, CIOT, Reforma Tributária e comunidade de dúvidas." },
+      { name: "description", content: "Portal de notícias fiscais para MEI, empresas, transportadores e contadores: NF-e, NFS-e, CT-e, MDF-e, CIOT, Reforma Tributária, guias oficiais do governo e comunidade." },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:locale", content: "pt_BR" }, { property: "og:site_name", content: "EmitaGo" },
       { property: "og:type", content: "website" }, { property: "og:url", content: "https://www.emitago.com.br/blog" },
@@ -83,7 +83,7 @@ function PortalPage() {
         <Link to="/blog/painel" className="ml-auto shrink-0 rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-black text-[#071b3a] md:ml-0">Entrar</Link>
       </div>
       <nav className="border-t border-white/15"><div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
-        <Link to="/blog/servicos" className="whitespace-nowrap bg-emerald-500 px-3 py-3 text-sm font-black text-[#071b3a]">Serviços</Link><Link to="/ferramentas" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Ferramentas</Link>{editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
+        <Link to="/blog/servicos" className="whitespace-nowrap bg-emerald-500 px-3 py-3 text-sm font-black text-[#071b3a]">Serviços</Link><Link to="/ferramentas" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Ferramentas</Link><Link to="/blog/guias-oficiais" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Guias oficiais</Link>{editorias.map(e=><button key={e} onClick={()=>setEditorial(e)} className={`whitespace-nowrap px-3 py-3 text-sm font-bold ${editorial===e?"bg-white text-[#071b3a]":"text-white hover:bg-white/10"}`}>{e}</button>)}
       </div></nav>
     </div>
     <PortalTicker/>
@@ -91,6 +91,7 @@ function PortalPage() {
     <main className="mx-auto max-w-7xl px-4 sm:px-6">
       <label className="mt-4 flex items-center gap-2 rounded-full border px-4 py-3 md:hidden"><Search className="h-5 w-5"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar no portal" className="w-full outline-none"/></label>
 
+      <OfficialGuidesStrip/>
       <PortalAd slot="top"/>
       <section className="grid gap-8 border-b py-8 lg:grid-cols-[2fr_1fr]">
         <Link to="/blog/$slug" params={{slug:lead.slug}} className="group">
