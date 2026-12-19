@@ -15,6 +15,7 @@ const NFCE_BLOG_SOURCE = path.join(ROOT, "src/lib/nfce-blog-posts.ts");
 const CNPJ_TECNICO_BLOG_SOURCE = path.join(ROOT, "src/lib/cnpj-tecnico-blog-posts.ts");
 const NFSE_BLOG_SOURCE = path.join(ROOT, "src/lib/nfse-blog-posts.ts");
 const PROFISSAO_BLOG_SOURCE = path.join(ROOT, "src/lib/profissao-blog-posts.ts");
+const NOTICIAS_BLOG_SOURCE = path.join(ROOT, "src/lib/noticias-blog-posts.ts");
 const SITEMAP_PATH = path.join(ROOT, "public/sitemap.xml");
 const NEWS_SITEMAP_PATH = path.join(ROOT, "public/news-sitemap.xml");
 const SITE_URL = "https://www.emitago.com.br";
@@ -161,7 +162,7 @@ function escapeXml(value) {
     .replaceAll("'", "&apos;");
 }
 
-const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSource, sefazStatusBlogSource, smartPosBlogSource, nfeOperacoesBlogSource, nfceBlogSource, cnpjTecnicoBlogSource, nfseBlogSource, profissaoBlogSource, existingSitemap] = await Promise.all([
+const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSource, sefazStatusBlogSource, smartPosBlogSource, nfeOperacoesBlogSource, nfceBlogSource, cnpjTecnicoBlogSource, nfseBlogSource, profissaoBlogSource, noticiasBlogSource, existingSitemap] = await Promise.all([
   readFile(BLOG_SOURCE, "utf8"),
   readFile(TRANSPORT_BLOG_SOURCE, "utf8"),
   readFile(CONTRA_CTE_BLOG_SOURCE, "utf8"),
@@ -173,6 +174,7 @@ const [blogSource, transportBlogSource, contraCteBlogSource, sefazSupportBlogSou
   readFile(CNPJ_TECNICO_BLOG_SOURCE, "utf8"),
   readFile(NFSE_BLOG_SOURCE, "utf8"),
   readFile(PROFISSAO_BLOG_SOURCE, "utf8"),
+  readFile(NOTICIAS_BLOG_SOURCE, "utf8"),
   readFile(SITEMAP_PATH, "utf8"),
 ]);
 
@@ -188,6 +190,7 @@ const posts = [
   ...extractBlogPosts(cnpjTecnicoBlogSource, CNPJ_TECNICO_BLOG_SOURCE, "cnpjTecnicoBlogPosts"),
   ...extractBlogPosts(nfseBlogSource, NFSE_BLOG_SOURCE, "nfseBlogPosts"),
   ...extractBlogPosts(profissaoBlogSource, PROFISSAO_BLOG_SOURCE, "profissaoBlogPosts"),
+  ...extractBlogPosts(noticiasBlogSource, NOTICIAS_BLOG_SOURCE, "noticiasBlogPosts"),
 ];
 const staticUrls = readExistingStaticUrls(existingSitemap);
 // Páginas do portal alteradas em 19/12/2026 (guias oficiais no topo,

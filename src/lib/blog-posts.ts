@@ -8,6 +8,7 @@ import { nfceBlogPosts } from "./nfce-blog-posts";
 import { cnpjTecnicoBlogPosts } from "./cnpj-tecnico-blog-posts";
 import { nfseBlogPosts } from "./nfse-blog-posts";
 import { profissaoBlogPosts } from "./profissao-blog-posts";
+import { noticiasBlogPosts } from "./noticias-blog-posts";
 
 export type BlogSection =
   | { type: "paragraph"; text: string }
@@ -35,6 +36,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  ...noticiasBlogPosts,
   ...transportBlogPosts,
   ...sefazStatusBlogPosts,
   ...smartPosBlogPosts,
