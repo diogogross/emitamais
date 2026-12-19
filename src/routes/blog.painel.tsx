@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { adsenseHeadScript } from "@/lib/adsense";
 import { useEffect, useState } from "react";
 import {
   BriefcaseBusiness,
@@ -56,6 +57,7 @@ export const Route = createFileRoute("/blog/painel")({
       { name: "robots", content: "noindex, nofollow" },
     ],
     links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog/painel" }],
+    scripts: [adsenseHeadScript],
   }),
   component: PainelPage,
 });
