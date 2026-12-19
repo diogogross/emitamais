@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { adsenseHeadScript } from "@/lib/adsense";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, Clock, MessageCircle, Search } from "lucide-react";
+import { ArrowRight, Clock } from "lucide-react";
 import { blogPosts, type BlogPost } from "@/lib/blog-posts";
 import { fetchPosts, fetchServices, portalConfigured, type CommunityPost, type Service } from "@/lib/portal-supabase";
 import { PortalAvatar } from "@/components/portal-avatar";
@@ -10,6 +10,9 @@ import { PortalWeather } from "@/components/portal-weather";
 import { PortalAd } from "@/components/portal-ad";
 import { OfficialGuidesStrip, PortalUtility } from "@/components/portal-utility";
 import { portalImage } from "@/lib/portal-images";
+import { PortalSearch } from "@/components/portal-search";
+import { PortalUpdates } from "@/components/portal-updates";
+import { postStamp } from "@/lib/portal-dates";
 
 const blogCoverImage = "https://www.emitago.com.br/og-emita.png";
 export const Route = createFileRoute("/blog/")({
@@ -54,9 +57,7 @@ function editorialOf(p: BlogPost): Editorial {
   if (/contador|contabil/.test(t)) return "Contadores";
   return "NF-e";
 }
-const months: Record<string, number> = { Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11 };
-const stamp = (p: BlogPost) => { const [d,m,y] = p.date.split(" "); return new Date(+y, months[m] ?? 0, +d).getTime(); };
-const sorted = [...blogPosts].sort((a,b) => stamp(b)-stamp(a));
+const sorted = [...blogPosts].sort((a,b) => postStamp(b)-postStamp(a));
 
 type Question = { id: string; name: string; city: string; editorial: string; title: string; body: string };
 const seed: Question[] = [
@@ -66,10 +67,8 @@ const seed: Question[] = [
 
 function PortalPage() {
   const [editorial, setEditorial] = useState<Editorial>("Últimas");
-  const [query, setQuery] = useState("");
   const visible = useMemo(() => sorted.filter(p =>
-    (editorial === "Últimas" || editorialOf(p) === editorial) &&
-    `${p.title} ${p.excerpt}`.toLowerCase().includes(query.toLowerCase())), [editorial, query]);
+    editorial === "Últimas" || editorialOf(p) === editorial), [editorial]);
   const lead = visible[0] ?? sorted[0];
   const rest = visible.filter(p => p.slug !== lead.slug);
   const mostRead = sorted.slice(0,5);
@@ -79,7 +78,7 @@ function PortalPage() {
     <div className="bg-[#071b3a] text-white">
       <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-5 sm:px-6">
         <Link to="/blog" className="shrink-0"><span className="block text-3xl font-black tracking-tight">Emita<span className="text-emerald-400">Go</span></span><span className="text-xs font-bold uppercase tracking-[.25em] text-slate-300">Notícias Fiscais</span></Link>
-        <label className="ml-auto hidden w-full max-w-md items-center gap-2 rounded-full bg-white px-4 py-2.5 text-slate-700 md:flex"><Search className="h-5 w-5"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar notícia, documento ou profissão" className="w-full bg-transparent text-sm outline-none"/></label>
+        <PortalSearch variant="header"/>
         <Link to="/blog/painel" className="ml-auto shrink-0 rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-black text-[#071b3a] md:ml-0">Entrar</Link>
       </div>
       <nav className="border-t border-white/15"><div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
@@ -89,7 +88,8 @@ function PortalPage() {
     <PortalTicker/>
 
     <main className="mx-auto max-w-7xl px-4 sm:px-6">
-      <label className="mt-4 flex items-center gap-2 rounded-full border px-4 py-3 md:hidden"><Search className="h-5 w-5"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar no portal" className="w-full outline-none"/></label>
+      <PortalSearch variant="mobile"/>
+      <PortalUpdates/>
 
       <OfficialGuidesStrip/>
       <PortalAd slot="top"/>
@@ -113,7 +113,7 @@ function PortalPage() {
       <PortalAd slot="mid"/>
       <section className="py-10"><div className="flex items-end justify-between gap-4"><h2 className="text-3xl font-black">{editorial==="Últimas"?"Últimas notícias fiscais":editorial}</h2><span className="text-sm text-slate-500">{visible.length} matérias</span></div>
         {rest.length ? <div className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">{rest.slice(0,18).map(p=><Card key={p.slug} p={p}/>)}</div>
-        : <p className="mt-6 rounded-xl bg-slate-100 p-6">Nenhuma matéria encontrada. Tente outra busca ou editoria.</p>}
+        : <p className="mt-6 rounded-xl bg-slate-100 p-6">Nenhuma matéria nesta editoria ainda.</p>}
       </section>
 
       <section className="border-y py-10"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="text-sm font-black uppercase tracking-widest text-emerald-700">Guia por profissão</p><h2 className="text-3xl font-black">Sua profissão precisa emitir nota?</h2></div><Link to="/blog/profissoes" className="font-bold text-[#0b3d91]">Ver todas as profissões <ArrowRight className="inline h-4 w-4"/></Link></div>

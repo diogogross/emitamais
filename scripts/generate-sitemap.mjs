@@ -16,6 +16,7 @@ const CNPJ_TECNICO_BLOG_SOURCE = path.join(ROOT, "src/lib/cnpj-tecnico-blog-post
 const NFSE_BLOG_SOURCE = path.join(ROOT, "src/lib/nfse-blog-posts.ts");
 const PROFISSAO_BLOG_SOURCE = path.join(ROOT, "src/lib/profissao-blog-posts.ts");
 const SITEMAP_PATH = path.join(ROOT, "public/sitemap.xml");
+const NEWS_SITEMAP_PATH = path.join(ROOT, "public/news-sitemap.xml");
 const SITE_URL = "https://www.emitago.com.br";
 const SITEMAP_NAMESPACE = "http://www.sitemaps.org/schemas/sitemap/0.9";
 
@@ -102,6 +103,7 @@ function extractBlogPosts(sourceText, sourcePath = BLOG_SOURCE, arrayName = "blo
     }
 
     const slug = propertyValue(element, "slug");
+    const title = propertyValue(element, "title");
     const date = propertyValue(element, "date");
     const updatedAt = propertyValue(element, "updatedAt");
 
@@ -112,6 +114,7 @@ function extractBlogPosts(sourceText, sourcePath = BLOG_SOURCE, arrayName = "blo
 
     return {
       slug,
+      title: title ?? slug,
       publishedDate: toIsoDate(date, "date", slug),
       modifiedDate: updatedAt ? toIsoDate(updatedAt, "updatedAt", slug) : undefined,
     };
@@ -221,3 +224,23 @@ await writeFile(SITEMAP_PATH, output, "utf8");
 console.log(
   `[sitemap] Gerado com sucesso: ${allUrls.length} URLs totais, ${posts.length} artigos e ${staticUrls.length} páginas institucionais.`
 );
+
+// News sitemap (Google News): só matérias publicadas/atualizadas nas
+// últimas 48h, gerado a cada build a partir das matérias estáticas.
+// As matérias guardam só a data (sem hora): publication_date usa o
+// início do dia em America/Sao_Paulo (-03:00), sem inventar horário.
+// Sem matéria na janela, sai um urlset válido e vazio (spec do Google).
+const NEWS_WINDOW_MS = 48 * 60 * 60 * 1000;
+const now = Date.now();
+const newsPosts = posts
+  .map((post) => ({ ...post, when: Date.parse(`${post.modifiedDate ?? post.publishedDate}T00:00:00-03:00`) }))
+  .filter((post) => now - post.when >= 0 && now - post.when <= NEWS_WINDOW_MS)
+  .sort((a, b) => b.when - a.when)
+  .slice(0, 1000);
+const newsEntries = newsPosts.map((post) => {
+  const iso = `${post.modifiedDate ?? post.publishedDate}T00:00:00-03:00`;
+  return `  <url>\n    <loc>${escapeXml(`${SITE_URL}/blog/${post.slug}`)}</loc>\n    <news:news>\n      <news:publication>\n        <news:name>EmitaGo Notícias Fiscais</news:name>\n        <news:language>pt</news:language>\n      </news:publication>\n      <news:publication_date>${iso}</news:publication_date>\n      <news:title>${escapeXml(post.title)}</news:title>\n    </news:news>\n  </url>`;
+});
+const newsOutput = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="${SITEMAP_NAMESPACE}" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">${newsEntries.length ? `\n${newsEntries.join("\n")}\n` : ""}</urlset>\n`;
+await writeFile(NEWS_SITEMAP_PATH, newsOutput, "utf8");
+console.log(`[news-sitemap] Gerado com ${newsPosts.length} matérias das últimas 48h.`);
