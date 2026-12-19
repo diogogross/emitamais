@@ -51,6 +51,8 @@ SEO/redes da nova fase:
   deles; conteúdo sempre original, conferindo a norma na fonte oficial).
 
 ### Google AdSense (conta criada em 19/12/2026)
+
+**Regra (Diogo, 19/12/2026): anúncios SOMENTE no portal (/blog e subpáginas), nunca no site principal** (home, planos, soluções, ferramentas, cidades). O script adsbygoogle fica só no head das rotas do portal (`adsenseHeadScript` em `src/lib/adsense.ts`), fora do head global; metatag de verificação e `ads.txt` seguem globais (não exibem anúncio). Não ativar anúncios automáticos para o domínio inteiro.
 Conta criada na dalprapf1@gmail.com para emitago.com.br;
 publisher `ca-pub-1134732688789992`. Verificação publicada no site:
 `public/ads.txt`, metatag `google-adsense-account` e script adsbygoogle
