@@ -1,4 +1,5 @@
-import { ArrowRight, CalendarDays, ExternalLink, Wrench } from "lucide-react";
+import { ArrowRight, CalendarDays, ExternalLink, ShieldCheck, Wrench } from "lucide-react";
+import { officialGuides } from "@/lib/official-guides";
 
 const tools = [
   { href: "/ferramentas/teto-mei", name: "Teto do MEI", desc: "Quanto ainda pode faturar sem desenquadrar" },
@@ -15,20 +16,7 @@ const tools = [
   { href: "/ferramentas/consulta-codigos", name: "Códigos fiscais", desc: "NCM, NBS e LC 116 pelo nome do dia a dia" },
 ];
 
-const official = [
-  { href: "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao", name: "Guia DAS do MEI", desc: "Emitir e pagar o DAS mensal (PGMEI)" },
-  { href: "https://www8.receita.fazenda.gov.br/SimplesNacional/", name: "DAS do Simples Nacional", desc: "Apurar e gerar a guia no PGDAS-D" },
-  { href: "https://cav.receita.fazenda.gov.br/", name: "e-CAC da Receita", desc: "Pendências, caixa postal, parcelamentos e DARF" },
-  { href: "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor", name: "Portal do Empreendedor", desc: "Abrir MEI, alterar dados e declaração anual" },
-  { href: "https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp", name: "Comprovante de CNPJ", desc: "Emitir o cartão CNPJ na Receita" },
-  { href: "https://www8.receita.fazenda.gov.br/simplesnacional/aplicacoes.aspx?id=21", name: "Consulta optante do Simples", desc: "Ver se a empresa está no Simples/MEI" },
-  { href: "https://www.nfse.gov.br/EmissorNacional/", name: "Emissor Nacional NFS-e", desc: "Portal nacional da nota de serviço" },
-  { href: "https://www.nfe.fazenda.gov.br/portal/", name: "Portal NF-e (SEFAZ)", desc: "Consultar NF-e pela chave de acesso" },
-  { href: "https://www.gov.br/esocial/pt-br", name: "eSocial", desc: "Admissão, folha e obrigações do empregado" },
-  { href: "https://fgtsdigital.sistema.gov.br/portal/login", name: "FGTS Digital", desc: "Guia do FGTS e gestão dos recolhimentos" },
-  { href: "https://conectividadesocial.caixa.gov.br/", name: "Conectividade Social", desc: "Serviços da Caixa para a empresa" },
-  { href: "https://www.gov.br/empresas-e-negocios/pt-br", name: "gov.br Empresas", desc: "Abrir empresa e serviços do governo" },
-];
+const official = officialGuides;
 
 const deadlines = [
   { day: 15, name: "DCTFWeb e eSocial (folha)", desc: "Entrega da folha e confissão dos débitos do mês anterior" },
@@ -79,6 +67,7 @@ export function PortalUtility() {
             ))}
           </ul>
           <p className="mt-3 text-xs text-slate-500">Links diretos para os domínios oficiais (Receita, gov.br, Caixa). Confira sempre o endereço antes de informar senha.</p>
+          <a href="/blog/guias-oficiais" className="mt-3 inline-block font-bold text-[#0b3d91]">Ver todos os guias oficiais explicados <ArrowRight className="inline h-4 w-4" /></a>
         </div>
 
         <div>
@@ -100,6 +89,30 @@ export function PortalUtility() {
           </div>
         </div>
       </div>
+    </section>
+  );
+}
+
+// Faixa compacta logo após as cotações: guias oficiais visíveis sem rolar.
+export function OfficialGuidesStrip() {
+  return (
+    <section aria-label="Guias e serviços oficiais do governo" className="border-b py-5">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <p className="flex items-center gap-2 text-sm font-black uppercase tracking-widest text-emerald-700">
+          <ShieldCheck className="h-4 w-4" /> Guias oficiais
+        </p>
+        <a href="/blog/guias-oficiais" className="text-sm font-bold text-[#0b3d91]">Links do governo, sem golpe <ArrowRight className="inline h-4 w-4" /></a>
+      </div>
+      <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+        {officialGuides.slice(0, 6).map((g) => (
+          <li key={g.href}>
+            <a href={g.href} target="_blank" rel="noopener noreferrer" className="block h-full border px-3 py-2.5 font-bold leading-snug hover:border-emerald-500 hover:text-[#0b3d91]">
+              {g.name} <ExternalLink className="inline h-3.5 w-3.5 text-slate-400" />
+              <span className="block text-xs font-normal text-slate-600">{g.desc}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

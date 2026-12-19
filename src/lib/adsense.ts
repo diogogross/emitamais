@@ -10,5 +10,5 @@ export const ADSENSE_CLIENT = "ca-pub-1134732688789992";
 export const adsenseHeadScript = {
   async: true,
   src: `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`,
-  crossOrigin: "anonymous",
+  crossOrigin: "anonymous" as const,
 };

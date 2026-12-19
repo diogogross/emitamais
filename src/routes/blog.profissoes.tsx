@@ -15,6 +15,13 @@ export const Route = createFileRoute("/blog/profissoes")({
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.emitago.com.br/blog/profissoes" },
       { property: "og:title", content: "Nota fiscal por profissão | EmitaGo" },
+      { property: "og:locale", content: "pt_BR" },
+      { property: "og:site_name", content: "EmitaGo" },
+      { property: "og:image", content: "https://www.emitago.com.br/og-emita.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Nota fiscal por profissão | EmitaGo" },
+      { name: "twitter:description", content: "Guias por profissão: quem precisa emitir NFS-e ou NF-e, recibo ou nota, e como emitir em segundos." },
+      { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
       {
         property: "og:description",
         content:
@@ -78,9 +85,21 @@ function ProfissoesPage() {
           <Link to="/solucoes/$slug" params={{ slug: "nfse" }} className="underline">
             sistema de emissão de NFS-e
           </Link>{" "}
-          ou os{" "}
+          , os{" "}
           <Link to="/planos" className="underline">
             planos
+          </Link>
+          , as{" "}
+          <Link to="/ferramentas" className="underline">
+            ferramentas gratuitas
+          </Link>
+          , os{" "}
+          <Link to="/blog/guias-oficiais" className="underline">
+            guias oficiais do governo
+          </Link>{" "}
+          e os{" "}
+          <Link to="/blog/servicos" className="underline">
+            serviços de contadores por cidade
           </Link>
           .
         </p>
