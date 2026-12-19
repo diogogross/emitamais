@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>STF mantém IBS e CBS em 1º de janeiro de 2027: reforma tributária não foi adiada</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>MEI desenquadrado em 2026 pode voltar em janeiro de 2027: veja quem precisa pedir</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/rejeicao-684-mdfe-ciot-devera-ser-informado</loc>
     <news:news>
       <news:publication>
