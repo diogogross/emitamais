@@ -27,3 +27,12 @@ SEO/redes da nova fase:
   contadores prospectados a criar card grátis em /blog/servicos.
 - Moderação: posts/comentários com link, documento, telefone ou Pix caem em
   status pending; aprovar/remover direto na tabela do Supabase.
+
+## Ajuste 19/12/2026 — editar/excluir, contato e logo
+- Rodar `docs/portal-migracao-editar-excluir-contato.sql` no SQL Editor do
+  projeto emitago-portal (colunas phone/email/address/logo_url, policies de
+  delete do dono, moderação na edição, bucket `logos` máx. 100 KB).
+- Painel: Postar no blog > Minhas postagens (editar/excluir); Oferecer
+  serviços > Meus serviços (editar/excluir); serviço com telefone/e-mail;
+  Meu perfil com endereço/telefone/e-mail e upload de logo compactada no
+  navegador (256×256 WebP, poucos KB), exibida redonda nos posts e cards.

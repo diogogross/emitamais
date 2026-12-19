@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { BriefcaseBusiness, MapPin, Search, ShieldCheck, Sparkles } from "lucide-react";
+import { BriefcaseBusiness, Mail, MapPin, Phone, Search, ShieldCheck, Sparkles } from "lucide-react";
+import { PortalAvatar } from "@/components/portal-avatar";
 import {
   UFS,
   createContactRequest,
@@ -66,6 +67,8 @@ export const Route = createFileRoute("/blog/servicos")({
                   name: s.office,
                   description: s.description,
                   areaServed: `${s.city}/${s.uf}`,
+                  ...(s.phone ? { telephone: s.phone } : {}),
+                  ...(s.email ? { email: s.email } : {}),
                   address: {
                     "@type": "PostalAddress",
                     addressLocality: s.city,
@@ -370,8 +373,13 @@ function ServiceCard({ service }: { service: Service }) {
           <MapPin className="h-4 w-4" /> {service.city}/{service.uf}
         </span>
       </div>
-      <h2 className="mt-3 text-2xl font-black leading-tight">{service.office}</h2>
-      <p className="mt-1 font-bold text-emerald-800">{service.title}</p>
+      <div className="mt-3 flex items-center gap-3">
+        <PortalAvatar name={service.office} logoUrl={service.author_logo_url} className="h-14 w-14 text-lg" />
+        <div className="min-w-0">
+          <h2 className="text-2xl font-black leading-tight">{service.office}</h2>
+          <p className="mt-0.5 font-bold text-emerald-800">{service.title}</p>
+        </div>
+      </div>
       <p className="mt-3 flex-1 leading-relaxed text-slate-600">{service.description}</p>
       {specialties.length > 0 && (
         <ul className="mt-4 flex flex-wrap gap-2" aria-label="Especialidades">
@@ -381,6 +389,29 @@ function ServiceCard({ service }: { service: Service }) {
             </li>
           ))}
         </ul>
+      )}
+
+      {(service.phone || service.email) && (
+        <div className="mt-4 grid gap-2 border-t border-slate-100 pt-4">
+          {service.phone && (
+            <a
+              href={`https://wa.me/55${service.phone.replace(/\D/g, "").replace(/^55(?=\d{10,11}$)/, "")}`}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 font-black text-emerald-800 hover:underline"
+            >
+              <Phone className="h-4 w-4" /> {service.phone}
+            </a>
+          )}
+          {service.email && (
+            <a
+              href={`mailto:${service.email}`}
+              className="inline-flex items-center gap-2 break-all font-bold text-[#0b3d91] hover:underline"
+            >
+              <Mail className="h-4 w-4 shrink-0" /> {service.email}
+            </a>
+          )}
+        </div>
       )}
 
       {!open ? (

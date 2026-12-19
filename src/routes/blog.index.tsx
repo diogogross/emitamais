@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Clock, MessageCircle, Search } from "lucide-react";
 import { blogPosts, type BlogPost } from "@/lib/blog-posts";
 import { fetchPosts, fetchServices, portalConfigured, type CommunityPost, type Service } from "@/lib/portal-supabase";
+import { PortalAvatar } from "@/components/portal-avatar";
 import imgNfe from "@/assets/blog/nfe-guia.jpg";
 import imgNfce from "@/assets/blog/nfce-varejo.jpg";
 import imgCte from "@/assets/blog/cte-transporte.jpg";
@@ -145,8 +146,8 @@ function Card({p,compact=false}:{p:BlogPost;compact?:boolean}){return <Link to="
 function Community(){
   const [posts,setPosts]=useState<CommunityPost[]>([]);
   useEffect(()=>{fetchPosts().then(setPosts).catch(()=>{})},[]);
-  const shown = posts.length ? posts.slice(0,6).map(q=>({id:q.id,href:`/blog/comunidade/${q.id}`,cat:q.category,city:[q.city,q.uf].filter(Boolean).join("/"),title:q.title,body:q.body,author:q.author_name,img:q.image_url}))
-    : seed.map(q=>({id:q.id,href:"/blog/painel",cat:q.editorial,city:q.city,title:q.title,body:q.body,author:q.name,img:undefined as string|undefined}));
+  const shown = posts.length ? posts.slice(0,6).map(q=>({id:q.id,href:`/blog/comunidade/${q.id}`,cat:q.category,city:[q.city,q.uf].filter(Boolean).join("/"),title:q.title,body:q.body,author:q.author_name,img:q.image_url,logo:q.author_logo_url}))
+    : seed.map(q=>({id:q.id,href:"/blog/painel",cat:q.editorial,city:q.city,title:q.title,body:q.body,author:q.name,img:undefined as string|undefined,logo:undefined as string|undefined}));
   return <section id="comunidade" className="border-b py-10">
     <div className="flex flex-wrap items-end justify-between gap-3"><div>
       <p className="text-sm font-black uppercase tracking-widest text-emerald-700">Comunidade</p>
@@ -159,7 +160,7 @@ function Community(){
         <div className="p-5"><p className="text-xs font-black uppercase tracking-widest text-emerald-700">{q.cat} · {q.city}</p>
         <h3 className="mt-1 text-xl font-black leading-tight group-hover:text-[#0b3d91]">{q.title}</h3>
         <p className="mt-2 line-clamp-3 text-slate-600">{q.body}</p>
-        <p className="mt-3 flex items-center gap-2 text-sm font-semibold text-slate-500"><MessageCircle className="h-4 w-4"/> {q.author}</p></div></a>)}
+        <p className="mt-3 flex items-center gap-2 text-sm font-semibold text-slate-600"><PortalAvatar name={q.author} logoUrl={q.logo} className="h-8 w-8 text-xs"/> {q.author}</p></div></a>)}
     </div>
     {!portalConfigured && <p className="mt-4 text-sm font-semibold text-slate-500">Login da comunidade em configuração final.</p>}
   </section>;
@@ -174,7 +175,7 @@ function ServicesPreview(){
       <Link to="/blog/servicos" className="font-bold text-[#0b3d91]">Ver todos os serviços <ArrowRight className="inline h-4 w-4"/></Link></div>
     {items.length ? <div className="mt-6 grid gap-6 md:grid-cols-3">{items.map(v=><article key={v.id} className="border p-5">
       {v.is_partner && <p className="text-xs font-black uppercase text-emerald-700">Parceiro EmitaGo</p>}
-      <h3 className="text-xl font-black">{v.office}</h3><p className="font-bold text-slate-700">{v.title}</p>
+      <div className="flex items-center gap-3"><PortalAvatar name={v.office} logoUrl={v.author_logo_url} className="h-11 w-11 text-base"/><div><h3 className="text-xl font-black leading-tight">{v.office}</h3><p className="font-bold text-slate-700">{v.title}</p></div></div>
       <p className="mt-1 text-sm text-slate-500">{v.city}/{v.uf} · {v.specialties}</p>
       <Link to="/blog/servicos" className="mt-4 inline-block bg-emerald-500 px-4 py-2 font-black text-[#071b3a]">Pedir contato</Link></article>)}</div>
     : <p className="mt-4 text-slate-600">Contador: <Link to="/blog/painel" className="font-bold text-[#0b3d91]">crie seu card grátis</Link> e apareça aqui para quem procura serviço na sua cidade.</p>}
