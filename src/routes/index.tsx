@@ -1157,8 +1157,14 @@ function HeroNova() {
         {/* Link real sobre o botão da imagem (desktop) */}
         <a
           href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="Começar agora pelo WhatsApp"
-          className="hidden md:block absolute left-[3.4%] top-[72%] w-[17.2%] h-[8%] rounded-2xl"
+          className="hidden md:block absolute left-[3.4%] top-[72%] w-[17.2%] h-[8%] rounded-2xl z-10"
         />
+        {/* Ligação de fundos: tom do site nas bordas + degradê no pé
+            derretendo para o fundo escuro da seção Segmentos.
+            Só CSS, sem animação e sem alterar a imagem aprovada. */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_45%_at_0%_0%,oklch(0.45_0.25_300/0.14),transparent_60%),radial-gradient(55%_45%_at_100%_100%,oklch(0.7_0.2_45/0.12),transparent_60%)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-10 md:h-14 bg-[linear-gradient(to_bottom,oklch(0.18_0.08_295/0.35),transparent)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 md:h-40 bg-[linear-gradient(to_bottom,transparent_0%,oklch(0.18_0.08_295/0.55)_55%,oklch(0.18_0.08_295)_100%)]" />
       </div>
     </section>
   );
