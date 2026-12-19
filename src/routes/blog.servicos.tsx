@@ -335,14 +335,20 @@ function ServicosPage() {
           )}
         </section>
 
-        {byCity.length > 0 && (
-          <section className="border-t py-8 md:py-10" aria-label="Diretório de contadores por cidade">
+        <section className="border-t py-8 md:py-10" aria-label="Diretório de contadores por cidade">
             <p className="text-sm font-black uppercase tracking-widest text-emerald-700">Diretório</p>
             <h2 className="mt-2 text-3xl font-black">Contadores por cidade</h2>
             <p className="mt-2 max-w-3xl text-slate-600">
               Cidades com escritórios na vitrine da comunidade. Toque numa cidade para ver só os
               contadores de lá — muitos também atendem online o Brasil todo.
             </p>
+            {byCity.length === 0 && (
+              <p className="mt-4 max-w-3xl bg-slate-100 p-5 text-slate-700">
+                Os primeiros escritórios estão montando seus cards. Contador:{" "}
+                <a href="/blog/painel" className="font-bold text-[#0b3d91]">crie o seu grátis</a> e
+                sua cidade aparece aqui para quem procura contador na região.
+              </p>
+            )}
             <ul className="mt-6 flex flex-wrap gap-2.5">
               {byCity.map((c) => (
                 <li key={`${c.city}/${c.uf}`}>
@@ -365,8 +371,7 @@ function ServicosPage() {
                 </li>
               ))}
             </ul>
-          </section>
-        )}
+        </section>
 
         <section className="mb-10 grid items-center gap-6 bg-[#071b3a] p-6 text-white md:grid-cols-[1fr_auto] md:p-10">
           <div>
