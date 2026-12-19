@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { CERTIFICADO_A1_CPF_URL, CERTIFICADO_A1_CNPJ_URL } from "@/lib/certificado";
 import {
   ArrowUpRight,
   Check,
@@ -293,16 +294,36 @@ function PlanosPage() {
                 </li>
               ))}
             </ul>
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-8 inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
-              style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
-            >
-              Adquirir certificado
-              <ArrowUpRight className="w-4 h-4" />
-            </a>
+            <div className="mt-8 grid gap-3">
+              <a
+                href={CERTIFICADO_A1_CPF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CPF
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={CERTIFICADO_A1_CNPJ_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full py-3 font-semibold text-accent-foreground hover:scale-[1.02] transition"
+                style={{ background: "var(--gradient-accent)", boxShadow: "var(--shadow-accent)" }}
+              >
+                Comprar A1 CNPJ
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center text-sm font-medium text-primary-glow underline underline-offset-2 hover:opacity-80"
+              >
+                Prefere pelo WhatsApp?
+              </a>
+            </div>
           </div>
         </div>
       </section>
