@@ -59,6 +59,7 @@ import docNfse from "@/assets/docs/nfse.jpg";
 import docCte from "@/assets/docs/cte.jpg";
 import docMdfe from "@/assets/docs/mdfe.jpg";
 import docNfpe from "@/assets/docs/nfpe.jpg";
+import { heroMockup, heroMockupMobile } from "@/assets/hero-mockup-images";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -112,7 +113,7 @@ export const Route = createFileRoute("/")({
       { rel: "canonical", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "pt-BR", href: "https://www.emitago.com.br/" },
       { rel: "alternate", hrefLang: "x-default", href: "https://www.emitago.com.br/" },
-      { rel: "preload", as: "image", href: heroPerson, imageSizes: "100vw", fetchpriority: "high" },
+      { rel: "preload", as: "image", href: heroMockup, fetchpriority: "high" },
     ],
     scripts: [
       {
@@ -372,8 +373,12 @@ function Index() {
 
 
       <main id="main-content">
-      {/* HERO SLIDER */}
-      <HeroSlider />
+      {/* HERO NOVA (19/12/2026, aprovada pelo Diogo).
+          Slides antigos preservados: componente HeroSlider logo abaixo,
+          intacto e sem uso. Para voltar aos slides, trocar <HeroNova />
+          por <HeroSlider />. Backup da home anterior: branch
+          backup-home-slides-2026-12-19. */}
+      <HeroNova />
 
 
       {/* CLIENTES marquee */}
@@ -1113,6 +1118,61 @@ function Index() {
 }
 
 const HERO_SLIDE_COUNT = 6;
+
+
+const HERO_DOCS = ["NF-e", "NFC-e", "NFS-e", "CT-e", "CT-e OS", "MDF-e", "NFP-e", "CIOT", "Contra-CTE"];
+
+function HeroNova() {
+  return (
+    <section className="relative overflow-hidden bg-white text-[#0b2a52]">
+      {/* Texto legível no mobile (a imagem entra logo abaixo, sem corte da pessoa) */}
+      <div className="md:hidden px-5 pt-8 pb-5">
+        <h1 className="font-display text-[2rem] font-extrabold leading-[1.08]">
+          Emita nota fiscal<br />sem complicação.
+        </h1>
+        <p className="mt-3 text-base text-[#33506f]">No computador, no celular e na maquininha.</p>
+        <ul aria-label="Documentos que o EmitaGo emite" className="mt-4 flex flex-wrap gap-1.5">
+          {HERO_DOCS.map((d) => (
+            <li key={d} className="rounded-full bg-[#eef4fb] ring-1 ring-[#0b3d91]/15 px-2.5 py-1 text-[11px] font-bold text-[#0b3d91]">{d}</li>
+          ))}
+        </ul>
+        <div className="mt-6 flex items-center gap-5">
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-[#16a34a] px-6 py-3.5 font-bold text-white">
+            Começar agora <ArrowRight className="w-4 h-4" />
+          </a>
+          <div className="leading-none">
+            <div className="font-display text-3xl font-black">R$ 60</div>
+            <div className="text-sm font-semibold text-[#33506f]">/CNPJ/mês</div>
+            <div className="mt-1 text-[10px] uppercase tracking-widest text-[#5b7694]">sem fidelidade</div>
+          </div>
+        </div>
+      </div>
+      <h1 className="sr-only">Emita nota fiscal sem complicação. No computador, no celular e na maquininha. NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e, NFP-e, CIOT e Contra-CTE por R$ 60/CNPJ/mês.</h1>
+      <div className="relative">
+        <picture>
+          <source media="(max-width: 767px)" srcSet={heroMockupMobile} />
+          <img
+            src={heroMockup}
+            alt="Empresária sorrindo para a câmera e mostrando a maquininha com o PDV EmitaGo aberto, ao lado de notebook e celular com o emissor, em frente à marca EmitaGo gigante"
+            width={1920} height={944} fetchPriority="high" decoding="async"
+            className="block w-full h-auto"
+          />
+        </picture>
+        {/* Link real sobre o botão da imagem (desktop) */}
+        <a
+          href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="Começar agora pelo WhatsApp"
+          className="hidden md:block absolute left-[3.4%] top-[72%] w-[17.2%] h-[8%] rounded-2xl z-10"
+        />
+        {/* Ligação de fundos: tom do site nas bordas + degradê no pé
+            derretendo para o fundo escuro da seção Segmentos.
+            Só CSS, sem animação e sem alterar a imagem aprovada. */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_45%_at_0%_0%,oklch(0.45_0.25_300/0.14),transparent_60%),radial-gradient(55%_45%_at_100%_100%,oklch(0.7_0.2_45/0.12),transparent_60%)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-10 md:h-14 bg-[linear-gradient(to_bottom,oklch(0.18_0.08_295/0.35),transparent)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 md:h-40 bg-[linear-gradient(to_bottom,transparent_0%,oklch(0.18_0.08_295/0.55)_55%,oklch(0.18_0.08_295)_100%)]" />
+      </div>
+    </section>
+  );
+}
 
 function HeroSlider() {
   const [i, setI] = useState(0);
