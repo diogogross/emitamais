@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { adsenseHeadScript } from "@/lib/adsense";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, Calendar, MapPin, Sparkles, UserRound } from "lucide-react";
 import { PortalComments } from "@/components/PortalComments";
@@ -63,7 +64,7 @@ export const Route = createFileRoute("/blog/comunidade/$id")({
         { name: "twitter:image", content: image },
       ],
       links: [{ rel: "canonical", href: url }],
-      scripts: [
+      scripts: [adsenseHeadScript,
         {
           type: "application/ld+json",
           children: JSON.stringify({

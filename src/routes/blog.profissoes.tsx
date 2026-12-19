@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { adsenseHeadScript } from "@/lib/adsense";
 import { profissaoBlogPosts } from "@/lib/profissao-blog-posts";
 
 export const Route = createFileRoute("/blog/profissoes")({
@@ -21,7 +22,7 @@ export const Route = createFileRoute("/blog/profissoes")({
       },
     ],
     links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog/profissoes" }],
-    scripts: [
+    scripts: [adsenseHeadScript,
       {
         type: "application/ld+json",
         children: JSON.stringify({

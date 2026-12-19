@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { adsenseHeadScript } from "@/lib/adsense";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Clock, MessageCircle, Search } from "lucide-react";
 import { blogPosts, type BlogPost } from "@/lib/blog-posts";
@@ -27,7 +28,7 @@ export const Route = createFileRoute("/blog/")({
       { name: "twitter:image", content: blogCoverImage },
     ],
     links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog" }],
-    scripts: [{ type: "application/ld+json", children: JSON.stringify({
+    scripts: [adsenseHeadScript,{ type: "application/ld+json", children: JSON.stringify({
       "@context": "https://schema.org", "@type": "CollectionPage", name: "EmitaGo Notícias Fiscais",
       url: "https://www.emitago.com.br/blog", inLanguage: "pt-BR",
       mainEntity: { "@type": "ItemList", itemListElement: blogPosts.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.emitago.com.br/blog/${p.slug}`, name: p.title })) },
