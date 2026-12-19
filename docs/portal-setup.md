@@ -36,3 +36,27 @@ SEO/redes da nova fase:
   serviços > Meus serviços (editar/excluir); serviço com telefone/e-mail;
   Meu perfil com endereço/telefone/e-mail e upload de logo compactada no
   navegador (256×256 WebP, poucos KB), exibida redonda nos posts e cards.
+
+## Portal estilo jornal — cotações, clima, anúncios e imagens (19/12/2026)
+- Faixa de cotações abaixo do menu: ações rolando (brapi.dev `/quote/list`,
+  grátis sem token) + dólar/euro fixos (AwesomeAPI). Cache de 5 min no
+  navegador; se a fonte cair, mostra o último valor com horário.
+- Previsão do tempo abaixo de "Mais lidas": Open-Meteo (grátis, sem chave),
+  localização por IP e botão "usar minha localização" (GPS só ao clicar).
+- Imagens dos artigos: fotos reais por tema do conteúdo
+  (`src/lib/portal-images.ts`, Unsplash), variando por artigo. Post da
+  comunidade continua com imagem por link.
+- Pauta do blog/portal: buscar temas fiscais relevantes também em portais
+  como R7, CNN Brasil e G1 (só pauta/fonte — nunca copiar texto ou imagem
+  deles; conteúdo sempre original, conferindo a norma na fonte oficial).
+
+### Ativar Google AdSense (quando a conta for aprovada)
+1. Criar conta em adsense.google.com com o domínio emitago.com.br e
+   aguardar a aprovação do site pelo Google.
+2. No AdSense, criar 2 blocos de anúncio responsivos (topo e meio).
+3. Na Vercel (projeto do site) > Environment Variables, adicionar:
+   - `VITE_ADSENSE_CLIENT` = `ca-pub-XXXXXXXXXXXXXXXX` (ID do editor)
+   - `VITE_ADSENSE_SLOT_TOP` = ID do bloco do topo
+   - `VITE_ADSENSE_SLOT_MID` = ID do bloco do meio
+4. Redeploy. Sem essas variáveis, o espaço mostra o anúncio da própria
+   EmitaGo (R$ 60/CNPJ) — nunca inventar publisher ID.

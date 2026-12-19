@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { blogPosts, getPostBySlug, type BlogSection } from "@/lib/blog-posts";
 import { PortalComments } from "@/components/PortalComments";
+import { portalImage } from "@/lib/portal-images";
 
 const RELATED_POST_SLUGS: Record<string, string[]> = {
   "nfe-passo-a-passo": ["como-emitir-nfe-passo-a-passo-2027", "nfe-ibs-cbs-novos-campos-2027", "rejeicao-nfe-como-identificar-e-corrigir"],
@@ -401,7 +402,7 @@ function ArticlePage() {
       <div className="max-w-5xl mx-auto px-6">
         <div className="relative rounded-3xl overflow-hidden ring-1 ring-white/10 glow-ring">
           <img
-            src={post.image}
+            src={portalImage(post, 1600)}
             alt={post.imageAlt ?? post.title}
             width={1600}
             height={900}
@@ -519,7 +520,7 @@ function ArticlePage() {
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
-                    src={p.image}
+                    src={portalImage(p, 800)}
                     alt={p.imageAlt ?? p.title}
                     loading="lazy" decoding="async"
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
