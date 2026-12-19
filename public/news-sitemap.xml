@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/como-cancelar-ciot-prazo-24-horas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>Como cancelar CIOT: prazo de 24 horas e encerramento</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>Cartilha da CBS: Receita desmente boatos e confirma o que muda para MEI, Simples e autônomo em 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/pagamento-cbs-ibs-2027-novo-prazo-saldo-estimado</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
+      <news:title>Pagamento da CBS e do IBS em 2027 ganha prazo maior, mas exige saldo estimado todo mês</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
     <news:news>
       <news:publication>
