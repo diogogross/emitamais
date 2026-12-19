@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
 import { useEffect, useRef, useState } from "react";
 import { BriefcaseBusiness, Mail, MapPin, Phone, Search, ShieldCheck, Sparkles } from "lucide-react";
 import { PortalAvatar } from "@/components/portal-avatar";
@@ -45,7 +46,7 @@ export const Route = createFileRoute("/blog/servicos")({
         { name: "twitter:description", content: PAGE_DESCRIPTION },
         { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
       ],
-      links: [{ rel: "canonical", href: PAGE_URL }],
+      links: [{ rel: "canonical", href: PAGE_URL }, portalManifestLink],
       scripts: [adsenseHeadScript,
         {
           type: "application/ld+json",
@@ -128,6 +129,36 @@ function ServicosPage() {
         city: city.trim() || undefined,
       });
       setServices(sortPartnerFirst(rows));
+      setSearched(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Não deu para buscar agora.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // Diretório por cidade/UF (Leva 4): só agrupa os cards já lidos de
+  // `services` — nenhuma tabela nova, nenhuma leitura extra no Supabase.
+  const byCity = (() => {
+    const map = new Map<string, { city: string; uf: string; count: number; partners: number }>();
+    for (const v of services) {
+      const key = `${v.city}/${v.uf}`;
+      const entry = map.get(key) ?? { city: v.city, uf: v.uf, count: 0, partners: 0 };
+      entry.count += 1;
+      if (v.is_partner) entry.partners += 1;
+      map.set(key, entry);
+    }
+    return [...map.values()].sort((a, b) => b.count - a.count || a.city.localeCompare(b.city, "pt-BR"));
+  })();
+
+  const filterByCity = async (cityName: string, ufName: string) => {
+    setCity(cityName);
+    setUf(ufName);
+    if (!portalConfigured) return;
+    setLoading(true);
+    setError("");
+    try {
+      setServices(sortPartnerFirst(await fetchServices({ city: cityName, uf: ufName })));
       setSearched(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Não deu para buscar agora.");
@@ -303,6 +334,39 @@ function ServicosPage() {
             </div>
           )}
         </section>
+
+        {byCity.length > 0 && (
+          <section className="border-t py-8 md:py-10" aria-label="Diretório de contadores por cidade">
+            <p className="text-sm font-black uppercase tracking-widest text-emerald-700">Diretório</p>
+            <h2 className="mt-2 text-3xl font-black">Contadores por cidade</h2>
+            <p className="mt-2 max-w-3xl text-slate-600">
+              Cidades com escritórios na vitrine da comunidade. Toque numa cidade para ver só os
+              contadores de lá — muitos também atendem online o Brasil todo.
+            </p>
+            <ul className="mt-6 flex flex-wrap gap-2.5">
+              {byCity.map((c) => (
+                <li key={`${c.city}/${c.uf}`}>
+                  <button
+                    type="button"
+                    onClick={() => filterByCity(c.city, c.uf)}
+                    className="inline-flex items-center gap-2 border border-slate-300 bg-white px-4 py-2.5 font-bold text-slate-900 transition hover:border-emerald-600 hover:bg-emerald-50"
+                  >
+                    <MapPin className="h-4 w-4 text-emerald-700" aria-hidden />
+                    {c.city}/{c.uf}
+                    <span className="bg-slate-100 px-2 py-0.5 text-xs font-black text-slate-600">
+                      {c.count} {c.count === 1 ? "escritório" : "escritórios"}
+                    </span>
+                    {c.partners > 0 && (
+                      <span className="bg-emerald-500 px-2 py-0.5 text-xs font-black text-[#071b3a]">
+                        Parceiro EmitaGo
+                      </span>
+                    )}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="mb-10 grid items-center gap-6 bg-[#071b3a] p-6 text-white md:grid-cols-[1fr_auto] md:p-10">
           <div>

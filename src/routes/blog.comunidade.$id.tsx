@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, Calendar, MapPin, Sparkles, UserRound } from "lucide-react";
 import { PortalComments } from "@/components/PortalComments";
@@ -36,7 +37,7 @@ export const Route = createFileRoute("/blog/comunidade/$id")({
           },
           { name: "robots", content: "noindex, follow" },
         ],
-        links: [{ rel: "canonical", href: url }],
+        links: [{ rel: "canonical", href: url }, portalManifestLink],
       };
     }
     const description = post.body.replace(/\s+/g, " ").trim().slice(0, 160);
@@ -63,7 +64,7 @@ export const Route = createFileRoute("/blog/comunidade/$id")({
         { name: "twitter:description", content: description },
         { name: "twitter:image", content: image },
       ],
-      links: [{ rel: "canonical", href: url }],
+      links: [{ rel: "canonical", href: url }, portalManifestLink],
       scripts: [adsenseHeadScript,
         {
           type: "application/ld+json",

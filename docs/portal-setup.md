@@ -151,3 +151,65 @@ para empresa/contador/prestador. Priorizado por impacto × esforço.
 - Vídeo ao vivo/streaming: custo e operação altos; Reel/motion já cobre.
 - Fórum aberto sem moderação forte: já temos comunidade com moderação;
   ampliar só com volume real de usuários.
+
+## Estado final das 4 levas do portal (19/12/2026)
+
+- **Leva 1 (PR #156):** vitrine das ferramentas, guias oficiais, calendário
+  fiscal, busca do portal, ouvir matéria/compartilhar, news sitemap.
+- **Leva 2 (PR #157):** /blog/indicadores com Selic, IPCA, CDI e PTAX do
+  Banco Central (API pública no navegador) e gráficos ECharts lazy.
+- **Leva 3 (PR #158 + correção visual #159):** /blog/rejeicoes-sefaz,
+  /blog/tabelas-inss-irrf-simples, /blog/calculadoras (trabalhistas e preço
+  de venda) e lembrete .ics do calendário. Principal do /blog SEM faixa
+  "Últimas atualizações" e SEM faixa "Guias oficiais" no topo (correção do
+  Diogo) — manter assim.
+- **Leva 4 (final):**
+  - **PWA leve instalável:** `public/manifest.webmanifest` (EmitaGo Portal,
+    start_url/scope /blog, ícones existentes, cores da marca) com link do
+    manifest SOMENTE nas rotas /blog/* (nunca na home) +
+    `public/portal-sw.js` registrado com escopo /blog/ (só na principal do
+    portal o convite "Instalar app" aparece via beforeinstallprompt,
+    dispensável e lembrado em localStorage). Service worker: HTML
+    network-first (cache só reserva offline de página do portal já
+    visitada, máx. 30), assets estáticos stale-while-revalidate, cache
+    versionado; NUNCA cacheia /blog/painel, login, Supabase, OneSignal,
+    AdSense nem POST. Home/site principal fora do escopo, intacta e sem
+    anúncio. Atenção: o OneSignal mantém o worker dele na raiz
+    (OneSignalSDKWorker.js, escopo /); o do portal é mais específico
+    (/blog/) e os dois coexistem.
+  - **Engajamento sem banco:** "Foi útil" e "Salvar matéria" na matéria,
+    lista "Suas matérias salvas neste aparelho" e enquete de pauta na
+    principal — tudo só em localStorage, rotulado "neste aparelho", sem
+    contagem global inventada. Mais lidas segue como está (estática).
+  - **Resumo semanal sem tabela:** bloco "Semana fiscal em 5 minutos" na
+    principal com botão que dispara o convite OneSignal já existente (o
+    único popup do site, sem empilhar caixa nova) + pedir por e-mail
+    (mailto contato@emitago.com.br) ou WhatsApp. Nenhum formulário grava
+    e-mail em banco. **Como a rotina semanal usa isso:** 1x/semana a rotina
+    do portal monta o resumo com as matérias da semana e (a) dispara push
+    OneSignal para os inscritos apontando para /blog, (b) responde quem
+    pediu por e-mail/WhatsApp com o mesmo resumo (lista manual na caixa de
+    entrada/conversa, sem tabela), (c) reaproveita o texto no
+    Instagram/Threads/Facebook/Telegram. Se um dia o volume pedir lista de
+    e-mails de verdade, usar serviço de newsletter externo aprovado pelo
+    Diogo — nunca tabela nova no Supabase do portal.
+  - **Diretório de contadores por cidade:** seção "Contadores por cidade"
+    em /blog/servicos agrupando por cidade/UF os cards já lidos de
+    `services` (leitura existente, sem tabela nova e sem leitura extra);
+    tocar numa cidade filtra a vitrine por ela. Página SEO própria por
+    cidade continua dependendo de volume de cards.
+  - **Vagas contábeis/fiscais — próxima fase (desenho, sem tabela agora):**
+    quando o Diogo aprovar, criar tabela `portal_jobs` (empresa, cargo,
+    cidade/UF, regime, descrição, contato, status pending/approved,
+    expira_em) com as MESMAS travas de moderação/bloqueio de concorrentes
+    dos serviços, publicação só pelo painel logado, expiração automática
+    (30 dias) e página /blog/vagas com busca por cidade/UF e JSON-LD
+    JobPosting. Até lá, vaga se divulga como post da comunidade/serviço.
+
+### Regra Supabase mínimo (Diogo, 19/12/2026) — vale para tudo
+Quanto menos usar o banco, melhor: o Supabase do portal é só login e o
+básico do básico (posts, serviços, comentários e pedidos de contato já
+existentes). **Sem tabela nova, sem Realtime, sem analytics no banco, sem
+gravar reação/enquete/e-mail de newsletter no banco.** Preferir página
+estática, API pública no navegador e localStorage. Qualquer exceção
+precisa de aprovação explícita do Diogo antes de criar tabela/coluna.

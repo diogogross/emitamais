@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { adsenseHeadScript } from "@/lib/adsense";
+import { portalManifestLink } from "@/lib/portal-pwa";
 import { profissaoBlogPosts } from "@/lib/profissao-blog-posts";
 
 export const Route = createFileRoute("/blog/profissoes")({
@@ -28,7 +29,7 @@ export const Route = createFileRoute("/blog/profissoes")({
           "Guias por profissão: quem precisa emitir NFS-e ou NF-e, recibo ou nota, e como emitir em segundos.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog/profissoes" }],
+    links: [{ rel: "canonical", href: "https://www.emitago.com.br/blog/profissoes" }, portalManifestLink],
     scripts: [adsenseHeadScript,
       {
         type: "application/ld+json",
