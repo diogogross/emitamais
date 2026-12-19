@@ -63,7 +63,7 @@ type Section = "inicio" | "postar" | "servicos" | "perfil";
 // Menu do painel: somente estes 4 itens.
 const MENU: { id: Section; label: string; icon: typeof Home }[] = [
   { id: "inicio", label: "Início", icon: Home },
-  { id: "postar", label: "Postar no blog", icon: PenLine },
+  { id: "postar", label: "Postar no portal", icon: PenLine },
   { id: "servicos", label: "Oferecer serviços", icon: BriefcaseBusiness },
   { id: "perfil", label: "Meu perfil", icon: UserRound },
 ];
@@ -462,7 +462,7 @@ function InicioSection({
           className="border border-slate-200 p-5 text-left hover:border-emerald-600"
         >
           <PenLine className="h-7 w-7 text-emerald-700" />
-          <span className="mt-3 block text-xl font-black">Postar no blog</span>
+          <span className="mt-3 block text-xl font-black">Postar no portal</span>
           <span className="mt-1 block text-slate-600">
             Dúvida ou conteúdo na editoria certa, com página própria.
           </span>
@@ -686,7 +686,7 @@ function PostarSection({ session, profile }: { session: Session; profile: Profil
   return (
     <div className="max-w-3xl">
       <p className="text-sm font-black uppercase tracking-widest text-emerald-700">
-        Postar no blog
+        Postar no portal
       </p>
       <h1 className="mt-2 text-4xl font-black leading-tight">
         {tab === "minhas"

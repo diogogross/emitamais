@@ -80,7 +80,7 @@ export function SiteHeader() {
           </div>
           <Link to="/" hash="certificado" className="hover:text-foreground transition">Certificado Digital</Link>
           <Link to="/planos" className="hover:text-foreground transition">Planos</Link>
-          <Link to="/blog" className="hover:text-foreground transition">Blog</Link>
+          <Link to="/blog" className="hover:text-foreground transition">Portal</Link>
           <div className="relative group">
             <button
               type="button"
@@ -138,7 +138,7 @@ export function SiteHeader() {
             <Link to="/" hash="documentos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Documentos fiscais</Link>
             <Link to="/" hash="certificado" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Certificado Digital</Link>
             <Link to="/planos" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Planos</Link>
-            <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Blog</Link>
+            <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">Portal</Link>
             <div className="px-4 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Ferramentas</div>
             {tools.map((tool) => (
               <Link key={tool.to} to={tool.to} onClick={() => setMobileMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-medium hover:bg-white/5 transition">{tool.name}</Link>
