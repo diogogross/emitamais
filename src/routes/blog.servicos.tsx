@@ -188,14 +188,7 @@ function ServicosPage() {
     <div className="min-h-screen bg-white text-slate-950">
       <div className="bg-[#071b3a] text-white">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-4 px-4 py-5 sm:px-6">
-          <Link to="/blog" className="shrink-0">
-            <span className="block text-3xl font-black tracking-tight">
-              Emita<span className="text-emerald-400">Go</span>
-            </span>
-            <span className="text-xs font-bold uppercase tracking-[.25em] text-slate-300">
-              Notícias Fiscais
-            </span>
-          </Link>
+          <Link to="/blog" className="min-w-0"><span className="block text-xl font-black leading-tight tracking-tight sm:text-2xl">O portal fiscal e contábil <span className="text-emerald-400">de quem emite</span></span><span className="mt-1 block text-xs text-slate-300 sm:text-sm">Notícias, prazos, ferramentas e serviços para empresas, contadores e prestadores</span></Link>
           <nav className="ml-auto flex flex-wrap items-center gap-2 text-sm font-bold">
             <Link to="/blog" className="rounded-full px-3 py-2 hover:bg-white/10">
               Portal
