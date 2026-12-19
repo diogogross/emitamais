@@ -362,7 +362,7 @@ function ArticlePage() {
                       ? { href: "/ferramentas/recibo-ordem-servico", label: "Gere recibo e ordem de serviço em PDF", description: "Ferramenta gratuita, sem cadastro: documento pronto em A4 para enviar ao cliente." }
                       : /pix/.test(slug)
                         ? { href: "/ferramentas/gerador-qr-code-pix", label: "Gere QR Code Pix grátis", description: "Ferramenta gratuita, sem cadastro: Pix copia e cola com ou sem valor." }
-                        : { href: "/ferramentas", label: "Use as ferramentas fiscais gratuitas", description: "12 ferramentas gratuitas e sem cadastro: teto do MEI, consulta de CNPJ e CFOP, validadores, leitor de XML e calculadoras." };
+                        : { href: "/ferramentas", label: "Use as ferramentas fiscais gratuitas", description: "16 ferramentas gratuitas e sem cadastro: teto do MEI, consulta de CNPJ e CFOP, validadores, leitor de XML e calculadoras." };
 
   // Mensagem de WhatsApp identificando a origem (artigo) e o segmento,
   // para medir qual conteúdo vira conversa — não só clique.

@@ -10,7 +10,7 @@ import { ArrowUpRight, Check, MessageCircle } from "lucide-react";
 const PAGE_URL = "https://www.emitago.com.br/ferramentas";
 const PAGE_TITLE = "Ferramentas fiscais gratuitas para MEI e empresas | EmitaGo";
 const PAGE_DESCRIPTION =
-  "12 ferramentas fiscais gratuitas e sem cadastro: teto do MEI, consulta de CNPJ e CFOP, validador de chave de acesso, leitor de XML, calculadora IBS/CBS, alíquota do Simples e mais.";
+  "16 ferramentas fiscais gratuitas e sem cadastro: rejeições SEFAZ, calculadoras de salário/férias/13º/preço, tabelas INSS/IRRF/Simples 2026, teto do MEI, consulta de CNPJ e CFOP e mais.";
 
 const WHATSAPP_FINAL =
   "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20usei%20as%20ferramentas%20gratuitas%20do%20site%20e%20quero%20emitir%20minhas%20notas%20com%20o%20EmitaGo.";
@@ -40,6 +40,16 @@ const GRUPOS = [
     ],
   },
   {
+    titulo: "Trabalho, imposto e nota rejeitada",
+    descricao: "Salário, férias, 13º, preço com imposto e o código do erro da SEFAZ, com as tabelas oficiais de 2026.",
+    ferramentas: [
+      { nome: "Busca de rejeição/erro SEFAZ", to: "/blog/rejeicoes-sefaz", desc: "Código 204, 539, 684, 778 e mais: causa e passo a passo." },
+      { nome: "Calculadoras: salário, férias, 13º e preço", to: "/blog/calculadoras", desc: "INSS/IRRF 2026 com isenção até R$ 5.000 e memória de cálculo." },
+      { nome: "Tabelas INSS, IRRF e Simples 2026", to: "/blog/tabelas-inss-irrf-simples", desc: "Faixas oficiais vigentes com fonte e vigência." },
+      { nome: "Indicadores oficiais (Selic, IPCA, PTAX)", to: "/blog/indicadores", desc: "Direto do Banco Central, com gráficos de 12 meses." },
+    ],
+  },
+  {
     titulo: "Reforma tributária e Simples Nacional",
     descricao: "Simule o que muda em 2027 antes de virar multa ou imposto a mais.",
     ferramentas: [
@@ -54,7 +64,7 @@ const FAQ = [
   {
     question: "As ferramentas fiscais do EmitaGo são gratuitas mesmo?",
     answer:
-      "Sim. As 12 ferramentas desta página são gratuitas e não pedem cadastro: calculadora do teto do MEI, consulta de CNPJ, CFOP e códigos fiscais, validador de chave de acesso e de CPF/CNPJ, leitor de XML, gerador de Pix e de recibo, calculadora IBS/CBS, alíquota do Simples e simulador de multa de cancelamento.",
+      "Sim. As 16 ferramentas desta página são gratuitas e não pedem cadastro: busca de rejeições SEFAZ, calculadoras de salário líquido, férias, 13º e preço de venda, tabelas INSS/IRRF/Simples 2026, calculadora do teto do MEI, consulta de CNPJ, CFOP e códigos fiscais, validador de chave de acesso e de CPF/CNPJ, leitor de XML, gerador de Pix e de recibo, calculadora IBS/CBS, alíquota do Simples e simulador de multa de cancelamento.",
   },
   {
     question: "Preciso ser cliente do EmitaGo para usar?",
@@ -147,7 +157,7 @@ function FerramentasPage() {
         Ferramentas fiscais gratuitas para MEI, empresa e contador
       </h1>
       <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">
-        São <strong className="text-foreground">12 ferramentas gratuitas e sem cadastro</strong> para
+        São <strong className="text-foreground">16 ferramentas gratuitas e sem cadastro</strong> para
         resolver a dúvida fiscal do dia a dia: teto do MEI, consulta de CNPJ e CFOP, validador de chave
         de acesso, leitor de XML, calculadora IBS/CBS e alíquota do Simples Nacional. Use quantas vezes
         precisar — e, quando for emitir a nota, o EmitaGo cadastra sua empresa e você só emite.
