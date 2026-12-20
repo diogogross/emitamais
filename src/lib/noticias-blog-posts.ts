@@ -4,6 +4,115 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
   {
+    slug: "desenrola-3-0-mei-dividas-ate-10-mil-sancao",
+    category: "Notas Fiscais",
+    title: "Desenrola 3.0 inclui MEI: dívida de até R$ 10 mil pode ter desconto de até 90%, mas ainda falta sanção",
+    seoTitle: "Desenrola 3.0 para MEI: dívida até R$ 10 mil e desconto | EmitaGo",
+    excerpt:
+      "Congresso aprovou o Desenrola Brasil 3.0 incluindo o MEI: União compra dívidas antigas de até R$ 10 mil com deságio mínimo de 90% e renegocia com o devedor. Falta sanção e regulamentação — adesão ainda não abriu.",
+    date: "19 Dec 2026",
+    updatedAt: "19 Dec 2026",
+    readMin: 5,
+    image: "/images/blog/desenrola-3-mei-dividas.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Desenrola 3.0 para MEI com dívida de até R$ 10 mil e desconto de até 90%",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "O MEI entrou no Desenrola. O Congresso concluiu nesta semana a votação do Desenrola Brasil 3.0 (Projeto de Lei de Conversão nº 17/2026, originado da Medida Provisória nº 1.393/2026) incluindo os microempreendedores individuais na renegociação de dívidas, ao lado das pessoas físicas previstas no texto original do governo. A Câmara rejeitou a emenda do Senado na madrugada de 17 de dezembro e o texto seguiu para sanção presidencial. Tradução prática: a regra foi aprovada, mas ninguém adere ainda — faltam a sanção, a regulamentação e o leilão de compra das dívidas, esperado para janeiro de 2027.",
+      },
+      {
+        type: "heading",
+        text: "Como o Desenrola 3.0 funciona",
+      },
+      {
+        type: "list",
+        items: [
+          "A União compra carteiras de dívidas inadimplidas de bancos, comércio e prestadores de serviço, em leilão reverso: tem prioridade o credor que oferecer o maior desconto, respeitado o deságio mínimo de 90% sobre o valor da carteira.",
+          "Depois da compra, a dívida é renegociada com o devedor — pessoa física ou MEI — com desconto de até o mesmo percentual obtido na aquisição, à vista ou parcelado com juros, conforme condições que o Ministério da Fazenda e o Conselho Monetário Nacional (CMN) ainda vão definir.",
+          "O limite de gasto da União é de R$ 15 bilhões, condicionado à disponibilidade orçamentária, e o programa vale até 30 de junho de 2028.",
+          "Só entra a dívida que o credor oferecer no leilão e a União comprar. Não é perdão automático para todo MEI endividado.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Quais dívidas entram na regra geral",
+      },
+      {
+        type: "list",
+        items: [
+          "Valor original inferior a R$ 10 mil por dívida.",
+          "Atraso de mais de 720 dias e menos de 1.645 dias em 25 de setembro de 2026 — na prática, dívidas vencidas aproximadamente entre o fim de março de 2022 e o início de outubro de 2024.",
+          "Dívidas financeiras, comerciais e de prestação de serviços. Imposto não entra: DAS do MEI em atraso e dívida tributária com a Receita ou a PGFN ficam fora do Desenrola 3.0 e seguem os parcelamentos próprios — veja o [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743) para manter a guia em dia.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "O desconto de 90% não é automático",
+      },
+      {
+        type: "paragraph",
+        text: "O número que circula — 90% — é o deságio mínimo que a União obtém ao comprar a carteira do credor. Para o devedor, o desconto pode chegar até esse percentual, mas depende da carteira comprada e das condições de renegociação que ainda serão regulamentadas. Quem prometer hoje \u201c90% garantidos\u201d, cobrar taxa de inscrição ou pedir senha em nome do programa está aplicando golpe: não há canal de adesão aberto.",
+      },
+      {
+        type: "heading",
+        text: "O que o MEI deve fazer agora",
+      },
+      {
+        type: "list",
+        items: [
+          "Liste as dívidas antigas com banco, loja e prestador: credor, valor original e data do vencimento. É esse retrato que diz se a dívida cabe nos critérios de valor e atraso.",
+          "Não pague ninguém para \u201centrar na fila\u201d: adesão só abre depois de sanção, regulamentação e leilão, pelos canais oficiais.",
+          "Mantenha o DAS em dia enquanto espera: limpar dívida comercial e deixar o CNPJ irregular troca um problema por outro, inclusive para emitir nota e pedir crédito.",
+          "Guarde contratos, boletos e extratos das dívidas antigas: quando a renegociação abrir, quem tem o papel organizado resolve primeiro.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Com a dívida equacionada, o próximo passo é vender com nota e histórico organizado. O EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página [para MEI](https://www.emitago.com.br/para-mei). E confira o que mais muda para a categoria em [MEI desenquadrado em 2026 pode voltar em janeiro de 2027](https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027).",
+      },
+      {
+        type: "heading",
+        text: "Perguntas frequentes",
+      },
+      {
+        type: "heading",
+        text: "O MEI já pode aderir ao Desenrola 3.0?",
+      },
+      {
+        type: "paragraph",
+        text: "Ainda não. O Congresso aprovou e incluiu o MEI, mas faltam a sanção presidencial (que pode vetar trechos), a regulamentação do Ministério da Fazenda e do CMN e o leilão de compra das carteiras, esperado para janeiro de 2027. Só depois a renegociação abre para o devedor.",
+      },
+      {
+        type: "heading",
+        text: "DAS em atraso entra no Desenrola 3.0?",
+      },
+      {
+        type: "paragraph",
+        text: "Não. O programa trata de dívidas com bancos, comércio e prestadores de serviço. Dívida tributária do MEI, como DAS em atraso ou débito inscrito em dívida ativa, segue os parcelamentos e transações próprios da Receita e da PGFN.",
+      },
+      {
+        type: "heading",
+        text: "O desconto para o MEI é de 90%?",
+      },
+      {
+        type: "paragraph",
+        text: "Pode chegar a até 90%, mas não é automático: 90% é o deságio mínimo da compra da carteira pela União. O desconto final do devedor depende da carteira comprada e das condições de pagamento que serão regulamentadas, à vista ou parcelado com juros.",
+      },
+      {
+        type: "heading",
+        text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Contábeis — Desenrola 3.0 vai à sanção com inclusão de MEIs (17/12/2026)",
+        href: "https://www.contabeis.com.br/noticias/81884/desenrola-3-0-vai-a-sancao-com-inclusao-de-meis",
+      },
+    ],
+  },
+  {
     slug: "das-mei-2027-novo-valor-salario-minimo-1743",
     category: "Notas Fiscais",
     title: "DAS do MEI em 2027: guia sobe R$ 7,10 com salário mínimo de R$ 1.743 e R$ 1 de IBS/CBS",
@@ -290,7 +399,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Precisa emitir NF-e, NFC-e, NFS-e, CT-e ou MDF-e já com os campos da reforma? O EmitaGo emite por R$ 60/CNPJ/mês, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e as páginas de [NF-e](https://www.emitago.com.br/solucoes/nfe) e [NFS-e](https://www.emitago.com.br/solucoes/nfse). E para o calendário completo da virada, leia [STF mantém IBS e CBS em 1º de janeiro de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria).",
+        text: "Precisa emitir NF-e, NFC-e, NFS-e, CT-e ou MDF-e já com os campos da reforma? O EmitaGo emite por R$ 60/CNPJ/mês, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e as páginas de [NF-e](https://www.emitago.com.br/solucoes/nfe) e [NFS-e](https://www.emitago.com.br/solucoes/nfse). E para o calendário completo da virada, leia [CBS e IBS podem começar só em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria).",
       },
       {
         type: "heading",
@@ -395,7 +504,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Se o seu emissor atual não trata os campos de IBS e CBS, a apuração de 2027 nasce torta. O EmitaGo emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60/CNPJ/mês, sem fidelidade e com suporte humano das 07h às 00h — conheça os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe). Para o contexto da virada, leia também [STF mantém IBS e CBS em 1º de janeiro de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria) e a [cartilha da CBS da Receita](https://www.emitago.com.br/blog/cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027).",
+        text: "Se o seu emissor atual não trata os campos de IBS e CBS, a apuração de 2027 nasce torta. O EmitaGo emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60/CNPJ/mês, sem fidelidade e com suporte humano das 07h às 00h — conheça os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe). Para o contexto da virada, leia também [CBS e IBS podem começar só em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria) e a [cartilha da CBS da Receita](https://www.emitago.com.br/blog/cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027).",
       },
       {
         type: "heading",
@@ -449,10 +558,10 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria",
     category: "Notas Fiscais",
-    title: "STF mantém IBS e CBS em 1º de janeiro de 2027: reforma tributária não foi adiada",
-    seoTitle: "STF mantém IBS e CBS em janeiro de 2027 | EmitaGo",
+    title: "CBS e IBS podem começar só em 1º de março de 2027: governo propõe acordo ao STF, mas janeiro ainda vale",
+    seoTitle: "CBS e IBS em março de 2027? Acordo proposto ao STF | EmitaGo",
     excerpt:
-      "Por 7 votos a 3, o STF rejeitou o pedido de adiamento e manteve a cobrança da CBS e do IBS a partir de 1º de janeiro de 2027. Veja o que muda na nota fiscal e o que conferir agora.",
+      "Um dia depois de o STF manter janeiro por 7 a 3, Fazenda, AGU e Comitê Gestor do IBS propuseram acordo para cobrar CBS, IBS e Imposto Seletivo só a partir de 1º de março de 2027. Sem homologação do STF, vale 1º de janeiro.",
     date: "19 Dec 2026",
     updatedAt: "19 Dec 2026",
     readMin: 6,
@@ -464,7 +573,38 @@ export const noticiasBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "A reforma tributária não foi adiada. Nesta sexta-feira, 18 de dezembro de 2026, o Supremo Tribunal Federal (STF) concluiu o julgamento dos pedidos de adiamento e manteve, por 7 votos a 3, o início da cobrança da CBS (Contribuição sobre Bens e Serviços) e do IBS (Imposto sobre Bens e Serviços) em 1º de janeiro de 2027. Para quem emite nota fiscal, o recado é direto: não dá mais para esperar um prazo extra — preços, cadastros e sistemas precisam entrar em janeiro já ajustados.",
+        text: "Atualização de sábado, 19 de dezembro de 2026, à tarde: a reforma tributária pode ganhar dois meses — mas ainda não ganhou. O Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS (CGIBS) anunciaram que acolheram o pedido das confederações dos setores econômicos e vão propor ao Supremo Tribunal Federal (STF) um acordo judicial para prorrogar o período de testes até 1º de março de 2027, quando começaria plenamente a cobrança da CBS (Contribuição sobre Bens e Serviços), do IBS (Imposto sobre Bens e Serviços) e do Imposto Seletivo. O anúncio veio um dia depois de o STF manter o calendário de janeiro por 7 votos a 3 — e a própria nota conjunta avisa: até o acordo ser aprovado pelo STF, permanece valendo o início em 1º de janeiro de 2027, e as empresas precisam continuar se preparando para essa data.",
+      },
+      {
+        type: "heading",
+        text: "O que o acordo proposto prevê",
+      },
+      {
+        type: "list",
+        items: [
+          "Se o STF homologar: janeiro e fevereiro de 2027 seguem como período de testes, e a cobrança plena de CBS, IBS e Imposto Seletivo começa em 1º de março de 2027.",
+          "PIS, Cofins, IPI e IOF-Seguros seguem em vigor até 28 de fevereiro de 2027 — ou seja, o acordo não suspende a exigibilidade de tributo nenhum: quem paga hoje continua pagando.",
+          "O tempo extra serviria para concluir ajustes de sistemas operacionais e cadastros, com União e Comitê Gestor do IBS dando as bases da adaptação.",
+          "Em 2027, o Fisco reitera que serão priorizadas orientação e regularização de inconsistências — o primeiro ano é de aprendizado assistido, não de punição imediata por erro de adaptação.",
+          "O Conselho Federal de Contabilidade (CFC) e a Fenacon apoiaram publicamente a extensão do prazo neste sábado, defendendo condições adequadas de implementação para quem apura e emite.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "O que não muda — e o que fazer agora",
+      },
+      {
+        type: "list",
+        items: [
+          "Enquanto não houver homologação, a data oficial continua 1º de janeiro de 2027. Não pare a adaptação contando com março: se o STF não acolher o acordo, janeiro cobra do mesmo jeito.",
+          "Os prazos do Simples Nacional não foram adiados pelo anúncio: quem optou pelo regime regular de IBS e CBS para o primeiro semestre de 2027 e quer cancelar tem até domingo, 20 de dezembro de 2026 — veja [IBS e CBS no Simples: consultar opção 2027](https://www.emitago.com.br/blog/simples-ibs-cbs-consultar-opcao-cancelamento-2027).",
+          "Use os dois meses, se vierem, para testar emissão com campos de IBS e CBS, revisar cadastros e conferir o calendário de pagamento em [pagamento da CBS e do IBS em 2027](https://www.emitago.com.br/blog/pagamento-cbs-ibs-2027-novo-prazo-saldo-estimado).",
+          "Acompanhe a homologação: é ela que transforma proposta em calendário novo. Esta matéria será atualizada quando o STF decidir.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Como chegamos aqui: nesta sexta-feira, 18 de dezembro de 2026, o STF concluiu o julgamento dos pedidos de adiamento e manteve, por 7 votos a 3, o início da cobrança em 1º de janeiro de 2027. No sábado, o próprio governo aceitou propor o prazo maior. Abaixo, o que foi decidido e o que passa a valer em cada cenário.",
       },
       {
         type: "heading",
@@ -527,7 +667,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Não. O adiamento para março foi a posição da divergência, que ficou vencida por 7 votos a 3. A cobrança da CBS e do IBS começa em 1º de janeiro de 2027, conforme o calendário mantido pelo STF.",
+        text: "Ainda não. Em 18/12 o STF manteve janeiro por 7 votos a 3; em 19/12, Fazenda, AGU e Comitê Gestor do IBS propuseram acordo para começar a cobrança plena em 1º de março de 2027. A mudança só vale se o STF homologar o acordo — até lá, o calendário oficial é 1º de janeiro de 2027.",
       },
       {
         type: "heading",
@@ -548,6 +688,11 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "heading",
         text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Ministério da Fazenda (gov.br) — Fazenda, AGU e Comitê Gestor do IBS propõem ao STF prorrogação do início da Reforma Tributária (19/12/2026)",
+        href: "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
       },
       {
         type: "source",
