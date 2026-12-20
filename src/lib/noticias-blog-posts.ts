@@ -4,6 +4,237 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
   {
+    slug: "simples-nacional-ultimo-dia-cancelar-opcao-2027-hibrido-20-dezembro",
+    category: "Notas Fiscais",
+    title: "Simples Nacional: hoje é o último dia para cancelar a opção de 2027 e o híbrido — e conferir receitas anteriores",
+    seoTitle: "Simples Nacional: cancelar opção 2027 até hoje, 20/12 | EmitaGo",
+    excerpt:
+      "Termina neste domingo, 20 de dezembro de 2026, o prazo para cancelar a opção pelo Simples Nacional de 2027 e pelo regime regular de IBS e CBS (híbrido). No mesmo dia vence a conferência das receitas anteriores no PGDAS-D. Cancelamento é irretratável e MEI não participa.",
+    date: "20 Dec 2026",
+    updatedAt: "20 Dec 2026",
+    readMin: 5,
+    image: "/images/blog/simples-nacional-prazo-20-dezembro-2026.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Prazo de 20 de dezembro de 2026 para cancelar a opção pelo Simples Nacional de 2027 e pelo regime regular de IBS e CBS",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "Quem fez uma escolha para 2027 e mudou de ideia tem até hoje, domingo, 20 de dezembro de 2026, para voltar atrás. A Receita Federal alerta que termina neste domingo o prazo para cancelar duas solicitações diferentes: a opção pelo Simples Nacional para o ano-calendário de 2027 e a opção pelo regime regular de apuração e recolhimento do IBS e da CBS no primeiro semestre de 2027, a modalidade conhecida como Simples Nacional Híbrido. Os prazos estão na Resolução CGSN nº 194, publicada em 28 de setembro. E há um segundo vencimento no mesmo dia, para outro grupo de empresas: conferir e informar as receitas anteriores no PGDAS-D.",
+      },
+      {
+        type: "heading",
+        text: "São duas opções diferentes — não confunda",
+      },
+      {
+        type: "list",
+        items: [
+          "Opção pelo Simples Nacional para 2027: define se a empresa estará no regime durante o ano que vem. Cancelar significa desistir do pedido de ingresso ou retorno ao Simples para 2027.",
+          "Opção pelo regime regular de IBS e CBS (híbrido): a empresa continua no Simples para os demais tributos, mas apura e recolhe IBS e CBS fora do DAS a partir de 1º de janeiro de 2027. Cancelar essa opção não exclui a empresa do Simples — ela volta a recolher IBS e CBS dentro do DAS, no modelo puro.",
+          "Quem não fez nenhuma dessas opções não precisa fazer nada hoje: o cancelamento só existe para quem solicitou e quer desfazer.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "O cancelamento é irretratável",
+      },
+      {
+        type: "paragraph",
+        text: "Nas duas modalidades, a Receita é direta: o cancelamento é feito em caráter irretratável e não é possível formalizar nova solicitação de opção para o mesmo período. Ou seja, cancelar hoje por impulso fecha a porta daquela escolha para o período — a próxima janela do híbrido, por exemplo, é a opção de março de 2027 para o segundo semestre. Antes de clicar, a decisão precisa estar fechada com o contador, olhando para a carteira de clientes: quem vende para outras empresas pode ter interesse no crédito de IBS e CBS do regime regular; quem vende para consumidor final tende a preferir a simplicidade do DAS único. Entenda a conta em [IBS e CBS no Simples Nacional em 2027](https://www.emitago.com.br/blog/ibs-cbs-simples-nacional-2027).",
+      },
+      {
+        type: "heading",
+        text: "Onde cancelar, ainda hoje",
+      },
+      {
+        type: "list",
+        items: [
+          "Regime regular de IBS e CBS (híbrido): no mesmo serviço em que a opção foi feita — \u201cEscolher Regime de Apuração do IBS e da CBS\u201d, no gov.br, com conta nível prata ou ouro — ou pelo Portal do Simples Nacional.",
+          "Opção pelo Simples Nacional de 2027: somente pelo Portal do Simples Nacional.",
+          "Guarde o comprovante eletrônico do cancelamento: é ele que prova a desistência dentro do prazo se o sistema questionar depois.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "O outro prazo de hoje: receitas anteriores no PGDAS-D",
+      },
+      {
+        type: "paragraph",
+        text: "Também termina neste domingo, 20 de dezembro, o prazo para conferir, corrigir ou complementar receita bruta e folha de salários de dezembro de 2025 a novembro de 2026 no módulo \u201cReceitas Anteriores à Opção\u201d do PGDAS-D. A obrigação alcança quem ingressa no Simples em 1º de janeiro de 2027 e, durante 2026, não esteve no regime, esteve só parte do ano ou foi desenquadrado do Simei e passa ao Simples. Quem abriu a empresa em 2026 e permaneceu no Simples desde o CNPJ até 31 de dezembro está dispensado. Os dados de dezembro de 2026 têm prazo próprio: até 20 de janeiro de 2027.",
+      },
+      {
+        type: "paragraph",
+        text: "O acesso é pelo Portal do Simples Nacional, em \u201cCálculo e Declaração\u201d e depois \u201cReceitas Anteriores à Opção – PGDAS-D\u201d, ou pelo Portal de Serviços da Receita Federal. Se ninguém conferir, valem os valores pré-preenchidos no cálculo da alíquota efetiva — inclusive a alíquota que será disponibilizada aos emissores de documentos fiscais a partir de janeiro de 2027. Correção posterior é possível, mas inconsistência pode afetar a emissão de notas, a apuração e gerar diferença a pagar. Em resumo: dado errado hoje vira nota com alíquota errada em janeiro.",
+      },
+      {
+        type: "heading",
+        text: "E o MEI?",
+      },
+      {
+        type: "paragraph",
+        text: "O MEI não participa dessa escolha: ele não pode optar entre pagar IBS e CBS pelo Simples ou pelo regime regular e continua no Simei, com DAS de valor fixo — em 2027, com R$ 1 de CBS e IBS dentro da guia, como mostramos em [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743). O nanoempreendedor, por sua vez, segue dispensado de emitir nota e de pagar IBS/CBS até 31 de dezembro de 2028.",
+      },
+      {
+        type: "paragraph",
+        text: "Decidido o regime, a emissão precisa acompanhar: a partir de janeiro a nota carrega os campos de IBS e CBS e a alíquota efetiva do Simples. O EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e, para escritórios, a [parceria white-label](https://www.emitago.com.br/planos) de R$ 40/CNPJ acima de 5 CNPJs.",
+      },
+      {
+        type: "heading",
+        text: "Perguntas frequentes",
+      },
+      {
+        type: "heading",
+        text: "Cancelar o híbrido tira a empresa do Simples Nacional?",
+      },
+      {
+        type: "paragraph",
+        text: "Não. Cancelar a opção pelo regime regular de IBS e CBS só muda a forma de recolher esses dois tributos: a empresa continua no Simples Nacional e passa a recolher IBS e CBS dentro do DAS a partir de 1º de janeiro de 2027.",
+      },
+      {
+        type: "heading",
+        text: "Depois de cancelar, posso optar de novo para o mesmo período?",
+      },
+      {
+        type: "paragraph",
+        text: "Não. O cancelamento é irretratável nas duas modalidades e não permite nova solicitação de opção para o mesmo período. Para o híbrido, a próxima janela é a opção de março de 2027, com efeitos no segundo semestre.",
+      },
+      {
+        type: "heading",
+        text: "Quem precisa conferir as receitas anteriores até hoje?",
+      },
+      {
+        type: "paragraph",
+        text: "Quem ingressa no Simples Nacional em 1º de janeiro de 2027 e em 2026 não esteve no regime, esteve só parte do ano ou saiu do Simei para o Simples. O prazo de hoje cobre dezembro de 2025 a novembro de 2026; dezembro de 2026 pode ser informado até 20 de janeiro de 2027.",
+      },
+      {
+        type: "heading",
+        text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Receita Federal (gov.br) — Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro (15/12/2026)",
+        href: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+      },
+      {
+        type: "source",
+        label: "Ministério da Fazenda (gov.br) — Prazo para conferir e informar receitas anteriores para o Simples Nacional termina no domingo (20/12) (16/12/2026)",
+        href: "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-conferir-e-informar-receitas-anteriores-para-o-simples-nacional-termina-no-domingo-20-12",
+      },
+    ],
+  },
+  {
+    slug: "perdao-divida-mei-inss-prazo-31-dezembro-2026",
+    category: "Notas Fiscais",
+    title: "Perdão de dívida do MEI: INSS do DAS vencido até 13 de outubro é zerado em 2027, mas regularize até 31 de dezembro",
+    seoTitle: "Perdão de dívida do MEI: o que fazer até 31/12/2026 | EmitaGo",
+    excerpt:
+      "A Lei Complementar nº 238/2026 perdoa 100% da parte do INSS do DAS-MEI vencido até 13 de outubro de 2026, com juros e multa, de forma automática a partir de 1º de janeiro de 2027. ICMS e ISS continuam devidos e há uma condição: pagar em dia de janeiro a junho de 2027.",
+    date: "20 Dec 2026",
+    updatedAt: "20 Dec 2026",
+    readMin: 5,
+    image: "/images/blog/perdao-divida-mei-inss-2026.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Perdão da dívida do MEI: parte do INSS do DAS vencido até 13 de outubro de 2026 zerada em 2027, com prazo de regularização até 31 de dezembro",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "O perdão da dívida do MEI é real, é automático — e tem uma tarefa com prazo. A Lei Complementar nº 238/2026, regulamentada pela Portaria Conjunta RFB/PGFN nº 740/2026, perdoa integralmente a contribuição previdenciária (a parte do INSS) dos DAS-MEI com vencimento até 13 de outubro de 2026, incluindo anos anteriores, juros, multas e encargos. O cancelamento começa em 1º de janeiro de 2027, sem pedido do contribuinte. O que depende do MEI é deixar a pendência registrada nos sistemas até 31 de dezembro de 2026: débito que não consta formalmente na Receita ou na Dívida Ativa não tem o que ser perdoado.",
+      },
+      {
+        type: "heading",
+        text: "O que é perdoado e o que continua devido",
+      },
+      {
+        type: "list",
+        items: [
+          "Perdoado: 100% da parte do INSS de cada DAS-MEI vencido até 13 de outubro de 2026 — em regra, competências até agosto de 2026 — com juros, multa e encargos, inscrito ou não em dívida ativa.",
+          "Não perdoado: o ICMS de R$ 1 (comércio e indústria) e o ISS de R$ 5 (serviços) do mesmo boleto continuam devidos ao estado e ao município.",
+          "Não entra: DAS vencido a partir de 14 de outubro de 2026 — como a competência de setembro, vencida em 20 de outubro — deve ser pago normalmente. Veja os valores novos em [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743).",
+          "Também alcança quem já encerrou o MEI ou saiu da categoria, desde que o débito seja do período em que estava enquadrado como MEI.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "O que fazer até 31 de dezembro de 2026",
+      },
+      {
+        type: "list",
+        items: [
+          "DASN-SIMEI atrasada: transmita primeiro as declarações anuais pendentes. Sem a declaração, o débito antigo pode não estar apurado nem registrado.",
+          "Meses \u201cnão apurados\u201d no PGMEI: acesse o PGMEI no Portal do Empreendedor, marque os meses vencidos até 13 de outubro de 2026 e apure/gere o DAS para a situação virar \u201capurado\u201d e \u201cdevedor\u201d. Não é preciso pagar antecipadamente o valor que será perdoado — o passo é registrar.",
+          "Débito já em Dívida Ativa: confira no portal Regularize, da PGFN. Débito não inscrito: confira no Portal de Serviços da Receita Federal.",
+          "Parcelamento em andamento: se ele só tem dívida previdenciária abrangida pelo perdão, será encerrado automaticamente; se mistura ICMS ou ISS, será recalculado pela Receita, sem pedido.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "A condição para não perder o perdão",
+      },
+      {
+        type: "paragraph",
+        text: "Quem continua como MEI precisa pagar pontualmente as seis contribuições de janeiro a junho de 2027, com vencimentos entre fevereiro e julho de 2027. Atrasar nesse semestre pode cancelar a remissão e fazer a dívida antiga voltar. É a contrapartida da lei: o governo zera o passado de quem mantém a guia em dia no presente. Até 31 de dezembro de 2026, atenção: dívidas e parcelamentos continuam válidos e aparecem normalmente nas consultas — o perdão só produz efeitos a partir de 1º de janeiro de 2027.",
+      },
+      {
+        type: "heading",
+        text: "Não confunda com o Desenrola 3.0",
+      },
+      {
+        type: "paragraph",
+        text: "São programas diferentes. O perdão aqui é de dívida tributária do MEI — a parte do INSS do DAS — e já está em lei. O [Desenrola 3.0](https://www.emitago.com.br/blog/desenrola-3-0-mei-dividas-ate-10-mil-sancao) trata de dívida com banco, loja e prestador de serviço, ainda aguarda sanção e não aceita DAS em atraso. Um não substitui o outro, e ninguém está autorizado a cobrar taxa para \u201cgarantir\u201d o perdão do INSS: ele é automático pelos canais oficiais.",
+      },
+      {
+        type: "paragraph",
+        text: "Um ponto ainda em aberto: a lei não diz se os meses perdoados contam como tempo de contribuição para aposentadoria. A Receita e a PGFN enviarão ao INSS a relação das competências perdoadas e caberá ao INSS definir esse efeito — trate qualquer promessa nesse sentido como não confirmada. Com o CNPJ limpo, o passo seguinte é vender emitindo nota: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página [para MEI](https://www.emitago.com.br/para-mei).",
+      },
+      {
+        type: "heading",
+        text: "Perguntas frequentes",
+      },
+      {
+        type: "heading",
+        text: "Preciso pedir o perdão da dívida do MEI?",
+      },
+      {
+        type: "paragraph",
+        text: "Não. O cancelamento é automático a partir de 1º de janeiro de 2027, feito pela Receita para débitos não inscritos e pela PGFN para os de Dívida Ativa. O que o MEI precisa fazer até 31 de dezembro de 2026 é regularizar DASN atrasada e apurar os meses antigos no PGMEI, para o débito estar registrado.",
+      },
+      {
+        type: "heading",
+        text: "O perdão zera o DAS inteiro?",
+      },
+      {
+        type: "paragraph",
+        text: "Não. Só a parte do INSS, com juros e multa, dos boletos vencidos até 13 de outubro de 2026. O ICMS de R$ 1 e o ISS de R$ 5 de cada mês continuam devidos, assim como todo DAS vencido a partir de 14 de outubro de 2026.",
+      },
+      {
+        type: "heading",
+        text: "O que acontece se eu atrasar o DAS em 2027?",
+      },
+      {
+        type: "paragraph",
+        text: "A manutenção do perdão exige pagar em dia as contribuições de janeiro a junho de 2027, com vencimentos de fevereiro a julho. Descumprir essa condição pode cancelar a remissão e restabelecer a cobrança da dívida perdoada.",
+      },
+      {
+        type: "heading",
+        text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Contábeis — Perdão de dívidas do MEI: confira regras para aproveitar o benefício (LC nº 238/2026 e Portaria Conjunta RFB/PGFN nº 740/2026)",
+        href: "https://www.contabeis.com.br/noticias/81243/perdao-de-dividas-do-mei-confira-regras-para-aproveitar-o-beneficio/",
+      },
+      {
+        type: "source",
+        label: "Prefeitura de Guaíra/PR — Atenção, MEIs: prazo para regularização de pendências e acesso ao perdão de dívidas termina em 31 de dezembro",
+        href: "https://www.guaira.pr.gov.br/noticias/noticia/7932",
+      },
+    ],
+  },
+
+  {
     slug: "desenrola-3-0-mei-dividas-ate-10-mil-sancao",
     category: "Notas Fiscais",
     title: "Desenrola 3.0 inclui MEI: dívida de até R$ 10 mil pode ter desconto de até 90%, mas ainda falta sanção",
