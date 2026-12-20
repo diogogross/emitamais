@@ -3,6 +3,243 @@ import type { BlogPost } from "./blog-posts";
 // Notícias fiscais do portal EmitaGo (publicadas a partir de 19/12/2026).
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
+{
+  "slug": "desenrola-rural-ultimo-dia-20-dezembro-2026-divida-ativa",
+  "category": "Notas Fiscais",
+  "title": "Desenrola Rural: hoje é o último dia para negociar dívida ativa da agricultura familiar, até as 19h",
+  "seoTitle": "Desenrola Rural: prazo termina hoje, 20/12, às 19h | EmitaGo",
+  "excerpt": "Agricultor familiar e cooperativa com dívida inscrita na dívida ativa da União têm até hoje, 20 de dezembro de 2026, às 19h, para aderir ao Desenrola Rural no Regularize. Desconto pode chegar a 100% de juros e multas, limitado a 70% da inscrição para pessoa natural e cooperativa.",
+  "date": "20 Dec 2026",
+  "updatedAt": "20 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/desenrola-rural-prazo-20-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Prazo final do Desenrola Rural em 20 de dezembro de 2026 para agricultor familiar negociar dívida ativa da União",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem é agricultor familiar ou cooperativa da agricultura familiar e tem débito inscrito na dívida ativa da União tem um prazo que fecha hoje: a adesão ao Desenrola Rural na Procuradoria-Geral da Fazenda Nacional (PGFN) termina neste domingo, 20 de dezembro de 2026, às 19h, horário de Brasília. A negociação é feita pela internet, no portal Regularize, e vale para as condições do Edital PGDAU nº 8/2026, prorrogado pelo Edital nº 10/2026."
+    },
+    {
+      "type": "paragraph",
+      "text": "Atenção a um detalhe prático: a própria página oficial da PGFN informa que o Regularize funciona ordinariamente de segunda a sexta, das 7h às 21h. Como o prazo final cai num domingo, não deixe para os últimos minutos: entre agora, confira se o sistema está disponível para o seu CPF ou CNPJ e conclua a adesão com antecedência. Se o portal não responder, registre a tentativa com print e horário e procure o canal oficial da PGFN no próximo dia útil — mas não conte com prorrogação, porque nenhuma foi anunciada."
+    },
+    {
+      "type": "heading",
+      "text": "Quem pode aderir hoje"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Agricultores familiares e cooperativas da agricultura familiar com débitos inscritos na dívida ativa da União.",
+        "Na modalidade por capacidade de pagamento, entram dívidas inscritas até 3 de julho de 2026.",
+        "Na modalidade de pequeno valor, entram dívidas inscritas até 1º de outubro de 2025.",
+        "A transação deve abranger todas as inscrições elegíveis que não estejam garantidas, parceladas ou suspensas por decisão judicial."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dívida que ainda está só na Receita Federal, sem inscrição na dívida ativa, não entra nesta negociação da PGFN. Dívida com banco, de crédito rural contratado na instituição financeira, segue o caminho do próprio banco dentro das regras do programa — não é o Regularize que resolve essa parte."
+    },
+    {
+      "type": "heading",
+      "text": "Quanto dá para economizar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Na modalidade por capacidade de pagamento, o desconto pode chegar a 100% sobre juros, multas e encargo legal, limitado a 65% do valor da inscrição — ou a 70% para pessoa natural, MEI, microempresa, empresa de pequeno porte e cooperativa. A entrada facilitada é de 6% do valor total da dívida, sem desconto, em até 6 parcelas, ou até 12 para pessoa natural, microempresa, empresa de pequeno porte ou cooperativa. O saldo pode ir a até 114 parcelas, ou 133 para esses mesmos perfis. Pagando à vista, a entrada é dispensada."
+    },
+    {
+      "type": "paragraph",
+      "text": "Para débitos previdenciários de alguns códigos de receita, o prazo máximo é de 60 meses, com exceção das contribuições do Funrural e de outras contribuições sociais, conforme a orientação oficial. Na modalidade de pequeno valor, há desconto de 50% do valor total para inscrições do Simples Nacional do MEI até 5 salários mínimos, em até 60 prestações, e faixas de 50% a 30% conforme o prazo de pagamento para pessoa natural, MEI, micro e pequena empresa até 60 salários mínimos. A prestação mínima é de R$ 25 para MEI e R$ 100 para os demais, com reajuste mensal pela Selic mais 1% no mês do pagamento."
+    },
+    {
+      "type": "heading",
+      "text": "Como aderir no Regularize, passo a passo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Acesse o Regularize e clique em Negociar Dívida, depois em Acesso ao Sistema de Negociações.",
+        "No sistema, abra o menu Adesão e a opção Transação; na identificação do contribuinte, clique em Avançar.",
+        "Selecione a opção Transação por Adesão Edital nº 08/2026 e avance.",
+        "Selecione todas as inscrições elegíveis em cobrança, clique em Calcular e siga as telas.",
+        "Confirme a negociação e emita o documento de arrecadação da primeira prestação.",
+        "Pague a primeira prestação até o último dia útil do mês da adesão. Sem esse pagamento, a negociação é indeferida."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que acontece depois da adesão"
+    },
+    {
+      "type": "paragraph",
+      "text": "Regularizar a dívida ativa é o passo para voltar a ter acesso a crédito rural e vender a produção com a vida fiscal organizada. Mas o acordo precisa ser mantido: atrasar prestações da entrada pode cancelar o pedido, e o não pagamento de 3 prestações, consecutivas ou alternadas, é causa de rescisão. Quem perde o acordo perde os benefícios e fica 2 anos sem poder formalizar nova transação, segundo a PGFN."
+    },
+    {
+      "type": "paragraph",
+      "text": "Com a dívida equacionada, a venda da produção continua exigindo documento fiscal. Veja como fica a [nota fiscal do produtor rural na transição até 2027 e 2028](https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12). O EmitaGo emite NF-e, CT-e e MDF-e por R$ 60/CNPJ/mês, pré-pago, com CIOT a R$ 1,50 por emissão, sem fidelidade e com suporte humano das 07h às 00h — conheça os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O Desenrola Rural vale para qualquer produtor rural?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A negociação da PGFN é para agricultor familiar e cooperativa da agricultura familiar com débito inscrito na dívida ativa da União, dentro das datas de inscrição de cada modalidade."
+    },
+    {
+      "type": "heading",
+      "text": "Posso negociar só uma parte das dívidas?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A orientação oficial diz que a transação deve abranger todas as inscrições elegíveis não garantidas, parceladas ou suspensas por decisão judicial. Confira a simulação completa no Regularize antes de confirmar."
+    },
+    {
+      "type": "heading",
+      "text": "Se eu perder o prazo de hoje, perco o programa?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para esta modalidade da PGFN, o prazo oficial termina hoje, 20 de dezembro de 2026, às 19h. Sem prorrogação anunciada, depois disso restam as negociações comuns da dívida ativa, sem as condições específicas deste edital."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "PGFN (gov.br) — Transação por adesão do Desenrola Rural, Edital nº 8/2026 prorrogado pelo nº 10/2026, prazo até 20/12/2026 às 19h",
+      "href": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/transacao-por-adesao-no-ambito-do-programa-de-regularizacao-de-dividas-e-facilitacao-de-acesso-ao-credito-rural-da-agricultura-familiar-desenrola-rural"
+    },
+    {
+      "type": "source",
+      "label": "Ministério do Desenvolvimento Agrário (gov.br) — FAQ do Programa Desenrola Rural, prazo de adesão até 20/12/2026",
+      "href": "https://www.gov.br/mda/pt-br/assuntos/desenrola-rural/faq-programa-desenrola-rural"
+    }
+  ]
+},
+{
+  "slug": "desenrola-mei-pgfn-ate-29-janeiro-2027-divida-ativa-20-mil",
+  "category": "Notas Fiscais",
+  "title": "Desenrola MEI da PGFN vai até 29 de janeiro de 2027: dívida ativa de até R$ 20 mil com desconto de até 70%",
+  "seoTitle": "Desenrola MEI PGFN até 29/01/2027: dívida até R$ 20 mil | EmitaGo",
+  "excerpt": "MEI com débito inscrito na dívida ativa da União de até R$ 20 mil pode negociar na PGFN até 29 de janeiro de 2027, às 19h, pelo Regularize. É diferente do Desenrola 3.0 e do perdão do INSS: aqui entra dívida tributária já inscrita.",
+  "date": "20 Dec 2026",
+  "updatedAt": "20 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/desenrola-mei-pgfn-29-janeiro-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Desenrola MEI da PGFN até 29 de janeiro de 2027 para negociar dívida ativa de até 20 mil reais",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Tem três programas com nome parecido circulando ao mesmo tempo e é fácil confundir. O [Desenrola 3.0](https://www.emitago.com.br/blog/desenrola-3-0-mei-dividas-ate-10-mil-sancao) trata de dívida com banco, loja e prestador de serviço e ainda aguarda sanção. O [perdão do INSS do MEI](https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026) zera a parte previdenciária do DAS vencido até 13 de outubro de 2026 a partir de 2027. E existe um terceiro, já aberto: o Desenrola MEI da Procuradoria-Geral da Fazenda Nacional (PGFN), para débito do MEI já inscrito na dívida ativa da União, com adesão até 29 de janeiro de 2027, às 19h, pelo portal Regularize."
+    },
+    {
+      "type": "heading",
+      "text": "Quem pode negociar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Microempreendedor individual com débitos inscritos na dívida ativa da União de até R$ 20.000.",
+        "Na modalidade por capacidade de pagamento e na de débitos irrecuperáveis, entram dívidas inscritas até 3 de julho de 2026.",
+        "Na modalidade de pequeno valor, entram dívidas inscritas até 1º de outubro de 2025.",
+        "A transação deve abranger todas as inscrições elegíveis não garantidas, parceladas ou suspensas por decisão judicial."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Débito que ainda não foi inscrito na dívida ativa não entra aqui: ele continua na Receita Federal, no PGMEI e nos parcelamentos próprios. Antes de aderir, confira no Regularize quais inscrições aparecem no seu CNPJ e simule cada modalidade, porque o desconto depende da classificação de capacidade de pagamento, que é automática e pode ter revisão pedida no próprio sistema."
+    },
+    {
+      "type": "heading",
+      "text": "Desconto, entrada e prazo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Na capacidade de pagamento, a entrada facilitada é de 6% do valor total da dívida, sem desconto, em até 12 parcelas mensais, e o saldo pode ser dividido em até 133 prestações. O desconto pode chegar a 100% sobre juros, multas e encargo legal, limitado a 70% do valor da inscrição. Pagando à vista, a entrada é dispensada. Para débitos previdenciários de determinados códigos, o prazo máximo é de 60 meses, com as exceções previstas na orientação oficial."
+    },
+    {
+      "type": "paragraph",
+      "text": "Na modalidade de pequeno valor, inscrição do Simples Nacional do MEI até 5 salários mínimos tem desconto de 50% do valor total da dívida, em até 60 prestações. Para MEI com inscrição de até R$ 20 mil, o desconto é de 50% à vista ou pagando em até 7 meses, 45% em até 12 meses, 40% em até 30 meses e 30% em até 55 meses, com entrada de 5% em até 5 parcelas quando houver entrada. A prestação mínima do MEI é de R$ 25, com reajuste mensal pela Selic mais 1% no mês do pagamento."
+    },
+    {
+      "type": "heading",
+      "text": "Como aderir, passo a passo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Acesse o Regularize e clique em Negociar Dívida, depois em Acesso ao Sistema de Negociações.",
+        "No sistema, abra Adesão e Transação; na identificação, clique em Avançar.",
+        "Selecione a transação do Edital nº 09/2026 e avance.",
+        "Selecione todas as inscrições elegíveis, clique em Calcular e confira desconto, entrada e número de prestações.",
+        "Confirme e emita o documento de arrecadação da primeira prestação.",
+        "Pague a primeira prestação até o último dia útil do mês da adesão, senão a negociação é indeferida."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Não confunda os três programas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Desenrola MEI da PGFN é para dívida tributária ou não tributária já inscrita na dívida ativa, até R$ 20 mil, e já está aberto até 29 de janeiro de 2027. Desenrola 3.0 é para dívida com banco e comércio, até R$ 10 mil por dívida, e ainda não abriu adesão. Perdão do INSS é automático a partir de 1º de janeiro de 2027 para a parte previdenciária do DAS vencido até 13 de outubro de 2026, mas exige deixar DASN e meses apurados até 31 de dezembro de 2026 e pagar janeiro a junho de 2027 em dia. Um programa não substitui o outro: confira em qual deles a sua dívida realmente está antes de pagar qualquer guia."
+    },
+    {
+      "type": "paragraph",
+      "text": "E atenção ao acordo depois de fechado: 3 prestações atrasadas, consecutivas ou alternadas, podem rescindir a transação, com perda dos benefícios e 2 anos sem nova transação. Com o CNPJ regularizado, vender emitindo nota fica mais simples: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos), a página [para MEI](https://www.emitago.com.br/para-mei) e como fica o [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "DAS em atraso entra no Desenrola MEI da PGFN?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Entra se o débito já estiver inscrito na dívida ativa da União e dentro do limite de R$ 20 mil e das datas de inscrição da modalidade. DAS ainda só na Receita segue o parcelamento do PGMEI."
+    },
+    {
+      "type": "heading",
+      "text": "O desconto de 70% é garantido para todo MEI?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Setenta por cento é o teto do desconto sobre juros, multas e encargo legal em relação ao valor da inscrição. O desconto real depende da modalidade e da classificação de capacidade de pagamento."
+    },
+    {
+      "type": "heading",
+      "text": "Posso aderir em janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, até 29 de janeiro de 2027, às 19h, horário de Brasília. Não deixe para o último dia: a primeira prestação vence no último dia útil do mês da adesão."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "PGFN (gov.br) — Transação por adesão destinada ao MEI, Edital nº 9/2026 prorrogado pelo nº 10/2026, prazo até 29/01/2027 às 19h",
+      "href": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/transacao-por-adesao-destinada-ao-microempreendedor-individual-mei-edital-no-9-2026"
+    }
+  ]
+},
   {
     slug: "simples-nacional-ultimo-dia-cancelar-opcao-2027-hibrido-20-dezembro",
     category: "Notas Fiscais",

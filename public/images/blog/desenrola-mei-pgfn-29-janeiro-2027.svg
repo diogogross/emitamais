@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Desenrola MEI PGFN até 29 de janeiro de 2027</title><desc id="desc">MEI negociando dívida ativa da União de até 20 mil reais na PGFN até 29 de janeiro de 2027.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071f3a"/><stop offset="1" stop-color="#0b3b5e"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><circle cx="1450" cy="80" r="330" fill="#22c55e" opacity=".16"/><circle cx="80" cy="850" r="290" fill="#2ca9d5" opacity=".12"/>
+<text x="92" y="110" fill="#86efac" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">EMITAGO • PORTAL FISCAL</text>
+<text x="92" y="235" fill="#fff" font-family="Arial" font-size="66" font-weight="700">Desenrola MEI PGFN:</text>
+<text x="92" y="315" fill="#fff" font-family="Arial" font-size="66" font-weight="700">dívida até R$ 20 mil</text>
+<text x="96" y="395" fill="#bbf7d0" font-family="Arial" font-size="32">Dívida ativa da União • desconto de até 70%</text>
+<g transform="translate(92 480)"><rect width="1050" height="300" rx="34" fill="#ffffff"/>
+<g font-family="Arial" font-size="30" fill="#334155">
+<text x="56" y="95">1. Não é o Desenrola 3.0 nem o perdão do INSS</text><text x="56" y="175">2. Prestação mínima de R$ 25 para o MEI</text>
+<text x="56" y="255" fill="#15803d" font-weight="700">Adesão no Regularize até 29/01/2027, às 19h</text></g></g>
+<g transform="translate(1230 480)"><rect width="280" height="300" rx="28" fill="#fff"/><rect width="280" height="84" rx="28" fill="#dc2626"/>
+<text x="140" y="56" text-anchor="middle" fill="#fff" font-family="Arial" font-size="28" font-weight="700">PRAZO</text>
+<text x="140" y="205" text-anchor="middle" fill="#0f172a" font-family="Arial" font-size="64" font-weight="700">29/01</text></g>
+</svg>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/desenrola-rural-ultimo-dia-20-dezembro-2026-divida-ativa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:26:00-03:00</news:publication_date>
+      <news:title>Desenrola Rural: hoje é o último dia para negociar dívida ativa da agricultura familiar, até as 19h</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/desenrola-mei-pgfn-ate-29-janeiro-2027-divida-ativa-20-mil</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:26:00-03:00</news:publication_date>
+      <news:title>Desenrola MEI da PGFN vai até 29 de janeiro de 2027: dívida ativa de até R$ 20 mil com desconto de até 70%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/simples-nacional-ultimo-dia-cancelar-opcao-2027-hibrido-20-dezembro</loc>
     <news:news>
       <news:publication>
