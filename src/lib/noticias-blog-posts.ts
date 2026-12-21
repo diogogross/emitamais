@@ -4,6 +4,118 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada",
+  "category": "Notas Fiscais",
+  "title": "MEI terá que emitir nota para pessoa física em 2027: veja as 3 formas de cumprir sem nota por venda",
+  "seoTitle": "MEI nota fiscal pessoa física 2027: é obrigatória? | EmitaGo",
+  "excerpt": "A partir de 1º de janeiro de 2027 acaba a dispensa: o MEI passa a emitir documento fiscal em toda venda e serviço, inclusive para consumidor pessoa física (Resolução CGSN nº 190/2026). Para pessoa física sem CNPJ, dá para cumprir com nota individual, uma nota consolidada por mês ou a DASN-Simei como documento fiscal.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/mei-nota-fiscal-pessoa-fisica-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "MEI emitindo nota fiscal para cliente pessoa física a partir de 1º de janeiro de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem é MEI e vende ou presta serviço para pessoa física conhece a regra atual de cor: nota só é obrigatória quando o cliente tem CNPJ. Isso acaba em 1º de janeiro de 2027. A Resolução CGSN nº 190/2026 reescreveu o art. 106 da Resolução CGSN nº 140/2018 e retirou a dispensa para consumidor final pessoa física: a partir de 2027, o MEI deve emitir documento fiscal em todas as vendas e prestações de serviços realizadas, sem separar quem é o cliente. A mudança acompanha a Reforma Tributária — com IBS e CBS, o documento fiscal eletrônico vira a fonte de informação dos novos tributos —, embora o MEI não destaque IBS e CBS na nota."
+    },
+    {
+      "type": "quote",
+      "text": "A dispensa cai, mas não precisa ser uma nota por venda: para pessoa física sem CNPJ, a regra prevê nota individual, uma nota consolidada por mês ou a DASN-Simei como documento fiscal."
+    },
+    {
+      "type": "heading",
+      "text": "O que muda em 1º de janeiro de 2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cliente com CNPJ (empresa ou órgão público): nota obrigatória em cada venda ou serviço, como já é hoje — nada muda.",
+        "Consumidor final pessoa física sem CNPJ: até 31/12/2026 a nota é dispensada (salvo se o cliente pedir); a partir de 01/01/2027 o documento fiscal passa a ser obrigatório em toda operação.",
+        "Serviço continua por NFS-e de padrão nacional; mercadoria, por NF-e/NFC-e conforme o caso. O MEI segue no Simei, pagando o DAS mensal em valor fixo — em 2027 com R$ 1 de CBS e R$ 1 de IBS na composição, como mostramos na matéria do [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743).",
+        "Nanoempreendedor é outra categoria: quem se enquadrar nele está dispensado de CNPJ e de documentos fiscais de IBS/CBS até 31/12/2028 — não confunda com o MEI, que emite."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "As 3 formas de cumprir para pessoa física"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nota individual: uma nota para cada venda ou serviço, igual ao que já se faz para empresa. É o caminho de quem já emite no automático e de quem quer o documento na mão do cliente.",
+        "Nota mensal consolidada (Resolução CGSN nº 196/2026, art. 106-C, parágrafo único): um único documento por mês com o total vendido a pessoas físicas, emitido até o último dia do mês da operação, sem identificar cada comprador.",
+        "DASN-Simei como documento fiscal (Resolução CGSN nº 195/2026, art. 106-C): a declaração anual do MEI pode valer como documento fiscal dessas operações com pessoa física sem CNPJ."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "As três convivem: dá para emitir nota individual quando o cliente pede e fechar a consolidada com o restante do mês. Um cuidado prático: até meados de dezembro de 2026, as orientações oficiais ainda não detalhavam como usar a DASN-Simei como documento fiscal no dia a dia. Enquanto esse passo a passo não sai, a forma mais segura de cumprir a regra a partir de janeiro é a nota individual ou a consolidada mensal — e guardar os XMLs organizados, porque é o documento que prova a receita quando o teto do MEI sobe para R$ 110 mil em 2027."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nesta semana"
+    },
+    {
+      "type": "list",
+      "items": [
+        "MEI de serviço (psicólogo, designer, técnico, beleza): confira se você já emite NFS-e nacional hoje; em janeiro, o cliente pessoa física entra na mesma rotina.",
+        "MEI de comércio: decida entre nota por venda e consolidada mensal e teste a emissão antes da virada, não na primeira venda de janeiro.",
+        "Contador: avise a carteira de MEI agora — a dispensa que cai é justamente a que o cliente mais usa como argumento para não emitir."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para emitir NF-e, NFC-e e NFS-e sem travar na virada, o EmitaGo custa R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos), a página de [NFS-e](https://www.emitago.com.br/solucoes/nfse) e a matéria sobre o [STF homologar o adiamento da CBS e do IBS para 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria) — atenção: o adiamento é da cobrança dos tributos, a obrigação de nota do MEI para pessoa física continua valendo de 1º de janeiro."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "MEI precisa emitir nota para pessoa física em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. A partir de 01/01/2027, a Resolução CGSN nº 190/2026 exige documento fiscal em toda venda e serviço do MEI, inclusive para consumidor pessoa física. Até 31/12/2026 vale a dispensa atual."
+    },
+    {
+      "type": "heading",
+      "text": "Precisa ser uma nota para cada venda a pessoa física?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Para pessoa física sem CNPJ, o MEI pode emitir nota individual, uma nota consolidada por mês até o último dia do mês (Resolução CGSN nº 196/2026) ou usar a DASN-Simei como documento fiscal (Resolução CGSN nº 195/2026)."
+    },
+    {
+      "type": "heading",
+      "text": "O adiamento da CBS e do IBS para março muda essa obrigação?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O acordo homologado pelo STF em 21/12 adia a cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo para 01/03/2027. A obrigação de o MEI emitir documento fiscal para pessoa física começa em 01/01/2027 e não foi adiada."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Resoluções CGSN nº 190, 195 e 196/2026 (alteram a Resolução CGSN nº 140/2018, arts. 106 e 106-C) — resumo das regras para 2027",
+      "href": "https://www.companyhero.com/blog/mei-e-obrigado-emitir-nota-fiscal"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis via Siscontábil — Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária (21/12/2026)",
+      "href": "https://siscontabil.com.br/blog/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria"
+    }
+  ]
+},
+{
   "slug": "e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega",
   "category": "Notas Fiscais",
   "title": "e-BEF até 31 de dezembro: empresa com sócio pessoa jurídica precisa informar beneficiário final à Receita",
@@ -1706,12 +1818,12 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria",
     category: "Notas Fiscais",
-    title: "CBS e IBS podem começar só em 1º de março de 2027: governo propõe acordo ao STF, mas janeiro ainda vale",
-    seoTitle: "CBS e IBS em março de 2027? Acordo proposto ao STF | EmitaGo",
+    title: "STF homologa adiamento: CBS, IBS e Imposto Seletivo só começam em 1º de março de 2027",
+    seoTitle: "CBS e IBS adiados para 1º de março de 2027: STF homologa | EmitaGo",
     excerpt:
-      "Um dia depois de o STF manter janeiro por 7 a 3, Fazenda, AGU e Comitê Gestor do IBS propuseram acordo para cobrar CBS, IBS e Imposto Seletivo só a partir de 1º de março de 2027. Sem homologação do STF, vale 1º de janeiro.",
+      "O ministro Dias Toffoli homologou nesta segunda, 21/12, o acordo que adia a cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo para 1º de março de 2027. A decisão já vale para todos e ainda passa por referendo do Plenário em sessão virtual extraordinária. Em janeiro e fevereiro, seguem as regras de 2026.",
     date: "19 Dec 2026",
-    updatedAt: "19 Dec 2026",
+    updatedAt: "21 Dec 2026",
     readMin: 6,
     image: "/images/blog/checklist-reforma-2027.svg",
     imageWidth: 1200,
@@ -1721,16 +1833,16 @@ export const noticiasBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "Atualização de sábado, 19 de dezembro de 2026, à tarde: a reforma tributária pode ganhar dois meses — mas ainda não ganhou. O Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS (CGIBS) anunciaram que acolheram o pedido das confederações dos setores econômicos e vão propor ao Supremo Tribunal Federal (STF) um acordo judicial para prorrogar o período de testes até 1º de março de 2027, quando começaria plenamente a cobrança da CBS (Contribuição sobre Bens e Serviços), do IBS (Imposto sobre Bens e Serviços) e do Imposto Seletivo. O anúncio veio um dia depois de o STF manter o calendário de janeiro por 7 votos a 3 — e a própria nota conjunta avisa: até o acordo ser aprovado pelo STF, permanece valendo o início em 1º de janeiro de 2027, e as empresas precisam continuar se preparando para essa data.",
+        text: "Atualização de segunda-feira, 21 de dezembro de 2026: o adiamento saiu do papel. O ministro Dias Toffoli, relator das ADIs 8.053 e 8.071, homologou o acordo firmado entre a União, o Comitê Gestor do IBS (CGIBS) e confederações empresariais e adiou de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva da CBS, a aplicação das novas alíquotas do IBS e a implementação do Imposto Seletivo. A decisão tem eficácia imediata e vale para todos os contribuintes, mas ainda será submetida a referendo do Plenário do STF em sessão virtual extraordinária marcada para começar às 18h desta segunda (21) e terminar às 18h de terça (22). Toffoli deixou um recado claro: 1º de março é marco excepcional, único e improrrogável — não haverá novo adiamento. A homologação foi parcial: ele excluiu a cláusula 7.2 do acordo e ressaltou que homologar não significa reconhecer a inconstitucionalidade das normas da reforma; o mérito das ações segue pendente.",
       },
       {
         type: "heading",
-        text: "O que o acordo proposto prevê",
+        text: "O que o acordo homologado prevê",
       },
       {
         type: "list",
         items: [
-          "Se o STF homologar: janeiro e fevereiro de 2027 seguem como período de testes, e a cobrança plena de CBS, IBS e Imposto Seletivo começa em 1º de março de 2027.",
+          "Janeiro e fevereiro de 2027 seguem em fase de testes/adaptação: para as operações de 1º de janeiro a 28 de fevereiro, valem as regras vigentes em 31 de dezembro de 2026 para PIS/Pasep, Cofins, IPI, IOF sobre seguros, ICMS e ISS.",
           "PIS, Cofins, IPI e IOF-Seguros seguem em vigor até 28 de fevereiro de 2027 — ou seja, o acordo não suspende a exigibilidade de tributo nenhum: quem paga hoje continua pagando.",
           "O tempo extra serviria para concluir ajustes de sistemas operacionais e cadastros, com União e Comitê Gestor do IBS dando as bases da adaptação.",
           "Em 2027, o Fisco reitera que serão priorizadas orientação e regularização de inconsistências — o primeiro ano é de aprendizado assistido, não de punição imediata por erro de adaptação.",
@@ -1744,10 +1856,10 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "list",
         items: [
-          "Enquanto não houver homologação, a data oficial continua 1º de janeiro de 2027. Não pare a adaptação contando com março: se o STF não acolher o acordo, janeiro cobra do mesmo jeito.",
+          "A homologação já produz efeitos, mas o referendo do Plenário acontece entre 21 e 22/12: acompanhe o resultado antes de refazer qualquer planejamento — e não pare a adaptação, porque março é improrrogável.",
           "Os prazos do Simples Nacional não foram adiados pelo anúncio: quem optou pelo regime regular de IBS e CBS para o primeiro semestre de 2027 e quer cancelar tem até domingo, 20 de dezembro de 2026 — veja [IBS e CBS no Simples: consultar opção 2027](https://www.emitago.com.br/blog/simples-ibs-cbs-consultar-opcao-cancelamento-2027).",
           "Use os dois meses, se vierem, para testar emissão com campos de IBS e CBS, revisar cadastros e conferir o calendário de pagamento em [pagamento da CBS e do IBS em 2027](https://www.emitago.com.br/blog/pagamento-cbs-ibs-2027-novo-prazo-saldo-estimado).",
-          "Acompanhe a homologação: é ela que transforma proposta em calendário novo. Esta matéria será atualizada quando o STF decidir.",
+          "Use janeiro e fevereiro para testar emissão com campos de IBS e CBS e fechar cadastros: quem deixar para março entra cobrando sem rede de proteção. Esta matéria será atualizada com o resultado do referendo do Plenário.",
         ],
       },
       {
@@ -1768,12 +1880,12 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "heading",
-        text: "O que passa a valer em 1º de janeiro de 2027",
+        text: "O que passa a valer em 1º de março de 2027",
       },
       {
         type: "list",
         items: [
-          "CBS no lugar do PIS e da Cofins: a alíquota de referência foi fixada pelo Senado em 10,5%, com redução de 0,1 ponto percentual em 2027 e 2028, o que resulta em alíquota padrão de 10,4% nas operações sem redução ou regime próprio.",
+          "CBS no lugar do PIS e da Cofins a partir de 1º de março: a alíquota de referência foi fixada pelo Senado em 10,5%, com redução de 0,1 ponto percentual em 2027 e 2028, o que resulta em alíquota padrão de 10,4% nas operações sem redução ou regime próprio.",
           "IBS em fase inicial: 0,05% estadual e 0,05% municipal em 2027 e 2028, totalizando 0,1%. ICMS e ISS continuam sendo cobrados nesse período de transição.",
           "Nota fiscal com os novos campos: NF-e, NFC-e, NFS-e, CT-e e MDF-e carregam as informações de IBS e CBS, e é o que está na nota que alimenta a apuração e o crédito de quem compra.",
           "Transição longa: a substituição completa de ICMS e ISS pelo IBS é gradual, até 2033 — mas a etapa de 2027 já é cobrança de verdade, não mais só teste.",
@@ -1815,7 +1927,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Ainda não. Em 18/12 o STF manteve janeiro por 7 votos a 3; em 19/12, Fazenda, AGU e Comitê Gestor do IBS propuseram acordo para começar a cobrança plena em 1º de março de 2027. A mudança só vale se o STF homologar o acordo — até lá, o calendário oficial é 1º de janeiro de 2027.",
+        text: "Sim, com uma etapa final. Em 18/12 o STF manteve janeiro por 7 votos a 3; em 19/12, Fazenda, AGU e Comitê Gestor do IBS propuseram o acordo; em 21/12, o relator Dias Toffoli homologou o adiamento para 1º de março de 2027, com eficácia imediata. Falta o referendo do Plenário, em sessão virtual extraordinária de 21 a 22/12. Em janeiro e fevereiro valem as regras de 2026.",
       },
       {
         type: "heading",
@@ -1836,6 +1948,11 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "heading",
         text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "UOL Notícias — Toffoli homologa acordo da tributária e pede sessão virtual no recesso (21/12/2026)",
+        href: "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm",
       },
       {
         type: "source",
