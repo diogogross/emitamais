@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/jornada-42-horas-escala-5x2-folha-dezembro-2026-empresa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:26:00-03:00</news:publication_date>
+      <news:title>Jornada de 42 horas e escala 5x2 já valem: o que a empresa precisa conferir na folha de dezembro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/cancelar-nota-fiscal-prazos-nacionais-2028-ato-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:26:00-03:00</news:publication_date>
+      <news:title>Cancelar nota fiscal ganha prazo nacional: NF-e 24h, NFC-e 30 min e NFS-e até o dia 5 — mas só em 2028</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/desenrola-rural-ultimo-dia-20-dezembro-2026-divida-ativa</loc>
     <news:news>
       <news:publication>
