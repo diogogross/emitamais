@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:26:00-03:00</news:publication_date>
+      <news:title>e-BEF até 31 de dezembro: empresa com sócio pessoa jurídica precisa informar beneficiário final à Receita</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/portal-tributacao-consumo-indisponivel-31-dezembro-2026-ibs-cbs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:26:00-03:00</news:publication_date>
+      <news:title>Portal da Reforma Tributária fica fora do ar até 31 de dezembro: onde consultar a opção pelo IBS/CBS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/das-simples-mei-vence-hoje-21-dezembro-2026-pgdas</loc>
     <news:news>
       <news:publication>
@@ -86,138 +108,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T00:00:00-03:00</news:publication_date>
       <news:title>Perdão de dívida do MEI: INSS do DAS vencido até 13 de outubro é zerado em 2027, mas regularize até 31 de dezembro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/certificado-digital-a1-a3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Certificado Digital A1 ou A3: qual escolher?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/certificado-nuvem-bird-id</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Certificado em nuvem: assine de qualquer lugar sem token</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/renovacao-certificado-digital</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Renovação do certificado digital: como não deixar vencer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/revogacao-certificado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Revogação de certificado: quando e como fazer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/como-cancelar-ciot-prazo-24-horas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Como cancelar CIOT: prazo de 24 horas e encerramento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/desenrola-3-0-mei-dividas-ate-10-mil-sancao</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Desenrola 3.0 inclui MEI: dívida de até R$ 10 mil pode ter desconto de até 90%, mas ainda falta sanção</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>DAS do MEI em 2027: guia sobe R$ 7,10 com salário mínimo de R$ 1.743 e R$ 1 de IBS/CBS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Nota fiscal do produtor rural: transição mantém nota consolidada até 2027 e dispensas até 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Cartilha da CBS: Receita desmente boatos e confirma o que muda para MEI, Simples e autônomo em 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/pagamento-cbs-ibs-2027-novo-prazo-saldo-estimado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>Pagamento da CBS e do IBS em 2027 ganha prazo maior, mas exige saldo estimado todo mês</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>CBS e IBS podem começar só em 1º de março de 2027: governo propõe acordo ao STF, mas janeiro ainda vale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:00:00-03:00</news:publication_date>
-      <news:title>MEI desenquadrado em 2026 pode voltar em janeiro de 2027: veja quem precisa pedir</news:title>
     </news:news>
   </url>
 </urlset>
