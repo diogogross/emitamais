@@ -4,6 +4,243 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega",
+  "category": "Notas Fiscais",
+  "title": "e-BEF até 31 de dezembro: empresa com sócio pessoa jurídica precisa informar beneficiário final à Receita",
+  "seoTitle": "e-BEF 2026: prazo 31/12, quem entrega e multa | EmitaGo",
+  "excerpt": "O e-BEF, formulário de beneficiários finais da Receita Federal, vence em 31 de dezembro de 2026 para quem já está obrigado: S.A. fechada e limitada com pessoa jurídica no quadro de sócios, qualquer que seja o faturamento. MEI, empresário individual e SLU ficam fora. Não entregar pode suspender o CNPJ e gerar multa.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/e-bef-beneficiarios-finais-31-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "e-BEF formulário de beneficiários finais da Receita Federal com prazo até 31 de dezembro de 2026",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Faltam 10 dias para um prazo que muita empresa ainda nem conhece: o e-BEF, o Formulário Digital de Beneficiários Finais da Receita Federal, precisa ser entregue ou confirmado até 31 de dezembro de 2026 por quem já está obrigado neste ano. A obrigação foi criada pela Instrução Normativa RFB nº 2.290/2025, que alterou a norma do CNPJ (IN RFB nº 2.119/2022), e vale desde 1º de janeiro de 2026. Não é imposto novo nem guia para pagar: é a Receita querendo saber quais pessoas físicas estão, em última instância, por trás da empresa."
+    },
+    {
+      "type": "quote",
+      "text": "Beneficiário final é a pessoa física que possui, controla ou influencia significativamente a empresa — em regra, quem tem direta ou indiretamente mais de 25% do capital ou dos votos, ou poder de decidir os rumos do negócio."
+    },
+    {
+      "type": "heading",
+      "text": "Quem precisa entregar em 2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Receita escalonou a entrada para não travar o sistema, mas dois grupos já estão obrigados em 2026, sem depender de faturamento:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sociedade anônima de capital fechado (S.A. fechada).",
+        "Sociedade limitada (ou simples) que tenha pelo menos uma pessoa jurídica, brasileira ou estrangeira, no quadro de sócios e administradores (QSA) — mesmo que seja uma holding pequena ou uma empresa sócia com participação minoritária.",
+        "Demais entidades obrigadas que ficaram fora do cronograma escalonado."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ficam fora desta rodada o MEI, o empresário individual, a sociedade limitada unipessoal (SLU) e a sociedade unipessoal de advocacia. Para as limitadas e simples só com pessoas físicas no quadro, a entrada é por faturamento: acima de R$ 78 milhões no ano anterior, a partir de 1º de janeiro de 2027; acima de R$ 4,8 milhões, a partir de 1º de janeiro de 2028; até R$ 4,8 milhões e sem pessoa jurídica no QSA, dispensada. Ou seja: a pequena empresa comum, só com sócios pessoas físicas, em geral não entrega agora — mas o contador precisa conferir o QSA antes de concluir isso."
+    },
+    {
+      "type": "heading",
+      "text": "O prazo: 31 de dezembro, mesmo sem mudança"
+    },
+    {
+      "type": "paragraph",
+      "text": "A regra tem dois relógios. O primeiro é de 30 dias: vale da inscrição no CNPJ, de qualquer alteração dos beneficiários finais (inclusive mudança de percentual) ou da data em que uma empresa dispensada passa a ser obrigada — por exemplo, quando entra um sócio pessoa jurídica. O segundo é anual: se nada disso aconteceu no ano, a empresa obrigada confirma as informações até o último dia do ano-calendário. Em 2026, isso é 31 de dezembro, uma quinta-feira. Quem já entregou o e-BEF em 2026 por abertura de CNPJ ou alteração não precisa reapresentar; quem estava obrigado e não entregou nada no ano tem até 31/12 — e, se o evento que disparava os 30 dias já passou, o prazo já venceu e a regularização é imediata."
+    },
+    {
+      "type": "heading",
+      "text": "Como entregar (e por que não deixar para a última semana)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "O envio é pelo Portal de Serviços da Receita Federal, centralizado no estabelecimento matriz — filial não entrega formulário próprio. Busque por “e-BEF” ou siga Negócios › CNPJ e CAEPF › CNPJ › Informar Beneficiário Final.",
+        "Quem envia (representante legal ou procurador) e cada beneficiário final pessoa física precisam assinar com conta gov.br nível prata ou ouro. É aqui que mora o atraso: mapear a cadeia societária até as pessoas físicas e coletar a assinatura de todo mundo leva dias, principalmente com sócio no exterior ou holding no meio.",
+        "Antes de transmitir, confira a cadeia completa: participação indireta acima de 25% também conta, somando os caminhos pela empresa sócia."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que acontece se não entregar"
+    },
+    {
+      "type": "paragraph",
+      "text": "A norma prevê suspensão da inscrição no CNPJ da empresa que deixar de apresentar o e-BEF ou o apresentar com omissão ou incorreção — e CNPJ suspenso trava emissão de nota, conta bancária e certidões. Além disso, a entrega em atraso sujeita a multa de R$ 500 ou R$ 1.500 por mês-calendário ou fração, conforme o enquadramento, reduzida à metade se a entrega ocorrer antes de qualquer procedimento de ofício da Receita. Regularizar por conta própria, antes de intimação, sai mais barato."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nesta semana"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Contador: rode a carteira e marque quem tem pessoa jurídica no QSA ou é S.A. fechada — esses são os obrigados de 2026.",
+        "Empresa: se você tem uma holding ou outra empresa como sócia, mesmo pequena, pergunte ao contador se o e-BEF já foi entregue neste ano.",
+        "Não espere 31/12: a assinatura gov.br de cada beneficiário é a etapa que mais demora."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Enquanto o cadastro fica em dia, a emissão continua: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe). Para o outro prazo de 31/12, leia também o [portal da Reforma Tributária fora do ar até 31 de dezembro](https://www.emitago.com.br/blog/portal-tributacao-consumo-indisponivel-31-dezembro-2026-ibs-cbs)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "MEI precisa entregar o e-BEF?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. MEI, empresário individual e SLU estão fora da obrigação nesta etapa. O prazo de 31/12/2026 é para S.A. fechada e limitada/simples com pessoa jurídica no quadro de sócios, entre outras entidades já obrigadas."
+    },
+    {
+      "type": "heading",
+      "text": "Minha limitada só tem sócios pessoas físicas. Entrego agora?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Depende do faturamento: acima de R$ 78 milhões no ano anterior, a obrigação começa em 1º/01/2027; acima de R$ 4,8 milhões, em 1º/01/2028; até R$ 4,8 milhões, dispensada. Confira o QSA: se houver qualquer pessoa jurídica como sócia, a obrigação já é de 2026."
+    },
+    {
+      "type": "heading",
+      "text": "Nada mudou na empresa em 2026. Preciso mesmo confirmar?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, se a empresa já está obrigada: sem evento no ano, a confirmação anual vence no último dia do ano-calendário, 31 de dezembro de 2026."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "IN RFB nº 2.290/2025 (cria o e-BEF, altera a IN RFB nº 2.119/2022) — prazos de 30 dias e confirmação anual até 31/12",
+      "href": "https://www.lucascanuto.adv.br/publicacoes/e-bef-prazo-31-dezembro-beneficiario-final/"
+    },
+    {
+      "type": "source",
+      "label": "Manual do e-BEF, Receita Federal — cronograma por tipo de entidade e faturamento",
+      "href": "https://auditsite.com.br/e-bef-beneficiario-final"
+    }
+  ]
+},
+{
+  "slug": "portal-tributacao-consumo-indisponivel-31-dezembro-2026-ibs-cbs",
+  "category": "Notas Fiscais",
+  "title": "Portal da Reforma Tributária fica fora do ar até 31 de dezembro: onde consultar a opção pelo IBS/CBS",
+  "seoTitle": "Portal Tributação sobre o Consumo fora do ar até 31/12 | EmitaGo",
+  "excerpt": "O Portal Tributação sobre o Consumo (RTC) está temporariamente indisponível até 31 de dezembro de 2026 para preparação dos sistemas da Reforma Tributária. A opção pelo regime regular do IBS/CBS e o histórico continuam acessíveis pelo Portal do Simples Nacional e pelo Portal de Serviços da Receita — e nenhum prazo legal foi suspenso.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/portal-tributacao-consumo-indisponivel-31-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Portal Tributação sobre o Consumo indisponível até 31 de dezembro de 2026, com canais alternativos do Simples Nacional e da Receita",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem tentou entrar no Portal Tributação sobre o Consumo (RTC) nos últimos dias e deu de cara com o sistema fora do ar não fez nada errado: a Receita Federal informou que o portal estará temporariamente indisponível até 31 de dezembro de 2026, por causa dos procedimentos de preparação dos sistemas para o início da Reforma Tributária do Consumo. O comunicado foi publicado em 17 de dezembro pela Secretaria Executiva do Comitê Gestor do Simples Nacional (SE-CGSN)."
+    },
+    {
+      "type": "quote",
+      "text": "A parada é do portal, não dos prazos: nenhum prazo legal foi suspenso, e a opção pelo regime regular do IBS/CBS continua acessível por canais alternativos."
+    },
+    {
+      "type": "heading",
+      "text": "O que continua funcionando"
+    },
+    {
+      "type": "paragraph",
+      "text": "Durante a indisponibilidade, o sistema de Opção pelo Regime Regular do IBS e da CBS — o chamado Simples híbrido, em que IBS e CBS são recolhidos fora do DAS — continua acessível, inclusive para consultar o histórico de solicitações, por dois canais oficiais:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Portal do Simples Nacional: card “Opção pelo Regime Regular de IBS e CBS”.",
+        "Portal de Serviços da Receita Federal: menu Negócios › Regimes de Tributação › Outros Regimes › Escolher Regime de Apuração IBS/CBS."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Vale o alerta de calendário: o prazo para cancelar a opção pelo regime regular do primeiro semestre de 2027 (e a opção pelo Simples para 2027) terminou em 20 de dezembro, como mostramos na matéria do [último dia para cancelar a opção de 2027 e o híbrido](https://www.emitago.com.br/blog/simples-nacional-ultimo-dia-cancelar-opcao-2027-hibrido-20-dezembro). A indisponibilidade do RTC não reabre esse prazo nem cria um novo período de adesão — ela só muda a porta de entrada para consultar o que já foi feito."
+    },
+    {
+      "type": "heading",
+      "text": "Por que o portal saiu do ar justamente agora"
+    },
+    {
+      "type": "paragraph",
+      "text": "A parada é de preparação: a Receita e o Comitê Gestor do IBS estão ajustando os sistemas para o início da cobrança da CBS e do IBS. E aqui continua valendo o que já noticiamos: o governo propôs ao STF adiar o início pleno para 1º de março de 2027, mas, enquanto o acordo não for homologado, o calendário oficial segue sendo 1º de janeiro de 2027 — veja a matéria [CBS e IBS podem começar só em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Empresa e contador devem se preparar para janeiro e tratar março como bônus, não como certeza."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer enquanto o RTC está fora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Precisa conferir a opção pelo híbrido ou o histórico? Use o card do Portal do Simples Nacional ou o caminho do Portal de Serviços da Receita, acima.",
+        "Guarde o comprovante/histórico da opção feita: é ele que prova o regime de apuração do primeiro semestre de 2027 se houver divergência depois.",
+        "Aproveite a janela para conferir se o emissor de notas já destaca IBS e CBS nos documentos — a preparação do sistema da Receita não substitui a do seu emissor.",
+        "Desconfie de site ou mensagem cobrando para “regularizar” a opção: os canais oficiais são gratuitos."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para emitir NF-e, NFC-e e NFS-e já no padrão da reforma, o EmitaGo custa R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Conheça os [planos](https://www.emitago.com.br/planos), a página de [NFS-e](https://www.emitago.com.br/solucoes/nfse) e a [cartilha da CBS da Receita](https://www.emitago.com.br/blog/cartilha-cbs-receita-federal-boatos-reforma-tributaria-2027). Outro prazo de 31/12: o [e-BEF de beneficiários finais](https://www.emitago.com.br/blog/e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O Portal Tributação sobre o Consumo volta quando?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Segundo o comunicado oficial de 17/12/2026, a indisponibilidade vai até 31 de dezembro de 2026, para preparação dos sistemas da Reforma Tributária do Consumo."
+    },
+    {
+      "type": "heading",
+      "text": "A parada prorroga algum prazo da reforma?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O comunicado mantém o acesso à opção pelo regime regular e ao histórico por canais alternativos, conforme os prazos legais de cada situação. O cancelamento da opção de 2027 terminou em 20/12 e não foi reaberto."
+    },
+    {
+      "type": "heading",
+      "text": "Onde consulto se minha empresa optou pelo Simples híbrido?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No Portal do Simples Nacional, no card “Opção pelo Regime Regular de IBS e CBS”, ou no Portal de Serviços da Receita Federal, em Negócios › Regimes de Tributação › Outros Regimes › Escolher Regime de Apuração IBS/CBS."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Portal do Simples Nacional (SE-CGSN) — Acesso alternativo ao sistema de Opção pelo Regime Regular do IBS e da CBS (17/12/2026)",
+      "href": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=51a31cb9-c7fd-4c6f-9ff8-93f3f9885418"
+    }
+  ]
+},
+{
   "slug": "das-simples-mei-vence-hoje-21-dezembro-2026-pgdas",
   "category": "Notas Fiscais",
   "title": "DAS do Simples e do MEI vence hoje, 21 de dezembro: guia de novembro sem multa",
