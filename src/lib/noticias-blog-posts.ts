@@ -4,6 +4,223 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "das-simples-mei-vence-hoje-21-dezembro-2026-pgdas",
+  "category": "Notas Fiscais",
+  "title": "DAS do Simples e do MEI vence hoje, 21 de dezembro: guia de novembro sem multa",
+  "seoTitle": "DAS do MEI e do Simples vence hoje 21/12/2026 | EmitaGo",
+  "excerpt": "O DAS de novembro do Simples Nacional e do MEI vence nesta segunda-feira, 21 de dezembro de 2026, porque o dia 20 caiu no domingo. Pagando hoje não há multa. MEI paga R$ 82,05, R$ 86,05 ou R$ 87,05; empresa do Simples transmite o PGDAS-D e gera a guia.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/das-simples-mei-21-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "DAS do Simples Nacional e do MEI vencendo em 21 de dezembro de 2026, competência novembro",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Hoje é dia de DAS. Nesta segunda-feira, 21 de dezembro de 2026, vence a guia de novembro do Simples Nacional e do MEI — e também é o prazo de transmissão do PGDAS-D de novembro para micro e pequenas empresas. Quem paga hoje paga no prazo, sem multa nem juros: o vencimento normal é o dia 20 do mês seguinte à competência, mas 20 de dezembro caiu num domingo, sem expediente bancário, e a Agenda Tributária da Receita Federal (Ato Declaratório Executivo Corat nº 95/2026) levou o prazo para o primeiro dia útil seguinte."
+    },
+    {
+      "type": "paragraph",
+      "text": "Atenção à competência, porque é aqui que muita gente confunde: a guia que vence hoje é a de novembro de 2026. A de dezembro vence em 20 de janeiro de 2027, ainda com os valores de 2026. O valor novo do DAS do MEI, com o salário mínimo previsto de R$ 1.743, só aparece na guia de janeiro, que vence em fevereiro — explicamos a conta na matéria do [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743)."
+    },
+    {
+      "type": "heading",
+      "text": "Quanto o MEI paga hoje"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Comércio e indústria (INSS + ICMS): R$ 82,05.",
+        "Prestação de serviços (INSS + ISS): R$ 86,05.",
+        "Comércio e serviços (INSS + ICMS + ISS): R$ 87,05.",
+        "MEI caminhoneiro: de R$ 195,52 a R$ 200,52, conforme a atividade."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Os valores são os de 2026: INSS de 5% do salário mínimo de R$ 1.621 (R$ 81,05), mais R$ 1 de ICMS e/ou R$ 5 de ISS. A guia é gerada de graça no PGMEI, no Portal do Simples Nacional, ou no aplicativo MEI oficial — desconfie de site que cobra para emitir o DAS."
+    },
+    {
+      "type": "heading",
+      "text": "Empresa do Simples: primeiro o PGDAS-D, depois a guia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para microempresa e empresa de pequeno porte, não existe guia pronta: é preciso transmitir a apuração de novembro no PGDAS-D, informando a receita do mês por atividade, e só então gerar e pagar o DAS. Sem a transmissão, não há guia — e a multa por atraso na entrega da declaração corre separada da multa do pagamento. Se o contador está de recesso nesta semana, confirme hoje se a apuração foi transmitida."
+    },
+    {
+      "type": "heading",
+      "text": "E se atrasar?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Passou de hoje, gere uma nova guia: ela já vem com os acréscimos calculados até a data do pagamento. A multa de mora é de 0,33% por dia de atraso, limitada a 20% do valor da guia, mais juros pela taxa Selic. Para o MEI, DAS em atraso também pesa na regularidade do CNPJ e nos benefícios previdenciários. E vale lembrar: o [perdão do INSS do DAS vencido até 13 de outubro de 2026](https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026) exige pagar em dia os DAS de janeiro a junho de 2027 — começar 2027 em dia é condição, não detalhe. Quem já tem débito inscrito em dívida ativa tem outro caminho, o [Desenrola MEI da PGFN até 29 de janeiro de 2027](https://www.emitago.com.br/blog/desenrola-mei-pgfn-ate-29-janeiro-2027-divida-ativa-20-mil)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Com a guia paga, a emissão de nota segue normal: a EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página [para MEI](https://www.emitago.com.br/para-mei)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O DAS de dezembro também vence hoje?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Hoje vence a competência novembro de 2026. A de dezembro vence em 20 de janeiro de 2027, ainda com valores de 2026."
+    },
+    {
+      "type": "heading",
+      "text": "Pagar na segunda, dia 21, gera multa porque o dia 20 era domingo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Quando o dia 20 não tem expediente bancário, o vencimento do DAS passa para o primeiro dia útil seguinte, sem multa. Em dezembro de 2026, esse dia é hoje, segunda-feira, 21."
+    },
+    {
+      "type": "heading",
+      "text": "MEI com empregado tem outra guia hoje?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A guia do empregado (eSocial/INSS da folha) segue regra diferente e foi antecipada para sexta-feira, 18 de dezembro. Se você é MEI com empregado e não pagou essa guia, ela já está em atraso — gere a guia atualizada no eSocial."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal — Agenda Tributária de dezembro de 2026, Ato Declaratório Executivo Corat nº 95, de 26 de novembro de 2026 (DAS e PGDAS-D de novembro em 21/12)",
+      "href": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
+    },
+    {
+      "type": "source",
+      "label": "Portal do Simples Nacional — PGMEI e PGDAS-D, canais oficiais de geração do DAS",
+      "href": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor"
+    }
+  ]
+},
+{
+  "slug": "pix-mei-5-mil-orcamento-2027-aprovado-edital",
+  "category": "Notas Fiscais",
+  "title": "Pix MEI de até R$ 5 mil entra no Orçamento de 2027, mas ainda não há inscrição aberta",
+  "seoTitle": "Pix MEI até R$ 5 mil: Orçamento 2027 e edital | EmitaGo",
+  "excerpt": "O Congresso aprovou R$ 1,25 bilhão para o Pix MEI no Orçamento de 2027. O apoio é de até R$ 5 mil a fundo perdido, sem devolução, com prioridade para mulheres com faturamento de até R$ 40.500 por ano. Mas falta lei específica e edital: inscrição aberta hoje é golpe.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/pix-mei-5-mil-orcamento-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Pix MEI de até 5 mil reais a fundo perdido com 1,25 bilhão de reais no Orçamento de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "O Pix MEI deu o passo que faltava no dinheiro: o Congresso Nacional aprovou, na quinta-feira, 17 de dezembro de 2026, o Orçamento da União para 2027 com R$ 1,25 bilhão reservados para o programa, que prevê repassar até R$ 5 mil por microempreendedor individual, a fundo perdido — não é empréstimo, não cobra juros e não precisa ser devolvido. A Lei de Diretrizes Orçamentárias aprovada na mesma noite autoriza a abertura de crédito especial para o Pix MEI, mas condiciona a execução à aprovação de uma lei específica que crie o programa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Traduzindo: o dinheiro foi reservado, mas ninguém pode se inscrever ainda. Não há edital publicado, formulário aberto nem data de pagamento. O Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte (MEMP) mantém a previsão de divulgar as regras até o fim de 2026 e começar a execução em 2027, com meta de atender cerca de 1 milhão de MEIs entre 2027 e 2030, somando R$ 5 bilhões no período. Os R$ 1,25 bilhão de 2027 são a primeira parcela desse plano — e nem todos os MEIs serão contemplados."
+    },
+    {
+      "type": "heading",
+      "text": "Quem tem prioridade e para que serve o dinheiro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Prioridade anunciada: mulheres empreendedoras com faturamento anual de até R$ 40.500 (média de R$ 3.375 por mês).",
+        "Uso do recurso: compra de máquinas, ferramentas e insumos produtivos que aumentem a produtividade do negócio — não é renda de uso livre.",
+        "Seleção dos projetos e consultoria de acompanhamento lideradas pelo Sebrae, segundo a página oficial do programa.",
+        "Valor: até R$ 5 mil por beneficiário. É teto, não valor garantido igual para todos; a regra de quanto cada um recebe sai no edital."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "O Pix MEI é a única medida do pacote Prospera MEI ainda em elaboração. As outras já viraram lei: o teto do MEI sobe para R$ 110 mil em 2027 e o [perdão do INSS do DAS vencido até 13 de outubro de 2026](https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026) começa a valer em 1º de janeiro, com a condição de pagar os DAS de janeiro a junho de 2027 em dia."
+    },
+    {
+      "type": "heading",
+      "text": "O que ainda falta para o dinheiro sair"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sanção do Orçamento e da LDO de 2027 pelo presidente, que tem 15 dias úteis a partir do recebimento, com possibilidade de vetos.",
+        "Lei específica criando o Pix MEI, aprovada pelo Congresso — sem ela, o crédito especial não pode ser aberto.",
+        "Edital do MEMP com critérios finais de seleção, documentos, calendário de inscrição e datas de pagamento, previsto até o fim de 2026."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Cuidado com golpe: inscrição aberta hoje é falsa"
+    },
+    {
+      "type": "paragraph",
+      "text": "O governo federal já publicou alerta oficial: são falsas as mensagens que anunciam abertura de inscrições, liberação imediata ou cobrança de taxa, depósito ou pagamento para cadastrar a chave Pix. O programa não cobra nada para participar. Informação válida só sai nos canais oficiais do MEMP no gov.br — confira se o endereço termina em gov.br antes de digitar qualquer dado pessoal ou bancário."
+    },
+    {
+      "type": "paragraph",
+      "text": "Enquanto o edital não sai, o que o MEI pode fazer é deixar a casa em ordem: DAS em dia (o de novembro [vence hoje, 21 de dezembro](https://www.emitago.com.br/blog/das-simples-mei-vence-hoje-21-dezembro-2026-pgdas)), faturamento organizado e nota emitida das vendas e serviços, que é o que comprova receita. A EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, sem fidelidade e com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página [para MEI](https://www.emitago.com.br/para-mei)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Já posso me inscrever no Pix MEI?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Até 21 de dezembro de 2026 não há inscrição aberta, edital publicado nem pagamento disponível. Quem promete cadastro agora está aplicando golpe, segundo alerta oficial do governo."
+    },
+    {
+      "type": "heading",
+      "text": "O Pix MEI precisa ser devolvido?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Pela página oficial do MEMP, é incentivo a fundo perdido: não é empréstimo, não cobra juros e não precisa ser devolvido, desde que usado nas regras do programa, em máquinas, ferramentas e insumos produtivos."
+    },
+    {
+      "type": "heading",
+      "text": "Todo MEI vai receber R$ 5 mil?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. R$ 5 mil é o teto por beneficiário, a meta é de cerca de 1 milhão de MEIs entre 2027 e 2030 e há prioridade para mulheres com faturamento de até R$ 40.500 por ano. Os critérios finais dependem da lei específica e do edital."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Ministério do Empreendedorismo (MEMP) — página oficial do PixMEI no gov.br: até R$ 5 mil a fundo perdido, prioridade e fase de elaboração",
+      "href": "https://www.gov.br/memp/pt-br/prospera-mei/pixmei"
+    },
+    {
+      "type": "source",
+      "label": "Governo Federal — alerta oficial contra golpes envolvendo o Pix MEI: sem inscrições abertas nem liberação de recursos",
+      "href": "https://www.gov.br/secom/pt-br/fatos/brasil-contra-fake/noticias/2026/10/governo-federal-alerta-para-golpes-envolvendo-o-pix-mei"
+    },
+    {
+      "type": "source",
+      "label": "Agência Brasil via cobertura do Orçamento de 2027 aprovado em 17/12/2026: R$ 1,25 bilhão para o Pix MEI, dependente de lei específica",
+      "href": "https://www.globalsouthworld.com.br/article/orcamento-2027-salario-minimo-programas-sociais-gastos-publicos"
+    }
+  ]
+},
+{
   "slug": "jornada-42-horas-escala-5x2-folha-dezembro-2026-empresa",
   "category": "Notas Fiscais",
   "title": "Jornada de 42 horas e escala 5x2 já valem: o que a empresa precisa conferir na folha de dezembro",
