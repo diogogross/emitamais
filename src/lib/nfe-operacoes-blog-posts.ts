@@ -311,4 +311,139 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "remessa-para-industrializacao-cfop-5901-retorno",
+    category: "Notas Fiscais",
+    title: "Remessa para industrialização: CFOP 5.901 e retorno",
+    seoTitle: "Remessa para industrialização: CFOP 5.901 | EmitaGo",
+    excerpt:
+      "Remessa para industrialização por encomenda usa CFOP 5.901/6.901, retorno 5.902/6.902 e cobrança do industrializador no 5.124/6.124. Veja o passo a passo, o prazo de retorno e os erros que fazem o ICMS ser cobrado.",
+    date: "21 Dec 2026",
+    updatedAt: "21 Dec 2026",
+    readMin: 7,
+    image: "/images/blog/nfe-cfop.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre CFOP na remessa para industrialização por encomenda",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "Você manda matéria-prima para outra empresa pintar, montar, beneficiar ou transformar — e o produto volta pronto para você vender. Qual nota acompanha a ida, qual acompanha a volta e onde entra a cobrança de quem industrializou? A remessa para industrialização por encomenda é uma NF-e modelo 55 de saída com CFOP 5.901 dentro do estado ou 6.901 para outro estado, em regra com ICMS suspenso. No retorno, o industrializador emite uma única NF-e com duas linhas fiscais: 5.902/6.902 para os insumos que você enviou e 5.124/6.124 para a mão de obra e o material dele. Este guia mostra o ciclo completo, o prazo para o produto voltar e o que acontece com insumo não usado, sobra e perda. Para os outros tipos de remessa, veja o guia geral de [nota fiscal de remessa](https://www.emitago.com.br/blog/nota-fiscal-de-remessa-como-emitir).",
+      },
+      { type: "quote", text: "Na industrialização por encomenda, o insumo não muda de dono: ele sai com 5.901 e volta com 5.902, pelo mesmo valor. Quem cobra pelo serviço é o 5.124." },
+      { type: "heading", text: "O ciclo da industrialização nos CFOPs certos" },
+      {
+        type: "paragraph",
+        text: "A tabela oficial de CFOP (Anexo II do Convênio SINIEF s/nº de 1970, na redação do Ajuste SINIEF 03/2024) tem códigos próprios para cada ponta da operação. O primeiro dígito indica o destino: 5 é dentro do estado, 6 é para outro estado, e 1 e 2 são as entradas correspondentes:",
+      },
+      {
+        type: "list",
+        items: [
+          "5.901 / 6.901 — Remessa para industrialização por encomenda: quem é dono do insumo (autor da encomenda) emite ao mandar a matéria-prima para o industrializador.",
+          "1.901 / 2.901 — Entrada para industrialização por encomenda: o industrializador registra a entrada dos insumos recebidos.",
+          "5.902 / 6.902 — Retorno de mercadoria utilizada na industrialização por encomenda: o industrializador devolve, no papel, os insumos incorporados ao produto final, pelo mesmo valor da remessa.",
+          "5.124 / 6.124 — Industrialização efetuada para outra empresa: o industrializador cobra a mão de obra e as mercadorias dele empregadas no processo (inclusive energia e combustíveis, quando for o caso).",
+          "1.902 / 2.902 e 1.124 / 2.124 — o autor da encomenda registra a volta dos insumos e a industrialização cobrada.",
+          "5.903 / 6.903 — Retorno de mercadoria recebida para industrialização e não aplicada no processo: é o insumo que sobrou sem uso e volta como veio.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Detalhe que evita rejeição e cobrança indevida: o retorno não são duas notas separadas por obrigação. A regra, confirmada nas respostas de consulta da SEFAZ-SP, é uma única NF-e de retorno com linhas separadas por CFOP — 5.124 para o que o industrializador cobra e 5.902 para os insumos do encomendante. Se o seu sistema emitir duas notas, confira com o contador se a UF aceita; o desenho fiscal esperado é a nota única com os dois CFOPs.",
+      },
+      { type: "heading", text: "Passo a passo da remessa (ida)" },
+      {
+        type: "list",
+        items: [
+          "Natureza da operação: \"Remessa para industrialização por encomenda\", com CFOP 5.901 (mesmo estado) ou 6.901 (outro estado) item a item.",
+          "Destinatário: o industrializador, com CNPJ, inscrição estadual e endereço completos — é ele quem vai lançar a entrada 1.901/2.901.",
+          "Produtos: os insumos que estão saindo de verdade, com descrição, NCM, quantidade, unidade e valor real de custo/estoque. Valor zerado ou simbólico quebra a conferência do retorno, que precisa fechar pelo mesmo valor.",
+          "Impostos: em regra sem destaque de ICMS, porque a saída fica com o imposto suspenso, condicionado ao retorno no prazo. Informe o CST/CSOSN compatível com a suspensão e a observação do fundamento legal da sua UF nos dados complementares, quando a legislação estadual exigir.",
+          "Dados complementares: número do pedido, da ordem de serviço ou do contrato, e o prazo previsto de retorno. Isso amarra a remessa à encomenda e facilita a fiscalização dos dois lados.",
+          "Transporte: transportador e placa quando houver; CT-e e MDF-e quando a operação exigir documento de transporte e manifesto.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Pré-condição importante: o regime pressupõe que o autor da encomenda seja contribuinte do ICMS e forneça todas — ou pelo menos as principais — matérias-primas do processo. Se quem \"encomenda\" não manda insumo nenhum e só compra o produto pronto, não é industrialização por encomenda: é compra e venda, com CFOP de venda e imposto normal. Usar 5.901 para disfarçar venda é o erro que mais gera autuação nessa operação.",
+      },
+      { type: "heading", text: "Passo a passo do retorno (volta)" },
+      {
+        type: "list",
+        items: [
+          "O industrializador emite uma única NF-e em nome do autor da encomenda, referenciando a chave da NF-e de remessa original.",
+          "Linha 5.902/6.902: os insumos recebidos e incorporados ao produto final, nas quantidades e pelo mesmo valor da remessa, sem destaque de ICMS (suspensão).",
+          "Linha 5.124/6.124: o valor cobrado pela industrialização — mão de obra mais mercadorias do próprio industrializador empregadas. Aqui o ICMS é cobrado quando devido; em operação interna em alguns estados, como São Paulo, a parcela da mão de obra pode ter diferimento para a saída seguinte do encomendante (Portaria CAT 22/2007). Confira a regra da UF dos dois estabelecimentos.",
+          "Insumo não aplicado: volta em linha 5.903/6.903, também sem destaque. Sobra do processo (retalho, resíduo aproveitável) retorna como outra saída, CFOP 5.949/6.949, conforme a orientação da SEFAZ-SP.",
+          "O autor da encomenda lança as entradas 1.902/2.902 e 1.124/2.124, baixa o estoque de insumos em poder de terceiros e dá entrada no produto acabado pelo custo total: insumos mais industrialização.",
+        ],
+      },
+      { type: "heading", text: "Qual é o prazo para o produto voltar?" },
+      {
+        type: "paragraph",
+        text: "A suspensão do ICMS é condicionada ao retorno — real ou simbólico — dentro do prazo da legislação estadual, e esse prazo não é igual no Brasil inteiro. Em São Paulo, o artigo 409 do RICMS/2000 fixa 180 dias contados da saída, prorrogáveis a critério do fisco por igual período, com uma segunda prorrogação excepcional de mais 180 dias. Outros estados trabalham com prazos diferentes (Pernambuco, por exemplo, prevê até 360 dias no seu manual de remessa para industrialização). Antes de remeter, confirme o prazo e a forma de prorrogação no regulamento da UF de origem — e peça a prorrogação antes de o prazo vencer, não depois.",
+      },
+      {
+        type: "paragraph",
+        text: "Se o prazo estourar sem retorno real ou simbólico, a suspensão cai: o autor da encomenda deve o ICMS da saída original, com atualização monetária e acréscimos legais, recolhido por nota complementar ao industrializador (em SP, artigo 410 do RICMS/2000). Ou seja: controlar a data de cada remessa em aberto não é burocracia, é o que mantém o imposto suspenso.",
+      },
+      { type: "heading", text: "E se o produto pronto for direto para o cliente?" },
+      {
+        type: "paragraph",
+        text: "Existe o retorno simbólico: o produto acabado não volta fisicamente para o encomendante, mas a operação se encerra no papel dentro do prazo. No desenho paulista (artigo 408 do RICMS/2000), o autor da encomenda emite a nota de venda ao adquirente final (CFOP 5.101/6.101), o industrializador emite a nota que acompanha o transporte até esse adquirente por conta e ordem do encomendante, e emite também o retorno simbólico ao encomendante com 5.124 e 5.902. Quando o insumo foi comprado pelo encomendante e entregue pelo fornecedor direto no industrializador, sem transitar pelo encomendante, os códigos mudam para a família por conta e ordem: remessa simbólica 5.924/6.924, retorno 5.925/6.925 e industrialização 5.125/6.125. É a variação que mais pede ajuda do contador — monte o desenho com ele antes da primeira operação, porque cada UF detalha o procedimento.",
+      },
+      { type: "heading", text: "Perda de insumo no processo: como documentar" },
+      {
+        type: "paragraph",
+        text: "Perda inerente ao processo (evaporação, apara normal, quebra esperada) não se contabiliza à parte: o insumo perdido retorna incluído no total do 5.902/6.902. Perda não inerente — roubo, dano, erro que destruiu material — precisa aparecer discriminada e quantificada na NF-e de retorno, em linha 5.949/6.949, e o encomendante, ao receber simbolicamente essa quantidade, emite nota de baixa de estoque por perda (CFOP 5.927), sem destaque, com estorno de crédito quando for o caso. Esconder perda fora do normal dentro do 5.902 é o que transforma um problema operacional em problema fiscal.",
+      },
+      { type: "heading", text: "Erros mais comuns na remessa para industrialização" },
+      {
+        type: "list",
+        items: [
+          "Usar CFOP de venda (5.101/5.102) na remessa e pagar ICMS que estava suspenso — ou o contrário: usar 5.901 numa venda de verdade.",
+          "Valor dos insumos zerado, simbólico ou diferente no retorno: o 5.902 precisa fechar com o valor que saiu no 5.901.",
+          "Cobrar a mão de obra em NFS-e de serviço quando a operação é industrialização por conta de terceiro sujeita ao ICMS: a cobrança vai na própria NF-e de retorno, no 5.124/6.124.",
+          "Esquecer o insumo não usado: o que não foi aplicado volta no 5.903/6.903, não some do estoque em poder de terceiros.",
+          "Perder o prazo de retorno sem pedir prorrogação: a suspensão cai e o ICMS da saída passa a ser devido com acréscimos.",
+          "Não referenciar a chave da NF-e de remessa na nota de retorno, quebrando o vínculo que a fiscalização usa para conferir o ciclo.",
+        ],
+      },
+      { type: "heading", text: "Perguntas frequentes" },
+      {
+        type: "paragraph",
+        text: "Remessa para industrialização paga imposto? Na ida e no retorno dos insumos, em regra não: o ICMS fica suspenso, desde que o produto retorne (real ou simbolicamente) dentro do prazo estadual. O imposto aparece na cobrança do industrializador (5.124/6.124, quando devido) e na venda do produto acabado pelo encomendante. O IPI segue regra própria do Regulamento do IPI, com suspensão nas hipóteses previstas e exceções por produto — confirme o enquadramento com o contador.",
+      },
+      {
+        type: "paragraph",
+        text: "Qual CFOP uso se o industrializador fica em outro estado? O mesmo código com o primeiro dígito 6: remessa 6.901, retorno dos insumos 6.902, industrialização cobrada 6.124 e insumo não aplicado 6.903. As entradas correspondentes começam com 2.",
+      },
+      {
+        type: "paragraph",
+        text: "Posso mandar insumo para industrializar sem nota, só com romaneio? Não. A mercadoria em trânsito precisa da NF-e de remessa autorizada; romaneio e ordem de serviço complementam, mas não substituem o documento fiscal — sem ele, a carga fica irregular e o retorno não tem como ser vinculado.",
+      },
+      { type: "heading", text: "Remessa para industrialização no EmitaGo" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NF-e de remessa para industrialização e a nota de retorno saem com natureza, CFOP e referência certos em segundos — no computador, no celular ou na maquininha, junto com a nota de venda do produto acabado. O mesmo sistema emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h. Conheça a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20nota%20de%20remessa%20para%20industrializa%C3%A7%C3%A3o%20no%20EmitaGo.) para começar a emitir hoje.",
+      },
+      { type: "heading", text: "Fontes oficiais para conferir" },
+      {
+        type: "source",
+        label: "SEFAZ-SP — Resposta à Consulta 25399/2022 (CFOPs 5.901, 5.902, 5.124, 5.903 e 5.949 na industrialização por conta de terceiro)",
+        href: "https://legislacao.fazenda.sp.gov.br/Paginas/RC25399_2022.aspx",
+      },
+      {
+        type: "source",
+        label: "SEFAZ-SP — Resposta à Consulta 25279/2022 (prazo de 180 dias, perda de insumos e retorno)",
+        href: "https://legislacao.fazenda.sp.gov.br/Paginas/RC25279_2022.aspx",
+      },
+      {
+        type: "source",
+        label: "SEFAZ-PE — Manual de remessa para industrialização (suspensão, CFOPs e prazo de retorno)",
+        href: "https://www.sefaz.pe.gov.br/Publicacoes/Novo%20regulamento%20ICMS/Informativos%20a%20partir%20de%2001.10.2017/REMESSA%20PARA%20INDUSTRIALIZA%c3%87%c3%83O.pdf",
+      },
+    ],
+  },
 ];
