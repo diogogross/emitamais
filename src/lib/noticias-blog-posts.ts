@@ -4,6 +4,232 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "jornada-42-horas-escala-5x2-folha-dezembro-2026-empresa",
+  "category": "Notas Fiscais",
+  "title": "Jornada de 42 horas e escala 5x2 já valem: o que a empresa precisa conferir na folha de dezembro",
+  "seoTitle": "Jornada de 42 horas e escala 5x2: folha de dezembro | EmitaGo",
+  "excerpt": "Desde 16 de dezembro de 2026 a jornada máxima é de 42 horas semanais, com dois dias de repouso remunerado e sem redução de salário. Dezembro é mês partido: até 15/12 valia 44 horas, de 16/12 em diante o divisor da hora cai de 220 para 210.",
+  "date": "20 Dec 2026",
+  "updatedAt": "20 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/jornada-42-horas-escala-5x2-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Jornada de 42 horas semanais e escala 5x2 valendo desde 16 de dezembro de 2026, com divisor 210 na folha",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A escala 6x1 acabou como regra geral e a primeira etapa já está valendo: desde quarta-feira, 16 de dezembro de 2026, a jornada normal máxima caiu de 44 para 42 horas por semana, o empregado passou a ter direito a dois dias de repouso semanal remunerado — um deles preferencialmente no domingo — e o salário não pode ser reduzido, nem no valor nominal nem de forma proporcional. É a Emenda Constitucional nº 141/2026, promulgada em 16 de outubro de 2026, regulamentada pelo Decreto nº 13.173/2026 e pela Portaria MTE nº 2.041/2026."
+    },
+    {
+      "type": "paragraph",
+      "text": "Para quem fecha a folha, dezembro de 2026 é o mês partido: de 1º a 15/12 valiam as regras antigas (44 horas e um dia de repouso); de 16 a 31/12 valem as novas. O salário mensal de quem recebe por mês continua o mesmo — o que muda é o preço da hora e a escala. Conferir isso agora evita hora extra calculada errada justamente no mês do 13º e das férias coletivas."
+    },
+    {
+      "type": "heading",
+      "text": "O calendário da transição"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Até 15/12/2026: jornada máxima de 44 horas semanais, 1 dia de repouso, divisor do salário-hora de 220.",
+        "De 16/12/2026 a 15/12/2027: jornada máxima de 42 horas semanais, 2 dias de repouso de 24 horas consecutivas cada (podem ser seguidos ou separados), divisor de 210.",
+        "A partir de 16/12/2027: jornada máxima de 40 horas semanais, 2 dias de repouso, divisor de 200."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A regra alcança empregados urbanos, rurais e domésticos e, no que couber, trabalhadores avulsos, em empresas de todos os portes e regimes tributários — inclusive MEI com empregado e empresa do Simples Nacional. Quem já trabalhava 40 horas ou menos não tem redução proporcional da jornada, mas também passa a ter os dois dias de repouso. Cláusulas de convenção ou acordo coletivo incompatíveis com as novas regras perderam efeito em 16/12."
+    },
+    {
+      "type": "heading",
+      "text": "O que muda na folha: divisor 210 e hora extra mais cara"
+    },
+    {
+      "type": "paragraph",
+      "text": "O divisor é o número pelo qual se divide o salário mensal para chegar ao valor da hora. Com 44 horas ele era 220; na etapa de 42 horas o decreto fixou 210, preservado divisor menor mais favorável ao empregado previsto em lei, convenção ou contrato. Na prática, a hora fica cerca de 4,8% mais cara mesmo sem aumento de salário — e tudo que nasce da hora acompanha: hora extra com adicional mínimo de 50%, adicional noturno e reflexos no repouso."
+    },
+    {
+      "type": "paragraph",
+      "text": "Exemplo simples: salário de R$ 2.100. Até 15/12, a hora valia R$ 2.100 ÷ 220 = R$ 9,55, e a hora extra a 50%, R$ 14,32. Desde 16/12, a hora vale R$ 2.100 ÷ 210 = R$ 10,00, e a hora extra, R$ 15,00. Se o sistema de folha aplicar o mesmo valor nos dois períodos de dezembro, a data da troca do divisor está errada."
+    },
+    {
+      "type": "heading",
+      "text": "Escala, ponto e a regra dos 8h24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sem acordo ou convenção coletiva fechado até 15/12/2026, a transição admitida pelo STF nas ADIs 8.041 e 8.042 permite distribuir as 42 horas em cinco dias de até 8 horas e 24 minutos, sem adicional de hora extra sobre os 24 minutos que passam da oitava hora, até 15/12/2027. Atenção ao ponto: se a empresa ampliou o intervalo de almoço para fechar a conta, o relógio de ponto precisa refletir o novo retorno, senão o funcionário acumula débito no banco de horas sem ter se atrasado. O saldo de banco de horas acumulado até 15/12 segue o acordo antigo; as horas a partir de 16/12 seguem o limite novo."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Atualize a escala e os horários no sistema de ponto e confira o intervalo intrajornada de cada turno.",
+        "Troque o divisor para 210 a partir de 16/12/2026 e revise hora extra, adicional noturno e reflexos.",
+        "Atualize a jornada no eSocial dentro do prazo de registro e guarde a escala nova assinada.",
+        "Reveja escalas especiais, como 12x36: se a média mensal passar do limite semanal, o excedente precisa ser compensado ou pago como extra conforme acordo ou convenção."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "E o MEI e a pequena empresa?"
+    },
+    {
+      "type": "paragraph",
+      "text": "MEI pode ter um empregado e a regra vale igual para esse contrato: 42 horas, dois repousos e salário sem redução. Para a pequena empresa do Simples, o custo aparece nas verbas variáveis e na cobertura dos dois dias de folga — vale refazer a escala de janeiro já no formato 5x2 e precificar o serviço com a hora nova. Quem emite nota por serviço prestado continua emitindo do mesmo jeito: a EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página de [NFS-e](https://www.emitago.com.br/solucoes/nfse)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A jornada de 42 horas já vale ou só em janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Já vale. A primeira etapa começou em 16 de dezembro de 2026, dois meses depois da publicação da EC 141/2026. A segunda etapa, de 40 horas, começa em 16 de dezembro de 2027."
+    },
+    {
+      "type": "heading",
+      "text": "O salário pode cair porque a jornada diminuiu?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A emenda proíbe redução salarial nominal ou proporcional nos contratos existentes, incluindo os pisos das categorias."
+    },
+    {
+      "type": "heading",
+      "text": "As duas folgas precisam ser em dias seguidos?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Cada repouso é de 24 horas consecutivas, concedido em cada semana de trabalho; os dois dias podem ser consecutivos ou separados, com um deles preferencialmente no domingo."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Diário Oficial da União — Emenda Constitucional nº 141, de 16 de outubro de 2026 (jornada e repouso semanal de 2 dias)",
+      "href": "https://www.in.gov.br/web/dou/-/emenda-constitucional-n-141-738818165"
+    },
+    {
+      "type": "source",
+      "label": "Decreto nº 13.173/2026 e Portaria MTE nº 2.041/2026 — regulamentação da jornada de 42 horas, divisor 210 e repousos, conforme Ministério do Trabalho e Emprego",
+      "href": "https://www.gov.br/trabalho-e-emprego/pt-br"
+    }
+  ]
+},
+{
+  "slug": "cancelar-nota-fiscal-prazos-nacionais-2028-ato-12-2026",
+  "category": "Notas Fiscais",
+  "title": "Cancelar nota fiscal ganha prazo nacional: NF-e 24h, NFC-e 30 min e NFS-e até o dia 5 — mas só em 2028",
+  "seoTitle": "Prazo para cancelar NF-e, NFC-e e NFS-e muda em 2028 | EmitaGo",
+  "excerpt": "O Ato Conjunto RFB/CGIBS nº 12/2026 reuniu as regras de 18 documentos fiscais eletrônicos e fixou prazos nacionais de cancelamento. Eles só valem a partir de 1º de janeiro de 2028: até lá, seguem os prazos do seu estado e do seu município.",
+  "date": "20 Dec 2026",
+  "updatedAt": "20 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/cancelar-nota-fiscal-prazos-2028-ato-12.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Prazos nacionais para cancelar NF-e, NFC-e, NFS-e e CT-e a partir de 2028 pelo Ato Conjunto RFB/CGIBS 12/2026",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem emite nota já ouviu a pergunta: até quando dá para cancelar? Hoje a resposta depende do estado, para NF-e e NFC-e, e do município, para NFS-e. Isso tem data para acabar: o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026, publicado no Diário Oficial em 14 de dezembro, reuniu em uma única norma as regras de emissão, cancelamento, substituição e eventos de 18 documentos fiscais eletrônicos da reforma tributária — e fixou prazos nacionais de cancelamento iguais para o país inteiro."
+    },
+    {
+      "type": "paragraph",
+      "text": "O detalhe que evita erro: o ato vale desde a publicação, mas os prazos nacionais de cancelamento de nove documentos só produzem efeitos a partir de 1º de janeiro de 2028, pelo art. 208. Em 2027 inteiro, continue seguindo o prazo que o seu estado e o seu município aplicam hoje. A Receita Federal explicou que 2027 fica reservado para empresas e sistemas se ajustarem."
+    },
+    {
+      "type": "heading",
+      "text": "Os prazos nacionais a partir de 1º de janeiro de 2028"
+    },
+    {
+      "type": "list",
+      "items": [
+        "NF-e (modelo 55): até 24 horas da autorização de uso, se a operação não ocorreu e a nota não está vinculada a duplicata escritural.",
+        "NFC-e (modelo 65): até 30 minutos da autorização, se a venda não ocorreu; em contingência, até 168 horas depois do fim da contingência quando outra NFC-e foi emitida para a mesma venda.",
+        "NFS-e: até o 5º dia do mês seguinte ao da emissão, se o serviço não foi prestado; correção de dado errado segue por substituição.",
+        "CT-e e CT-e OS: até 168 horas da autorização, se o transporte não começou.",
+        "MDF-e: até 24 horas da autorização, se o transporte não começou.",
+        "BP-e: até o momento do embarque. NF3e e NFCom: até o 5º dia do mês seguinte, sem fornecimento ou com adquirente identificado errado."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A lógica é a apuração assistida do IBS e da CBS: cancelar uma nota apaga o débito de quem vendeu e o crédito de quem comprou, então o prazo precisa ser o mesmo em todo o país para o cálculo do Fisco fechar."
+    },
+    {
+      "type": "heading",
+      "text": "O que já vale desde 14 de dezembro de 2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "O restante do ato já está em vigor. Ele não muda alíquota, base de cálculo nem quem paga o imposto, e não obriga ninguém a refazer a adaptação já feita para IBS e CBS. Entre os pontos práticos: a NF-e se corrige com nota complementar, de crédito ou de débito — não existe NF-e substituta —, a NFC-e ganha teto de R$ 200 mil e identificação do comprador em operações a partir de R$ 10 mil quando solicitada ou em entrega não presencial, e MEI e empresa do Simples emitem a NFS-e pelo Emissor Nacional mesmo onde a prefeitura conveniada escolheu emissor próprio. Para o produtor rural, a transição da nota consolidada e das dispensas segue como explicamos na matéria da [nota fiscal do produtor rural até 2027 e 2028](https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Não troque o prazo de cancelamento da sua rotina em 2027: vale o prazo atual do estado (NF-e/NFC-e) e do município (NFS-e).",
+        "Anote 1º/01/2028 e cobre do seu sistema a virada automática dos prazos nacionais.",
+        "Treine a equipe para o prazo curto da NFC-e: 30 minutos exigem conferência na hora da venda.",
+        "Erro em nota de serviço prestado não é cancelamento: é substituição da NFS-e, dentro das regras do município."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Emitir certo na primeira vez continua sendo o caminho mais barato. A EmitaGo emite NF-e, NFC-e, NFS-e, CT-e e MDF-e por R$ 60/CNPJ/mês, pré-pago, com CIOT a R$ 1,50 por emissão, certificado A1 a R$ 129,90 e suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos), a página de [NF-e](https://www.emitago.com.br/solucoes/nfe) e a de [NFC-e](https://www.emitago.com.br/solucoes/nfce)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O prazo nacional de cancelamento já vale em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Os prazos nacionais de cancelamento dos nove documentos só valem a partir de 1º de janeiro de 2028. Até 31/12/2027 seguem os prazos atuais de cada estado e município."
+    },
+    {
+      "type": "heading",
+      "text": "Posso cancelar NF-e depois de 24 horas a partir de 2028?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelo ato, não: o limite nacional da NF-e será de 24 horas da autorização, com a operação não ocorrida e sem vínculo com duplicata escritural. Depois disso, a correção segue por nota complementar, de crédito ou de débito, conforme o caso."
+    },
+    {
+      "type": "heading",
+      "text": "O Ato 12 muda o imposto que eu pago?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Segundo a Receita Federal, o ato organiza regras de documento fiscal e não muda incidência, base de cálculo, alíquota nem quem paga IBS e CBS."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes oficiais"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal (gov.br), 14/12/2026 — Receita e Comitê Gestor do IBS consolidam regras sobre 18 documentos fiscais eletrônicos (Ato Conjunto RFB/CGIBS nº 12/2026)",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    }
+  ]
+},
+{
   "slug": "desenrola-rural-ultimo-dia-20-dezembro-2026-divida-ativa",
   "category": "Notas Fiscais",
   "title": "Desenrola Rural: hoje é o último dia para negociar dívida ativa da agricultura familiar, até as 19h",
