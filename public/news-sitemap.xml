@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:26:00-03:00</news:publication_date>
+      <news:title>Crédito de CBS sobre o estoque: Simples híbrido tem direito a 9,25% — e o inventário de 31/12 é a prova</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/opcao-simei-2027-4-a-29-janeiro-pendencias-regularizar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:26:00-03:00</news:publication_date>
+      <news:title>Quer começar 2027 como MEI? Opção pelo Simei vai de 4 a 29 de janeiro — e pendência não regularizada barra o enquadramento</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/produtor-rural-sc-nova-senha-sat-nfp-e-dezembro-2026</loc>
     <news:news>
       <news:publication>
@@ -141,28 +163,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T15:26:00-03:00</news:publication_date>
       <news:title>Desenrola MEI da PGFN vai até 29 de janeiro de 2027: dívida ativa de até R$ 20 mil com desconto de até 70%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/simples-nacional-ultimo-dia-cancelar-opcao-2027-hibrido-20-dezembro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T00:00:00-03:00</news:publication_date>
-      <news:title>Simples Nacional: hoje é o último dia para cancelar a opção de 2027 e o híbrido — e conferir receitas anteriores</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T00:00:00-03:00</news:publication_date>
-      <news:title>Perdão de dívida do MEI: INSS do DAS vencido até 13 de outubro é zerado em 2027, mas regularize até 31 de dezembro</news:title>
     </news:news>
   </url>
 </urlset>
