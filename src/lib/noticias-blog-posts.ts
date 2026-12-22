@@ -4,6 +4,256 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "credito-presumido-cbs-ibs-produtor-rural-transportador-autonomo-2027",
+  "category": "Reforma Tributária",
+  "title": "Crédito presumido de CBS e IBS em 2027: produtor rural até 4,36% e carreteiro autônomo 4,48%",
+  "seoTitle": "Crédito presumido CBS IBS produtor rural e carreteiro 2027 | EmitaGo",
+  "excerpt": "As Portarias Conjuntas MF/CGIBS nº 16 e 17/2026 fixaram os percentuais de 2027 do crédito presumido de CBS e IBS para quem compra de produtor rural não contribuinte (CBS de 1,58% a 4,36%, conforme o produto) e para quem contrata transportador autônomo de carga (4,48% de CBS e 0,054% de IBS). O crédito não é o percentual direto sobre o valor pago: a fórmula divide por 1 + percentual.",
+  "date": "22 Dec 2026",
+  "updatedAt": "22 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/credito-presumido-cbs-ibs-produtor-rural-carreteiro.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Percentuais de crédito presumido de CBS e IBS de 2027 para compra de produtor rural e frete de transportador autônomo",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem compra produção de produtor rural que não é contribuinte da CBS e do IBS — e quem contrata frete de carreteiro autônomo — já sabe quanto de crédito presumido poderá abater em 2027. O Ministério da Fazenda e o Comitê Gestor do IBS publicaram, em edição extra do Diário Oficial da União de 17 de dezembro de 2026, as Portarias Conjuntas MF/CGIBS nº 16 e nº 17/2026, disponibilizadas no site do CGIBS em 18/12. A Portaria nº 17 trata das aquisições de bens e serviços de produtor rural ou produtor rural integrado não contribuintes; a nº 16, do serviço de transporte de carga prestado por transportador autônomo pessoa física não contribuinte ou inscrito como MEI. Era o número que faltava para agroindústria, cooperativa, frigorífico, laticínio e transportadora precificarem compra e frete do ano que vem."
+    },
+    {
+      "type": "quote",
+      "text": "Produtor rural: CBS de 1,58% a 4,36% conforme o produto. Carreteiro autônomo: 4,48% de CBS + 0,054% de IBS. E o crédito sai pela fórmula valor pago × percentual ÷ (1 + percentual) — não é o percentual direto."
+    },
+    {
+      "type": "heading",
+      "text": "Por que existe crédito se o produtor não destaca imposto na nota"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pela Lei Complementar nº 214/2025, o produtor rural pessoa física — e a pessoa jurídica com receita bruta anual abaixo de R$ 3,6 milhões, corrigida pelo IPCA — não precisa ser contribuinte da CBS e do IBS, salvo se optar pelo regime regular. O caminhoneiro autônomo pessoa física também fica fora. Sem crédito para quem compra, a empresa do regime regular preferiria fornecedor grande, que destaca tributo na nota. O crédito presumido corrige isso: quem compra ou contrata abate um percentual mesmo sem tributo destacado no documento — desde que a operação esteja documentada, com o fornecedor identificado, e o pagamento seja efetivo e rastreável. É a nota fiscal, de quem quer que a emita, que sustenta o crédito, como já mostramos em [nota fiscal do produtor rural: transição até 2027 e dispensas até 2028](https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12)."
+    },
+    {
+      "type": "heading",
+      "text": "Os percentuais do produtor rural, por grupo de produto"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Grupo 1 — CBS de 2,32% e IBS de 0,022%: leite cru, café arábica, banana, cacau, mandioca e açaí, entre outros.",
+        "Grupo 2 — CBS de 2,59% e IBS de 0,025%: soja em grão, laranja e maçã, entre outros.",
+        "Grupo 3 — CBS de 4,36% e IBS de 0,040%: café conilon, cana-de-açúcar, feijão e trigo, entre outros.",
+        "Grupo 4 — CBS de 4,08% e IBS de 0,038%: milho, arroz em casca, tomate, frango de corte e suínos vivos de produção própria, entre outros.",
+        "Percentual geral — CBS de 3,12% e IBS de 0,029%: bens fora dos quatro grupos e todos os serviços comprados do produtor.",
+        "Produtor rural integrado — CBS de 1,58% e IBS de 0,015%: vale para tudo o que o integrado fornece à agroindústria, sem usar a tabela por produto."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "O enquadramento não é só pelo nome do produto: a portaria lista os bens em anexo com código NCM/SH, e é a combinação do bem com o NCM informado no documento fiscal da aquisição que define o grupo. Cadastro de produto com NCM errado, portanto, vira crédito errado — para mais ou para menos. Os percentuais de IBS são pequenos porque, em 2027, o IBS é cobrado só a 0,1%, em caráter de teste."
+    },
+    {
+      "type": "heading",
+      "text": "O percentual do carreteiro autônomo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para o frete contratado de transportador autônomo pessoa física não contribuinte — ou inscrito como MEI — a Portaria nº 16 fixou CBS de 4,48% e IBS de 0,054% para 2027. Vale o percentual da data da aquisição do serviço, mesmo que o pagamento só seja confirmado em ano posterior. Diferente do crédito do produtor rural, o do transportador só compensa CBS e IBS devidos: não gera ressarcimento em dinheiro. Para a transportadora que vive de carreteiro agregado, é esse número que entra na conta do custo do frete de 2027 — junto com o documento certo, como no [CT-e de subcontratação e a CBS em 2027](https://www.emitago.com.br/blog/cte-subcontratacao-cbs-2027-o-que-muda)."
+    },
+    {
+      "type": "heading",
+      "text": "A conta que quase ninguém faz: o crédito é menor que o percentual"
+    },
+    {
+      "type": "paragraph",
+      "text": "O percentual da portaria não incide direto sobre o valor pago. A lei manda aplicar sobre o valor líquido da compra — o valor pago menos o próprio crédito — e a regulamentação resolveu isso com a fórmula: crédito = valor pago × percentual ÷ (1 + percentual). Num frete de R$ 10.000,00 contratado de carreteiro autônomo, o crédito total é de R$ 434,19 (R$ 428,79 de CBS + R$ 5,40 de IBS), e não os R$ 453,40 que a soma dos percentuais sugere. Numa compra de R$ 10.000,00 de leite cru (Grupo 1), o crédito de CBS é de R$ 226,74, não R$ 232,00. Quem precificar 2027 multiplicando o percentual direto vai superestimar o crédito em toda operação."
+    },
+    {
+      "type": "heading",
+      "text": "E o adiamento da cobrança para 1º de março muda os percentuais?"
+    },
+    {
+      "type": "paragraph",
+      "text": "As portarias dizem que os percentuais valem para aquisições com fato gerador entre 1º de janeiro e 31 de dezembro de 2027. Depois delas, o STF homologou o adiamento do início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março de 2027, com janeiro e fevereiro seguindo as regras de 2026 — decisão que continua valendo, como mostramos em [Dino pede destaque no STF, mas CBS e IBS seguem adiados para 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Até 22/12/2026, nenhuma norma publicada ajustou os percentuais das Portarias nº 16 e 17 por causa do adiamento. A leitura segura: os percentuais são os de 2027 e devem ser parametrizados desde já; o que o adiamento muda é quando a cobrança — e, portanto, o abatimento — começa de fato. Se Receita e CGIBS publicarem norma de ajuste, atualizaremos esta matéria."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Comprador de produção: classifique cada produto comprado pelo grupo da Portaria nº 17, conferindo o NCM do cadastro com o anexo da norma — e separe quem é produtor integrado, que tem percentual próprio.",
+        "Transportadora e embarcador: parametrize 4,48% de CBS e 0,054% de IBS para frete de autônomo pessoa física ou MEI, com a fórmula do valor líquido, e refaça a conta de custo do frete de 2027.",
+        "Confira o cadastro de fornecedores: quem é produtor não contribuinte, quem optou pelo regime regular (esse destaca tributo e não gera crédito presumido) e quem é carreteiro MEI.",
+        "Garanta documento e pagamento rastreável em toda compra e frete: sem nota identificando o fornecedor e sem pagamento efetivo comprovado, o crédito presumido não se sustenta."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Na operação, é o documento que carrega a informação: NF-e da compra, CT-e e MDF-e do transporte e CIOT da operação com autônomo. O EmitaGo emite NF-e, CT-e e MDF-e por R$ 60/CNPJ/mês, com CIOT a R$ 1,50 por emissão, sem fidelidade e suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos), a página de [CT-e](https://www.emitago.com.br/solucoes/cte) e a de [CIOT](https://www.emitago.com.br/solucoes/ciot)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O produtor rural recebe esse crédito?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O crédito presumido é de quem compra a produção ou contrata o frete no regime regular. Para o produtor e para o carreteiro, o efeito é indireto: o comprador não precisa fugir deles para ter crédito, o que protege o preço e a venda de quem não é contribuinte."
+    },
+    {
+      "type": "heading",
+      "text": "Se o produtor optar por ser contribuinte, muda alguma coisa?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muda tudo: produtor que opta pelo regime regular destaca CBS e IBS na nota, e o comprador toma o crédito normal do tributo destacado — não o presumido das portarias, que só vale para aquisição de não contribuinte."
+    },
+    {
+      "type": "heading",
+      "text": "O crédito do carreteiro pode virar dinheiro de volta?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O crédito presumido do transporte autônomo só compensa CBS e IBS devidos pelo contratante, sem ressarcimento. É abatimento na apuração, não reembolso."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "CGIBS — Portarias Conjuntas MF/CGIBS nº 16/2026 e nº 17/2026 (publicadas no DOU de 17/12/2026 e no site do CGIBS em 18/12/2026)",
+      "href": "https://www.cgibs.gov.br/portarias-conjuntas"
+    },
+    {
+      "type": "source",
+      "label": "ConJur — Crédito presumido de CBS e IBS rural tem percentuais definidos (18/12/2026)",
+      "href": "https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/"
+    }
+  ]
+},
+{
+  "slug": "lote-residual-restituicao-irpf-dezembro-2026-consulta-pagamento-30",
+  "category": "Imposto de Renda",
+  "title": "Lote residual do IR de dezembro: consulta liberada hoje para 141.594 contribuintes, pagamento em 30/12",
+  "seoTitle": "Lote residual IR dezembro 2026: consulta e pagamento 30/12 | EmitaGo",
+  "excerpt": "A Receita Federal liberou nesta terça-feira, 22/12, a consulta ao lote residual de restituição do IRPF de dezembro: são 141.594 restituições, somando R$ 498,5 milhões, com crédito bancário em 30 de dezembro. Entram declarações de 2026 entregues fora do prazo ou que saíram da malha fina, além de residuais de anos anteriores.",
+  "date": "22 Dec 2026",
+  "updatedAt": "22 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/lote-residual-ir-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Consulta ao lote residual de restituição do Imposto de Renda de dezembro de 2026, com pagamento em 30 de dezembro",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem caiu na malha fina, regularizou a pendência e ficou esperando a restituição do Imposto de Renda já pode conferir se o dinheiro sai ainda em 2026. A Receita Federal liberou, a partir das 9h desta terça-feira, 22 de dezembro, a consulta ao lote residual de restituição do IRPF referente a dezembro de 2026. O lote reúne 141.594 restituições, no total de R$ 498.500.863,31, e o crédito bancário será feito ao longo do dia 30 de dezembro — na conta ou na chave Pix do tipo CPF informada na declaração."
+    },
+    {
+      "type": "quote",
+      "text": "141.594 restituições, R$ 498,5 milhões, consulta liberada hoje (22/12) e pagamento em 30/12. Quem não estiver no lote deve tirar o extrato no e-CAC para ver o que falta."
+    },
+    {
+      "type": "heading",
+      "text": "Quem entra neste lote"
+    },
+    {
+      "type": "paragraph",
+      "text": "O lote residual de dezembro contempla restituições de declarações de 2026 transmitidas fora do prazo original e de declarações que tiveram pendências — a malha fina — devidamente solucionadas pelos contribuintes, além de restituições residuais de exercícios anteriores. Do total, R$ 332.272.588,50 vão para contribuintes com prioridade legal: 5.195 restituições de idosos acima de 80 anos, 24.690 de idosos entre 60 e 79 anos e 3.661 de pessoas com deficiência física, mental ou moléstia grave, além de contribuintes cuja maior fonte de renda é o magistério. Outros 90.968 contribuintes entram pela prioridade de quem usou a declaração pré-preenchida e/ou optou por receber via Pix. O restante é de contribuintes sem prioridade."
+    },
+    {
+      "type": "heading",
+      "text": "Como consultar — e o que fazer se o nome não estiver lá"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pelo site: acesse o portal da Receita Federal, clique em “Meu Imposto de Renda” e depois em “Consultar minha restituição”, informando CPF, data de nascimento e o ano da declaração.",
+        "Pelo aplicativo: a consulta também está no app da Receita Federal para tablets e smartphones, que mostra ainda a situação cadastral do CPF.",
+        "Não está no lote? Entre no Centro Virtual de Atendimento ao Contribuinte (e-CAC) e tire o extrato de processamento da declaração: é lá que aparece se ainda há pendência de malha, divergência de rendimentos ou documento faltando. Sem resolver a pendência, a restituição não entra nos próximos lotes residuais."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para contador e escritório, a terça-feira é dia de avisar a carteira: cliente que regularizou malha em novembro e dezembro pode estar neste lote, e quem não estiver precisa saber o motivo pelo extrato — não pela espera. Prestador de serviço pessoa física que emite recibo e declara carnê-leão entra na mesma regra: a restituição segue a declaração, não o tipo de renda."
+    },
+    {
+      "type": "heading",
+      "text": "Pagamento em 30/12: conta, Pix e reagendamento"
+    },
+    {
+      "type": "paragraph",
+      "text": "O pagamento é feito somente em conta de titularidade do próprio contribuinte ou na chave Pix do tipo CPF indicada na declaração. Se o crédito não cair — conta desativada ou dado bancário errado são os motivos clássicos —, o valor fica disponível para reagendamento no Banco do Brasil por até um ano após a primeira tentativa de crédito, pelo portal do banco ou pela central de atendimento, informando o valor exato da restituição e o número do recibo da declaração. Passado um ano sem resgate, o pedido passa a ser feito pelo Portal e-CAC, em Declarações e Demonstrativos, Meu Imposto de Renda, “Solicitar restituição não resgatada na rede bancária”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Um cuidado de fim de ano: lote de restituição é isca clássica de golpe. A Receita não pede pagamento, não manda link por mensagem para “liberar” restituição e não cobra taxa para creditar o valor. Consulta só nos canais oficiais — site gov.br/receitafederal, aplicativo da Receita e e-CAC — e nenhum dado bancário novo deve ser informado fora deles."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Consulte hoje se a sua restituição — ou a do seu cliente — entrou no lote de dezembro.",
+        "Se entrou, confira a conta ou a chave Pix CPF da declaração: é nela que o crédito cai em 30/12.",
+        "Se não entrou, tire o extrato no e-CAC e resolva a pendência apontada; declaração regularizada entra nos lotes residuais seguintes.",
+        "Se o crédito de 30/12 não cair, reagende pelo Banco do Brasil dentro do prazo de um ano — depois disso, só pelo e-CAC."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "E para quem presta serviço como pessoa física ou MEI e quer começar 2027 com a emissão organizada — nota para cliente pessoa física passa a ser obrigatória para o MEI em janeiro, como mostramos em [MEI terá que emitir nota para pessoa física em 2027](https://www.emitago.com.br/blog/mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada) — o EmitaGo emite NFS-e, NF-e e NFC-e por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a página de [NFS-e](https://www.emitago.com.br/solucoes/nfse)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Caí na malha fina e já corrigi. Por que não estou no lote?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O lote inclui declarações com pendências solucionadas até o fechamento do processamento. Se a correção foi recente ou ainda resta alguma divergência, a restituição fica para um lote residual seguinte. O extrato no e-CAC mostra a situação atual da declaração e o que, se for o caso, ainda falta resolver."
+    },
+    {
+      "type": "heading",
+      "text": "Posso receber em conta de outra pessoa?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O crédito é feito exclusivamente em conta ou chave Pix CPF de titularidade do contribuinte que entregou a declaração."
+    },
+    {
+      "type": "heading",
+      "text": "A consulta é gratuita?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. A consulta no site e no aplicativo da Receita Federal é gratuita, e nenhum pagamento é exigido para receber a restituição. Desconfie de qualquer cobrança para “liberar” o valor."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal (gov.br) — Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+    }
+  ]
+},
+{
   "slug": "credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026",
   "category": "Notas Fiscais",
   "title": "Crédito de CBS sobre o estoque: Simples híbrido tem direito a 9,25% — e o inventário de 31/12 é a prova",

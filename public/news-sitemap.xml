@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/credito-presumido-cbs-ibs-produtor-rural-transportador-autonomo-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:26:00-03:00</news:publication_date>
+      <news:title>Crédito presumido de CBS e IBS em 2027: produtor rural até 4,36% e carreteiro autônomo 4,48%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/lote-residual-restituicao-irpf-dezembro-2026-consulta-pagamento-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:26:00-03:00</news:publication_date>
+      <news:title>Lote residual do IR de dezembro: consulta liberada hoje para 141.594 contribuintes, pagamento em 30/12</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026</loc>
     <news:news>
       <news:publication>
@@ -141,28 +163,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T21:26:00-03:00</news:publication_date>
       <news:title>Cancelar nota fiscal ganha prazo nacional: NF-e 24h, NFC-e 30 min e NFS-e até o dia 5 — mas só em 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/desenrola-rural-ultimo-dia-20-dezembro-2026-divida-ativa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:26:00-03:00</news:publication_date>
-      <news:title>Desenrola Rural: hoje é o último dia para negociar dívida ativa da agricultura familiar, até as 19h</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/desenrola-mei-pgfn-ate-29-janeiro-2027-divida-ativa-20-mil</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:26:00-03:00</news:publication_date>
-      <news:title>Desenrola MEI da PGFN vai até 29 de janeiro de 2027: dívida ativa de até R$ 20 mil com desconto de até 70%</news:title>
     </news:news>
   </url>
 </urlset>
