@@ -2,6 +2,119 @@ import type { BlogPost } from "./blog-posts";
 
 export const nfceBlogPosts: BlogPost[] = [
   {
+    slug: "nfe-referenciando-nfce-rejeicao-679",
+    category: "Notas Fiscais",
+    title: "NF-e referenciando NFC-e: rejeição 679 desde 14/12",
+    seoTitle: "NF-e referenciando NFC-e: rejeição 679 | EmitaGo",
+    excerpt:
+      "Desde 14/12/2026 a SEFAZ rejeita a NF-e de venda que referencia a NFC-e (rejeições 679 e 375). Veja o que fazer quando o cliente pede nota no CNPJ depois do cupom e como não travar o caixa.",
+    date: "22 Dec 2026",
+    updatedAt: "22 Dec 2026",
+    readMin: 7,
+    image: "/images/blog/ibs-cbs-nfce-varejo.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre NFC-e no varejo e NF-e pedida no caixa",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "O cliente comprou, o cupom saiu e só depois ele lembrou: “preciso da nota no CNPJ da empresa”. Durante anos, muita loja resolvia emitindo uma NF-e de saída referenciando a chave da NFC-e — em vários estados, com o CFOP 5.929 ou 6.929, o lançamento relativo a cupom fiscal. Esse caminho fechou. Desde 14 de dezembro de 2026, a SEFAZ rejeita a NF-e de venda que faz referência a uma NFC-e: na tela aparece a rejeição 679 (chave de acesso referenciada com modelo inválido) e, no CFOP 5.929/6.929, a rejeição 375. A decisão entre NFC-e e NF-e agora precisa acontecer antes de fechar a venda. Este guia explica a regra, as exceções que continuam valendo e o roteiro de caixa para atender o cliente sem documentar a mesma venda duas vezes.",
+      },
+      { type: "quote", text: "Uma venda, um documento: desde 14/12/2026, quem precisa de NF-e no CNPJ tem de receber a NF-e no ato da venda — depois que a NFC-e saiu, não há conversão." },
+      { type: "heading", text: "O que mudou em 14 de dezembro de 2026" },
+      {
+        type: "paragraph",
+        text: "A vedação foi criada pelo Ajuste SINIEF nº 32/2025, do CONFAZ, que incluiu na norma da NF-e (Ajuste SINIEF nº 7/2005) a proibição de emitir NF-e de saída fazendo referência a uma NFC-e, excetuada a NF-e complementar. O início dos efeitos foi adiado algumas vezes ao longo de 2026; a data que vale é a fixada pelo Ajuste SINIEF nº 29/2026: 14 de dezembro de 2026. Quem aplica a regra na autorização é a Nota Técnica 2026.002, versão 1.11, publicada no Portal da Nota Fiscal Eletrônica, que levou três regras de validação para produção nessa data. Como é regra nacional de validação, vale em todos os estados: trocar de sistema ou tentar de novo não destrava — nota rejeitada não existe, não foi autorizada e não deve ser tratada como nota emitida.",
+      },
+      {
+        type: "list",
+        items: [
+          "Rejeição 679 — regra BA02-35: NF-e de saída (tpNF = 1), fora das finalidades complementar e devolução, que referencia na chave (refNFe) uma NFC-e modelo 65, um CF-e modelo 59 (cupom do SAT) ou uma NF-e com DANFE Simplificado Tipo 2 (tpImp = 6).",
+          "Rejeição 679 — regra VC02-40: a mesma vedação quando a referência vai dentro do item, no grupo de documentos referenciados; ficam fora, além de complementar e devolução, as notas de débito dos tipos 03 e 04.",
+          "Rejeição 375 — regra I08-180: NF-e com CFOP 5.929 ou 6.929 que referencia uma NFC-e. Era exatamente o procedimento antigo de “transformar o cupom em nota” — e nessa regra não há exceção por finalidade.",
+        ],
+      },
+      { type: "heading", text: "O que continua permitido: complementar e devolução" },
+      {
+        type: "paragraph",
+        text: "A vedação mira a NF-e de venda que tenta substituir ou consolidar o cupom. Duas finalidades continuam podendo referenciar a NFC-e: a NF-e complementar, para acertar valor ou imposto de um documento já emitido, e a NF-e de devolução, quando a mercadoria vendida com NFC-e volta para a loja e é preciso registrar a entrada ou o retorno. Repare no limite: complementar não é um atalho para trocar o destinatário do cupom pelo CNPJ do cliente, e devolução exige a mercadoria de volta — usar essas finalidades para “converter” a venda é documentar errado e o problema aparece na escrituração. Na dúvida sobre o enquadramento, confirme com a contabilidade antes de emitir.",
+      },
+      { type: "heading", text: "Cliente pediu nota no CNPJ: roteiro de caixa" },
+      {
+        type: "list",
+        items: [
+          "Antes de registrar a venda, pergunte: “a nota vai no CPF ou no CNPJ da empresa?”. É a pergunta que evita quase todo o problema — treine a equipe e, se ajudar, deixe o lembrete ao lado do PDV.",
+          "Se for CNPJ e o cliente precisa da nota para a empresa (despesa, crédito, reembolso): emita direto a NF-e modelo 55, com os dados cadastrais completos do destinatário, e não emita NFC-e para a mesma venda. Para não travar o balcão, a NF-e pode sair com o DANFE Simplificado Tipo 2, impressão enxuta parecida com a do cupom, pensada para a venda presencial — veja o guia do [DANFE simplificado: o que é e quando usar](https://www.emitago.com.br/blog/danfe-simplificado-o-que-e-quando-usar).",
+          "Se for consumidor final sem exigência de NF-e: siga com a NFC-e normalmente, com CPF quando o cliente pedir ou quando a regra da operação exigir a identificação.",
+          "Cliente recorrente de empresa: deixe o cadastro pronto (CNPJ, inscrição estadual, endereço) para a NF-e sair em segundos na próxima compra, sem fila esperando digitação.",
+        ],
+      },
+      { type: "heading", text: "E se a NFC-e já saiu?" },
+      {
+        type: "paragraph",
+        text: "Depende do relógio. Se a NFC-e foi autorizada há poucos minutos e a mercadoria ainda não saiu da loja, o caminho é cancelar a NFC-e dentro do prazo — em regra, até 30 minutos da autorização, conforme a cláusula décima quinta do Ajuste SINIEF 19/2016, e a sua UF pode ter prazo menor — e emitir a NF-e da operação. O passo a passo está no guia [como cancelar NFC-e: prazo de 30 minutos](https://www.emitago.com.br/blog/como-cancelar-nfce-prazo-30-minutos). Passado o prazo, ou com a mercadoria já fora da loja, não há conversão: a NFC-e é o documento daquela venda, e emitir uma NF-e por cima, sem referência ou com referência, documenta a mesma operação duas vezes. Nesse caso, entregue ao cliente a cópia do cupom (DANFE NFC-e e XML, se ele precisar) e combine com a contabilidade qualquer regularização excepcional — nunca emita a segunda nota por conta própria para “resolver” no balcão.",
+      },
+      {
+        type: "paragraph",
+        text: "Um esclarecimento que evita confusão: informar o CNPJ do comprador na própria NFC-e continua permitido. A proibição que chegou a ser prevista para 2026 foi revogada pelo Ajuste SINIEF nº 12/2026, em abril, antes de entrar em vigor. O que a regra nova veda é outra coisa: emitir uma segunda nota, a NF-e de saída, referenciando o cupom já emitido. Se o cliente aceita a NFC-e identificada com o CNPJ, a venda segue no caixa sem troca de documento; se ele precisa da NF-e modelo 55, ela tem de nascer no lugar da NFC-e, não depois dela.",
+      },
+      { type: "heading", text: "Revise o sistema e as rotinas da loja" },
+      {
+        type: "list",
+        items: [
+          "Desative rotinas de “nota sobre cupom”, consolidação de cupons no fim do dia ou do mês e qualquer botão que gere NF-e referenciando NFC-e: desde 14/12 elas só produzem rejeição 679 ou 375.",
+          "Confira se o emissor está atualizado para a NT 2026.002 v1.11 e se ele avisa a rejeição na hora, com o motivo — rejeição escondida vira venda sem nota descoberta no fechamento do mês.",
+          "Se a loja vende para empresa com frequência, deixe a NF-e (inclusive com DANFE Simplificado Tipo 2) a um clique no mesmo PDV da NFC-e, para a troca de documento não depender de outro computador ou de outra pessoa.",
+          "Oriente quem compra para a empresa: peça a NF-e na hora da compra. Depois que o cupom sai e o prazo de cancelamento passa, nem a loja nem o sistema conseguem “trocar” o documento.",
+          "Guarde o texto da rejeição quando ela aparecer e mostre à contabilidade ou ao suporte do emissor: o código (679 ou 375) já diz que o problema é a referência ao cupom, não cadastro nem certificado.",
+        ],
+      },
+      { type: "heading", text: "Perguntas frequentes sobre NF-e referenciando NFC-e" },
+      { type: "heading", text: "Posso emitir NF-e referenciando a NFC-e depois da venda?" },
+      {
+        type: "paragraph",
+        text: "Não. Desde 14/12/2026 a SEFAZ rejeita a NF-e de saída que referencia NFC-e, CF-e do SAT ou NF-e com DANFE Simplificado Tipo 2 (rejeição 679; com CFOP 5.929/6.929, rejeição 375). As exceções são a NF-e complementar e a de devolução, que não servem para trocar o documento da venda.",
+      },
+      { type: "heading", text: "O cliente pediu nota no CNPJ e o cupom já saiu. E agora?" },
+      {
+        type: "paragraph",
+        text: "Se ainda estiver dentro do prazo de cancelamento da NFC-e (em regra 30 minutos da autorização) e a mercadoria não saiu, cancele a NFC-e e emita a NF-e. Fora disso, a NFC-e continua sendo a nota da operação: entregue a cópia do cupom e não emita uma segunda nota sem orientação da contabilidade.",
+      },
+      { type: "heading", text: "Posso colocar o CNPJ do cliente na NFC-e?" },
+      {
+        type: "paragraph",
+        text: "Pode. A proibição de NFC-e para destinatário com CNPJ foi revogada pelo Ajuste SINIEF nº 12/2026 antes de valer. O que não pode é emitir depois uma NF-e de saída referenciando essa NFC-e.",
+      },
+      { type: "heading", text: "A rejeição 679 é erro do meu sistema?" },
+      {
+        type: "paragraph",
+        text: "Não é defeito: é a regra de validação BA02-35 (e VC02-40, na referência por item) da NT 2026.002 v1.11 barrando a referência a documento de varejo. Corrigir é mudar o processo — emitir a NF-e direto na venda — e não insistir na transmissão.",
+      },
+      { type: "heading", text: "NFC-e e NF-e no mesmo caixa, sem travar a fila" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NFC-e do varejo e a NF-e para o cliente empresa saem do mesmo lugar — computador, celular ou maquininha Smart POS — para a decisão do caixa ser só escolher o documento certo antes de fechar a venda, com o cancelamento da NFC-e dentro do prazo feito na própria nota quando o cliente troca de ideia. O mesmo sistema emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h — a gente cadastra sua empresa e você só emite. Conheça a [solução de NFC-e](https://www.emitago.com.br/solucoes/nfce) e a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20NFC-e%20e%20NF-e%20no%20mesmo%20caixa%20com%20o%20EmitaGo.) para não travar a fila quando o cliente pedir nota no CNPJ.",
+      },
+      { type: "heading", text: "Fontes para conferir" },
+      {
+        type: "source",
+        label: "Portal da Nota Fiscal Eletrônica (SVRS) — NT 2026.002: vedação à NF-e de saída que referencia NFC-e ou CF-e, exceto complementar",
+        href: "https://dfe-portal.svrs.rs.gov.br/Nfe/Busca?palavraschave=2026",
+      },
+      {
+        type: "source",
+        label: "Diário Oficial da União — Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 8/2026: NT 2026.002 versão 1.11 aprovada",
+        href: "https://www.in.gov.br/web/dou/-/ato-tecnico-conjunto-rfb/sufis/cgibs/diretoria-executiva-n-8-de-29-de-setembro-de-2026-736014957",
+      },
+      {
+        type: "source",
+        label: "NT 2026.002 v1.11: regras I08-180, BA02-35 e VC02-40 em produção em 14/12/2026 (rejeições 375 e 679)",
+        href: "https://migrate.info/blog/brasil/nt-2026-002-v1-11-regras-14-dezembro",
+      },
+    ],
+  },
+  {
     slug: "como-cancelar-nfce-prazo-30-minutos",
     category: "Notas Fiscais",
     title: "Como cancelar NFC-e: prazo de 30 minutos",
