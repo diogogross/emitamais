@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BoasVindasRouteImport } from './routes/boas-vindas'
 import { Route as CertificadoDigitalRouteImport } from './routes/certificado-digital'
 import { Route as EmissorNotaFiscalEmChar123cidadeChar125RouteImport } from './routes/emissor-nota-fiscal-em-{$cidade}'
 import { Route as ParaContadoresRouteImport } from './routes/para-contadores'
@@ -48,6 +49,11 @@ import { Route as BlogComunidadeIdRouteImport } from './routes/blog.comunidade.$
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BoasVindasRoute = BoasVindasRouteImport.update({
+  id: '/boas-vindas',
+  path: '/boas-vindas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CertificadoDigitalRoute = CertificadoDigitalRouteImport.update({
@@ -234,6 +240,7 @@ const BlogComunidadeIdRoute = BlogComunidadeIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/boas-vindas': typeof BoasVindasRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
   '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
@@ -271,6 +278,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/boas-vindas': typeof BoasVindasRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
   '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
@@ -309,6 +317,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/boas-vindas': typeof BoasVindasRoute
   '/certificado-digital': typeof CertificadoDigitalRoute
   '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
@@ -348,6 +357,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/boas-vindas'
     | '/certificado-digital'
     | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
@@ -385,6 +395,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/boas-vindas'
     | '/certificado-digital'
     | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
@@ -422,6 +433,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/boas-vindas'
     | '/certificado-digital'
     | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
@@ -460,6 +472,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BoasVindasRoute: typeof BoasVindasRoute
   CertificadoDigitalRoute: typeof CertificadoDigitalRoute
   EmissorNotaFiscalEmChar123cidadeChar125Route: typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   ParaContadoresRoute: typeof ParaContadoresRoute
@@ -503,6 +516,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/boas-vindas': {
+      id: '/boas-vindas'
+      path: '/boas-vindas'
+      fullPath: '/boas-vindas'
+      preLoaderRoute: typeof BoasVindasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/certificado-digital': {
@@ -748,6 +768,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BoasVindasRoute: BoasVindasRoute,
   CertificadoDigitalRoute: CertificadoDigitalRoute,
   EmissorNotaFiscalEmChar123cidadeChar125Route:
     EmissorNotaFiscalEmChar123cidadeChar125Route,
