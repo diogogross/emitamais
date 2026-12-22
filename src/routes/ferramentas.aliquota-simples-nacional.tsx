@@ -29,7 +29,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/aliquota-simples-nacional";
 const PAGE_TITLE = "Alíquota efetiva do Simples Nacional: calculadora | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Calcule grátis a alíquota efetiva e o DAS do Simples Nacional pelos Anexos I a V: informe o RBT12 e o faturamento do mês e veja a faixa, a alíquota nominal e a parcela a deduzir.";
+  "Calcule a alíquota efetiva e o DAS do Simples Nacional nos Anexos I a V usando o RBT12 e o faturamento do mês.";
 
 const FAQ = [
   {
