@@ -16,7 +16,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/planos";
 const PAGE_TITLE = "Planos e Preços do EmitaGo a partir de R$ 60/CNPJ | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Planos do EmitaGo: R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 por CNPJ/mês acima de 5. Pré-pago, sem fidelidade, sem taxa de implementação e emissão ilimitada no mês pago.";
+  "Planos EmitaGo: R$ 60 por CNPJ/mês até 5 CNPJs e R$ 40 acima de 5. Pré-pago, sem fidelidade e emissão ilimitada no mês pago.";
 
 const PLAN_PERKS = [
   "Documentos fiscais: NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e, além de recursos relacionados ao CIOT",
