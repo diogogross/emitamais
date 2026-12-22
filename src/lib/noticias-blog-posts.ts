@@ -4,6 +4,116 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "produtor-rural-sc-nova-senha-sat-nfp-e-dezembro-2026",
+  "category": "Agro",
+  "title": "Produtor rural de SC: nova senha do SAT já é exigida para emitir NFP-e — veja como atualizar sem travar a venda",
+  "seoTitle": "Produtor rural SC: nova senha SAT para NFP-e | EmitaGo",
+  "excerpt": "Desde 18 de dezembro, a SEF de Santa Catarina exige nova senha de acesso ao SAT para o produtor rural emitir a Nota Fiscal de Produtor Eletrônica (NFP-e). A Faesc pediu a suspensão temporária da exigência em 21/12, mas, enquanto não há resposta, quem deixar para atualizar na hora da venda pode ficar sem nota. Veja as 3 formas de trocar a senha.",
+  "date": "22 Dec 2026",
+  "updatedAt": "22 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/produtor-rural-sc-nova-senha-sat-nfp-e.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Produtor rural de Santa Catarina atualizando a senha do SAT para emitir NFP-e",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem produz e vende em Santa Catarina pode travar na hora de emitir a nota nesta semana: desde 18 de dezembro de 2026, a Secretaria de Estado da Fazenda (SEF/SC) passou a exigir o cadastramento de uma nova senha de acesso ao Sistema de Administração Tributária (SAT), que é a porta de entrada para emitir a Nota Fiscal de Produtor Eletrônica (NFP-e). A medida é de segurança, mas pegou muita gente de surpresa: em 21 de dezembro, a Federação da Agricultura e Pecuária de Santa Catarina (Faesc) enviou ofício ao secretário da Fazenda pedindo a suspensão temporária da exigência, alertando para prejuízos operacionais, logísticos e financeiros na cadeia produtiva. Até a publicação desta matéria, não havia resposta da SEF — ou seja, a exigência continua valendo e o produtor não deve contar com a suspensão."
+    },
+    {
+      "type": "quote",
+      "text": "Nova senha do SAT em SC: vale desde 18/12 para emitir NFP-e. A Faesc pediu suspensão em 21/12, mas sem resposta a exigência segue — atualize antes da próxima venda."
+    },
+    {
+      "type": "heading",
+      "text": "Como atualizar a senha: as 3 formas"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pelo e-mail cadastrado: na tela de login do SAT, clique em “Esqueci minha senha” (abaixo do botão “Entrar”) e siga as instruções do link enviado ao e-mail vinculado à inscrição estadual.",
+        "Pelo Gov.br ou certificado digital: quem não lembra o e-mail cadastrado, ou não tem mais acesso a ele, faz a habilitação para emissão da NFP-e no site da SEF/SC, identificando-se com o CPF do produtor rural por conta Gov.br (prata ou ouro) ou certificado digital, aceita o termo de compromisso e define a nova senha pelo link recebido por e-mail.",
+        "Pela Unidade Conveniada: o município também pode iniciar o processo pela ferramenta “Ativação de Usuário Produtor Rural” — caminho para quem prefere resolver presencialmente ou está sem acesso digital."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Por que não deixar para a hora da venda"
+    },
+    {
+      "type": "paragraph",
+      "text": "O risco apontado pela Faesc é simples: boa parte dos produtores só vai descobrir a exigência no momento de emitir a nota — com a carga pronta, o comprador esperando e, em operação interestadual, a NFP-e sendo obrigatória com identificação do veículo transportador. Sem a nova senha, não há emissão pelo SAT, e venda sem nota é problema fiscal para quem vende e para quem compra. A atualização é gratuita e leva poucos minutos quando o e-mail cadastrado está acessível; o gargalo é justamente quem perdeu esse e-mail, que cai no caminho do Gov.br/certificado ou da Unidade Conveniada. Quem emite com frequência — ou vende para cooperativa, mercado e agroindústria — deve testar o acesso ao SAT agora, e não no dia do embarque. Dúvidas podem ser abertas no canal de atendimento da SEF/SC."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Entre no SAT hoje e confirme se a senha atual ainda funciona; se o sistema pedir a nova, faça a troca pelo “Esqueci minha senha” usando o e-mail da inscrição estadual.",
+        "Não tem mais o e-mail cadastrado? Faça a habilitação da NFP-e com Gov.br ou certificado digital no site da SEF/SC — ou procure a Unidade Conveniada do município.",
+        "Guarde a nova senha em lugar seguro e avise quem emite nota na propriedade (família, funcionário ou contador) para ninguém ficar travado na próxima venda.",
+        "Acompanhe a resposta da SEF ao pedido da Faesc: se a suspensão temporária sair, atualizaremos esta matéria — até lá, vale a exigência.",
+        "Para o contexto nacional da nota do produtor na reforma tributária, leia [nota fiscal do produtor rural: transição até 2027 e dispensas até 2028](https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Produtor e empresa que emitem NF-e, NFC-e, CT-e e MDF-e no dia a dia podem centralizar a emissão no EmitaGo por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A nova senha do SAT já está valendo em Santa Catarina?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. Segundo a Faesc, a SEF/SC passou a exigir o cadastramento da nova senha desde 18 de dezembro de 2026, como medida de segurança do SAT, sistema usado para emitir a NFP-e."
+    },
+    {
+      "type": "heading",
+      "text": "A exigência foi suspensa depois do pedido da Faesc?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não até a publicação desta matéria. A Faesc pediu a suspensão temporária em ofício de 21/12/2026; enquanto a SEF não responder, a exigência continua valendo e o produtor deve atualizar a senha."
+    },
+    {
+      "type": "heading",
+      "text": "Perdi o e-mail cadastrado. Como recupero o acesso?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Faça a habilitação para emissão da NFP-e no site da SEF/SC com conta Gov.br (prata ou ouro) ou certificado digital, ou procure a Unidade Conveniada do município para iniciar a ativação do usuário produtor rural."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Faesc — Faesc solicita adiamento de medida que pode comprometer a emissão de notas fiscais rurais (21/12/2026)",
+      "href": "https://sistemafaesc.com.br/faesc/noticias/faesc-solicita-adiamento-de-medida-que-pode-comprometer-a-emissao-de-notas-fiscais-rurais"
+    },
+    {
+      "type": "source",
+      "label": "SEF/SC — Habilitar-se para emissão de NFP-e (serviço oficial)",
+      "href": "https://www.sef.sc.gov.br/servicos/habilitar-se-para-emissao-de-nfp-e"
+    },
+    {
+      "type": "source",
+      "label": "SEF/SC — Emitir NFP-e, Nota Fiscal de Produtor Eletrônica (serviço oficial)",
+      "href": "https://www.sef.sc.gov.br/servicos/emitir-nfp-e-nota-fiscal-de-produtor-eletronica"
+    }
+  ]
+},
+{
   "slug": "licenca-paternidade-10-dias-2027-empresa-salario-paternidade",
   "category": "Empresas",
   "title": "Licença-paternidade passa a 10 dias em 1º de janeiro de 2027: o que a empresa precisa mudar na folha",
@@ -2027,12 +2137,12 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria",
     category: "Notas Fiscais",
-    title: "STF homologa adiamento: CBS, IBS e Imposto Seletivo só começam em 1º de março de 2027",
-    seoTitle: "CBS e IBS adiados para 1º de março de 2027: STF homologa | EmitaGo",
+    title: "Dino pede destaque no STF, mas CBS e IBS seguem adiados para 1º de março de 2027",
+    seoTitle: "CBS e IBS em março de 2027: Dino pede destaque | EmitaGo",
     excerpt:
-      "O ministro Dias Toffoli homologou nesta segunda, 21/12, o acordo que adia a cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo para 1º de março de 2027. A decisão já vale para todos e ainda passa por referendo do Plenário em sessão virtual extraordinária. Em janeiro e fevereiro, seguem as regras de 2026.",
+      "O ministro Flávio Dino pediu destaque e interrompeu o referendo no plenário virtual, mas a homologação de Toffoli continua valendo: CBS, novas alíquotas do IBS e Imposto Seletivo só começam em 1º de março de 2027. O julgamento vai ao plenário físico, ainda sem data. Em janeiro e fevereiro, seguem as regras de 2026.",
     date: "19 Dec 2026",
-    updatedAt: "21 Dec 2026",
+    updatedAt: "22 Dec 2026",
     readMin: 6,
     image: "/images/blog/checklist-reforma-2027.svg",
     imageWidth: 1200,
@@ -2042,7 +2152,15 @@ export const noticiasBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "Atualização de segunda-feira, 21 de dezembro de 2026: o adiamento saiu do papel. O ministro Dias Toffoli, relator das ADIs 8.053 e 8.071, homologou o acordo firmado entre a União, o Comitê Gestor do IBS (CGIBS) e confederações empresariais e adiou de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva da CBS, a aplicação das novas alíquotas do IBS e a implementação do Imposto Seletivo. A decisão tem eficácia imediata e vale para todos os contribuintes, mas ainda será submetida a referendo do Plenário do STF em sessão virtual extraordinária marcada para começar às 18h desta segunda (21) e terminar às 18h de terça (22). Toffoli deixou um recado claro: 1º de março é marco excepcional, único e improrrogável — não haverá novo adiamento. A homologação foi parcial: ele excluiu a cláusula 7.2 do acordo e ressaltou que homologar não significa reconhecer a inconstitucionalidade das normas da reforma; o mérito das ações segue pendente.",
+        text: "Atualização da madrugada de terça-feira, 22 de dezembro de 2026: o ministro Flávio Dino pediu destaque e interrompeu a votação do referendo no plenário virtual. Com o destaque, o julgamento sai do virtual e vai para o plenário físico, em data ainda a ser definida pelo presidente do STF, ministro Edson Fachin — e os votos já dados no virtual (Toffoli, Luiz Fux e André Mendonça, todos acompanhando o adiamento) são desconsiderados, porque o julgamento recomeça. O ponto que importa para a empresa não mudou: a decisão homologada por Toffoli, que adia a cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo para 1º de março de 2027, continua valendo, com eficácia imediata. Ou seja, janeiro e fevereiro de 2027 seguem com as regras de 2026 e março segue sendo a data de virada — o que ficou pendente é só a confirmação do Plenário, agora presencial e sem data marcada (o ano judiciário começa em 1º de fevereiro).",
+      },
+      {
+        type: "quote",
+        text: "Destaque do Dino não cancela o adiamento: CBS e IBS continuam para 1º de março de 2027. O que muda é só onde e quando o Plenário confirma.",
+      },
+      {
+        type: "paragraph",
+        text: "Atualização de segunda-feira, 21 de dezembro de 2026: o adiamento saiu do papel. O ministro Dias Toffoli, relator das ADIs 8.053 e 8.071, homologou o acordo firmado entre a União, o Comitê Gestor do IBS (CGIBS) e confederações empresariais e adiou de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva da CBS, a aplicação das novas alíquotas do IBS e a implementação do Imposto Seletivo. A decisão tem eficácia imediata e vale para todos os contribuintes, e seria submetida a referendo do Plenário do STF em sessão virtual extraordinária de 21 a 22/12 — referendo que o ministro Flávio Dino interrompeu com pedido de destaque, levando o julgamento ao plenário físico, ainda sem data, sem suspender a homologação. Toffoli deixou um recado claro: 1º de março é marco excepcional, único e improrrogável — não haverá novo adiamento. A homologação foi parcial: ele excluiu a cláusula 7.2 do acordo e ressaltou que homologar não significa reconhecer a inconstitucionalidade das normas da reforma; o mérito das ações segue pendente.",
       },
       {
         type: "heading",
@@ -2065,10 +2183,10 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "list",
         items: [
-          "A homologação já produz efeitos, mas o referendo do Plenário acontece entre 21 e 22/12: acompanhe o resultado antes de refazer qualquer planejamento — e não pare a adaptação, porque março é improrrogável.",
+          "A homologação já produz efeitos e continua valendo mesmo com o destaque do Dino: o referendo saiu do plenário virtual e vai ao plenário físico, sem data definida. Não refaça o planejamento por causa disso — e não pare a adaptação, porque março é improrrogável.",
           "Os prazos do Simples Nacional não foram adiados pelo anúncio: quem optou pelo regime regular de IBS e CBS para o primeiro semestre de 2027 e quer cancelar tem até domingo, 20 de dezembro de 2026 — veja [IBS e CBS no Simples: consultar opção 2027](https://www.emitago.com.br/blog/simples-ibs-cbs-consultar-opcao-cancelamento-2027).",
           "Use os dois meses, se vierem, para testar emissão com campos de IBS e CBS, revisar cadastros e conferir o calendário de pagamento em [pagamento da CBS e do IBS em 2027](https://www.emitago.com.br/blog/pagamento-cbs-ibs-2027-novo-prazo-saldo-estimado).",
-          "Use janeiro e fevereiro para testar emissão com campos de IBS e CBS e fechar cadastros: quem deixar para março entra cobrando sem rede de proteção. Esta matéria será atualizada com o resultado do referendo do Plenário.",
+          "Use janeiro e fevereiro para testar emissão com campos de IBS e CBS e fechar cadastros: quem deixar para março entra cobrando sem rede de proteção. Esta matéria será atualizada quando o plenário físico julgar o referendo.",
         ],
       },
       {
@@ -2136,7 +2254,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Sim, com uma etapa final. Em 18/12 o STF manteve janeiro por 7 votos a 3; em 19/12, Fazenda, AGU e Comitê Gestor do IBS propuseram o acordo; em 21/12, o relator Dias Toffoli homologou o adiamento para 1º de março de 2027, com eficácia imediata. Falta o referendo do Plenário, em sessão virtual extraordinária de 21 a 22/12. Em janeiro e fevereiro valem as regras de 2026.",
+        text: "Sim, com uma etapa final. Em 18/12 o STF manteve janeiro por 7 votos a 3; em 19/12, Fazenda, AGU e Comitê Gestor do IBS propuseram o acordo; em 21/12, o relator Dias Toffoli homologou o adiamento para 1º de março de 2027, com eficácia imediata. O referendo começou no plenário virtual em 21/12 (Toffoli, Fux e Mendonça acompanhando), mas o ministro Flávio Dino pediu destaque e o julgamento vai ao plenário físico, ainda sem data — sem suspender a homologação, que continua valendo. Em janeiro e fevereiro valem as regras de 2026.",
       },
       {
         type: "heading",
@@ -2157,6 +2275,11 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "heading",
         text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "UOL Economia — Dino pede destaque em análise sobre reforma tributária; início segue adiado (21/12/2026)",
+        href: "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm",
       },
       {
         type: "source",

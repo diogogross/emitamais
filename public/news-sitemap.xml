@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/produtor-rural-sc-nova-senha-sat-nfp-e-dezembro-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:26:00-03:00</news:publication_date>
+      <news:title>Produtor rural de SC: nova senha do SAT já é exigida para emitir NFP-e — veja como atualizar sem travar a venda</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:26:00-03:00</news:publication_date>
+      <news:title>Dino pede destaque no STF, mas CBS e IBS seguem adiados para 1º de março de 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/esocial-nova-jornada-42-horas-s-2206-prazo-15-janeiro-2027</loc>
     <news:news>
       <news:publication>
@@ -31,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T15:26:00-03:00</news:publication_date>
       <news:title>MEI terá que emitir nota para pessoa física em 2027: veja as 3 formas de cumprir sem nota por venda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:26:00-03:00</news:publication_date>
-      <news:title>STF homologa adiamento: CBS, IBS e Imposto Seletivo só começam em 1º de março de 2027</news:title>
     </news:news>
   </url>
   <url>
