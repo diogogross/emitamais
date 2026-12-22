@@ -4,6 +4,250 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026",
+  "category": "Notas Fiscais",
+  "title": "Crédito de CBS sobre o estoque: Simples híbrido tem direito a 9,25% — e o inventário de 31/12 é a prova",
+  "seoTitle": "Crédito presumido CBS estoque Simples híbrido 9,25% | EmitaGo",
+  "excerpt": "A Receita confirmou no ADI RFB nº 10/2026 que a empresa do Simples que apura a CBS pelo regime regular (híbrido) tem direito ao crédito presumido de 9,25% sobre o estoque da virada. O inventário de 31 de dezembro é a prova do direito — e o adiamento da CBS para março não mudou essa data no papel.",
+  "date": "22 Dec 2026",
+  "updatedAt": "22 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/credito-presumido-cbs-estoque-simples-hibrido.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Inventário de estoque em 31 de dezembro gerando crédito presumido de CBS de 9,25% para empresa do Simples híbrido",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Empresa do Simples Nacional que escolheu apurar a CBS pelo regime regular — o chamado Simples híbrido, com CBS fora do DAS — não perde o crédito sobre o estoque parado na virada do ano. Foi o que a Receita Federal declarou no Ato Declaratório Interpretativo (ADI) RFB nº 10, de 15 de dezembro de 2026, publicado no Diário Oficial da União em 16/12: o optante do Simples que exerce a opção pela apuração e pelo recolhimento da CBS pelo regime regular tem direito ao crédito presumido previsto no art. 381 da Lei Complementar nº 214/2025, observados os requisitos dos arts. 605 a 613 do Decreto nº 12.955/2026. Na prática, é dinheiro que volta como abatimento da CBS de 2027 — desde que a empresa consiga provar, item por item, o que tinha em estoque em 31 de dezembro de 2026."
+    },
+    {
+      "type": "quote",
+      "text": "9,25% sobre o estoque comprado no Brasil, apropriado até 30/06/2027 e usado em 12 parcelas mensais só contra a CBS. Sem inventário de 31/12, não há prova — e sem prova, não há crédito."
+    },
+    {
+      "type": "heading",
+      "text": "Quem tem direito (e quem não tem)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tem direito: a micro ou pequena empresa do Simples Nacional que optou por apurar e recolher a CBS pelo regime regular no primeiro semestre de 2027 (o híbrido), além das demais empresas já sujeitas ao regime regular da CBS nos casos previstos na lei.",
+        "Não tem direito por este ato: quem continuou recolhendo a CBS dentro do DAS, no Simples puro. O ADI trata só da CBS — ele não cria regra equivalente para o IBS.",
+        "O MEI não entra nessa conta: ele segue no Simei, com DAS de valor fixo, sem opção pelo regime regular."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quanto vale e como se usa"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bens comprados no Brasil: crédito de 9,25% sobre o valor do estoque elegível existente na virada de 2026 para 2027 (é a soma das alíquotas não cumulativas de PIS, 1,65%, e Cofins, 7,6%).",
+        "Bens importados: o valor de PIS-Importação e Cofins-Importação efetivamente pago na importação, sem o adicional de alíquota.",
+        "Prazo: o crédito precisa ser apurado e apropriado até o último dia de junho de 2027. Depois disso, o direito se perde.",
+        "Uso: em 12 parcelas mensais iguais e sucessivas, a partir do período seguinte ao da apropriação, exclusivamente para compensar a CBS — não paga outro tributo e não vira ressarcimento em dinheiro.",
+        "Exemplo simples: estoque elegível de R$ 100 mil comprado no país gera R$ 9.250 de crédito, ou seja, cerca de R$ 771 por mês abatendo a CBS durante 12 meses."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que entra no estoque elegível"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não é qualquer coisa guardada no depósito. A lei fala de bens materiais novos, adquiridos de pessoa jurídica no Brasil ou importados, destinados à revenda, à produção de bens para venda ou à prestação de serviços a terceiros, nas situações em que não houve aproveitamento de crédito de PIS e Cofins na compra (regime cumulativo, substituição tributária, incidência monofásica ou restrição parcial de crédito). Ficam de fora, entre outros, bens de uso e consumo pessoal, máquinas e equipamentos do ativo imobilizado e itens comprados com alíquota zero, isenção ou suspensão de PIS/Cofins. A classificação item a item é trabalho do contador, com a nota fiscal de cada compra guardada: a regulamentação exige memória de cálculo individualizada por item e documentação comprobatória arquivada por pelo menos cinco anos."
+    },
+    {
+      "type": "heading",
+      "text": "E o adiamento da CBS para 1º de março muda a data do estoque?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Essa é a dúvida que ficou depois de o STF homologar, em 21/12, o adiamento do início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março de 2027 — decisão que segue valendo mesmo com o pedido de destaque do ministro Flávio Dino, como mostramos na matéria [Dino pede destaque no STF, mas CBS e IBS seguem adiados para 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). O texto da lei continua falando em estoque existente em 1º de janeiro de 2027, com inventário em 31 de dezembro de 2026, e o acordo homologado não tratou dessa data. Receita e Comitê Gestor do IBS ainda devem publicar normas de ajuste do calendário. Até lá, a conduta segura é uma só: fazer o inventário completo em 31/12/2026 e guardar as notas — se a data de referência mudar para a virada de fevereiro, quem tiver o inventário de dezembro documentado não perde nada; quem não tiver, não consegue reconstruir a prova depois."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confirme com o contador se a empresa está mesmo no híbrido para o primeiro semestre de 2027 (a janela para cancelar a opção terminou em 20/12, como mostramos em [Simples Nacional: último dia para cancelar a opção de 2027 e o híbrido](https://www.emitago.com.br/blog/simples-nacional-ultimo-dia-cancelar-opcao-2027-hibrido-20-dezembro)).",
+        "Programe o inventário físico completo para 31/12/2026, separando o que é mercadoria para revenda e insumo de produção do que é uso e consumo ou imobilizado.",
+        "Junte as notas fiscais de compra de cada item e monte a memória de cálculo por item — é ela que sustenta os 9,25%.",
+        "Marque no calendário: apropriação do crédito até 30/06/2027, uso em 12 parcelas mensais contra a CBS."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Na virada da reforma, nota emitida com os campos certos de IBS e CBS é o que alimenta a apuração — inclusive a do crédito. O EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Empresa do Simples puro, com CBS dentro do DAS, também tem o crédito de estoque?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não por este ato. O ADI RFB nº 10/2026 reconhece o crédito para o optante do Simples que apura e recolhe a CBS pelo regime regular (híbrido). Quem ficou no DAS único não está coberto."
+    },
+    {
+      "type": "heading",
+      "text": "O crédito de 9,25% vale também para o IBS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O ato da Receita trata apenas da CBS, que é o tributo federal. Ele não cria regra equivalente para o IBS, de estados e municípios."
+    },
+    {
+      "type": "heading",
+      "text": "Se a CBS só começa em março de 2027, posso fazer o inventário em fevereiro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não conte com isso. A lei fixa o estoque de 1º de janeiro de 2027 e o inventário de 31/12/2026, e nenhuma norma publicada até 22/12/2026 mudou essa data. Faça o inventário em 31/12 e acompanhe as normas de ajuste da Receita e do CGIBS — atualizaremos esta matéria se a data de referência mudar."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "ConJur — Empresas do Simples têm direito a crédito presumido de CBS, diz Receita (16/12/2026, sobre o ADI RFB nº 10/2026)",
+      "href": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
+    }
+  ]
+},
+{
+  "slug": "opcao-simei-2027-4-a-29-janeiro-pendencias-regularizar",
+  "category": "Empresas",
+  "title": "Quer começar 2027 como MEI? Opção pelo Simei vai de 4 a 29 de janeiro — e pendência não regularizada barra o enquadramento",
+  "seoTitle": "Opção pelo Simei 2027: 4 a 29 de janeiro | EmitaGo",
+  "excerpt": "Quem já tem CNPJ e quer pagar como MEI em 2027 precisa pedir o enquadramento no Simei entre 4 e 29 de janeiro, pelo Portal do Simples Nacional. Todas as pendências impeditivas têm de estar regularizadas até 29/01 — e, neste ano, pedido recusado gera Termo de Indeferimento. MEI que já está ativo e em dia não precisa fazer nada.",
+  "date": "22 Dec 2026",
+  "updatedAt": "22 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/opcao-simei-2027-janeiro-mei.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Calendário de janeiro de 2027 com o prazo de 4 a 29 para pedir a opção pelo Simei e virar MEI",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Janeiro é o mês de quem quer entrar — ou voltar — para o MEI. O pedido de enquadramento no Simei, o sistema de recolhimento em valores fixos do microempreendedor individual, deve ser feito de 4 a 29 de janeiro de 2027, pelo Portal do Simples Nacional, no serviço “Solicitação de Enquadramento no SIMEI” (menu “Opção”, seção “Serviços Disponíveis para o Simei”). A orientação consta do Comunicado CGSN/SE nº 10/2026, publicado pela Receita Federal em 8 de dezembro, e foi reforçada por secretarias estaduais da Fazenda. O ponto que mais reprova pedido é pendência: o enquadramento só é efetivado se todas as pendências impeditivas identificadas estiverem regularizadas até 29 de janeiro de 2027, último dia útil do mês."
+    },
+    {
+      "type": "quote",
+      "text": "Opção pelo Simei 2027: pedido de 04/01 a 29/01 no Portal do Simples Nacional. Pendência impeditiva não regularizada até 29/01 = pedido recusado, agora com Termo de Indeferimento."
+    },
+    {
+      "type": "heading",
+      "text": "Quem precisa pedir — e quem não precisa fazer nada"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Precisa pedir: o empresário individual que já tem CNPJ, hoje não está no Simei (foi excluído, desenquadrado ou nunca optou) e quer pagar como MEI em 2027, cumprindo os requisitos — inclusive o novo limite de receita de R$ 110 mil por ano, que vale a partir de 1º de janeiro de 2027 pela Lei Complementar nº 238/2026.",
+        "Não precisa fazer nada: quem já é MEI ativo e regular. A opção pelo Simei se renova automaticamente para quem não saiu do regime.",
+        "Caso à parte: o MEI desenquadrado em 2026 por excesso de receita tem regra própria de reenquadramento — automático para quem passou até 20% do limite e mediante pedido de 4 a 29/01 para quem passou mais de 20%, até R$ 110 mil. Detalhamos em [MEI desenquadrado em 2026 pode voltar em janeiro de 2027](https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "As novidades do processo em 2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Termo de Indeferimento: pedido recusado por pendência passa a gerar termo formal, que pode ser enviado pelo Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN). Contra o indeferimento cabe pedido de reconsideração em até 30 dias da publicação do termo em edital — o prazo só começa depois dessa publicação, então não adianta protocolar antes.",
+        "Relatório único de pendências: as irregularidades que impedem a entrada no MEI e, quando for o caso, no próprio Simples Nacional vêm reunidas num relatório só, em vez de o contribuinte caçar pendência em cada ente.",
+        "Opção automática pelo Simples: se quem pede o Simei ainda não é optante pelo Simples Nacional, o sistema cria automaticamente a solicitação de opção pelo regime — todo MEI é, antes, optante do Simples.",
+        "Janela é só do Simei: em janeiro não dá para pedir ingresso apenas no Simples Nacional, cuja opção ocorre em setembro. Quem perdeu a janela do Simples e não se enquadra como MEI terá de esperar o próximo ciclo."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Calendário completo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Desde 14/12/2026: estados e municípios informam à Receita as pendências dos contribuintes (arquivo inicial recomendado até 31/12/2026). Depois que o pedido é confirmado, pendência nova informada pelo ente não é mais considerada.",
+        "04/01 a 29/01/2027: período para o contribuinte solicitar o enquadramento no Simei.",
+        "Até 29/01/2027: prazo final para regularizar todas as pendências impeditivas.",
+        "Até 12/02/2027: entes informam quem regularizou; a partir de 13/02/2027 começa o processamento final.",
+        "Acompanhamento: pelo serviço “Acompanhamento da Formalização da Opção pelo Simei”, no Portal do Simples Nacional — a situação atualiza no primeiro acesso de cada dia; sem acessar, só no processamento final. Consultar periodicamente é o que permite descobrir a pendência a tempo de resolver."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora, ainda em dezembro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confira se o CNPJ está apto e sem débitos impeditivos com União, estado e município — dívida fiscal, declaração não entregue e cadastro irregular são os motivos clássicos de recusa. Regularizar em dezembro evita correria em janeiro.",
+        "Confira a receita bruta de 2026: para a opção de 2027 já vale o novo teto de R$ 110 mil como referência de enquadramento, desde que cumpridas as demais condições.",
+        "Guarde as datas: pedido a partir de 04/01/2027 e tudo regularizado até 29/01/2027. Não deixe para o último dia — sistema de janeiro é o mais disputado do ano.",
+        "Lembre que 2027 muda a rotina de nota do MEI: a partir de 1º de janeiro, emitir documento fiscal passa a alcançar também venda e serviço para pessoa física — veja [MEI terá que emitir nota para pessoa física em 2027](https://www.emitago.com.br/blog/mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada) e quanto fica a guia em [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Entrou ou voltou para o MEI e precisa emitir NF-e, NFC-e e NFS-e sem travar no portal? O EmitaGo emite por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a página de [NFS-e](https://www.emitago.com.br/solucoes/nfse)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Já sou MEI ativo. Preciso renovar a opção em janeiro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Quem já está no Simei e regular continua automaticamente. O pedido de 4 a 29 de janeiro é para quem está fora e quer ingressar ou voltar."
+    },
+    {
+      "type": "heading",
+      "text": "Posso pedir só o Simples Nacional em janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A janela de janeiro é exclusiva do Simei (MEI). A opção pelo Simples Nacional para micro e pequenas empresas ocorre em setembro."
+    },
+    {
+      "type": "heading",
+      "text": "Meu pedido foi indeferido por pendência. E agora?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aguarde a publicação do Termo de Indeferimento em edital e apresente pedido de reconsideração em até 30 dias dessa publicação, já com a pendência regularizada. Protocolar antes da publicação do termo não faz o prazo correr."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Secretaria da Fazenda do Paraná — Fazenda orienta que opção ao Simei para 2027 deverá ser solicitada entre 4 e 29 de janeiro",
+      "href": "https://www.parana.pr.gov.br/aen/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de"
+    },
+    {
+      "type": "source",
+      "label": "CNM — Municípios devem se atentar para as orientações para opção pelo Simei em 2027 (Comunicado CGSN/SE nº 10/2026, 08/12/2026)",
+      "href": "https://cnm.org.br/comunicacao/noticias/municipios-devem-se-atentar-para-as-orientacoes-para-opcao-pelo-simei-em-2027"
+    }
+  ]
+},
+{
   "slug": "produtor-rural-sc-nova-senha-sat-nfp-e-dezembro-2026",
   "category": "Agro",
   "title": "Produtor rural de SC: nova senha do SAT já é exigida para emitir NFP-e — veja como atualizar sem travar a venda",
