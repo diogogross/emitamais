@@ -4,6 +4,215 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "licenca-paternidade-10-dias-2027-empresa-salario-paternidade",
+  "category": "Empresas",
+  "title": "Licença-paternidade passa a 10 dias em 1º de janeiro de 2027: o que a empresa precisa mudar na folha",
+  "seoTitle": "Licença-paternidade 10 dias em 2027: regras | EmitaGo",
+  "excerpt": "A Lei nº 15.371/2026 entra em vigor em 1º de janeiro de 2027 e dobra a licença-paternidade de 5 para 10 dias, com salário-paternidade pago pela Previdência, estabilidade de 1 mês após o retorno e aviso de 30 dias. Veja o calendário até 2029 e o checklist para empresa e contador.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/licenca-paternidade-10-dias-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Pai em licença-paternidade de 10 dias a partir de 1º de janeiro de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem tiver filho a partir de 1º de janeiro de 2027 terá o dobro de licença: a Lei nº 15.371, de 31 de março de 2026, entra em vigor na virada do ano e eleva a licença-paternidade de 5 para 10 dias, contados do nascimento, da adoção ou da guarda judicial para fins de adoção. Não é só o número de dias que muda: a lei cria o salário-paternidade como benefício da Previdência Social, dá estabilidade ao pai e exige aviso prévio de 30 dias à empresa. Para quem fecha folha — empresa, MEI com empregado e contador — é mais uma regra nova no mesmo janeiro da jornada de 42 horas e da nota do MEI para pessoa física."
+    },
+    {
+      "type": "quote",
+      "text": "Até 31/12/2026 valem os 5 dias atuais. Nascimento, adoção ou guarda a partir de 01/01/2027: 10 dias, com estabilidade até 1 mês depois do retorno."
+    },
+    {
+      "type": "heading",
+      "text": "O calendário da ampliação"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Até 31 de dezembro de 2026: 5 dias, pela regra transitória atual, pagos pela empresa como falta justificada.",
+        "A partir de 1º de janeiro de 2027: 10 dias. Em 1º de janeiro de 2028: 15 dias. Em 1º de janeiro de 2029: 20 dias — este último passo só se a meta fiscal prevista na lei for cumprida, então trate 2029 como condicionado, não como garantido.",
+        "Empresa do Programa Empresa Cidadã soma mais 15 dias além do período obrigatório: em 2027, são 10 + 15 = 25 dias na situação comum.",
+        "Nascimento ou adoção de criança ou adolescente com deficiência: o período ganha acréscimo de 1/3."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quem paga e qual é a estabilidade"
+    },
+    {
+      "type": "paragraph",
+      "text": "O afastamento passa a ser coberto pelo salário-paternidade, benefício previdenciário novo. Para o empregado de empresa, o valor corresponde à remuneração integral proporcional aos dias de licença: a empresa paga e é reembolsada pela Previdência, em prazo e forma que ainda dependem de regulamentação — ou seja, o direito está na lei, mas o passo a passo do reembolso ainda não foi detalhado, e a folha precisa acompanhar a norma quando ela sair. Do outro lado, a lei veda a dispensa arbitrária ou sem justa causa desde o início da licença até 1 mês após o término; se o empregado já comunicou a licença e for dispensado antes, de forma a impedir o gozo, o período de garantia é indenizado em dobro. É um item novo para o controle de desligamentos de qualquer empresa com empregado."
+    },
+    {
+      "type": "heading",
+      "text": "O aviso de 30 dias e o checklist de janeiro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "O empregado deve comunicar à empresa o período previsto da licença com antecedência mínima de 30 dias, com atestado da data provável do parto ou certidão da Vara da Infância e da Juventude, conforme o caso — a escala de janeiro já pode ser montada com essa informação.",
+        "Empresa: atualize a política interna e o sistema de folha para 10 dias a partir de 01/01/2027, inclua a estabilidade no fluxo de demissões e combine com o contador como registrar o salário-paternidade enquanto o reembolso não é regulamentado.",
+        "MEI com empregado: a regra vale igual; quem é pai e trabalha como MEI sem empregado não tem licença de si mesmo — o benefício é do empregado, e o DAS do mês continua devido normalmente.",
+        "Contador: some esta mudança à fila de janeiro, que já tem o [S-2206 da jornada de 42 horas até 15/01](https://www.emitago.com.br/blog/esocial-nova-jornada-42-horas-s-2206-prazo-15-janeiro-2027) e o DAS do dia 20."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Folha em dia e nota em dia andam juntas: para emitir NF-e, NFC-e e NFS-e sem travar em janeiro, o EmitaGo custa R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a matéria sobre o [MEI que passa a emitir nota para pessoa física em 2027](https://www.emitago.com.br/blog/mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Quantos dias de licença-paternidade em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "10 dias a partir de 1º de janeiro de 2027 (Lei nº 15.371/2026, art. 11), contados do nascimento, da adoção ou da guarda judicial. Até 31/12/2026, continuam valendo 5 dias."
+    },
+    {
+      "type": "heading",
+      "text": "Quem paga os 10 dias de licença-paternidade?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O salário-paternidade, benefício novo da Previdência Social. Para o empregado, a empresa paga a remuneração integral proporcional e é reembolsada conforme regulamentação ainda pendente de detalhamento."
+    },
+    {
+      "type": "heading",
+      "text": "O pai tem estabilidade no emprego?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim: é vedada a dispensa arbitrária ou sem justa causa do início da licença até 1 mês após o término. Dispensar antes, depois do aviso e impedindo a licença, gera indenização em dobro do período de garantia."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Lei nº 15.371, de 31 de março de 2026 — licença-paternidade e salário-paternidade (arts. 2º, 3º, 4º, 11, 12 e 14)",
+      "href": "https://www.tributeca.com.br/atos/2026-04-01-lei-15371/"
+    },
+    {
+      "type": "source",
+      "label": "Azevedo e Maciel Advocacia — Licença-paternidade de 10 dias em 2027: o que muda (15/12/2026)",
+      "href": "https://azevedoemaciel.adv.br/licenca-paternidade-10-dias-2027/"
+    }
+  ]
+},
+{
+  "slug": "esocial-nova-jornada-42-horas-s-2206-prazo-15-janeiro-2027",
+  "category": "Empresas",
+  "title": "eSocial da jornada de 42 horas: empresa tem até 15 de janeiro para enviar o S-2206 de todos os empregados",
+  "seoTitle": "eSocial jornada 42 horas S-2206 até 15/01/2027 | EmitaGo",
+  "excerpt": "A jornada de 42 horas e os dois descansos semanais valem desde 16/12/2026, mas o registro no eSocial tem prazo próprio: até 15 de janeiro de 2027, pelo evento S-2206, inclusive para quem já trabalhava menos de 42 horas. Veja quem entra, a exceção restrita do FAQ e o que conferir com o contador.",
+  "date": "21 Dec 2026",
+  "updatedAt": "21 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/esocial-jornada-42-horas-s2206-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Empresa atualizando a jornada de 42 horas dos empregados no eSocial até 15 de janeiro de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A Emenda Constitucional nº 141/2026 acabou com a escala 6x1 e reduziu a jornada máxima de 44 para 42 horas semanais, com dois dias de repouso semanal remunerado e sem redução de salário. A regra vale desde 16 de dezembro de 2026 — quem ainda escala empregado em 44 horas ou com um descanso só já está fora da regra, como mostramos na matéria sobre a [jornada de 42 horas e a escala 5x2 na folha de dezembro](https://www.emitago.com.br/blog/jornada-42-horas-escala-5x2-folha-dezembro-2026-empresa). O que muita empresa ainda não fez é a segunda parte: registrar a nova jornada no eSocial. Para isso existe um prazo próprio, e ele termina em 15 de janeiro de 2027."
+    },
+    {
+      "type": "quote",
+      "text": "15 de janeiro é prazo de registro, não de adaptação: a jornada nova vale desde 16 de dezembro. O eSocial só aceita informar depois."
+    },
+    {
+      "type": "heading",
+      "text": "O que enviar até 15 de janeiro de 2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Revisar a jornada contratual de todos os empregados com vínculo ativo — a orientação oficial do eSocial é atualizar todos, mesmo quem já tinha duas folgas e trabalhava menos de 42 horas, porque a maioria dos códigos antigos de jornada deixou de ser aceita para alterações a partir de 16/12/2026.",
+        "Enviar o evento S-2206 (Alteração de Contrato de Trabalho) com o novo código do campo tpJornada — os códigos novos são de 13 a 19, criados pela Nota Técnica S-1.3 nº 08/2026 e em produção desde 1º de dezembro — e a carga horária semanal atualizada no campo qtdHrsSem.",
+        "Admissão a partir de 16/12/2026 já nasce com os códigos novos no evento S-2200. Se o sistema de folha ainda não estiver adaptado, o eSocial orienta enviar pelo módulo Web ou registrar o preliminar S-2190 e completar o S-2200 até o dia 15 do mês seguinte à admissão.",
+        "Empregador doméstico segue caminho próprio no módulo doméstico: revisar e confirmar os dados contratuais de todos os empregados até a mesma data, 15 de janeiro de 2027."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "A exceção que quase ninguém cumpre"
+    },
+    {
+      "type": "paragraph",
+      "text": "O FAQ oficial do eSocial (pergunta 5.9) prevê uma dispensa bem restrita do S-2206 nesta atualização: só fica fora quem já tinha jornada semanal informada de até 42 horas e, ao mesmo tempo, o campo tpJornada preenchido com os códigos 2 (12x36), 7 (turno ininterrupto de revezamento) ou 9 (demais tipos de jornada). Fora dessa combinação exata, o evento é devido — inclusive para o empregado de 40 horas de segunda a sexta, cuja carga não muda, mas que passa a ter dois descansos remunerados e precisa do código novo (pergunta 5.10 do FAQ). Na dúvida entre a notícia oficial, que pede a atualização de todos os vínculos, e a exceção do FAQ, a decisão é do contador que conhece o cadastro de cada empregado: montar a fila de envios sem conferir código a código é o caminho mais curto para retrabalho em janeiro."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nesta semana"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Empresa com empregado: peça ao contador a lista de vínculos ativos e confirme quais já receberam o S-2206 com os códigos 13 a 19 — janeiro concentra folha de dezembro, DAS do dia 20 e esse prazo no dia 15.",
+        "MEI com empregado: a obrigação é a mesma de qualquer empregador; o DAS continua, e a jornada do funcionário entra no eSocial do mesmo jeito.",
+        "Contador: o prazo cai na mesma sexta, 15/01, do fechamento da folha de dezembro no eSocial e da EFD-Reinf — antecipar os S-2206 para esta semana evita empilhar três entregas no mesmo dia."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Enquanto o departamento pessoal acerta a jornada, a emissão de nota não pode parar: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a matéria sobre a [licença-paternidade de 10 dias que começa em 1º de janeiro de 2027](https://www.emitago.com.br/blog/licenca-paternidade-10-dias-2027-empresa-salario-paternidade), outra mudança de folha para o mesmo mês."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Qual é o prazo para informar a nova jornada no eSocial?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Até 15 de janeiro de 2027, pelo evento S-2206, para as alterações de jornada decorrentes da Emenda Constitucional nº 141/2026. A jornada de 42 horas e os dois descansos valem desde 16 de dezembro de 2026."
+    },
+    {
+      "type": "heading",
+      "text": "Quem já trabalhava 40 horas também precisa do S-2206?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Em regra, sim: a carga continua em 40 horas, mas o empregado passa a ter dois descansos remunerados e o código de jornada muda. A única dispensa é a combinação de até 42 horas já informadas com tpJornada 2, 7 ou 9, conforme o FAQ do eSocial."
+    },
+    {
+      "type": "heading",
+      "text": "O que acontece se a empresa perder o prazo de 15 de janeiro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O prazo é de registro da informação; a obrigação trabalhista já vale desde 16/12/2026. Atrasar o envio deixa o cadastro divergente da escala real e expõe a empresa em fiscalização — o caminho é enviar o S-2206 o quanto antes e alinhar escala, contrato e eSocial."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "eSocial (gov.br) — Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas até 15 de janeiro (27/11/2026, atualizado em 30/11/2026)",
+      "href": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis — eSocial: atualização de jornadas vai até 15 de janeiro (FAQ 5.9/5.10 e Nota Técnica S-1.3 nº 08/2026)",
+      "href": "https://www.contabeis.com.br/noticias/81267/esocial-atualizacao-de-jornadas-vai-ate-15-de-janeiro"
+    }
+  ]
+},
+{
   "slug": "mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada",
   "category": "Notas Fiscais",
   "title": "MEI terá que emitir nota para pessoa física em 2027: veja as 3 formas de cumprir sem nota por venda",

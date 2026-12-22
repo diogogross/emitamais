@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/esocial-nova-jornada-42-horas-s-2206-prazo-15-janeiro-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:26:00-03:00</news:publication_date>
+      <news:title>eSocial da jornada de 42 horas: empresa tem até 15 de janeiro para enviar o S-2206 de todos os empregados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/licenca-paternidade-10-dias-2027-empresa-salario-paternidade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:26:00-03:00</news:publication_date>
+      <news:title>Licença-paternidade passa a 10 dias em 1º de janeiro de 2027: o que a empresa precisa mudar na folha</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada</loc>
     <news:news>
       <news:publication>
