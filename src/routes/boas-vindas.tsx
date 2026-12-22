@@ -35,9 +35,12 @@ const NOTAS = [
   "CIOT",
 ];
 
+// Cores EXPLICITAS de alto contraste: o tema global do site e escuro
+// (--foreground quase branco), entao text-foreground sobre card branco
+// ficava branco sobre branco no celular. Nao usar tokens do tema aqui.
 const inputClass =
-  "w-full rounded-xl border border-border bg-white px-4 py-3 text-base text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/30";
-const labelClass = "block text-sm font-semibold text-foreground";
+  "w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 placeholder:text-slate-500 outline-none focus:border-green-600 focus:ring-2 focus:ring-green-600/30";
+const labelClass = "block text-sm font-semibold text-slate-900";
 
 function BoasVindasPage() {
   const [notas, setNotas] = useState<string[]>([]);
@@ -83,8 +86,8 @@ function BoasVindasPage() {
 
   return (
     <main className="mx-auto w-full max-w-3xl px-4 py-10 sm:py-14">
-      <div className="rounded-3xl bg-primary px-6 py-8 text-primary-foreground sm:px-10">
-        <p className="text-sm font-bold uppercase tracking-widest text-accent">EmitaGo</p>
+      <div className="rounded-3xl bg-[#0b1f3a] px-6 py-8 text-white sm:px-10">
+        <p className="text-sm font-bold uppercase tracking-widest text-green-400">EmitaGo</p>
         <h1 className="mt-2 text-3xl font-extrabold leading-tight sm:text-4xl">
           Compra confirmada. Bora deixar sua empresa pronta pra emitir 🎉
         </h1>
@@ -94,25 +97,25 @@ function BoasVindasPage() {
           até <strong>1 dia útil</strong>.
         </p>
         <ul className="mt-5 space-y-2 text-sm sm:text-base">
-          <li className="flex gap-2"><Check className="mt-0.5 h-5 w-5 shrink-0 text-accent" /> Emissor de NF-e, NFC-e, NFS-e, CT-e e MDF-e</li>
-          <li className="flex gap-2"><Check className="mt-0.5 h-5 w-5 shrink-0 text-accent" /> R$ 60/CNPJ/mês, sem fidelidade, emissão ilimitada no mês pago</li>
-          <li className="flex gap-2"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-accent" /> Suporte humano das 7h à meia-noite — gente de verdade, sem robô</li>
-          <li className="flex gap-2"><MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-accent" /> Dúvida agora? WhatsApp +55 54 99119-3146</li>
+          <li className="flex gap-2"><Check className="mt-0.5 h-5 w-5 shrink-0 text-green-400" /> Emissor de NF-e, NFC-e, NFS-e, CT-e e MDF-e</li>
+          <li className="flex gap-2"><Check className="mt-0.5 h-5 w-5 shrink-0 text-green-400" /> R$ 60/CNPJ/mês, sem fidelidade, emissão ilimitada no mês pago</li>
+          <li className="flex gap-2"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-green-400" /> Suporte humano das 7h à meia-noite — gente de verdade, sem robô</li>
+          <li className="flex gap-2"><MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-green-400" /> Dúvida agora? WhatsApp +55 54 99119-3146</li>
         </ul>
       </div>
 
-      <div className="mt-6 flex gap-3 rounded-2xl border border-border bg-white px-5 py-4">
-        <KeyRound className="mt-0.5 h-6 w-6 shrink-0 text-primary" />
-        <p className="text-sm text-muted-foreground sm:text-base">
+      <div className="mt-6 flex gap-3 rounded-2xl border border-slate-300 bg-white px-5 py-4 text-slate-700">
+        <KeyRound className="mt-0.5 h-6 w-6 shrink-0 text-[#0b1f3a]" />
+        <p className="text-sm text-slate-700 sm:text-base">
           Pra emitir, sua empresa precisa de certificado digital A1. Se já tem, a gente te passa o
           canal seguro pra enviar. Se não tem, fazemos o seu online por vídeo por{" "}
-          <strong className="text-foreground">R$ 129,90</strong> (vale 12 meses) — é só marcar no
+          <strong className="text-slate-900">R$ 129,90</strong> (vale 12 meses) — é só marcar no
           formulário.
         </p>
       </div>
 
-      <form onSubmit={enviar} className="mt-6 space-y-5 rounded-3xl border border-border bg-white px-6 py-8 sm:px-10">
-        <h2 className="text-xl font-extrabold text-foreground sm:text-2xl">Dados da sua empresa</h2>
+      <form onSubmit={enviar} className="mt-6 space-y-5 rounded-3xl border border-slate-300 bg-white px-6 py-8 text-slate-900 sm:px-10">
+        <h2 className="text-xl font-extrabold text-slate-900 sm:text-2xl">Dados da sua empresa</h2>
 
         <div>
           <label htmlFor="nome" className={labelClass}>Nome completo de quem vai usar o sistema *</label>
@@ -157,12 +160,12 @@ function BoasVindasPage() {
           <legend className={labelClass}>Quais notas vai emitir? (marque todas) *</legend>
           <div className="mt-2 grid gap-2 sm:grid-cols-2">
             {NOTAS.map((nota) => (
-              <label key={nota} className="flex cursor-pointer items-center gap-3 rounded-xl border border-border px-4 py-3 text-base has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+              <label key={nota} className="flex cursor-pointer items-center gap-3 rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 has-[:checked]:border-green-600 has-[:checked]:bg-green-50">
                 <input
                   type="checkbox"
                   checked={notas.includes(nota)}
                   onChange={() => toggleNota(nota)}
-                  className="h-5 w-5 accent-[var(--primary)]"
+                  className="h-5 w-5 accent-green-600"
                 />
                 {nota}
               </label>
@@ -210,12 +213,12 @@ function BoasVindasPage() {
 
         <button
           type="submit"
-          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-accent px-6 py-4 text-lg font-extrabold text-accent-foreground transition hover:opacity-90"
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-green-600 px-6 py-4 text-lg font-extrabold text-white transition hover:opacity-90"
         >
           <MessageCircle className="h-6 w-6" />
           Enviar dados pelo WhatsApp
         </button>
-        <p className="flex items-start gap-2 text-sm text-muted-foreground">
+        <p className="flex items-start gap-2 text-sm text-slate-600">
           <Clock className="mt-0.5 h-4 w-4 shrink-0" />
           Ao enviar, abre o WhatsApp da EmitaGo com seus dados preenchidos — é só apertar enviar por
           lá. Concluímos o cadastro em até 1 dia útil e o acesso chega no seu WhatsApp e e-mail.
@@ -223,7 +226,7 @@ function BoasVindasPage() {
         </p>
       </form>
 
-      <p className="mt-6 text-center text-sm text-muted-foreground">
+      <p className="mt-6 text-center text-sm text-slate-300">
         EmitaGo · emitago.com.br · Suporte humano 07h–00h
       </p>
     </main>
