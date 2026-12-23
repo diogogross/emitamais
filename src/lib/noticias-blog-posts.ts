@@ -4,6 +4,256 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "imposto-seletivo-nf-e-nfc-e-nt-2026-013-rejeicao-2027",
+  "category": "Reforma Tributária",
+  "title": "Imposto Seletivo na NF-e e na NFC-e: novos campos em fevereiro e rejeição a partir de 15 de março de 2027",
+  "seoTitle": "Imposto Seletivo na NF-e/NFC-e: NT 2026.013 e rejeição | EmitaGo",
+  "excerpt": "A Receita e o CGIBS publicaram a NT 2026.013 e o Informe Técnico 2026.004 com os campos, códigos e validações do Imposto Seletivo na NF-e e na NFC-e. Campos em produção em 02/02/2027 e regras de rejeição em 15/03/2027 — veja quem precisa se preparar.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/imposto-seletivo-nf-e-nfc-e-nt-2026-013.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Imposto Seletivo na NF-e e na NFC-e: campos novos em fevereiro de 2027 e rejeição a partir de 15 de março",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem vende bebida, cigarro, veículo ou outro produto alcançado pelo Imposto Seletivo (IS) já tem o roteiro técnico de como esse imposto vai aparecer na nota. Em 18 de dezembro de 2026, a Receita Federal e o Comitê Gestor do IBS (CGIBS) publicaram no Portal Nacional da NF-e a Nota Técnica 2026.013 v1.00, com os campos e as regras de validação do IS na NF-e (modelo 55) e na NFC-e (modelo 65), e o Informe Técnico 2026.004 v1.00, com as tabelas de códigos. O cronograma é o ponto que importa para a empresa: tabelas e campos novos entram em produção em 2 de fevereiro de 2027, e as regras de validação que rejeitam a nota passam a valer em 15 de março de 2027."
+    },
+    {
+      "type": "quote",
+      "text": "NT 2026.013 + Informe 2026.004: campos do Imposto Seletivo em produção em 02/02/2027, rejeição valendo a partir de 15/03/2027. Homologação abre em janeiro."
+    },
+    {
+      "type": "heading",
+      "text": "O cronograma que a empresa precisa anotar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "21/01/2027 — tabelas do Informe Técnico 2026.004 em homologação.",
+        "25/01/2027 — novos campos e regras de validação da NT 2026.013 em homologação, para o emissor testar.",
+        "02/02/2027 — tabelas e campos novos em produção.",
+        "15/03/2027 — regras de validação em produção: nota fora do padrão passa a ser rejeitada pela SEFAZ."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Esse calendário conversa com o adiamento que já mostramos aqui: a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em 1º de março de 2027, conforme o acordo homologado no STF — veja [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Ou seja, os campos chegam antes da cobrança e a rejeição entra duas semanas depois dela. Quem deixar para testar em março vai descobrir o erro com a nota do cliente na fila."
+    },
+    {
+      "type": "heading",
+      "text": "O que muda dentro da nota"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cada item cujo NCM estiver na tabela NCMIS — a lista de produtos sujeitos ao Imposto Seletivo — passa a carregar o grupo do IS na nota, com dois códigos obrigatórios: o CSTIS (código de situação tributária) e o cClassTribIS (código de classificação tributária). Quando houver tributação, redução ou suspensão, a nota também informa a base de cálculo, a alíquota e o valor do imposto do item, e o total do IS da nota é a soma dos itens. São 5 códigos de situação — 000 (tributação integral), 200 (alíquota reduzida), 400 (isenção), 410 (imunidade e não incidência) e 550 (suspensão) — e 39 códigos de classificação, dos quais 32 valem para a NF-e e apenas 5 para a NFC-e. A tabela NCMIS traz 149 linhas de produtos com as respectivas alíquotas, como refrigerantes e cerveja; as alíquotas de 2027 foram fixadas em lei e a tabela é a referência que o emissor precisa consultar item a item."
+    },
+    {
+      "type": "heading",
+      "text": "Onde a nota vai travar: as rejeições"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Rejeição 1013: na NF-e, item com NCM vigente na tabela NCMIS sem o grupo do Imposto Seletivo preenchido.",
+        "Rejeição 1075: divergência entre os códigos informados e os indicadores das tabelas de classificação.",
+        "Grupo de valores proibido ou ausente conforme o código: nos CSTIS 400 e 410 não se informa base, alíquota e valor; nos demais, eles são obrigatórios."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Na prática, o risco maior não é a alíquota — é o cadastro. Produto com NCM errado, código de classificação genérico ou item novo sem conferência na tabela NCMIS vira rejeição na autorização, e rejeição em março de 2027 significa venda parada no caixa ou caminhão esperando nota. Vale o mesmo cuidado que já recomendamos para os outros documentos da reforma, como no [cancelamento de nota com prazos nacionais](https://www.emitago.com.br/blog/cancelar-nota-fiscal-prazos-nacionais-2028-ato-12-2026)."
+    },
+    {
+      "type": "heading",
+      "text": "Quem é afetado — e quem não precisa se preocupar agora"
+    },
+    {
+      "type": "paragraph",
+      "text": "É afetado quem fabrica, importa ou vende pela primeira vez os bens alcançados pelo Imposto Seletivo, e o varejo que vende esses produtos ao consumidor pela NFC-e nos casos previstos. Empresa que não vende nenhum item da tabela NCMIS não ganha campo novo para preencher: a obrigação nasce do produto, não do CNPJ. Para o contador, o trabalho é mapear na carteira quem tem item na tabela e conferir NCM e classificação antes de fevereiro. Para emitir [NF-e](https://www.emitago.com.br/solucoes/nfe) e [NFC-e](https://www.emitago.com.br/solucoes/nfce) com os campos da reforma sem travar a operação, o plano da EmitaGo é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer em janeiro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cruze o cadastro de produtos com a tabela NCMIS e liste os itens alcançados pelo Imposto Seletivo.",
+        "Confira o NCM de cada item listado — é ele que dispara a exigência do grupo na nota.",
+        "Defina, com o contador, o CSTIS e o cClassTribIS de cada operação (primeiro fornecimento, exportação, bem já tributado, suspensão).",
+        "Teste em homologação a partir de 25/01/2027 e só promova para produção com a rejeição 1013 zerada nos testes."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A partir de quando a SEFAZ rejeita nota sem o Imposto Seletivo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "As regras de validação da NT 2026.013 entram em produção em 15 de março de 2027. Os campos novos já estarão disponíveis em produção desde 2 de fevereiro de 2027, e a cobrança do Imposto Seletivo começa em 1º de março de 2027 pelo acordo homologado no STF."
+    },
+    {
+      "type": "heading",
+      "text": "Toda empresa precisa preencher o grupo do Imposto Seletivo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A exigência vale para item cujo NCM conste da tabela NCMIS vigente na data de emissão. Quem não vende produto alcançado pelo Imposto Seletivo não preenche o grupo."
+    },
+    {
+      "type": "heading",
+      "text": "Quantos códigos de classificação existem?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O Informe Técnico 2026.004 traz 5 códigos de situação tributária (CSTIS) e 39 códigos de classificação (cClassTribIS): 32 utilizáveis na NF-e e 5 na NFC-e."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NF-e — aviso de 18/12/2026: NT 2026.013 v1.00 e Informe Técnico 2026.004 v1.00 do Imposto Seletivo",
+      "href": "http://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false#142"
+    },
+    {
+      "type": "source",
+      "label": "NDD Tech Reforma Tributária — NT 2026.013, Informe 2026.004, tabelas e cronograma de implantação",
+      "href": "https://reformatributaria.ndd.tech/documentos-tecnicos-imposto-seletivo/"
+    }
+  ]
+},
+{
+  "slug": "atos-conjuntos-19-a-23-cbs-ibs-importacao-imoveis-carro-pcd",
+  "category": "Reforma Tributária",
+  "title": "Atos Conjuntos 19 a 23 da CBS e do IBS: importação, imóveis, carro para PcD e seguros ganham regra detalhada",
+  "seoTitle": "Atos Conjuntos 19 a 23 CBS/IBS: o que muda | EmitaGo",
+  "excerpt": "Receita e CGIBS publicaram cinco atos que detalham a CBS e o IBS na importação, na incorporação imobiliária, na compra de carro por pessoa com deficiência ou TEA e nos seguros. Nenhum cria alíquota nova — mas todos exigem controle pronto antes de março de 2027.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 6,
+  "image": "/images/blog/atos-conjuntos-19-a-23-cbs-ibs.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Atos Conjuntos 19 a 23 da CBS e do IBS: importação, imóveis, carro para PcD e seguros",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "No mesmo dia em que o STF homologou o adiamento da CBS e do IBS para 1º de março de 2027, saiu no Diário Oficial uma leva de regras que muita empresa ainda não leu. Os Atos Conjuntos RFB/CGIBS nº 19 a 23, de 18 de dezembro de 2026, foram publicados em edição extra do DOU de 21 de dezembro e disponibilizados no site do CGIBS em 22 de dezembro. Eles não criam alíquota nova: detalham como montar a base de cálculo, separar crédito e provar benefício em quatro frentes — importação de bens, operações imobiliárias, compra de automóvel por pessoa com deficiência ou com transtorno do espectro autista (TEA) e seguros. Para quem está nessas frentes, janeiro e fevereiro são o período de montar o controle, não de esperar."
+    },
+    {
+      "type": "quote",
+      "text": "Cinco atos, quatro frentes: taxas na base da importação, crédito por obra, recálculo do redutor, alíquota zero no carro para PcD/TEA e base nos seguros."
+    },
+    {
+      "type": "heading",
+      "text": "Ato 19: as taxas que entram na base da importação"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quem importa bem material passa a incluir na base de cálculo da CBS e do IBS quatro grupos de taxas cobradas até o desembaraço: as taxas de avaliação da conformidade e de serviços metrológicos (Inmetro), a taxa de fiscalização de produtos controlados pelo Exército, as taxas da Suframa e as taxas de fiscalização e inspeção de produtos vegetais e agropecuários. O valor é informado na declaração de importação como outro componente da base; quando uma única licença cobre várias importações, a taxa inteira entra na primeira. Na prática, o despachante passa a precisar de um número que antes ficava só no financeiro: quanto foi pago de taxa em cada processo. Importadora que não separar isso por processo vai calcular a primeira CBS de março com a base errada."
+    },
+    {
+      "type": "heading",
+      "text": "Atos 20 e 21: crédito por obra e recálculo no setor imobiliário"
+    },
+    {
+      "type": "paragraph",
+      "text": "Incorporadora e loteadora terão de ligar cada compra ao empreendimento de destino, identificado pelo Cadastro Imobiliário Brasileiro na modalidade CIB-Obra — enquanto ele não entrar em operação, vale o Cadastro Nacional de Obras (CNO). A alocação do crédito é registrada na NF-e de Alienação de Bens Imóveis, modelo 77. Ponto que pesa no caixa: compra destinada a contrapartida urbanística ou ambiental que já compõe o redutor de ajuste não gera crédito aproveitável, e crédito já usado nessa situação precisa ser estornado. O Ato 21 trata do outro lado: quem usou valor estimado no redutor de ajuste — contrapartida ainda não paga ou terreno comprado por percentual das vendas — refaz o cálculo até o último dia útil do mês seguinte à conclusão da obra, comprovada pelo Habite-se ou documento equivalente; habite-se parcial não dispara o recálculo, e terreno pago por percentual de vendas tem recálculo anual. Diferença a menor vira pagamento complementar; a maior, crédito ou restituição."
+    },
+    {
+      "type": "heading",
+      "text": "Ato 22: alíquota zero no carro para pessoa com deficiência ou TEA"
+    },
+    {
+      "type": "paragraph",
+      "text": "O Ato 22 organiza o procedimento para reconhecer a alíquota zero de CBS e IBS na compra de automóvel de passageiros por pessoa com deficiência física, visual, auditiva ou mental, ou com TEA. O pedido é eletrônico, em sistema compartilhado pela Receita, pelo CGIBS e pela administração tributária estadual, com laudo do serviço público de saúde, de estabelecimento conveniado ao SUS ou do Detran e suas clínicas credenciadas. Aprovado, o direito vale por autorização de compra com validade de 270 dias — é essa autorização que a concessionária confere antes de emitir a nota com alíquota zero. Pedido de isenção de IPI ainda em análise em 31 de dezembro de 2026 é convertido no novo benefício, para o comprador não recomeçar do zero."
+    },
+    {
+      "type": "heading",
+      "text": "Ato 23: seguros e receitas dos ativos garantidores"
+    },
+    {
+      "type": "paragraph",
+      "text": "Seguradoras de ramos elementares e de pessoas sem cobertura por sobrevivência passam a incluir na base da CBS e do IBS a receita financeira dos ativos que garantem as provisões técnicas, na proporção do tempo em que cada ativo cumpriu essa função. O controle é por ativo, com data de entrada e de saída da garantia — ativo que deixou de ser garantia continua informado até o resgate, mas o período fora da função não entra na conta."
+    },
+    {
+      "type": "heading",
+      "text": "O adiamento para março não suspende esses atos"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em 1º de março de 2027, com janeiro e fevereiro seguindo as regras de 2026, como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Nada no acordo suspende cadastro, rateio e documento: os atos servem para os dois cenários e o primeiro cálculo de março depende do controle montado agora. É o mesmo raciocínio dos outros prazos da virada, como a [Dirbi com 211 benefícios](https://www.emitago.com.br/blog/dirbi-2027-211-beneficios-cbs-entrega-20-marco) e o [crédito de CBS sobre o estoque](https://www.emitago.com.br/blog/credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026). Para a emissão das notas dos seus clientes nesse novo desenho, o plano da EmitaGo é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página [para contadores](https://www.emitago.com.br/para-contadores)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nas próximas semanas"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Importação: peça ao despachante a lista de taxas pagas por processo e enquadre nos quatro grupos do Ato 19.",
+        "Obras: confirme o CNO de cada empreendimento e defina o rateio dos custos indiretos antes do primeiro fechamento de 2027.",
+        "Redutor de ajuste: liste os empreendimentos com valor estimado e anote a data prevista do Habite-se, que dispara o prazo de recálculo.",
+        "Veículos: treine a equipe de vendas para pedir e conferir a autorização eletrônica de 270 dias antes da nota.",
+        "Seguros: monte o controle por ativo garantidor, com entrada e saída da garantia."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Os Atos Conjuntos 19 a 23 criam alíquota nova de CBS ou IBS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Os cinco atos tratam de base de cálculo, crédito, procedimento e controle. As alíquotas seguem definidas em lei e em resolução do Senado."
+    },
+    {
+      "type": "heading",
+      "text": "O adiamento da cobrança para março de 2027 suspende os atos?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não há suspensão das regras de cadastro, rateio e documentação. O que mudou foi o início da cobrança; janeiro e fevereiro de 2027 são o período de preparar os controles."
+    },
+    {
+      "type": "heading",
+      "text": "Quanto tempo vale a autorização de compra de carro com alíquota zero?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelo Ato 22, a autorização eletrônica vale por 270 dias. Pedidos de isenção de IPI em análise em 31/12/2026 são convertidos no novo benefício."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "CNM — atos da Receita e do CGIBS regulamentam CBS e IBS, com destaque para operações imobiliárias (atos 19 a 23 no site do CGIBS em 22/12/2026)",
+      "href": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-atos-da-receita-e-do-cgibs-regulamentam-cbs-e-ibs-com-destaque-para-operacoes-imobiliarias"
+    },
+    {
+      "type": "source",
+      "label": "Connectabil — Atos Conjuntos 19 a 23: CBS e IBS na importação, obras, veículos e seguros",
+      "href": "https://www.connectabil.com/blog/atos-conjuntos-19-a-23-cbs-ibs"
+    }
+  ]
+},
+{
   "slug": "api-gratuita-pgdas-d-2027-contador",
   "category": "Empresas",
   "title": "API gratuita do PGDAS-D em 2027: o que faz, quem pode usar e como o contador se prepara",
