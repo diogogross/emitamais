@@ -187,6 +187,26 @@ function FerramentasPage() {
         </section>
       ))}
 
+      <section className="mt-14 rounded-3xl border border-emerald-400/25 bg-emerald-400/[0.06] p-6 sm:p-8">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
+          Novidade para contador · libera 01/02/2027
+        </p>
+        <h2 className="mt-2 text-xl font-bold text-foreground sm:text-2xl">
+          PGDAS-D gratuito para contador: API oficial da Receita
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          A Receita Federal publicou a documentação da API do PGDAS-D: a partir de 1º de fevereiro de 2027,
+          entregar a declaração do Simples, gerar o DAS e consultar recibos dos clientes pela sua credencial do
+          Receita Integra. Agora é lista de espera e preparação do escritório.
+        </p>
+        <Link
+          to="/pgdas"
+          className="mt-5 inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-400"
+        >
+          Entrar na lista de espera <ArrowUpRight className="h-4 w-4" />
+        </Link>
+      </section>
+
       <section className="mt-14 grid gap-4 md:grid-cols-2">
         <div className="rounded-3xl border border-emerald-400/25 bg-emerald-400/[0.06] p-6 sm:p-8">
           <h2 className="text-xl font-bold text-foreground">Você emite as suas notas?</h2>

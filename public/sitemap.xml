@@ -6,7 +6,11 @@
   </url>
   <url>
     <loc>https://www.emitago.com.br/para-contadores</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/pgdas</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.emitago.com.br/planos</loc>
@@ -918,6 +922,10 @@
   </url>
   <url>
     <loc>https://www.emitago.com.br/blog/nfse-retroativa-pode-emitir-nota-do-mes-passado</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/api-gratuita-pgdas-d-2027-contador</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

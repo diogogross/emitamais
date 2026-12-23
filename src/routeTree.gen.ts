@@ -15,6 +15,7 @@ import { Route as CertificadoDigitalRouteImport } from './routes/certificado-dig
 import { Route as EmissorNotaFiscalEmChar123cidadeChar125RouteImport } from './routes/emissor-nota-fiscal-em-{$cidade}'
 import { Route as ParaContadoresRouteImport } from './routes/para-contadores'
 import { Route as ParaMeiRouteImport } from './routes/para-mei'
+import { Route as PgdasRouteImport } from './routes/pgdas'
 import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
@@ -75,6 +76,11 @@ const ParaContadoresRoute = ParaContadoresRouteImport.update({
 const ParaMeiRoute = ParaMeiRouteImport.update({
   id: '/para-mei',
   path: '/para-mei',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PgdasRoute = PgdasRouteImport.update({
+  id: '/pgdas',
+  path: '/pgdas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlanosRoute = PlanosRouteImport.update({
@@ -245,6 +251,7 @@ export interface FileRoutesByFullPath {
   '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
   '/para-mei': typeof ParaMeiRoute
+  '/pgdas': typeof PgdasRoute
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
@@ -283,6 +290,7 @@ export interface FileRoutesByTo {
   '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
   '/para-mei': typeof ParaMeiRoute
+  '/pgdas': typeof PgdasRoute
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
@@ -322,6 +330,7 @@ export interface FileRoutesById {
   '/emissor-nota-fiscal-em-{$cidade}': typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   '/para-contadores': typeof ParaContadoresRoute
   '/para-mei': typeof ParaMeiRoute
+  '/pgdas': typeof PgdasRoute
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
@@ -362,6 +371,7 @@ export interface FileRouteTypes {
     | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
     | '/para-mei'
+    | '/pgdas'
     | '/planos'
     | '/privacidade'
     | '/termos'
@@ -400,6 +410,7 @@ export interface FileRouteTypes {
     | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
     | '/para-mei'
+    | '/pgdas'
     | '/planos'
     | '/privacidade'
     | '/termos'
@@ -438,6 +449,7 @@ export interface FileRouteTypes {
     | '/emissor-nota-fiscal-em-{$cidade}'
     | '/para-contadores'
     | '/para-mei'
+    | '/pgdas'
     | '/planos'
     | '/privacidade'
     | '/termos'
@@ -477,6 +489,7 @@ export interface RootRouteChildren {
   EmissorNotaFiscalEmChar123cidadeChar125Route: typeof EmissorNotaFiscalEmChar123cidadeChar125Route
   ParaContadoresRoute: typeof ParaContadoresRoute
   ParaMeiRoute: typeof ParaMeiRoute
+  PgdasRoute: typeof PgdasRoute
   PlanosRoute: typeof PlanosRoute
   PrivacidadeRoute: typeof PrivacidadeRoute
   TermosRoute: typeof TermosRoute
@@ -551,6 +564,13 @@ declare module '@tanstack/react-router' {
       path: '/para-mei'
       fullPath: '/para-mei'
       preLoaderRoute: typeof ParaMeiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pgdas': {
+      id: '/pgdas'
+      path: '/pgdas'
+      fullPath: '/pgdas'
+      preLoaderRoute: typeof PgdasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/planos': {
@@ -774,6 +794,7 @@ const rootRouteChildren: RootRouteChildren = {
     EmissorNotaFiscalEmChar123cidadeChar125Route,
   ParaContadoresRoute: ParaContadoresRoute,
   ParaMeiRoute: ParaMeiRoute,
+  PgdasRoute: PgdasRoute,
   PlanosRoute: PlanosRoute,
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,

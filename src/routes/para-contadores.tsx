@@ -342,6 +342,7 @@ function ParaContadoresPage() {
             <Link to="/comparativo/emitago-vs-iob" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">Comparativo: EmitaGo vs IOB</Link>
             <Link to="/comparativo/emitago-vs-bling" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">Comparativo: EmitaGo vs Bling</Link>
             <Link to="/certificado-digital" className="rounded-full border border-white/15 px-4 py-2 hover:bg-white/5 transition">Certificado Digital A1</Link>
+            <Link to="/pgdas" className="rounded-full border border-emerald-400/40 px-4 py-2 hover:bg-white/5 transition">PGDAS-D gratuito para contador (API da Receita 2027)</Link>
           </div>
         </div>
       </section>
