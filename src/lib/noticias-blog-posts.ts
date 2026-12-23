@@ -4,6 +4,99 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro",
+  "category": "Empresas",
+  "title": "Obrigações acessórias de fim de ano: DCTFWeb, DeCripto e DME vencem em 30/12 e DOI em 31/12",
+  "seoTitle": "Obrigações acessórias dezembro 2026: DCTFWeb 30/12 | EmitaGo",
+  "excerpt": "A agenda tributária de dezembro da Receita Federal concentra as últimas entregas do ano: DCTFWeb, DeCripto e DME de novembro vencem em 30 de dezembro e a DOI em 31 de dezembro. Escritório em recesso não prorroga prazo — confira quem entrega cada uma.",
+  "date": "22 Dec 2026",
+  "updatedAt": "22 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/obrigacoes-acessorias-fim-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Obrigações acessórias de fim de dezembro de 2026: DCTFWeb, DeCripto e DME em 30/12 e DOI em 31/12",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "O ano fiscal não termina no Natal. Pela agenda tributária de dezembro de 2026 da Receita Federal (Ato Declaratório Executivo Corat nº 95/2026), ainda restam quatro entregas de obrigações acessórias depois do PGDAS-D de novembro, que venceu em 21 de dezembro: DCTFWeb, DeCripto e DME vencem em 30 de dezembro e a DOI fecha o calendário em 31 de dezembro — todas referentes ao período de apuração de novembro de 2026. Para contador e empresa, é a semana em que o recesso costuma atrapalhar: prazo em dia útil entre feriados não se prorroga porque o escritório fechou."
+    },
+    {
+      "type": "quote",
+      "text": "30/12: DCTFWeb, DeCripto e DME (novembro). 31/12: DOI (novembro). Quem deixa para o último dia disputa sistema, certificado e equipe reduzida ao mesmo tempo."
+    },
+    {
+      "type": "heading",
+      "text": "Quem entrega cada obrigação"
+    },
+    {
+      "type": "list",
+      "items": [
+        "DCTFWeb (30/12): declaração dos débitos e créditos tributários federais de novembro, alimentada pelo eSocial e pela EFD-Reinf. É a entrega que mais empresas têm — quem tem empregado, pró-labore ou retenção precisa conferir se a apuração de novembro fechou sem pendência. Vale cruzar com o [eSocial da jornada de 42 horas e o S-2206 até 15 de janeiro](https://www.emitago.com.br/blog/esocial-nova-jornada-42-horas-s-2206-prazo-15-janeiro-2027), que mexe na folha do mês seguinte.",
+        "DeCripto (30/12): declaração de criptoativos de novembro, só para quem realizou operações sujeitas à prestação de informações — exchange brasileira e, nas hipóteses da norma, pessoa física ou jurídica que operou fora dela. Empresa comum, sem operação com cripto, não entrega.",
+        "DME (30/12): declaração de operações liquidadas com moeda em espécie de novembro, para quem recebeu valores em dinheiro acima do limite da norma em operações que geram a obrigação. Quem só recebe por Pix, cartão ou boleto não entra.",
+        "DOI (31/12): declaração sobre operações imobiliárias de novembro, obrigação dos serviços notariais e de registro que lavraram atos de aquisição ou alienação de imóveis — não é declaração de toda empresa que comprou ou vendeu imóvel."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que conferir antes do recesso"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Certificado digital válido de quem assina as transmissões — vencimento no meio do recesso trava DCTFWeb e DOI. Se o A1 está no fim, a renovação é online e rápida: veja o [certificado digital A1](https://www.emitago.com.br/certificado-digital).",
+        "Apuração de novembro fechada no eSocial e na EFD-Reinf antes de transmitir a DCTFWeb: divergência entre as duas é a causa clássica de retificação em janeiro.",
+        "Procuração eletrônica vigente para o escritório transmitir em nome do cliente — procuração vencida só aparece na hora do envio.",
+        "Os outros prazos de 31/12 que caem na mesma semana: o [e-BEF de beneficiários finais](https://www.emitago.com.br/blog/e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega) e a regularização do MEI para o [perdão da dívida do INSS](https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "E o DAS de dezembro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A guia do Simples Nacional e do MEI referente a dezembro de 2026 vence em 20 de janeiro de 2027, não agora — o vencimento de 21 de dezembro foi o DAS de novembro, como mostramos em [DAS do Simples e do MEI vence em 21 de dezembro](https://www.emitago.com.br/blog/das-simples-mei-vence-hoje-21-dezembro-2026-pgdas). Fechado o ano, a empresa que emite nota todo dia ganha mais com emissor que não trava no fechamento: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Toda empresa precisa entregar DeCripto, DME e DOI?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. DeCripto é só para operações com criptoativos sujeitas à norma, DME para recebimento em espécie acima do limite e DOI para serviços notariais e de registro. A obrigação ampla da lista é a DCTFWeb, para quem tem folha ou retenções."
+    },
+    {
+      "type": "heading",
+      "text": "O prazo prorroga por causa do recesso de fim de ano?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. 30 e 31 de dezembro de 2026 são dias úteis na agenda da Receita e os prazos valem normalmente, mesmo com escritórios e repartições em recesso ou equipe reduzida."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis — Receita Federal libera agenda tributária de dezembro de 2026 (ADE Corat nº 95/2026)",
+      "href": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
+    },
+    {
+      "type": "source",
+      "label": "Conape/Contábeis — Obrigações acessórias: confira os prazos de entrega de 21 a 31 de dezembro (22/12/2026)",
+      "href": "https://www.conape.cnt.br/noticias/tecnicas/2026/12/22/obrigacoes-acessorias-confira-os-prazos-de-entrega-de-21-a-31-de-dezembro.html"
+    }
+  ]
+},
+{
   "slug": "credito-presumido-cbs-ibs-produtor-rural-transportador-autonomo-2027",
   "category": "Reforma Tributária",
   "title": "Crédito presumido de CBS e IBS em 2027: produtor rural até 4,36% e carreteiro autônomo 4,48%",
@@ -1968,12 +2061,12 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "perdao-divida-mei-inss-prazo-31-dezembro-2026",
     category: "Notas Fiscais",
-    title: "Perdão de dívida do MEI: INSS do DAS vencido até 13 de outubro é zerado em 2027, mas regularize até 31 de dezembro",
-    seoTitle: "Perdão de dívida do MEI: o que fazer até 31/12/2026 | EmitaGo",
+    title: "Perdão de dívida do MEI será automático para 4 milhões: PGFN manda conferir o código 1573 e aguardar até 10 de janeiro",
+    seoTitle: "Perdão de dívida do MEI automático: código 1573 | EmitaGo",
     excerpt:
-      "A Lei Complementar nº 238/2026 perdoa 100% da parte do INSS do DAS-MEI vencido até 13 de outubro de 2026, com juros e multa, de forma automática a partir de 1º de janeiro de 2027. ICMS e ISS continuam devidos e há uma condição: pagar em dia de janeiro a junho de 2027.",
+      "A PGFN confirmou em 22/12: o perdão da parte do INSS do DAS-MEI vencido até 13 de outubro de 2026 será automático e gratuito para cerca de 4 milhões de MEIs a partir de 1º de janeiro de 2027. Para saber se a sua dívida entra, confira o código de receita 1573 no Regularize — e só confira a baixa até 10 de janeiro.",
     date: "20 Dec 2026",
-    updatedAt: "20 Dec 2026",
+    updatedAt: "22 Dec 2026",
     readMin: 5,
     image: "/images/blog/perdao-divida-mei-inss-2026.svg",
     imageWidth: 1200,
@@ -1984,6 +2077,14 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "paragraph",
         text: "O perdão da dívida do MEI é real, é automático — e tem uma tarefa com prazo. A Lei Complementar nº 238/2026, regulamentada pela Portaria Conjunta RFB/PGFN nº 740/2026, perdoa integralmente a contribuição previdenciária (a parte do INSS) dos DAS-MEI com vencimento até 13 de outubro de 2026, incluindo anos anteriores, juros, multas e encargos. O cancelamento começa em 1º de janeiro de 2027, sem pedido do contribuinte. O que depende do MEI é deixar a pendência registrada nos sistemas até 31 de dezembro de 2026: débito que não consta formalmente na Receita ou na Dívida Ativa não tem o que ser perdoado.",
+      },
+      {
+        type: "heading",
+        text: "Atualização de 22/12: PGFN confirma automático, código 1573 e conferência até 10 de janeiro",
+      },
+      {
+        type: "paragraph",
+        text: "A Procuradoria-Geral da Fazenda Nacional (PGFN) detalhou nesta terça-feira, 22 de dezembro, como o perdão vai acontecer na prática. O cancelamento será totalmente automático e gratuito nos sistemas da PGFN e da Receita a partir de 1º de janeiro de 2027, sem pedido e sem taxa, alcançando cerca de 4 milhões de contribuintes — tanto o débito inscrito em dívida ativa, visível no portal Regularize, quanto o não inscrito, no Portal de Serviços da Receita. Para saber se a sua dívida entra, a PGFN orienta abrir o extrato detalhado no Regularize e procurar o código de receita 1573, que identifica a contribuição previdenciária: se o código aparece, a dívida será extinta automaticamente. Quem discute a dívida na Justiça precisa desistir da ação (sem pagar honorários), valores já pagos não serão devolvidos e a condição de pagar em dia os DAS de janeiro a junho de 2027 continua valendo — atrasar cancela o perdão e a dívida volta. Como os sistemas precisam de tempo para processar a baixa na virada do ano, a orientação oficial é aguardar até 10 de janeiro de 2027 para conferir o extrato zerado, em vez de estranhar o saldo nos primeiros dias. E o alerta de golpe foi reforçado: ninguém precisa pagar taxa nem contratar intermediário para ter o benefício.",
       },
       {
         type: "heading",
@@ -2062,6 +2163,11 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "heading",
         text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "PGFN (gov.br) — Perdão de dívidas do MEI pela PGFN será automático (22/12/2026)",
+        href: "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
       },
       {
         type: "source",
