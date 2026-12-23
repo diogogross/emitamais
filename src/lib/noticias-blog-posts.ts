@@ -4,6 +4,114 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "api-gratuita-pgdas-d-2027-contador",
+  "category": "Empresas",
+  "title": "API gratuita do PGDAS-D em 2027: o que faz, quem pode usar e como o contador se prepara",
+  "seoTitle": "API gratuita do PGDAS-D 2027 para contador | EmitaGo",
+  "excerpt": "A Receita Federal publicou em 15/12/2026 a documentação da API gratuita do PGDAS-D no Receita Integra. A partir de 01/02/2027, o contador entrega a declaração do Simples, gera o DAS e consulta recibos dos clientes — com a credencial dele e procuração eletrônica. Veja o que fazer agora.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/api-gratuita-pgdas-d-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "PGDAS-D gratuito para contador: API oficial da Receita Federal a partir de 1º de fevereiro de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem fecha o mês de dezenas de clientes do Simples Nacional conhece a maratona: abrir o portal, apurar cliente por cliente, transmitir a declaração, baixar o DAS, conferir o recibo — e repetir tudo no mês seguinte. A Receita Federal anunciou a saída oficial dessa rotina manual. Em 15 de dezembro de 2026, foi publicada no Receita Integra a documentação da API gratuita do PGDAS-D, que fica disponível a partir de 1º de fevereiro de 2027, já valendo para o período de apuração de janeiro de 2027. Em outras palavras: a declaração que você entrega em fevereiro, referente a janeiro, já pode nascer automatizada."
+    },
+    {
+      "type": "quote",
+      "text": "API gratuita do PGDAS-D: documentação publicada em 15/12/2026, liberação em 01/02/2027, primeira apuração atendida a de janeiro/2027. Credencial do contador + procuração do cliente."
+    },
+    {
+      "type": "heading",
+      "text": "O que a API faz: os três serviços"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Entregar a declaração mensal: a apuração do PGDAS-D do cliente do Simples Nacional transmitida pela API, sem digitar receita por receita no portal.",
+        "Gerar o DAS: a guia de pagamento sai pelo mesmo fluxo, pronta para enviar ao cliente antes do vencimento — o DAS de janeiro/2027 vence em 20 de fevereiro de 2027.",
+        "Consultar declaração e recibo: conferência do que já foi entregue, para responder o cliente e auditar a carteira sem garimpar tela por tela."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quem pode usar — e com qual credencial"
+    },
+    {
+      "type": "paragraph",
+      "text": "O desenho é o que o contador esperava: cada escritório usa a própria credencial do Receita Integra, e o autor do pedido é o titular dessa credencial. Para declarar pelos clientes, continua valendo a regra de sempre — é preciso procuração eletrônica ativa de cada cliente do Simples. Na primeira versão, o contribuinte atendido é só pessoa jurídica (tipo 2), e a própria Receita avisa que a documentação ainda está em construção, ou seja, detalhes de implementação podem ser ajustados até a liberação. Nada disso muda o essencial: credencial e senha não se compartilham com sistema nenhum, e quem prometer transmitir pela API antes de 1º de fevereiro de 2027 está vendendo o que ainda não existe."
+    },
+    {
+      "type": "heading",
+      "text": "Por que isso muda a rotina do escritório"
+    },
+    {
+      "type": "paragraph",
+      "text": "O PGDAS-D é a obrigação mensal mais repetitiva da carteira do Simples: todo cliente, todo mês, no mesmo prazo. Com a API, o trabalho deixa de ser transmissão manual e passa a ser conferência — receita do mês, anexo, Fator R quando for o caso — com a entrega e o DAS saindo em lote para quem já está conferido. Sobram tempo e atenção para a exceção: o cliente que não mandou a receita, o que mudou de anexo, o que está perto do sublimite. É o mesmo movimento que já aconteceu com a emissão de notas: quem automatiza a rotina ganha margem para atender mais clientes sem contratar na mesma proporção. Para a emissão dos seus clientes, a parceria white-label da EmitaGo custa R$ 40 por CNPJ/mês acima de 5 CNPJs, com a logo do seu escritório — veja [para contadores](https://www.emitago.com.br/para-contadores)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora, antes de 1º de fevereiro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Garanta a credencial do escritório no Receita Integra ativa e com acesso conferido — é ela que assina os pedidos da API.",
+        "Revise as procurações eletrônicas dos clientes do Simples Nacional: cliente sem procuração ativa fica fora do lote em fevereiro.",
+        "Organize a carteira por anexo e por quem já entrega a receita do mês no prazo — a API acelera a transmissão, não a coleta da informação.",
+        "Entre na [lista de espera do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas): a gente avisa na liberação e ajuda o escritório a se preparar. E, para os clientes emitirem as notas que alimentam essa apuração, o plano regular é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A API do PGDAS-D já pode ser usada em dezembro de 2026?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A documentação foi publicada em 15 de dezembro de 2026 e a API fica disponível a partir de 1º de fevereiro de 2027, para a apuração de janeiro de 2027. Até lá, o trabalho é de preparação: credencial do Receita Integra e procurações eletrônicas em dia."
+    },
+    {
+      "type": "heading",
+      "text": "A API do PGDAS-D é gratuita mesmo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, é uma API oficial e gratuita da Receita Federal, acessada pela credencial do Receita Integra do próprio contador. O autor do pedido é o titular da credencial, e declarar pelos clientes exige a procuração eletrônica de cada um."
+    },
+    {
+      "type": "heading",
+      "text": "Quais clientes entram na primeira versão?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Na primeira versão, o contribuinte atendido é pessoa jurídica (tipo 2) optante pelo Simples Nacional, com os três serviços: entregar a declaração mensal, gerar o DAS e consultar declaração e recibo. A documentação ainda está em construção e pode receber ajustes até a liberação."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal (Simples Nacional) — notícia oficial da API do PGDAS-D (documentação publicada em 15/12/2026)",
+      "href": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=3e681201-a3be-4164-8089-d48e0bbf0644"
+    },
+    {
+      "type": "source",
+      "label": "Receita Integra / Serpro — documentação da API PGDAS-D 2027",
+      "href": "https://docs-integrarfb.estaleiro.serpro.gov.br/servicos/simples-nacional/pgdasd2027/"
+    }
+  ]
+},
+{
   "slug": "dirbi-2027-211-beneficios-cbs-entrega-20-marco",
   "category": "Empresas",
   "title": "Dirbi em 2027 passa a 211 benefícios e inclui a CBS: primeira entrega nova vence em 20 de março",
