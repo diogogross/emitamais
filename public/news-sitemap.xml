@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/dirbi-2027-211-beneficios-cbs-entrega-20-marco</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:26:00-03:00</news:publication_date>
+      <news:title>Dirbi em 2027 passa a 211 benefícios e inclui a CBS: primeira entrega nova vence em 20 de março</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/creditos-pis-cofins-compensar-cbs-puc-perdcomp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:26:00-03:00</news:publication_date>
+      <news:title>Crédito de PIS e Cofins não se perde na CBS: Receita cria o PUC no PER/DCOMP para compensar o saldo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro</loc>
     <news:news>
       <news:publication>
@@ -141,28 +163,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:26:00-03:00</news:publication_date>
       <news:title>Portal da Reforma Tributária fica fora do ar até 31 de dezembro: onde consultar a opção pelo IBS/CBS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/das-simples-mei-vence-hoje-21-dezembro-2026-pgdas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:26:00-03:00</news:publication_date>
-      <news:title>DAS do Simples e do MEI vence hoje, 21 de dezembro: guia de novembro sem multa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/pix-mei-5-mil-orcamento-2027-aprovado-edital</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:26:00-03:00</news:publication_date>
-      <news:title>Pix MEI de até R$ 5 mil entra no Orçamento de 2027, mas ainda não há inscrição aberta</news:title>
     </news:news>
   </url>
 </urlset>

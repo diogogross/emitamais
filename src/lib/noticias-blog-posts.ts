@@ -4,6 +4,207 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "dirbi-2027-211-beneficios-cbs-entrega-20-marco",
+  "category": "Empresas",
+  "title": "Dirbi em 2027 passa a 211 benefícios e inclui a CBS: primeira entrega nova vence em 20 de março",
+  "seoTitle": "Dirbi 2027: 211 benefícios, CBS e prazo 20/03 | EmitaGo",
+  "excerpt": "A Receita ampliou a Dirbi de 173 para 211 itens (IN RFB nº 2.353/2026) e colocou a CBS na declaração. Os 38 benefícios novos valem a partir da apuração de janeiro de 2027, com entrega até 20 de março — quem usa incentivo federal precisa conferir o anexo agora.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/dirbi-2027-211-beneficios-cbs.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Dirbi 2027 com 211 benefícios fiscais, CBS incluída e entrega até 20 de março de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Empresa que usa benefício fiscal federal ganhou mais uma frente para organizar na virada do ano. A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que amplia a lista de incentivos informados na Dirbi — a Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária — de 173 para 211 itens. Os 38 itens novos, numerados de 174 a 211 no Anexo Único, passam a ser obrigatórios a partir do período de apuração de janeiro de 2027. Como a Dirbi é mensal e vence no dia 20 do segundo mês seguinte ao período, a primeira declaração já com a lista nova, referente a janeiro, deve ser entregue até 20 de março de 2027."
+    },
+    {
+      "type": "quote",
+      "text": "De 173 para 211 itens: +38 benefícios na Dirbi a partir de janeiro de 2027, com a CBS entrando na declaração. Primeira entrega da lista nova: 20 de março de 2027."
+    },
+    {
+      "type": "heading",
+      "text": "O que muda na prática"
+    },
+    {
+      "type": "list",
+      "items": [
+        "CBS entra na Dirbi: a Contribuição sobre Bens e Serviços passa a integrar os tributos abrangidos pela declaração, observadas as especificidades de cada benefício — é a estreia do tributo federal da reforma tributária numa obrigação acessória mensal.",
+        "PIS/Pasep e Cofins são atualizados: a norma ajusta as informações dessas contribuições, inclusive na importação, e define os períodos de início e fim da obrigatoriedade de cada benefício, acompanhando a transição para a CBS.",
+        "38 benefícios novos no anexo: a lista ampliada alcança incentivos ligados a IRPJ, CSLL, IPI, Imposto de Importação e IRRF que até aqui ficavam fora da Dirbi. A Receita orienta cada empresa a consultar o novo Anexo Único e verificar se algum benefício que ela usa entrou ou foi atualizado."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quem entrega — e quem continua fora"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Dirbi só é devida por quem efetivamente utiliza algum benefício listado no anexo; não é uma declaração de todas as empresas. MEI e empresa do Simples Nacional seguem dispensados, como já ocorria. Para o contador, o trabalho de dezembro e janeiro é de mapeamento: cruzar os incentivos usados por cada cliente do lucro real ou presumido com os itens 174 a 211 e com os itens atualizados de PIS/Cofins e CBS, porque a informação de janeiro já nasce obrigatória — deixar para descobrir em março é montar a declaração com o período fechado."
+    },
+    {
+      "type": "heading",
+      "text": "Atenção: o adiamento da CBS para março ainda não ajustou a Dirbi"
+    },
+    {
+      "type": "paragraph",
+      "text": "A IN nº 2.353/2026 foi escrita para o calendário original da reforma, com a CBS começando em janeiro. Depois dela, o acordo homologado no STF adiou o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março de 2027, mantendo PIS/Pasep e Cofins em janeiro e fevereiro — como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Até 23 de dezembro, a Receita não publicou norma ajustando os períodos da Dirbi a esse novo calendário. Na prática: trate janeiro de 2027 como período já alcançado pelos 38 itens novos, acompanhe uma eventual instrução de ajuste e não presuma prorrogação que não foi publicada. O mesmo cuidado vale para os outros prazos da virada, como as [obrigações acessórias de fim de dezembro](https://www.emitago.com.br/blog/obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Baixar o novo Anexo Único da IN RFB nº 2.353/2026 e marcar, cliente a cliente, quais benefícios usados estão entre os itens 174 a 211 ou foram atualizados.",
+        "Ajustar o plano de contas e os relatórios do ERP para segregar, desde janeiro, o valor de cada benefício novo — a Dirbi pede o montante usufruído no mês, não só a existência do incentivo.",
+        "Agendar 20 de março de 2027 como prazo da Dirbi de janeiro e os dias 20 dos meses seguintes para os demais períodos.",
+        "Manter o certificado digital de quem transmite válido na virada — se o A1 vence agora, a renovação é online: veja o [certificado digital A1](https://www.emitago.com.br/certificado-digital). E para a emissão de notas do dia a dia, o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "MEI e Simples Nacional precisam entregar a Dirbi em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A ampliação para 211 itens não muda a dispensa do MEI e das empresas do Simples Nacional. A obrigação continua sendo de quem usa benefício fiscal federal listado no anexo, em geral empresas do lucro real ou presumido."
+    },
+    {
+      "type": "heading",
+      "text": "Quando vence a primeira Dirbi com os 38 itens novos?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Os itens 174 a 211 valem a partir do período de apuração de janeiro de 2027 e a declaração desse mês vence em 20 de março de 2027, seguindo a regra do dia 20 do segundo mês subsequente. Se a Receita publicar ajuste por causa do adiamento da CBS para março, atualizaremos esta matéria."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal (gov.br) — Receita Federal amplia lista de benefícios tributários da Dirbi (17/12/2026, IN RFB nº 2.353/2026)",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis — Dirbi passa a incluir 38 novos benefícios fiscais",
+      "href": "https://www.contabeis.com.br/noticias/81929/dirbi-passa-a-incluir-38-novos-beneficios-fiscais"
+    }
+  ]
+},
+{
+  "slug": "creditos-pis-cofins-compensar-cbs-puc-perdcomp",
+  "category": "Reforma Tributária",
+  "title": "Crédito de PIS e Cofins não se perde na CBS: Receita cria o PUC no PER/DCOMP para compensar o saldo",
+  "seoTitle": "Créditos de PIS/Cofins na CBS: como funciona o PUC | EmitaGo",
+  "excerpt": "Saldo credor da não cumulatividade de PIS/Pasep e Cofins existente em 31 de dezembro de 2026 poderá compensar débitos da CBS, mas só com o novo Pedido de Utilização de Créditos (PUC), transmitido pelo PER/DCOMP e vinculado à EFD-Contribuições (IN RFB nº 2.355/2026).",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/creditos-pis-cofins-cbs-puc.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Créditos de PIS e Cofins compensando débitos da CBS pelo Pedido de Utilização de Créditos no PER/DCOMP",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem acumulou crédito de PIS/Pasep e Cofins no regime não cumulativo tinha uma pergunta central na reforma tributária: o saldo some quando as duas contribuições forem substituídas pela CBS? A Receita Federal regulamentou a resposta. A Instrução Normativa RFB nº 2.355, de 4 de dezembro de 2026, publicada em 11 de dezembro, cria o Pedido de Utilização de Créditos (PUC): empresas com saldos credores da não cumulatividade válidos e disponíveis em 31 de dezembro de 2026 poderão usá-los para compensar débitos próprios da CBS, na transição prevista no art. 378 da Lei Complementar nº 214/2025. O crédito não se perde — mas também não migra sozinho: sem o PUC, não há compensação na CBS."
+    },
+    {
+      "type": "quote",
+      "text": "Saldo de PIS/Cofins em 31/12/2026 + PUC no PER/DCOMP + deferimento da Receita = crédito disponível automaticamente na apuração assistida da CBS."
+    },
+    {
+      "type": "heading",
+      "text": "Como o PUC funciona"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pedido prévio e por trimestre: o PUC deve contemplar a totalidade do saldo credor remanescente de cada trimestre-calendário destinado à CBS, pelo valor efetivamente disponível — já descontados usos anteriores, ressarcimentos, estornos e outras reduções.",
+        "Transmissão pelo PER/DCOMP, vinculada à EFD-Contribuições: ao identificar o tributo (PIS ou Cofins) e o trimestre, o programa recupera os saldos informados na EFD-Contribuições de dezembro de 2026. Crédito mal escriturado na EFD vira problema no pedido.",
+        "Depois do deferimento, é automático: o valor aprovado fica disponível na apuração assistida da CBS e compensa primeiro os débitos do período atual e, restando saldo, os dos períodos futuros — sem novo pedido a cada compensação.",
+        "Escolha com consequência: a parcela indicada no PUC fica vinculada à compensação com a CBS. O que não for destinado ao PUC e continuar sujeito às regras de ressarcimento vigentes até 31 de dezembro de 2026 pode seguir o caminho do ressarcimento ou da compensação com outros tributos, quando a legislação admitir. É uma decisão de caixa, não só de formulário."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Garantias e limites"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se a Receita indeferir o pedido, a empresa pode apresentar manifestação de inconformidade, como já ocorre nos demais procedimentos de crédito. A norma também deixa claro que apresentar o PUC não cria crédito novo nem reinicia prazos do direito creditório, e que a natureza, a origem e as limitações legais dos créditos de PIS/Pasep e Cofins continuam valendo. O sistema foi desenhado para impedir o uso da mesma parcela em mais de uma modalidade e para controlar retificações, cancelamentos e glosas — ou seja, a conferência da EFD-Contribuições de dezembro é a etapa que decide se o saldo entra limpo."
+    },
+    {
+      "type": "heading",
+      "text": "O ponto em aberto: o adiamento da CBS para março"
+    },
+    {
+      "type": "paragraph",
+      "text": "A IN nº 2.355/2026 foi publicada antes do acordo que adiou o início da CBS para 1º de março de 2027, mantendo PIS/Pasep e Cofins em janeiro e fevereiro — veja [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). O texto da norma fala em saldo existente em 31 de dezembro de 2026 e na extinção das contribuições nessa virada. Até 23 de dezembro, a Receita não publicou ajuste dessas datas ao novo calendário, então não presuma que o saldo de fevereiro entrará automaticamente nem que a data de corte mudou: feche dezembro com a EFD-Contribuições consistente, levante o saldo por trimestre e acompanhe a norma de ajuste. O mesmo raciocínio de inventário e prova vale para o [crédito de CBS sobre o estoque do Simples híbrido](https://www.emitago.com.br/blog/credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Levantar, por trimestre-calendário e por contribuição, o saldo credor da não cumulatividade que estará válido e disponível em 31 de dezembro de 2026.",
+        "Conferir a EFD-Contribuições antes da entrega de dezembro: é dela que o PER/DCOMP puxa os valores do PUC.",
+        "Decidir, com número na mesa, quanto do saldo vai para a CBS via PUC e quanto segue para ressarcimento ou compensação com outros tributos.",
+        "Guardar o manual do PUC disponibilizado pela Receita e preparar a transmissão pelo estabelecimento matriz após a EFD de dezembro. Para a rotina de emissão que alimenta essa apuração, o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Preciso do PUC para usar o crédito de PIS/Cofins na CBS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. O aproveitamento na CBS depende da apresentação prévia do Pedido de Utilização de Créditos pelo PER/DCOMP, vinculado aos saldos da EFD-Contribuições. Só depois do deferimento o valor entra automaticamente na apuração assistida da CBS."
+    },
+    {
+      "type": "heading",
+      "text": "E se eu preferir o ressarcimento em vez de compensar a CBS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A escolha é do contribuinte, nos termos do art. 378 da LC nº 214/2025: a parcela destinada ao PUC compensa débitos da CBS, e os créditos que permanecerem nas regras de ressarcimento vigentes até 31 de dezembro de 2026 podem continuar sendo pedidos por essa via, observadas as condições legais."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Ministério da Fazenda (gov.br) — Receita Federal regulamenta a utilização de saldos credores de PIS/Pasep e Cofins para compensação com a CBS (14/12/2026, IN RFB nº 2.355/2026)",
+      "href": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis — CBS: empresas poderão usar créditos de PIS e Cofins",
+      "href": "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/"
+    }
+  ]
+},
+{
   "slug": "obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro",
   "category": "Empresas",
   "title": "Obrigações acessórias de fim de ano: DCTFWeb, DeCripto e DME vencem em 30/12 e DOI em 31/12",
