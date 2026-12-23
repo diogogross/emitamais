@@ -150,4 +150,121 @@ export const nfseBlogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "nfse-retroativa-pode-emitir-nota-do-mes-passado",
+    category: "Notas Fiscais",
+    title: "NFS-e retroativa: pode emitir nota do mês passado?",
+    seoTitle: "NFS-e retroativa: pode emitir nota do mês passado? | EmitaGo",
+    excerpt:
+      "Pode emitir NFS-e retroativa do serviço do mês passado? Sim: a competência é a data do serviço e a emissão é hoje. Veja os limites E0015, E0016 e E0018, o que muda no imposto e o passo a passo.",
+    date: "23 Dec 2026",
+    updatedAt: "23 Dec 2026",
+    readMin: 7,
+    image: "/images/blog/nfse-nacional-simples.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre NFS-e retroativa e data de competência do serviço",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "“Posso emitir hoje a nota fiscal de serviço do mês passado?” Pode — e o nome disso é NFS-e retroativa. O truque está em entender que a nota de serviço tem duas datas: a data de emissão, que é sempre o dia e a hora em que a nota é gerada, e a data de competência, que é o dia em que o serviço foi prestado. Na nota atrasada, você emite hoje e informa a competência no passado. Não existe nota com data de emissão retroativa: o que retroage é a competência. Este guia mostra até onde dá para retroagir, o que os erros E0015, E0016 e E0018 querem dizer, o que acontece com o imposto do mês do serviço e como emitir sem transformar o atraso em problema maior — inclusive na virada de dezembro para janeiro.",
+      },
+      { type: "quote", text: "NFS-e retroativa não é nota com data falsa: é nota emitida hoje, com a competência no dia verdadeiro do serviço. Quem muda a data para a nota passar bagunça o imposto de dois meses." },
+      { type: "heading", text: "Data de competência x data de emissão: qual é qual" },
+      {
+        type: "paragraph",
+        text: "A data de competência é o dia em que o serviço foi prestado — no leiaute nacional, o campo dCompet da DPS (a declaração que vira NFS-e depois de autorizada). A data de emissão é registrada pelo sistema no momento em que você gera a nota, e ninguém escolhe outra. Exemplo: serviço concluído em 28 de novembro e faturado em 3 de dezembro sai com emissão em dezembro e competência em novembro. As duas datas aparecem no DANFSe e no XML, então o cliente e a prefeitura enxergam exatamente o que aconteceu: serviço de novembro, nota de dezembro.",
+      },
+      {
+        type: "paragraph",
+        text: "A competência não é a data do pagamento, nem a do contrato, nem o dia em que você lembrou de emitir. É a data real da prestação do serviço — em serviço continuado, o período combinado com o cliente, descrito na nota (por exemplo, “serviços prestados em novembro de 2026”). Colocar a data errada de propósito para a nota “passar” desloca a receita e o imposto para o mês errado e pode virar autuação.",
+      },
+      { type: "heading", text: "Até quando posso retroagir a competência?" },
+      {
+        type: "paragraph",
+        text: "Não há um número máximo de meses no sistema nacional, mas há três limites cumulativos, resumidos nas Perguntas Frequentes oficiais da NFS-e (versão 1.5, de 23/11/2026, assunto 23.1). Se a competência violar qualquer um deles, a nota é recusada com o código do erro:",
+      },
+      {
+        type: "list",
+        items: [
+          "E0015 — competência no futuro: a competência não pode ser posterior à data de emissão. Nota de serviço que ainda vai acontecer não pode ser emitida hoje com data futura; espere o dia do serviço.",
+          "E0016/E1270 — competência anterior à entrada da cidade no sistema nacional: a competência precisa ser igual ou posterior à data em que o município emissor ativou o convênio com o Sistema Nacional da NFS-e. Serviço anterior a essa data, em geral, sai pelo sistema que a prefeitura usava na época.",
+          "E0018/E0020 — competência anterior à existência da empresa: a competência não pode ser anterior à data de inscrição do CNPJ (ou do CPF, para autônomo) de quem emite. Se apareceu esse erro, revise a data: a empresa ainda não existia naquele dia.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Dois travamentos menos conhecidos também aparecem na nota retroativa. O E0025 surge quando a prefeitura cadastrou uma data de autorização individual para o seu CNPJ posterior à competência informada — resolve-se com a prefeitura ajustando o cadastro. E o E0312 aparece quando o código de serviço não tinha alíquota parametrizada na data de competência: a cidade precisa parametrizar a vigência ou autorizar a emissão retroativa por decisão administrativa. Em todos esses casos, o caminho é corrigir o cadastro, nunca trocar a data do serviço.",
+      },
+      { type: "heading", text: "MEI pode emitir NFS-e retroativa?" },
+      {
+        type: "paragraph",
+        text: "Pode, e com menos travas. O MEI emite sempre pelo Emissor Nacional e está dispensado das travas ligadas ao convênio do município (E0016 e regras correlatas): a competência pode ser anterior à entrada da cidade no sistema nacional. Continuam valendo a proibição de competência futura (E0015) e a de competência anterior à abertura do CNPJ (E0018). E atenção ao teto: a receita da nota retroativa conta no faturamento do MEI no mês da competência — o teto de 2026 é de R$ 81 mil, e a LC 238/2026 eleva o limite para R$ 110 mil em 2027 e R$ 140 mil em 2028. Nota atrasada de dezembro emitida em janeiro não “empurra” faturamento para o ano seguinte.",
+      },
+      { type: "heading", text: "O que acontece com o imposto da nota atrasada" },
+      {
+        type: "paragraph",
+        text: "Emitir depois não muda o mês do imposto: a receita pertence ao mês da competência. Para quem apura por competência no Simples Nacional, se o PGDAS-D daquele mês já foi transmitido sem essa receita, a apuração precisa ser retificada e o DAS complementar pago com multa e juros. A partir de 1º de janeiro de 2027, com o fim do regime de caixa no Simples (Resolução CGSN nº 196/2026), a receita passa a ser reconhecida, em regra, no faturamento — e, se a nota não for emitida ou sair fora do prazo, conta o momento da efetiva realização do serviço. Ou seja: em 2027, atrasar a nota não adia o imposto, só acumula acréscimos.",
+      },
+      {
+        type: "paragraph",
+        text: "Fora do Simples, o ISS da nota retroativa também é do mês do serviço, e a guia daquele mês pode já estar vencida na prefeitura. Some a isso o prazo municipal: o sistema nacional aceita a competência passada, mas o prazo legal para emitir a nota depois do serviço é definido pela lei de cada município — passar dele pode gerar multa municipal mesmo com a nota aceita pelo sistema. Antes de emitir a nota atrasada, avise o contador: é ele quem retifica a apuração e calcula os acréscimos.",
+      },
+      { type: "heading", text: "Passo a passo para emitir a NFS-e do mês passado" },
+      {
+        type: "list",
+        items: [
+          "Confirme a data real do serviço e avise o contador, principalmente se o mês já foi apurado.",
+          "No emissor, preencha a nota normalmente e informe essa data no campo de competência (data do serviço).",
+          "Na descrição, escreva o período: “serviços prestados em novembro de 2026”, com o contrato ou a ordem de serviço, se houver.",
+          "Confira tomador, código de serviço e valor antes de transmitir — corrigir competência depois é bem mais difícil: na substituição da NFS-e, a competência não pode ser alterada.",
+          "Se o sistema recusar, leia o código do erro (E0015, E0016, E0018, E0025 ou E0312) e resolva a causa; não mude a data do serviço para forçar a emissão.",
+          "Guarde o XML e o DANFSe e ajuste a apuração do mês da competência com o contador.",
+        ],
+      },
+      { type: "heading", text: "Serviço de dezembro, nota em janeiro: cuidado redobrado" },
+      {
+        type: "paragraph",
+        text: "A virada do ano é o caso clássico: serviço prestado em dezembro de 2026, cliente pede a nota em janeiro de 2027. A competência continua sendo dezembro de 2026, a receita entra no faturamento de 2026 (inclusive para o teto do MEI) e o imposto é o de dezembro. Para empresas do Simples que emitem pelo Emissor Nacional desde 1º de novembro de 2026, serviço de outubro de 2026 ou anterior, em cidade com sistema próprio, pode ter de sair pelo sistema da prefeitura — a competência decide onde a nota nasce. Regularizar em dezembro, antes do fechamento, evita retificação de apuração e DAS complementar com juros.",
+      },
+      { type: "heading", text: "Perguntas frequentes sobre NFS-e retroativa" },
+      { type: "heading", text: "Posso emitir nota fiscal de serviço com data anterior?" },
+      {
+        type: "paragraph",
+        text: "A data de emissão, não: ela é sempre a de hoje. O que pode ser anterior é a data de competência, que registra o dia em que o serviço foi prestado. É assim que a NFS-e retroativa funciona no padrão nacional.",
+      },
+      { type: "heading", text: "Posso emitir NFS-e com data futura?" },
+      {
+        type: "paragraph",
+        text: "Não. Competência posterior à emissão é recusada com o erro E0015. Para serviço que ainda vai ser prestado, emita a nota no dia do serviço ou depois dele.",
+      },
+      { type: "heading", text: "Qual é o prazo máximo para emitir a nota atrasada?" },
+      {
+        type: "paragraph",
+        text: "O sistema nacional não fixa um número de meses: valem os limites E0015, E0016 e E0018. Mas o prazo legal de emissão é da lei do município, e o imposto do mês da competência vence na data normal, com multa e juros se atrasar. Quanto antes regularizar, menor o custo.",
+      },
+      { type: "heading", text: "Emitir a nota atrasada muda o mês do imposto?" },
+      {
+        type: "paragraph",
+        text: "Não. A receita e o imposto são do mês da competência, mesmo que a nota saia meses depois. Se a apuração daquele mês já foi entregue, ela precisa ser retificada.",
+      },
+      { type: "heading", text: "Emita a NFS-e retroativa sem retrabalho no EmitaGo" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NFS-e sai no padrão nacional com a competência que você informar, tomador e serviço favoritos salvos para não redigitar nada a cada nota atrasada. O mesmo sistema emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h — a gente cadastra sua empresa e você só emite. Conheça a [solução de NFS-e](https://www.emitago.com.br/solucoes/nfse), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20NFS-e%20retroativa%20no%20EmitaGo.) para regularizar a nota do mês passado sem dor de cabeça.",
+      },
+      { type: "heading", text: "Fontes oficiais para conferir" },
+      {
+        type: "source",
+        label: "Gov.br NFS-e — Perguntas Frequentes v1.5 (23/11/2026), assunto 23: emissão retroativa e datas de competência (E0015, E0016, E0018, E0025, E0312)",
+        href: "https://www.gov.br/nfse/pt-br/perguntas-frequentes",
+      },
+      {
+        type: "source",
+        label: "Receita Federal — NFS-e Nacional obrigatória para ME e EPP do Simples a partir de 1º de novembro de 2026 (Resolução CGSN nº 191/2026)",
+        href: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026/",
+      },
+    ],
+  },
 ];
