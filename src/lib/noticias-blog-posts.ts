@@ -4,6 +4,235 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "simples-nacional-resolucao-cgsn-199-ajuste-apuracao-ibs-cbs-2027",
+  "category": "Simples Nacional",
+  "title": "Simples Nacional: Resolução CGSN 199 manda ajustar a apuração de IBS e CBS quando a nota vier com dado errado",
+  "seoTitle": "Resolução CGSN 199: ajuste IBS/CBS no Simples | EmitaGo",
+  "excerpt": "Publicada no DOU extra de 22/12, a Resolução CGSN nº 199/2026 obriga ME e EPP do Simples a corrigir a apuração assistida de IBS e CBS quando o documento fiscal estiver ausente, incompleto, incorreto ou divergente. Efeitos desde 01/01/2027 e autenticação gov.br a partir de 05/04/2027.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/simples-nacional-resolucao-cgsn-199.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Resolução CGSN 199: ajuste da apuração de IBS e CBS no Simples Nacional a partir de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Empresa do Simples Nacional que emitir nota com dado faltando ou errado em 2027 não vai poder deixar a apuração assistida do IBS e da CBS do jeito que o sistema montou. A Resolução CGSN nº 199, de 18 de dezembro de 2026, publicada na edição extra do Diário Oficial da União de 22 de dezembro, determina que microempresas e empresas de pequeno porte ajustem essa apuração quando os documentos fiscais eletrônicos não permitirem calcular corretamente os dois tributos. A resolução produz efeitos a partir de 1º de janeiro de 2027 — mesmo com a cobrança da CBS e das novas alíquotas do IBS começando só em 1º de março, pelo acordo homologado no STF, que mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria)."
+    },
+    {
+      "type": "quote",
+      "text": "Nota ausente, incompleta, incorreta ou divergente = apuração de IBS/CBS ajustada pela empresa. E autenticação gov.br exigida a partir de 05/04/2027."
+    },
+    {
+      "type": "heading",
+      "text": "Quando a empresa precisa corrigir a apuração"
+    },
+    {
+      "type": "paragraph",
+      "text": "O novo artigo 144-I da Resolução CGSN nº 140 abrange quatro situações em que a informação do documento fiscal compromete o cálculo: dado ausente, incompleto, incorreto ou divergente. A mesma obrigação vale quando a operação não tem documento fiscal eletrônico e essa falta impede o cálculo adequado do imposto ou da contribuição. Na prática, o contador passa a ter uma conferência nova no fechamento: cruzar o que foi emitido com o que a apuração assistida enxergou, e corrigir a diferença em vez de aceitar o valor automático. É o mesmo cuidado de cadastro que vale para os campos novos da nota, como no [Imposto Seletivo na NF-e e na NFC-e](https://www.emitago.com.br/blog/imposto-seletivo-nf-e-nfc-e-nt-2026-013-rejeicao-2027)."
+    },
+    {
+      "type": "heading",
+      "text": "PGDAS-D: onde o valor entra e o que vira confissão de dívida"
+    },
+    {
+      "type": "paragraph",
+      "text": "O artigo 45-B trata de outra etapa, a declaração do recolhimento no PGDAS-D. Na hipótese do inciso II desse artigo, a empresa informa o valor no período de apuração em que a operação ocorreu, e esse valor reduz o IBS e a CBS devidos naquele período. Para a confissão de dívida, porém, a referência continua sendo o montante apurado antes da dedução — detalhe que muda o número que fica confessado e que o contador precisa conferir antes de transmitir. Quem acompanha a automação dessa declaração pode ver também a [API gratuita do PGDAS-D em 2027](https://www.emitago.com.br/blog/api-gratuita-pgdas-d-2027-contador) e a página [PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas)."
+    },
+    {
+      "type": "heading",
+      "text": "Saiu do MEI em 2027? Primeira faixa e fator r de 0,28 até completar os dados"
+    },
+    {
+      "type": "paragraph",
+      "text": "O artigo 144-H cria regra transitória para quem sair do regime do MEI em 2027 e permanecer no Simples Nacional, e também para quem estiver com a opção pendente e tiver o ingresso confirmado com efeitos retroativos a 1º de janeiro de 2027 ou à data de início da atividade. Enquanto não forem prestadas as informações para calcular a receita bruta e a folha de salários acumuladas em 12 meses, esses contribuintes aplicam a primeira faixa do anexo da atividade; quando couber o fator r, o índice usado é 0,28. Com os dados completos, a empresa ajusta a apuração se a alíquota efetiva ou o fator r resultar em valor diferente. Ou seja: a primeira faixa é provisória, não é desconto — quem não completar receita e folha vai ter ajuste depois."
+    },
+    {
+      "type": "heading",
+      "text": "Autenticação gov.br a partir de 5 de abril de 2027"
+    },
+    {
+      "type": "paragraph",
+      "text": "A norma também fixa 5 de abril de 2027 como início da exigência de autenticação pela plataforma gov.br prevista no artigo 2º, inciso VI, da Resolução nº 140. Escritório que acessa os sistemas do Simples com certificado ou senha compartilhada precisa deixar o acesso gov.br de cada cliente pronto antes dessa data, para não travar o fechamento de abril. Para emitir as notas dos clientes com os campos da reforma e suporte humano das 07h às 00h, o plano da EmitaGo é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade — veja os [planos](https://www.emitago.com.br/planos) e a página [para contadores](https://www.emitago.com.br/para-contadores), com parceria white-label de R$ 40 por CNPJ acima de 5."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confira se os documentos de cada operação permitem calcular IBS e CBS — dado ausente ou divergente vira ajuste obrigatório.",
+        "No PGDAS-D, separe o valor que reduz o devido no período do montante que fica confessado antes da dedução.",
+        "Cliente que saiu do MEI: complete receita e folha de 12 meses para sair da primeira faixa provisória e do fator r de 0,28.",
+        "Deixe a autenticação gov.br pronta antes de 05/04/2027."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A Resolução CGSN 199 já vale em janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ela produz efeitos a partir de 1º de janeiro de 2027. A cobrança da CBS e das novas alíquotas do IBS começa em 1º de março de 2027 pelo acordo homologado no STF; até 23 de dezembro não havia norma ajustando os efeitos da resolução a esse novo calendário, então trate janeiro como período já alcançado e acompanhe eventual ajuste."
+    },
+    {
+      "type": "heading",
+      "text": "Quais situações obrigam o ajuste da apuração?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Documento fiscal com dado ausente, incompleto, incorreto ou divergente, e operação sem documento fiscal eletrônico quando isso impede o cálculo correto do IBS e da CBS (novo artigo 144-I da Resolução CGSN nº 140)."
+    },
+    {
+      "type": "heading",
+      "text": "Quem saiu do MEI paga pela primeira faixa para sempre?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A primeira faixa e o fator r de 0,28 valem só até a empresa prestar as informações de receita e folha acumuladas em 12 meses; depois, a apuração é ajustada se a alíquota efetiva ou o fator r mudar."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Diário Oficial da União, edição extra de 22/12/2026 — Resolução CGSN nº 199, de 18/12/2026",
+      "href": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis, 23/12/2026 — Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+      "href": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/"
+    }
+  ]
+},
+{
+  "slug": "renegociacao-dividas-rurais-lei-15577-prazo-16-abril-2027",
+  "category": "Agro",
+  "title": "Dívida rural: renegociação com até 10 anos e juros de 5% a 12% pode ser contratada até 16 de abril de 2027",
+  "seoTitle": "Renegociação de dívida rural até 16/04/2027 | EmitaGo",
+  "excerpt": "A Lei nº 15.577/2026, regulamentada pela Resolução CMN nº 5.360, abre linhas para compor dívidas de crédito rural e CPR de quem perdeu em 2 ou mais safras entre 2019 e 2025. Prazo de contratação até 16/04/2027, até 8 anos na regra geral e 10 anos no caso climático mais grave.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 6,
+  "image": "/images/blog/renegociacao-dividas-rurais-lei-15577.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Renegociação de dívidas rurais pela Lei 15.577: contratação até 16 de abril de 2027, até 10 anos para pagar",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Produtor rural e cooperativa que perderam safra nos últimos anos ganharam uma janela com data para fechar: as linhas de composição de dívidas criadas pela Lei nº 15.577, de 7 de dezembro de 2026, já foram regulamentadas pelo Conselho Monetário Nacional (Resolução CMN nº 5.360, de 17 de dezembro) e podem ser contratadas até 16 de abril de 2027. A lei autoriza crédito novo para liquidar ou amortizar operações de crédito rural e Cédulas de Produto Rural (CPR), com juros de 5% a 12% ao ano conforme o perfil, prazo de até 8 anos na regra geral e até 10 anos no caso climático mais grave, com a primeira parcela do principal vencendo 2 anos após a contratação. Não é perdão: é troca de dívida cara e vencida por dívida longa — e depende de laudo e de análise do banco."
+    },
+    {
+      "type": "quote",
+      "text": "Contratação até 16/04/2027. Regra geral: até 8 anos, 6% (Pronaf), 9% (Pronamp) e 12% (demais). Caso grave: até 10 anos, 5%, 8% e 11%."
+    },
+    {
+      "type": "heading",
+      "text": "Quem pode pedir"
+    },
+    {
+      "type": "paragraph",
+      "text": "São beneficiários produtores rurais e cooperativas de produção agropecuária que, entre 2019 e 2025, tiveram perdas em 2 ou mais safras com redução de pelo menos 30% da renda bruta agropecuária esperada da safra ou atividade financiada, comprovada por laudo de profissional habilitado. A perda pode vir de evento climático extremo — seca, geada, granizo, enchente, vendaval — ou da queda do preço de comercialização do produto financiado. Nas áreas da Sudam, da Sudene e da Sudeco, o percentual mínimo cai para 25%. Na faixa excepcional, com perdas climáticas em 3 ou mais safras e redução de pelo menos 40% da renda (35% nessas regiões), os limites sobem e os juros caem. A regulamentação exige que o laudo demonstre a relação direta entre a perda e cada operação que será liquidada ou amortizada; para micro, mini, pequeno e médio produtor e operações de Pronaf e Pronamp, admite-se laudo técnico coletivo."
+    },
+    {
+      "type": "heading",
+      "text": "Limites, juros e prazos por perfil"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Regra geral (até 8 anos): Pronaf até R$ 400 mil a 6% ao ano; Pronamp até R$ 2 milhões a 9%; demais produtores até R$ 4 milhões a 12%.",
+        "Faixa excepcional (até 10 anos): Pronaf até R$ 500 mil a 5% ao ano; Pronamp até R$ 2,5 milhões a 8%; demais até R$ 8 milhões a 11%.",
+        "Carência do principal de 2 anos, com pagamento de juros nesse período.",
+        "Contratação até 16 de abril de 2027 — é data de assinatura, não de primeiro contato com o banco."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quais dívidas entram — e quais ficam de fora"
+    },
+    {
+      "type": "paragraph",
+      "text": "Entram operações de custeio, comercialização e industrialização, inclusive CPR com liquidação financeira, mesmo já renegociadas ou prorrogadas, desde que em dia na contratação da nova linha; as mesmas operações contratadas até 31 de dezembro de 2025 que entraram em inadimplência a partir de 1º de janeiro de 2021 e continuavam inadimplentes em 31 de outubro de 2026; parcelas de investimento vencidas ou a vencer entre 2021 e 2026 de contratos até 31/12/2025, nas condições da lei; e capital de giro rural contratado até 31/12/2025, inclusive linhas públicas emergenciais por evento climático. Operações coletivas ou grupais do Pronaf também entram. Ficam de fora as operações já encaminhadas para a dívida ativa da União e, pelo veto presidencial ainda sujeito ao Congresso, o crédito comum (como CCB) usado para quitar dívida rural. Banco também está autorizado a prorrogar por até 30 dias parcelas de operações em dia em 8 de dezembro de 2026 com vencimento até 7 de janeiro de 2027, nas condições da regulamentação."
+    },
+    {
+      "type": "heading",
+      "text": "Onde a nota fiscal entra nessa história"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para provar renda, perda e comercialização, o banco vai pedir documento — e é a nota da venda da produção que amarra esse histórico. Produtor que vende com [NF-e](https://www.emitago.com.br/solucoes/nfe) organizada por safra monta o dossiê mais rápido e ainda se prepara para as regras de transição da [nota fiscal do produtor rural em 2027 e 2028](https://www.emitago.com.br/blog/nota-fiscal-produtor-rural-transicao-2027-2028-ato-12) e para o [crédito presumido de CBS e IBS do produtor rural](https://www.emitago.com.br/blog/credito-presumido-cbs-ibs-produtor-rural-transportador-autonomo-2027). Para emitir nota e os documentos do transporte da produção, o plano da EmitaGo é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade, com CIOT a R$ 1,50 por emissão e suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos)."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nas próximas semanas"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Liste as operações por contrato, vencimento e situação (em dia ou em atraso desde quando).",
+        "Providencie o laudo técnico ligando a perda de cada safra à operação que será renegociada.",
+        "Separe notas de comercialização, contratos, CPRs e demonstrativos de receita por safra.",
+        "Procure o banco bem antes de 16/04/2027: laudo, cadastro e análise levam tempo, e o prazo é de contratação."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Até quando posso contratar a renegociação da dívida rural?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Até 16 de abril de 2027, conforme a Resolução CMN nº 5.360/2026 que regulamentou a Lei nº 15.577/2026. A contratação depende da análise e do enquadramento em cada instituição financeira."
+    },
+    {
+      "type": "heading",
+      "text": "Quem teve perda em uma safra só entra?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não pela regra geral: são exigidas perdas em 2 ou mais safras entre 2019 e 2025, com redução mínima de 30% da renda bruta esperada (25% nas áreas da Sudam, Sudene e Sudeco), comprovadas por laudo."
+    },
+    {
+      "type": "heading",
+      "text": "Dívida já na dívida ativa da União entra?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A lei exclui as operações de crédito rural encaminhadas para a dívida ativa da União; para essas, valem os programas próprios de negociação, como o Desenrola Rural da PGFN."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Planalto — Lei nº 15.577, de 7 de dezembro de 2026 (conversão da MP nº 1.376/2026)",
+      "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15577.htm"
+    },
+    {
+      "type": "source",
+      "label": "Agrolink, 22/12/2026 — Resolução CMN nº 5.360 regulamenta a Lei 15.577 e fixa contratação até 16/04/2027",
+      "href": "https://www.agrolink.com.br/colunistas/dividas-rurais-publicada-a-res-cmn-n-5-360-que-regulamenta-a-lei-15-577_522720.html"
+    }
+  ]
+},
+{
   "slug": "imposto-seletivo-nf-e-nfc-e-nt-2026-013-rejeicao-2027",
   "category": "Reforma Tributária",
   "title": "Imposto Seletivo na NF-e e na NFC-e: novos campos em fevereiro e rejeição a partir de 15 de março de 2027",
