@@ -12,6 +12,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.emitago.com.br/blog/nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
+      <news:title>Nota fiscal do aluguel começa em 1º de janeiro de 2027: quem loca imóvel precisa emitir NFS-e, mesmo com a CBS adiada para março</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/compensacao-cbs-outros-tributos-vedada-parecer-cosit-23-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
+      <news:title>CBS não compensa com outro tributo: Receita veda compensação cruzada e declaração é considerada não declarada</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/simples-nacional-resolucao-cgsn-199-ajuste-apuracao-ibs-cbs-2027</loc>
     <news:news>
       <news:publication>
