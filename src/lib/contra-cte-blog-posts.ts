@@ -203,18 +203,18 @@ export const contraCteBlogPosts: BlogPost[] = [
   {
     slug: "cte-normal-vs-contra-cte-diferenca",
     category: "Transporte",
-    title: "CT-e normal x Contra CT-e: qual a diferença e quando usar?",
-    seoTitle: "CT-e normal ou contra CT-e? Quem emite em cada caso | EmitaGo",
-    excerpt: "Entenda a diferença entre CT-e normal, subcontratação e contra CT-e, quem deve emitir e o erro que gera rejeição ou perda de crédito. Emissor CT-e a R$ 60/CNPJ.",
+    title: "CT-e normal ou contra CT-e: erro aqui trava o frete",
+    seoTitle: "CT-e normal ou contra CT-e: erro aqui trava o frete | EmitaGo",
+    excerpt: "CT-e normal ou contra CT-e? Escolher errado trava a carga e pode custar o crédito do ICMS. Veja quem emite cada um, tpServ 0 ou 1, e emita por R$ 60/CNPJ/mês.",
     date: "04 Dec 2026",
-    updatedAt: "04 Dec 2026",
+    updatedAt: "24 Dec 2026",
     readMin: 7,
     image: "/images/blog/ibs-cbs-cte-transporte.svg",
     imageWidth: 1200,
     imageHeight: 675,
     author: "Equipe EmitaGo",
     content: [
-      { type: "paragraph", text: "CT-e normal e Contra CT-e não são documentos intercambiáveis. O CT-e normal registra a prestação assumida pela transportadora contratada perante o cliente. “Contra CT-e” é o nome informal usado para o CT-e de subcontratação, relacionado ao serviço prestado pela transportadora subcontratada." },
+      { type: "paragraph", text: "Resposta direta: CT-e normal (tpServ 0) é o documento de quem assumiu o transporte perante o cliente; contra CT-e é o nome informal do CT-e de subcontratação (tpServ 1), emitido — quando a UF exige ou a subcontratada opta — por quem executa o percurso contratado por outra transportadora. Trocar um pelo outro documenta a prestação errada, trava a carga na fiscalização e pode custar o crédito do ICMS de quem pagou o frete. Abaixo, quem emite cada um e o exemplo completo. Para emitir os dois no mesmo fluxo, conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) e os [planos](https://www.emitago.com.br/planos) a partir de R$ 60,00 por CNPJ/mês." },
       { type: "heading", text: "Quando utilizar CT-e normal?" },
       { type: "paragraph", text: "A transportadora emite CT-e normal quando documenta a prestação de transporte que assumiu. Em uma contratação direta, ela pode executar o percurso. Na subcontratação total, a transportadora principal continua responsável perante o cliente e emite o CT-e normal do percurso contratado, mesmo que outra empresa execute fisicamente o transporte." },
       { type: "heading", text: "Quando aparece o Contra CT-e?" },
@@ -230,8 +230,10 @@ export const contraCteBlogPosts: BlogPost[] = [
       { type: "paragraph", text: "Não. O documento de subcontratação registra outra prestação dentro da relação entre transportadoras; não cancela nem substitui o CT-e da contratante." },
       { type: "heading", text: "A transportadora que dirige o caminhão sempre emite CT-e normal?" },
       { type: "paragraph", text: "Não necessariamente. O enquadramento depende da prestação assumida, do contrato e da legislação aplicável." },
+      { type: "heading", text: "Emita CT-e normal e de subcontratação sem travar o frete" },
+      { type: "paragraph", text: "No EmitaGo, sua transportadora emite CT-e (normal e subcontratação), CT-e OS e MDF-e de forma ilimitada no mês ativo do CNPJ, e o CIOT pelo módulo próprio, a R$ 1,50 por emissão. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h: a gente cadastra sua empresa, você confere os dados fiscais e já emite. Conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20CT-e%20normal%20e%20contra%20CT-e%20no%20EmitaGo.) para liberar seu acesso." },
       { type: "source", label: "Receita Estadual do RS — subcontratação, redespacho e agenciamento", href: officialSources.rsSubcontracting },
-      { type: "paragraph", text: "Leia também os guias EmitaGo sobre o que é Contra CT-e e sobre quando emitir CT-e de subcontratação — e conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte)." }
+      { type: "paragraph", text: "Leia também o [modelo de contra CT-e campo a campo](https://www.emitago.com.br/blog/modelo-contra-cte-como-preencher) e, se o documento saiu errado, [como cancelar CT-e em até 168 horas](https://www.emitago.com.br/blog/como-cancelar-cte-prazo-168-horas)." }
     ]
   }
 ];
