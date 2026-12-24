@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:26:00-03:00</news:publication_date>
+      <news:title>DAS do MEI sobe pra R$ 94,15 em 2027: decreto do mínimo de R$ 1.743 saiu e a guia nova vence 20/02</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/licenca-paternidade-10-dias-2027-empresa-salario-paternidade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:26:00-03:00</news:publication_date>
+      <news:title>Licença-paternidade de 10 dias vale em 1º de janeiro: empresa paga, INSS reembolsa — e MEI pai também recebe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027</loc>
     <news:news>
       <news:publication>
