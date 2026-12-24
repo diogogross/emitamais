@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/retencao-465-nota-fiscal-2027-in-rfb-2356-ir-csll</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:26:00-03:00</news:publication_date>
+      <news:title>Retenção de 4,65% na nota vai cair pra 1% em 2027: quem descontar errado no pagamento de janeiro acerta a diferença depois</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/certificado-a1-a3-cadeia-v10-emissao-ate-31-marco-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:26:00-03:00</news:publication_date>
+      <news:title>Certificado A1/A3 na cadeia V10 só pode ser emitido até 31/03/2027: prorrogação não salva certificado vencido</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743</loc>
     <news:news>
       <news:publication>
