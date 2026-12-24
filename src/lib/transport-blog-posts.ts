@@ -5,6 +5,73 @@ import cteTransporteImage from "../assets/blog/cte-transporte.jpg";
 // Conteúdo editorial focado nas dúvidas que cresceram após a ampliação das regras do CIOT em 2026.
 export const transportBlogPosts: BlogPost[] = [
   {
+    slug: "como-cancelar-cte-prazo-168-horas",
+    category: "Transporte",
+    title: "Como cancelar CT-e: 168h ou o erro trava a viagem",
+    seoTitle: "Como cancelar CT-e: 168h ou o erro trava a viagem | EmitaGo",
+    excerpt: "CT-e errado? Você só tem 168 horas da autorização — e só antes de o caminhão sair. Veja as travas que barram o cancelamento e a saída em 45/60 dias se o prazo passou.",
+    date: "24 Dec 2026",
+    updatedAt: "24 Dec 2026",
+    readMin: 7,
+    image: cteTransporteImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão de transporte de cargas em rodovia, documento CT-e da viagem",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "“Qual é o prazo para cancelar um CT-e?” e “posso cancelar depois de 7 dias?” são as perguntas que aparecem quando o documento saiu errado e a carga está esperando. A resposta curta, sem rodeio: você tem até 168 horas (7 dias corridos) contadas da Autorização de Uso — e só se a prestação do serviço de transporte ainda não tiver começado. Passou disso, ou o caminhão já saiu, o cancelamento simples não é mais aceito e o pedido volta com a rejeição 220. A saída então muda de nome e de prazo: evento de desacordo do tomador em até 45 dias e CT-e de substituição em até 60 dias. Neste guia você vê a regra, as travas que barram o cancelamento mesmo dentro do prazo e o passo a passo de cada caminho. Se o seu caso é emitir do zero, veja antes [como emitir CT-e na transportadora, passo a passo](https://www.emitago.com.br/blog/como-emitir-cte-transportadora-passo-a-passo)." },
+      { type: "quote", text: "Cancelar CT-e tem duas condições ao mesmo tempo: dentro das 168 horas da autorização e com o transporte ainda não iniciado. Faltou uma, o pedido volta rejeitado." },
+      { type: "heading", text: "Qual é o prazo para cancelar um CT-e?" },
+      { type: "paragraph", text: "O prazo é de 168 horas, o equivalente a 7 dias corridos, incluindo fins de semana e feriados. A regra está na cláusula décima quarta do Ajuste SINIEF nº 09/2007, com a redação dada pelo Ajuste SINIEF nº 14/2012: após a concessão da Autorização de Uso, o emitente pode solicitar o cancelamento do CT-e em prazo não superior a 168 horas, desde que não tenha iniciado a prestação do serviço de transporte." },
+      { type: "paragraph", text: "Dois detalhes decidem a maioria dos casos. Primeiro: a contagem começa na Autorização de Uso — o momento em que a SEFAZ devolve o protocolo — e não na data de emissão que você digitou no documento. Segundo: as duas condições se somam. Um CT-e autorizado há 10 minutos, mas com a carga já em viagem, não pode ser cancelado; e um CT-e de viagem que nunca saiu, mas autorizado há 8 dias, também não. Fora do prazo, o pedido volta com a rejeição 220 (“CT-e autorizado há mais de 7 dias (168 horas)”), prevista no Manual de Orientação do Contribuinte do CT-e, versão 4.00." },
+      { type: "heading", text: "O que impede o cancelamento mesmo dentro das 168 horas" },
+      { type: "paragraph", text: "Mesmo dentro do prazo e sem a viagem ter começado, o evento de cancelamento passa por validações automáticas. As travas mais comuns são:" },
+      { type: "list", items: [
+        "Carta de Correção Eletrônica já emitida (rejeição 523): se houve CC-e para aquele CT-e, ele não pode mais ser cancelado — é o § 7º da cláusula décima quarta. É a trava mais cara, porque a própria equipe a cria: corrigiu por reflexo um erro que exigia cancelar, e a porta fechou. Decida primeiro se o caso é de cancelamento; a carta de correção não tem o prazo curto das 168 horas.",
+        "MDF-e autorizado relacionando o CT-e (rejeição 528): cancele o manifesto primeiro e só depois peça o cancelamento do CT-e — a ordem é de fora para dentro. Manifesto já encerrado significa viagem realizada: aí o transporte já aconteceu e cancelar deixou de ser opção.",
+        "Comprovante de entrega autorizado (rejeição 862): cancele o comprovante antes de cancelar o CT-e.",
+        "CT-e complementar autorizado associado ao original (rejeição 660) ou CT-e de substituição já emitido para ele (rejeição 576): documento que já gerou complementar ou substituto não volta para a fila do cancelamento simples — e o próprio substituto também não pode ser cancelado.",
+        "Circulação verificada ou prestação já iniciada (rejeição 219): se o transporte começou, o fato gerador ocorreu e o caminho deixa de ser cancelamento."
+      ]},
+      { type: "heading", text: "Como cancelar o CT-e passo a passo" },
+      { type: "list", items: [
+        "Confira as duas condições: autorização há menos de 168 horas e transporte ainda não iniciado. Se houver MDF-e vinculado ainda não encerrado, cancele o manifesto antes.",
+        "No seu emissor, localize o CT-e autorizado e escolha a opção de cancelar — o cancelamento é um evento (110111) transmitido à SEFAZ que autorizou o documento, não uma exclusão no sistema. Cada pedido corresponde a um único CT-e.",
+        "Informe a justificativa do cancelamento (duplicidade, viagem não realizada, erro de emissão) e transmita com o certificado digital da empresa.",
+        "Aguarde a homologação do evento e guarde o protocolo: o CT-e passa à situação de cancelado e continua consultável pela chave de acesso — ele não some da base da SEFAZ.",
+        "Avise tomador, remetente e destinatário e, se a viagem ainda vai acontecer, emita um novo CT-e com os dados corretos. Não reutilize o número do documento cancelado e não tente “descancelar”: cancelamento homologado não se desfaz."
+      ]},
+      { type: "paragraph", text: "O mesmo prazo vale para o CT-e OS modelo 67, do fretamento de passageiros: cancelamento em até 168 horas da autorização, antes de iniciar a prestação. O passo a passo de emissão está no guia de [como emitir CT-e OS no fretamento](https://www.emitago.com.br/blog/como-emitir-cte-os-fretamento-passo-a-passo). E se o erro foi no documento da subcontratada, confira o preenchimento no [modelo de contra CT-e campo a campo](https://www.emitago.com.br/blog/modelo-contra-cte-como-preencher) antes de emitir o novo." },
+      { type: "heading", text: "Passou das 168 horas: desacordo em 45 dias e substituição em 60" },
+      { type: "paragraph", text: "Perdeu o prazo ou a viagem já aconteceu e o CT-e saiu com erro de valor ou de tomador? Esqueça o antigo CT-e de anulação: ele foi eliminado pelo Ajuste SINIEF nº 31/2022, e o Manual do CT-e 4.00 já nasceu sem ele. O caminho atual, na cláusula décima sétima do Ajuste SINIEF nº 09/2007, é outro: para erro devidamente comprovado, sem descaracterizar a prestação, o tomador registra o evento de prestação de serviço em desacordo com o informado no CT-e em até 45 dias da autorização do documento errado, e depois a transportadora emite um único CT-e de substituição, referenciando o original, autorizado em até 60 dias da mesma data. Para a troca de tomador informado indevidamente, a cláusula décima sétima-A traz os mesmos prazos de 45 e 60 dias, com o desacordo registrado por quem constou como tomador no documento original." },
+      { type: "paragraph", text: "Guarde três cuidados: cada CT-e com erro admite um único substituto, e ele não pode ser cancelado depois — revise duas vezes antes de transmitir; a substituição não serve para erro que a carta de correção ou o CT-e complementar resolvem (valor cobrado a menos, por exemplo, é complementar); e cada unidade federada pode exigir a comprovação do erro do seu jeito. Existe ainda a possibilidade de cancelamento extemporâneo, mas ela depende de cada UF aceitar o pedido fora do prazo (§ 8º da cláusula décima quarta) — não conte com isso como regra: trate os 45/60 dias como o caminho garantido e confirme o procedimento na SEFAZ do seu domicílio fiscal antes de o prazo vencer, não depois." },
+      { type: "heading", text: "Cancelar, corrigir ou substituir: qual saída para cada erro" },
+      { type: "list", items: [
+        "Viagem não vai acontecer, duplicidade ou documento que não devia existir, transporte não iniciado: cancele em até 168 horas.",
+        "Erro em campo que não muda valor, partes nem data da prestação: carta de correção eletrônica — lembrando que, depois dela, o CT-e não pode mais ser cancelado.",
+        "Valor cobrado a menos: CT-e complementar, referenciando o original.",
+        "Valor cobrado a mais ou tomador errado, com a prestação realizada: desacordo do tomador em 45 dias e CT-e de substituição em 60 dias. Sem evento do tomador, não há substituto."
+      ]},
+      { type: "heading", text: "Perguntas frequentes sobre cancelar CT-e" },
+      { type: "heading", text: "Posso cancelar um CT-e depois de 7 dias?" },
+      { type: "paragraph", text: "Pela regra nacional, não: o pedido fora das 168 horas volta com a rejeição 220. Restam o cancelamento extemporâneo, se a sua UF aceitar (§ 8º da cláusula décima quarta do Ajuste SINIEF nº 09/2007), ou o procedimento de desacordo e substituição em 45/60 dias, quando há erro comprovado de valor ou tomador." },
+      { type: "heading", text: "Emiti carta de correção e agora quero cancelar. Dá?" },
+      { type: "paragraph", text: "Não. Havendo Carta de Correção Eletrônica para o CT-e, o cancelamento é vedado pelo § 7º da cláusula décima quarta e o pedido volta com a rejeição 523. Por isso a ordem importa: primeiro decida se o caso é de cancelar (prazo curto), só depois pense em corrigir." },
+      { type: "heading", text: "Ainda existe CT-e de anulação?" },
+      { type: "paragraph", text: "Não. O procedimento de anulação foi eliminado pelo Ajuste SINIEF nº 31/2022. Quem procura “anular e substituir” em texto antigo está lendo regra vencida: hoje é evento de desacordo do tomador em até 45 dias e um único CT-e substituto em até 60 dias." },
+      { type: "heading", text: "O CT-e cancelado some da SEFAZ?" },
+      { type: "paragraph", text: "Não some. O cancelamento é um evento homologado: o documento passa à situação de cancelado, continua consultável pela chave de acesso e o protocolo deve ser guardado com os demais documentos fiscais da operação." },
+      { type: "heading", text: "Cancelei o CT-e errado e a viagem vai acontecer. E agora?" },
+      { type: "paragraph", text: "Emita um novo CT-e com os dados corretos antes do início do transporte e vincule ao MDF-e da viagem. O documento cancelado não pode ser “descancelado” nem ter o número reutilizado." },
+      { type: "heading", text: "Emita, cancele e substitua CT-e no mesmo sistema" },
+      { type: "paragraph", text: "No EmitaGo, sua transportadora emite CT-e, CT-e OS e MDF-e de forma ilimitada no mês ativo do CNPJ, com os eventos de cancelamento e carta de correção no mesmo fluxo — e o CIOT pelo módulo próprio, a R$ 1,50 por emissão. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h: a gente cadastra sua empresa, você confere os dados fiscais e já emite. Conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20e%20cancelar%20CT-e%20no%20EmitaGo.) para liberar seu acesso e tirar a dúvida da sua operação." },
+      { type: "heading", text: "Fontes oficiais para consulta" },
+      { type: "source", label: "Portal do CT-e (SEFAZ) — perguntas frequentes: condições e prazos de cancelamento e carta de correção", href: "https://www.cte.fazenda.gov.br/PORTAL/perguntasFrequentes.aspx?tipoConteudo=HC%2Fiuy94%2FRk%3D" },
+      { type: "source", label: "CONFAZ — Manual de Orientação do Contribuinte do CT-e, versão 4.00 (rejeições do cancelamento e eliminação do CT-e de anulação)", href: "https://www.confaz.fazenda.gov.br/legislacao/arquivo-manuais/a41-moc_cte_visaogeral_v4-00-anexo-viii.pdf" },
+      { type: "source", label: "Receita Estadual do RS — qual é o procedimento para corrigir erros de preenchimento no CT-e", href: "https://atendimento.receita.rs.gov.br/qual-e-o-procedimento-para-corrigir-erros-de-preenchimento-no-ct-e" }
+    ]
+  },
+  {
     slug: "como-cancelar-ciot-prazo-24-horas",
     category: "Transporte",
     title: "Como cancelar CIOT: prazo de 24 horas e encerramento",
