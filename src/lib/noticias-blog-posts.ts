@@ -4,6 +4,200 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "retencao-465-nota-fiscal-2027-in-rfb-2356-ir-csll",
+  "category": "Empresas",
+  "title": "Retenção de 4,65% na nota vai cair pra 1% em 2027: quem descontar errado no pagamento de janeiro acerta a diferença depois",
+  "seoTitle": "Retenção 4,65% cai pra 1% em 2027: IN 2.356 | EmitaGo",
+  "excerpt": "A IN RFB nº 2.356/2026 tira PIS e Cofins da retenção entre empresas e deixa só 1% de CSLL, além do IR de 1% ou 1,5%. Mas ela foi escrita para 1º de janeiro e o adiamento da CBS para março ainda não gerou ajuste publicado: confira antes do primeiro pagamento de 2027.",
+  "date": "24 Dec 2026",
+  "updatedAt": "24 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/retencao-465-nota-2027-in-2356.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Retenção de 4,65% na nota fiscal caindo para 1% de CSLL em 2027 pela IN RFB 2.356",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem paga prestador de serviço todo mês conhece o desconto: 4,65% retidos na fonte, somando 1% de CSLL, 3% de Cofins e 0,65% de PIS/Pasep. Essa conta foi reescrita. A Instrução Normativa RFB nº 2.356, de 15 de dezembro de 2026, publicada em edição extra do Diário Oficial da União de 16 de dezembro, consolida as regras de retenção do imposto de renda e da CSLL, revoga 20 instruções normativas antigas e entra em vigor em 1º de janeiro de 2027. No texto dela, PIS e Cofins saem da retenção entre empresas privadas e sobra só a CSLL de 1%, recolhida em Darf no código 5987, além do imposto de renda de 1% ou 1,5% conforme o serviço. O problema prático: a norma foi escrita para o calendário original da reforma, e o adiamento da cobrança da CBS para 1º de março de 2027 ainda não veio acompanhado de ajuste publicado da IN até 24 de dezembro. Descontar pelo percentual errado no primeiro pagamento de janeiro significa pagar a mais ao prestador ou reter a menos do fisco — e acertar a diferença depois."
+    },
+    {
+      "type": "quote",
+      "text": "4,65% viram 1% de CSLL no texto da IN 2.356/2026. IR continua 1% ou 1,5%. Ajuste do adiamento para março: ainda não publicado até 24/12."
+    },
+    {
+      "type": "heading",
+      "text": "O que a IN 2.356/2026 muda"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fim do bloco de 4,65%: nos serviços entre pessoas jurídicas de direito privado sujeitos à retenção das contribuições sociais, a parte de PIS/Pasep (0,65%) e Cofins (3%) sai da regra e permanece a CSLL de 1% sobre o valor bruto da nota ou documento fiscal, com recolhimento até o último dia útil do segundo decêndio do mês seguinte ao pagamento.",
+        "Imposto de renda continua: 1% para limpeza, conservação de imóveis, manutenção, segurança, vigilância, transporte de valores e locação de mão de obra; 1,5% para serviços profissionais, assessoria creditícia e mercadológica, comissões, corretagens, propaganda e publicidade, entre outros listados na norma.",
+        "Órgão público federal também muda: os percentuais globais do Anexo X passam a somar só IR e CSLL — por exemplo, 2,2% no fornecimento de bens e serviços com emprego de materiais e 5,8% em serviços em geral, limpeza, vigilância e locação de mão de obra, com códigos de Darf próprios.",
+        "DIRF e DCTF antiga saem de cena nas referências: a norma já fala a língua da EFD-Reinf e da DCTFWeb, com os valores retidos discriminados mensalmente por contribuinte e código de recolhimento."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "A armadilha de janeiro e fevereiro"
+    },
+    {
+      "type": "paragraph",
+      "text": "A IN 2.356/2026 nasceu para acompanhar a extinção do PIS e da Cofins em 1º de janeiro de 2027. Depois dela, o acordo homologado no STF adiou o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março de 2027, mantendo PIS, Cofins, IPI e IOF-Seguros em janeiro e fevereiro — como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Se PIS e Cofins continuam existindo nesses dois meses, a pergunta que todo departamento fiscal está fazendo é se a retenção de 4,65% também continua até 28 de fevereiro. Até 24 de dezembro, a Receita não publicou norma de ajuste respondendo isso. Não presuma nem um lado nem outro: a orientação segura é travar a parametrização do sistema, acompanhar o Diário Oficial na última semana de dezembro e confirmar com o contador, antes do primeiro pagamento de 2027, qual percentual vale para aquela natureza de serviço. O mesmo cuidado vale para os outros prazos da virada, como as [obrigações acessórias de fim de dezembro](https://www.emitago.com.br/blog/obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro)."
+    },
+    {
+      "type": "heading",
+      "text": "Quem sente primeiro"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prestador de serviço do lucro presumido ou real que recebe de outra empresa — contabilidade, advocacia, consultoria, limpeza, vigilância, manutenção — é quem vê o valor líquido mudar. Numa nota de R$ 10.000 de serviço profissional, a retenção das contribuições sociais sai de R$ 465 para R$ 100 quando a regra nova valer por completo, fora o imposto de renda de 1,5% (R$ 150), que não muda. Quem paga também precisa ajustar cadastro de fornecedor, código de Darf e EFD-Reinf: continuar recolhendo no código antigo depois da virada gera divergência na DCTFWeb. Prestador do Simples Nacional, em regra, não sofre essa retenção sobre as receitas próprias — confira o enquadramento antes de descontar."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Listar os serviços tomados e prestados sujeitos à retenção e separar o que é IR de 1%, IR de 1,5% e CSLL de 1% na regra da IN 2.356/2026.",
+        "Não virar a chave do sistema no automático em 1º de janeiro: aguardar a confirmação da Receita sobre janeiro e fevereiro e registrar a decisão com o contador.",
+        "Ajustar códigos de recolhimento e a EFD-Reinf para a regra nova quando ela valer por completo, sem reaproveitar o código dos antigos 4,65%.",
+        "Para a emissão das notas que alimentam essa apuração, o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e as [soluções para prestadores de serviço](https://www.emitago.com.br/solucoes/nfse)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A retenção de 4,65% acaba em 1º de janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelo texto da IN RFB nº 2.356/2026, sim: a norma entra em vigor em 1º de janeiro de 2027 tratando só de IR e CSLL. Mas o adiamento da CBS para 1º de março manteve PIS e Cofins em janeiro e fevereiro, e até 24 de dezembro não saiu ajuste publicado da retenção. Confirme antes do primeiro pagamento de 2027 e atualizaremos esta matéria quando a Receita se posicionar."
+    },
+    {
+      "type": "heading",
+      "text": "O imposto de renda retido também muda?"
+    },
+    {
+      "type": "paragraph",
+      "text": "As alíquotas seguem 1% ou 1,5% conforme a natureza do serviço. O que muda é o bloco das contribuições sociais: sai PIS/Cofins da retenção e fica a CSLL de 1% nas hipóteses previstas."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Contábeis — Retenção na fonte: mudanças em IRRF e CSLL começam em 2027 (IN RFB nº 2.356/2026, DOU extra de 16/12/2026)",
+      "href": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027"
+    },
+    {
+      "type": "source",
+      "label": "Ministério da Fazenda (gov.br) — Comunicado conjunto Receita/CGIBS sobre o adiamento da Reforma Tributária (23/12/2026)",
+      "href": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    }
+  ]
+},
+{
+  "slug": "certificado-a1-a3-cadeia-v10-emissao-ate-31-marco-2027",
+  "category": "Certificado Digital",
+  "title": "Certificado A1/A3 na cadeia V10 só pode ser emitido até 31/03/2027: prorrogação não salva certificado vencido",
+  "seoTitle": "Certificado V10: emissão A1/A3 até 31/03/2027 | EmitaGo",
+  "excerpt": "A Resolução CG ICP-Brasil nº 221/2026 empurrou de 31/12/2026 para 31/03/2027 a emissão de A1 e A3 na cadeia V10, só para aplicações específicas. Não amplia uso, não prorroga validade de certificado já emitido e não muda a cadeia V5, que segue até 2029.",
+  "date": "24 Dec 2026",
+  "updatedAt": "24 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/certificado-a1-a3-cadeia-v10-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Certificado digital A1 e A3 na cadeia V10 da ICP-Brasil com emissão até 31 de março de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Empresa que depende de certificado digital para emitir nota, transmitir declaração ou acessar o e-CAC ganhou três meses — mas só num caso bem específico. A Resolução CG ICP-Brasil nº 221, de 11 de dezembro de 2026, publicada no Diário Oficial da União de 14 de dezembro, alterou o art. 14 da Resolução nº 211/2024 e prorrogou até 31 de março de 2027 a emissão de certificados digitais dos tipos A1 e A3 na cadeia V10 da Autoridade Certificadora Raiz da ICP-Brasil. O prazo anterior terminava em 31 de dezembro de 2026. A prorrogação vale apenas para uso restrito em aplicações específicas: ela não libera a cadeia V10 para qualquer finalidade, não estende a validade de certificado já emitido e não ressuscita certificado vencido. Quem deixar para descobrir a cadeia do próprio certificado em março pode ficar sem emitir nota no fechamento do mês."
+    },
+    {
+      "type": "quote",
+      "text": "Emissão A1/A3 na cadeia V10: até 31/03/2027, uso restrito. Validade do certificado que você já tem: sem mudança."
+    },
+    {
+      "type": "heading",
+      "text": "O que mudou — e o que não mudou"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Mudou a data de emissão: A1 e A3 na cadeia V10 podiam ser emitidos até 31/12/2026 e agora podem até 31/03/2027, dentro da modernização da ICP-Brasil organizada pela Resolução nº 211/2024.",
+        "Não mudou a finalidade: continua sendo uso restrito em aplicações específicas. A prorrogação é janela de adequação tecnológica para autoridades certificadoras e organizações que usam essa cadeia, não uma liberação geral.",
+        "Não mudou a validade: certificado emitido continua valendo pelo prazo dele. Se o seu A1 vence em janeiro, ele vence em janeiro — a resolução trata do prazo para emitir, não de prorrogar o que já existe.",
+        "Não mudou a cadeia V5: os certificados A1 e A3 da cadeia V5 seguem com o marco de 2 de março de 2029 previsto na modernização. Para a maioria das empresas que emite NF-e, NFC-e, NFS-e, CT-e e MDF-e no dia a dia, é essa a cadeia que importa conferir."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quem precisa se preocupar agora"
+    },
+    {
+      "type": "paragraph",
+      "text": "Só quem usa aplicação específica que exige certificado na cadeia V10 precisa correr atrás da emissão até 31 de março de 2027. Para o restante, o risco real de fim de ano continua sendo o de sempre: certificado vencendo na virada, senha perdida e renovação deixada para o dia do fechamento. Sem certificado válido, a empresa não assina documento fiscal eletrônico, não transmite obrigação acessória e pode travar a operação inteira — justamente em janeiro, mês de DAS, eSocial e fechamento de dezembro. Confira hoje a data de validade do certificado de cada CNPJ, inclusive os dos clientes, se você é contador. Se o A1 está vencendo, a renovação é online, por videoconferência: veja o [certificado digital A1](https://www.emitago.com.br/certificado-digital) por R$ 129,90, para CPF ou CNPJ, com validade de 12 meses."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Conferir, CNPJ a CNPJ, a validade do certificado atual e em qual cadeia ele foi emitido — a autoridade certificadora informa a cadeia.",
+        "Se a sua aplicação específica exige V10, agendar a emissão do A1 ou A3 antes de 31/03/2027, sem esperar o último mês.",
+        "Se o certificado é da cadeia comum e vence na virada, renovar já: nota fiscal não espera certificado. Para emitir com o certificado em dia, o EmitaGo emite NF-e, NFC-e, NFS-e, CT-e e MDF-e por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos).",
+        "Contador: monte a lista de clientes com certificado vencendo entre dezembro e março e avise antes do recesso, não depois."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Meu certificado A1 vence em janeiro de 2027. A prorrogação me salva?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A Resolução nº 221/2026 prorrogou o prazo para emitir certificados A1 e A3 na cadeia V10 até 31/03/2027. Ela não altera a data de validade de nenhum certificado já emitido. Venceu, precisa renovar."
+    },
+    {
+      "type": "heading",
+      "text": "Preciso trocar meu certificado para a cadeia V10?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Só se alguma aplicação específica que você usa exigir essa cadeia. Para a rotina fiscal comum, o que importa é certificado válido e dentro do prazo. Em caso de dúvida, confirme a cadeia e a finalidade com a autoridade certificadora antes de comprar."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "ANCD/CryptoID — ICP-Brasil prorroga emissão de certificados A1 e A3 na cadeia V10 até 31/03/2027 (Resolução CG ICP-Brasil nº 221/2026, DOU de 14/12/2026)",
+      "href": "https://cryptoid.com.br/ancd-associacao-nacional-de-certificacao-digital/icp-brasil-prorrogacao-certificados-a1-a3-cadeia-v10-2027/"
+    },
+    {
+      "type": "source",
+      "label": "ITI (gov.br) — Resoluções do Comitê Gestor da ICP-Brasil",
+      "href": "https://www.gov.br/iti/pt-br/assuntos/legislacao/resolucoes/resolucoes"
+    }
+  ]
+},
+{
   "slug": "nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027",
   "category": "Reforma Tributária",
   "title": "Nota fiscal do aluguel foi adiada para 1º de março de 2027: quem loca imóvel emite NFS-e a partir de março",
