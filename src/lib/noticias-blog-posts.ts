@@ -6,25 +6,25 @@ export const noticiasBlogPosts: BlogPost[] = [
 {
   "slug": "nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027",
   "category": "Reforma Tributária",
-  "title": "Nota fiscal do aluguel começa em 1º de janeiro de 2027: quem loca imóvel precisa emitir NFS-e, mesmo com a CBS adiada para março",
-  "seoTitle": "Nota fiscal do aluguel em 2027: quem emite NFS-e | EmitaGo",
-  "excerpt": "O adiamento da cobrança da CBS e do IBS para 1º de março de 2027 não mudou o cronograma da NFS-e das locações: a obrigatoriedade começa em 1º de janeiro. Pessoa física só entra com 4 ou mais imóveis e receita de aluguel acima do limite legal; empresa locadora e administradora precisam se preparar agora.",
+  "title": "Nota fiscal do aluguel foi adiada para 1º de março de 2027: quem loca imóvel emite NFS-e a partir de março",
+  "seoTitle": "Nota fiscal do aluguel em março de 2027: NFS-e | EmitaGo",
+  "excerpt": "Atualizado em 24/12: o Ato Conjunto RFB/CGIBS nº 27/2026 empurrou a NFS-e das locações de 1º de janeiro para 1º de março de 2027, junto com a cobrança da CBS e do IBS. Pessoa física só entra com 4 ou mais imóveis e receita de aluguel acima do limite legal; empresa locadora e administradora ganharam dois meses para se preparar.",
   "date": "23 Dec 2026",
-  "updatedAt": "23 Dec 2026",
+  "updatedAt": "24 Dec 2026",
   "readMin": 6,
   "image": "/images/blog/nota-fiscal-aluguel-locacao-nfs-e-2027.svg",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "imageAlt": "Nota fiscal do aluguel: NFS-e das locações obrigatória a partir de 1º de janeiro de 2027",
+  "imageAlt": "Nota fiscal do aluguel: NFS-e das locações obrigatória a partir de 1º de março de 2027",
   "author": "Equipe EmitaGo",
   "content": [
     {
       "type": "paragraph",
-      "text": "Quem loca imóvel como empresa — e a imobiliária que administra aluguel de terceiros — tem uma data que não andou junto com o adiamento da reforma: 1º de janeiro de 2027. É quando começa a obrigatoriedade de emitir a Nota Fiscal de Serviços Eletrônica (NFS-e) do padrão nacional nas locações de bens móveis e imóveis, cessões onerosas e arrendamentos, pelo cronograma do Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026, que alterou o Ato Conjunto nº 4/2026. O acordo homologado pelo ministro Dias Toffoli no STF adiou a cobrança plena da CBS e do IBS para 1º de março de 2027, como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria), mas não alterou expressamente esse cronograma da nota. Até 23 de dezembro, nenhuma norma nova tinha empurrado a NFS-e da locação para março — trate 1º de janeiro como data valendo e acompanhe eventual ajuste oficial."
+      "text": "Atualização de 24 de dezembro de 2026: a data andou. O Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026, empurrou a obrigatoriedade da Nota Fiscal de Serviços Eletrônica (NFS-e) do padrão nacional nas locações de bens móveis e imóveis, cessões onerosas e arrendamentos de 1º de janeiro para 1º de março de 2027 — a mesma data em que começa a cobrança da CBS e do IBS pelo acordo homologado no STF, como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). O comunicado conjunto da Receita Federal e do Comitê Gestor do IBS, publicado em 23 de dezembro, confirmou o cronograma de documentos atualizado, com a NFS-e de locações, arrendamentos e condomínios entre os documentos que passam a ser obrigatórios em 1º de março. Na prática: em janeiro e fevereiro não há NFS-e de locação obrigatória nem cobrança dos novos tributos; use os dois meses para procuração, cadastro e simulação de regime."
     },
     {
       "type": "quote",
-      "text": "Cobrança da CBS/IBS: 1º de março de 2027. NFS-e da locação: 1º de janeiro de 2027. São cronogramas diferentes."
+      "text": "Cobrança da CBS/IBS: 1º de março de 2027. NFS-e da locação: também 1º de março de 2027, pelo Ato Conjunto nº 27/2026."
     },
     {
       "type": "heading",
@@ -32,7 +32,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "A obrigação alcança quem é contribuinte do IBS e da CBS no regime regular. Pessoa jurídica que loca imóvel — inclusive holding imobiliária e empresa do Simples Nacional, cuja NFS-e entra no cronograma de janeiro — emite a nota de cada aluguel. Já o locador pessoa física só vira contribuinte quando cumpre os dois requisitos juntos do artigo 251 da Lei Complementar nº 214/2025: ter locado mais de três imóveis distintos (4 ou mais) e ter receita anual de locação acima de R$ 240 mil, valor atualizado mensalmente pelo IPCA. Para o enquadramento em 2027, conta o ano de 2026. Quem tem de 1 a 3 imóveis, ou receita abaixo do limite, segue fora da CBS e do IBS e continua só no Imposto de Renda. A pessoa física que se enquadrar precisará de inscrição no CNPJ como identificador fiscal para emitir — isso não a transforma em empresa."
+      "text": "A obrigação alcança quem é contribuinte do IBS e da CBS no regime regular. Pessoa jurídica que loca imóvel — inclusive holding imobiliária e empresa do Simples Nacional, cujos documentos entram no cronograma de 1º de março — emite a nota de cada aluguel. Já o locador pessoa física só vira contribuinte quando cumpre os dois requisitos juntos do artigo 251 da Lei Complementar nº 214/2025: ter locado mais de três imóveis distintos (4 ou mais) e ter receita anual de locação acima de R$ 240 mil, valor atualizado mensalmente pelo IPCA. Para o enquadramento em 2027, conta o ano de 2026. Quem tem de 1 a 3 imóveis, ou receita abaixo do limite, segue fora da CBS e do IBS e continua só no Imposto de Renda. A pessoa física que se enquadrar precisará de inscrição no CNPJ como identificador fiscal para emitir — isso não a transforma em empresa."
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "Não expressamente. A decisão do STF adiou a cobrança plena para 1º de março de 2027, mas o cronograma da NFS-e das locações segue em 1º de janeiro de 2027 pelos Atos Conjuntos nº 4 e nº 7/2026. Se Receita e CGIBS publicarem ajuste, atualizaremos esta matéria."
+      "text": "Sim. O Ato Conjunto RFB/CGIBS nº 27/2026, de 22 de dezembro, moveu a NFS-e das locações para 1º de março de 2027, e o comunicado conjunto da Receita e do CGIBS de 23 de dezembro confirmou o cronograma. Em janeiro e fevereiro, sem nota obrigatória e sem cobrança de CBS/IBS."
     },
     {
       "type": "heading",
@@ -103,6 +103,16 @@ export const noticiasBlogPosts: BlogPost[] = [
     {
       "type": "heading",
       "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Ministério da Fazenda (gov.br), 23/12/2026 — Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária (cronograma mantido, documentos de 01/03/2027)",
+      "href": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
+      "type": "source",
+      "label": "Reforma Tributária, 23/12/2026 — Empresas devem seguir cronograma de documentos fiscais mesmo sem cobrança da CBS (Ato Conjunto nº 27: NFS-e de locações em 01/03/2027)",
+      "href": "https://www.reformatributaria.com/documentos-fiscais/cronograma-documentos-fiscais-cbs-ibs-2027"
     },
     {
       "type": "source",
@@ -3754,19 +3764,48 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria",
     category: "Notas Fiscais",
-    title: "Dino pede destaque no STF, mas CBS e IBS seguem adiados para 1º de março de 2027",
-    seoTitle: "CBS e IBS em março de 2027: Dino pede destaque | EmitaGo",
+    title: "Receita confirma: nota com CBS de 10,4% e IBS de 0,1% em janeiro, cobrança só em 1º de março de 2027",
+    seoTitle: "CBS 10,4% e IBS 0,1% na nota em janeiro de 2027 | EmitaGo",
     excerpt:
-      "O ministro Flávio Dino pediu destaque e interrompeu o referendo no plenário virtual, mas a homologação de Toffoli continua valendo: CBS, novas alíquotas do IBS e Imposto Seletivo só começam em 1º de março de 2027. O julgamento vai ao plenário físico, ainda sem data. Em janeiro e fevereiro, seguem as regras de 2026.",
+      "Comunicado conjunto da Receita e do CGIBS de 23/12 detalhou janeiro e fevereiro: a nota já destaca CBS de 10,4% e IBS de 0,1% como teste, sem recolhimento; PIS/Cofins, IPI e IOF-Seguros seguem até 28/02; Simples puro não destaca; Imposto Seletivo só em março. Cobrança definitiva em 1º de março de 2027.",
     date: "19 Dec 2026",
-    updatedAt: "22 Dec 2026",
-    readMin: 6,
+    updatedAt: "24 Dec 2026",
+    readMin: 7,
     image: "/images/blog/checklist-reforma-2027.svg",
     imageWidth: 1200,
     imageHeight: 675,
     imageAlt: "Checklist da reforma tributária 2027 com IBS e CBS na nota fiscal",
     author: "Equipe EmitaGo",
     content: [
+      {
+        type: "paragraph",
+        text: "Atualização de 24 de dezembro de 2026: a Receita Federal e o Comitê Gestor do IBS publicaram, na noite de 23 de dezembro, o comunicado conjunto que faltava para janeiro e fevereiro. Resumo direto: a cobrança definitiva e improrrogável da CBS, do IBS e do Imposto Seletivo começa em 1º de março de 2027; até 28 de fevereiro seguem PIS/Cofins, IPI e IOF-Seguros nas regras atuais; e a nota fiscal continua sendo emitida com destaque de CBS e IBS pelo cronograma de documentos — a partir de 1º de janeiro já com as alíquotas reais, CBS de 10,4% e IBS de 0,1%, aplicados os redutores de cada operação, mas só como teste, sem incidência nem recolhimento até 28 de fevereiro.",
+      },
+      {
+        type: "quote",
+        text: "Janeiro e fevereiro: nota com CBS 10,4% e IBS 0,1% em teste, sem pagar. Cobrança de verdade: 1º de março de 2027.",
+      },
+      {
+        type: "heading",
+        text: "O que o comunicado de 23/12 definiu, ponto a ponto",
+      },
+      {
+        type: "list",
+        items: [
+          "Cronograma de documentos mantido (Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelos nº 7 e nº 27, de 22/12), inclusive os documentos que passam a ser obrigatórios em 01/01, 15/02 e 01/03/2027. A NFS-e de locações, arrendamentos e condomínios ficou para 1º de março — atualizamos a matéria da [nota fiscal do aluguel](https://www.emitago.com.br/blog/nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027).",
+          "Simples Nacional puro (sem opção pelo regime regular de CBS/IBS) não precisa destacar CBS e IBS nos documentos até 28/02/2027; os documentos do Simples fora do regime regular entram no cronograma em 1º de março.",
+          "Erro no destaque em janeiro e fevereiro não gera responsabilização, desde que a empresa cumpra o Programa de Conformidade de 2026 (Ato Conjunto nº 5/2026), prorrogado até 28/02/2027 — a exigência central é aumentar de forma contínua e progressiva a emissão com destaque correto.",
+          "Imposto Seletivo: destaque na nota só a partir de 1º de março de 2027; até lá, segue só o IPI, com destaque e recolhimento normais.",
+          "Escriturações de janeiro e fevereiro sem mudança: PIS/Cofins, IPI e IOF-Seguros como hoje; ICMS e ISS seguem a legislação estadual e municipal.",
+          "Crédito de PIS/Cofins apurado em janeiro e fevereiro de 2027 poderá ser apropriado no cálculo da CBS a partir de março — a Receita vai ajustar a instrução normativa, o que conversa com o [PUC no PER/DCOMP](https://www.emitago.com.br/blog/creditos-pis-cofins-compensar-cbs-puc-perdcomp).",
+          "CNPJ técnico: sistemas abertos para regularizar até 28/02/2027 sem penalidade, mas a orientação oficial é não deixar para a última hora. Ambiente BETA reabre para testes em 04/01/2027 e fecha de novo em meados de fevereiro; o PILOTO segue aberto.",
+          "Cashback do CadÚnico só vale para compras e serviços a partir de março de 2027; importação segue com PIS/Cofins-Importação até 28/02.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Para quem emite, a conduta é: não desligar os campos de CBS e IBS em janeiro, conferir se o sistema troca as alíquotas de teste de 2026 pelas reais (10,4% e 0,1%) e manter PIS/Cofins na apuração até fevereiro. Quem estava pronto para operar CBS em janeiro deve postergar a operação para março — o adiamento vale para todos os contribuintes, segundo o comunicado. Abaixo, o histórico da decisão no STF.",
+      },
       {
         type: "paragraph",
         text: "Atualização da madrugada de terça-feira, 22 de dezembro de 2026: o ministro Flávio Dino pediu destaque e interrompeu a votação do referendo no plenário virtual. Com o destaque, o julgamento sai do virtual e vai para o plenário físico, em data ainda a ser definida pelo presidente do STF, ministro Edson Fachin — e os votos já dados no virtual (Toffoli, Luiz Fux e André Mendonça, todos acompanhando o adiamento) são desconsiderados, porque o julgamento recomeça. O ponto que importa para a empresa não mudou: a decisão homologada por Toffoli, que adia a cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo para 1º de março de 2027, continua valendo, com eficácia imediata. Ou seja, janeiro e fevereiro de 2027 seguem com as regras de 2026 e março segue sendo a data de virada — o que ficou pendente é só a confirmação do Plenário, agora presencial e sem data marcada (o ano judiciário começa em 1º de fevereiro).",
@@ -3841,7 +3880,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Empresas do regime normal sentem primeiro, porque a CBS substitui PIS e Cofins já em janeiro. Quem está no Simples Nacional tem regras próprias de opção pelo regime regular de IBS e CBS (o chamado Simples Híbrido) e prazos específicos para os campos na NFS-e — vale conferir o guia [IBS e CBS no Simples: consultar opção 2027](https://www.emitago.com.br/blog/simples-ibs-cbs-consultar-opcao-cancelamento-2027). Prestadores de serviço e transportadores também entram na conta, porque a NFS-e e o CT-e passam a carregar os novos tributos. E quem vende para outras empresas precisa lembrar: o crédito do cliente depende da nota emitida corretamente.",
+        text: "Empresas do regime normal sentem primeiro, porque a CBS substitui PIS e Cofins a partir de março. Quem está no Simples Nacional tem regras próprias de opção pelo regime regular de IBS e CBS (o chamado Simples Híbrido) e prazos específicos para os campos na NFS-e — vale conferir o guia [IBS e CBS no Simples: consultar opção 2027](https://www.emitago.com.br/blog/simples-ibs-cbs-consultar-opcao-cancelamento-2027). Prestadores de serviço e transportadores também entram na conta, porque a NFS-e e o CT-e passam a carregar os novos tributos. E quem vende para outras empresas precisa lembrar: o crédito do cliente depende da nota emitida corretamente.",
       },
       {
         type: "heading",
@@ -3879,7 +3918,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Não é a palavra final sobre o mérito: o STF analisou só os pedidos de urgência. O mérito das ações ainda será julgado. Enquanto isso, o cronograma vale e a empresa deve se preparar para recolher a partir de janeiro.",
+        text: "Não é a palavra final sobre o mérito: o STF analisou só os pedidos de urgência. O mérito das ações ainda será julgado. Enquanto isso, o cronograma vale e a empresa deve se preparar para recolher a partir de 1º de março de 2027, destacando as alíquotas reais na nota já em janeiro, em teste.",
       },
       {
         type: "heading",
@@ -3892,6 +3931,16 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "heading",
         text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Ministério da Fazenda (gov.br), 23/12/2026 — Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+        href: "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      },
+      {
+        type: "source",
+        label: "UOL Economia, 23/12/2026 — Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária",
+        href: "https://economia.uol.com.br/noticias/redacao/2026/12/23/reforma-tributaria-receita-comite-gestor-prazo-adaptacao.ghtm",
       },
       {
         type: "source",
