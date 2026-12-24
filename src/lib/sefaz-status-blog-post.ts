@@ -4,11 +4,11 @@ export const sefazStatusBlogPosts: BlogPost[] = [
   {
     slug: "sefaz-fora-do-ar-o-que-fazer",
     category: "Notas Fiscais",
-    title: "SEFAZ fora do ar hoje? O que fazer e como consultar",
-    seoTitle: "SEFAZ fora do ar hoje: como emitir sem duplicar | EmitaGo",
-    excerpt: "SEFAZ fora do ar hoje? Veja como consultar o status oficial, quando usar contingência e como emitir NF-e, NFC-e e NFS-e sem duplicar a nota. Passo a passo.",
+    title: "SEFAZ fora do ar hoje? Nota travada: não duplique, confira antes",
+    seoTitle: "SEFAZ fora do ar hoje? Nota travada, não duplique | EmitaGo",
+    excerpt: "Nota travada e cliente esperando? Antes de retransmitir e duplicar a NF-e, confira se a SEFAZ caiu mesmo: status oficial, contingência e passo a passo p/ NF-e, NFC-e e NFS-e.",
     date: "30 Nov 2026",
-    updatedAt: "16 Dec 2026",
+    updatedAt: "24 Dec 2026",
     readMin: 8,
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -18,7 +18,7 @@ export const sefazStatusBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "Quando uma nota fiscal não transmite, aparece uma mensagem de erro ou o sistema fica aguardando resposta, é comum pensar que a SEFAZ está fora do ar. Mas nem toda falha de emissão significa uma indisponibilidade do órgão autorizador. O problema também pode estar na internet, no certificado digital, nos dados fiscais, no próprio emissor ou em um serviço específico."
+        text: "Quando uma nota fiscal não transmite, aparece uma mensagem de erro ou o sistema fica aguardando resposta, é comum pensar que a SEFAZ está fora do ar. Mas nem toda falha de emissão significa uma indisponibilidade do órgão autorizador. O problema também pode estar na internet, no certificado digital, nos dados fiscais, no próprio emissor ou em um serviço específico. Se a sua emissão trava toda semana, veja os [planos do EmitaGo](https://www.emitago.com.br/planos): NF-e, NFC-e e NFS-e ilimitadas por R$ 60,00/CNPJ/mês, suporte humano das 07h às 00h."
       },
       {
         type: "paragraph",
