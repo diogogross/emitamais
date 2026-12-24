@@ -3803,11 +3803,11 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "das-mei-2027-valor-contribuicao",
     "category": "Notas Fiscais",
-    "title": "DAS MEI 2027: quanto vai pagar e como calcular",
-    "seoTitle": "DAS MEI 2027: quanto você vai pagar todo mês | EmitaGo",
-    "excerpt": "Veja quanto o MEI paga de DAS em 2027 por atividade, o vencimento no dia 20 e como gerar a guia oficial sem cair em golpe. Inclui o MEI caminhoneiro.",
+    "title": "DAS do MEI vence dia 20: como emitir o boleto sem cair em golpe",
+    "seoTitle": "DAS MEI 2027 vence dia 20: emita o boleto certo | EmitaGo",
+    "excerpt": "DAS do MEI vence todo dia 20 — atrasou, vem multa e juros. Veja quanto você paga em 2027 por atividade, como emitir a guia oficial no PGMEI e não cair em boleto falso.",
     "date": "24 Nov 2026",
-    "updatedAt": "16 Dec 2026",
+    "updatedAt": "24 Dec 2026",
     "readMin": 6,
     "image": "/images/blog/mei-das-2027.svg",
     "imageWidth": 1200,
@@ -3816,7 +3816,7 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "O Documento de Arrecadação do Simples Nacional (DAS) é a guia mensal do MEI. O valor reúne a contribuição previdenciária e, conforme a atividade, uma parcela de ICMS e/ou ISS. Para 2027, o valor final depende do salário mínimo vigente e dos valores fixos previstos para cada tipo de atividade."
+        "text": "O Documento de Arrecadação do Simples Nacional (DAS) é a guia mensal do MEI. O valor reúne a contribuição previdenciária e, conforme a atividade, uma parcela de ICMS e/ou ISS. Para 2027, o valor final depende do salário mínimo vigente e dos valores fixos previstos para cada tipo de atividade. E atenção ao prazo: o DAS vence todo dia 20. Para emitir suas notas sem travar, veja o [emissor de NFS-e](https://www.emitago.com.br/solucoes/nfse) e os [planos](https://www.emitago.com.br/planos) do EmitaGo, R$ 60,00/CNPJ/mês."
       },
       {
         "type": "heading",

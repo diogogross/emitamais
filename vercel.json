@@ -9,6 +9,101 @@
       "source": "/blog/revocacao-certificado",
       "destination": "/blog/revogacao-certificado",
       "permanent": true
+    },
+    {
+      "source": "/blog/sefaz-nota-fiscal-eletronica",
+      "destination": "/blog/sefaz-fora-do-ar-o-que-fazer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/das-mei-como-emitir-boleto",
+      "destination": "/blog/das-mei-2027-valor-contribuicao",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contra-cte-quando-utilizar",
+      "destination": "/blog/contra-cte-quando-emitir-como-funciona",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contra-cte-o-que-e",
+      "destination": "/blog/contra-cte-o-que-e-quem-emite",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cte-subcontratacao-como-emitir",
+      "destination": "/blog/como-emitir-cte-subcontratacao-transportadora-2027",
+      "permanent": true
+    },
+    {
+      "source": "/blog/subcontratada-transporte-como-emitir-cte",
+      "destination": "/blog/como-emitir-cte-subcontratacao-transportadora-2027",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iss-retido-na-nota-fiscal",
+      "destination": "/blog/iss-retido-na-nfse-quem-paga",
+      "permanent": true
+    },
+    {
+      "source": "/blog/simples-nacional-2027",
+      "destination": "/blog/simples-nacional-2027-resolucao-cgsn-196",
+      "permanent": true
+    },
+    {
+      "source": "/blog/danfe-nfe-como-emitir",
+      "destination": "/blog/danfe-nfe-o-que-e-para-que-serve-e-como-consultar",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cancelar-nfse",
+      "destination": "/blog/como-cancelar-nfse-prazo-e-substituicao",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cte-normal-vs-subcontratacao",
+      "destination": "/blog/cte-subcontratacao-redespacho-agenciamento-diferencas",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cancelar-nfce",
+      "destination": "/blog/como-cancelar-nfce-prazo-30-minutos",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nfce-varejo-como-emitir",
+      "destination": "/blog/nfce-varejo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mei-pode-ter-dois-funcionarios",
+      "destination": "/blog/mei-dois-funcionarios-2027",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nfse-mei-nota-fiscal-de-servico",
+      "destination": "/blog/nfse-mei-2027-como-emitir",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rejeicao-nfe-como-resolver",
+      "destination": "/blog/rejeicao-nfe-como-identificar-e-corrigir",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nfce-contingencia-offline",
+      "destination": "/blog/nfce-em-contingencia-o-que-fazer-sem-internet",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nota-fiscal-devolucao-como-emitir",
+      "destination": "/blog/nota-fiscal-devolucao-como-emitir-nfe",
+      "permanent": true
+    },
+    {
+      "source": "/blog/danfe-simplificado",
+      "destination": "/blog/danfe-simplificado-o-que-e-quando-usar",
+      "permanent": true
     }
   ]
 }
