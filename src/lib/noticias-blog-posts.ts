@@ -1730,11 +1730,11 @@ export const noticiasBlogPosts: BlogPost[] = [
 {
   "slug": "licenca-paternidade-10-dias-2027-empresa-salario-paternidade",
   "category": "Empresas",
-  "title": "Licença-paternidade passa a 10 dias em 1º de janeiro de 2027: o que a empresa precisa mudar na folha",
-  "seoTitle": "Licença-paternidade 10 dias em 2027: regras | EmitaGo",
-  "excerpt": "A Lei nº 15.371/2026 entra em vigor em 1º de janeiro de 2027 e dobra a licença-paternidade de 5 para 10 dias, com salário-paternidade pago pela Previdência, estabilidade de 1 mês após o retorno e aviso de 30 dias. Veja o calendário até 2029 e o checklist para empresa e contador.",
+  "title": "Licença-paternidade de 10 dias vale em 1º de janeiro: empresa paga, INSS reembolsa — e MEI pai também recebe",
+  "seoTitle": "Licença-paternidade 10 dias em 01/01/2027: quem paga | EmitaGo",
+  "excerpt": "Falta 1 semana: em 1º de janeiro de 2027 a licença-paternidade dobra de 5 para 10 dias. O Decreto nº 13.213/2026 regulamentou o salário-paternidade — empresa paga o empregado e é reembolsada, MEI e autônomo pedem direto ao INSS, sem carência. Veja quem recebe, como pedir e o checklist da folha.",
   "date": "21 Dec 2026",
-  "updatedAt": "21 Dec 2026",
+  "updatedAt": "24 Dec 2026",
   "readMin": 5,
   "image": "/images/blog/licenca-paternidade-10-dias-2027.svg",
   "imageWidth": 1600,
@@ -1744,7 +1744,7 @@ export const noticiasBlogPosts: BlogPost[] = [
   "content": [
     {
       "type": "paragraph",
-      "text": "Quem tiver filho a partir de 1º de janeiro de 2027 terá o dobro de licença: a Lei nº 15.371, de 31 de março de 2026, entra em vigor na virada do ano e eleva a licença-paternidade de 5 para 10 dias, contados do nascimento, da adoção ou da guarda judicial para fins de adoção. Não é só o número de dias que muda: a lei cria o salário-paternidade como benefício da Previdência Social, dá estabilidade ao pai e exige aviso prévio de 30 dias à empresa. Para quem fecha folha — empresa, MEI com empregado e contador — é mais uma regra nova no mesmo janeiro da jornada de 42 horas e da nota do MEI para pessoa física."
+      "text": "Quem tiver filho a partir de 1º de janeiro de 2027 terá o dobro de licença: a Lei nº 15.371, de 31 de março de 2026, entra em vigor na virada do ano e eleva a licença-paternidade de 5 para 10 dias, contados do nascimento, da adoção ou da guarda judicial para fins de adoção. Não é só o número de dias que muda: a lei cria o salário-paternidade como benefício da Previdência Social, dá estabilidade ao pai e exige aviso prévio de 30 dias à empresa. E a regulamentação saiu: o Decreto nº 13.213, de 23 de dezembro de 2026, definiu quem recebe, quem paga e como pedir — o INSS confirmou que o pedido abre em 1º de janeiro de 2027, sem carência. Para quem fecha folha — empresa, MEI com empregado e contador — é mais uma regra nova no mesmo janeiro da jornada de 42 horas e da nota do MEI para pessoa física."
     },
     {
       "type": "quote",
@@ -1769,7 +1769,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "O afastamento passa a ser coberto pelo salário-paternidade, benefício previdenciário novo. Para o empregado de empresa, o valor corresponde à remuneração integral proporcional aos dias de licença: a empresa paga e é reembolsada pela Previdência, em prazo e forma que ainda dependem de regulamentação — ou seja, o direito está na lei, mas o passo a passo do reembolso ainda não foi detalhado, e a folha precisa acompanhar a norma quando ela sair. Do outro lado, a lei veda a dispensa arbitrária ou sem justa causa desde o início da licença até 1 mês após o término; se o empregado já comunicou a licença e for dispensado antes, de forma a impedir o gozo, o período de garantia é indenizado em dobro. É um item novo para o controle de desligamentos de qualquer empresa com empregado."
+      "text": "O afastamento passa a ser coberto pelo salário-paternidade, benefício previdenciário novo regulamentado pelo Decreto nº 13.213/2026. Para o empregado de carteira assinada, o valor corresponde, em regra, à remuneração integral proporcional aos dias: a empresa paga e deduz/reembolsa o valor nas condições definidas pela Receita Federal, como já ocorre com o salário-maternidade. Para doméstico, autônomo, MEI e facultativo, quem paga é a Previdência direto, com valor calculado sobre as contribuições; segurado especial recebe um salário mínimo proporcional ao afastamento. Não há carência — basta ter qualidade de segurado —, o pagamento exige certidão de nascimento, termo de adoção ou guarda judicial, e o pai precisa estar afastado de atividade remunerada, sob pena de indeferimento ou suspensão. Internação da mãe ou do recém-nascido por complicação do parto prorroga o benefício pelo período da internação, e violência doméstica ou abandono material podem indeferir, suspender ou cessar o pagamento. Do outro lado, a lei veda a dispensa arbitrária ou sem justa causa desde o início da licença até 1 mês após o término; se o empregado já comunicou a licença e for dispensado antes, de forma a impedir o gozo, o período de garantia é indenizado em dobro. É um item novo para o controle de desligamentos de qualquer empresa com empregado."
     },
     {
       "type": "heading",
@@ -1779,8 +1779,8 @@ export const noticiasBlogPosts: BlogPost[] = [
       "type": "list",
       "items": [
         "O empregado deve comunicar à empresa o período previsto da licença com antecedência mínima de 30 dias, com atestado da data provável do parto ou certidão da Vara da Infância e da Juventude, conforme o caso — a escala de janeiro já pode ser montada com essa informação.",
-        "Empresa: atualize a política interna e o sistema de folha para 10 dias a partir de 01/01/2027, inclua a estabilidade no fluxo de demissões e combine com o contador como registrar o salário-paternidade enquanto o reembolso não é regulamentado.",
-        "MEI com empregado: a regra vale igual; quem é pai e trabalha como MEI sem empregado não tem licença de si mesmo — o benefício é do empregado, e o DAS do mês continua devido normalmente.",
+        "Empresa: atualize a política interna e o sistema de folha para 10 dias a partir de 01/01/2027, inclua a estabilidade no fluxo de demissões e combine com o contador o registro do salário-paternidade e da dedução/reembolso nas regras da Receita.",
+        "MEI com empregado: a regra vale igual para o funcionário. E o MEI pai, como contribuinte individual, também tem direito ao salário-paternidade direto pelo INSS (pedido no Meu INSS ou pelo 135 a partir de 01/01/2027), calculado sobre as contribuições — mas precisa se afastar da atividade no período, e o DAS do mês continua devido normalmente.",
         "Contador: some esta mudança à fila de janeiro, que já tem o [S-2206 da jornada de 42 horas até 15/01](https://www.emitago.com.br/blog/esocial-nova-jornada-42-horas-s-2206-prazo-15-janeiro-2027) e o DAS do dia 20."
       ]
     },
@@ -1806,7 +1806,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     },
     {
       "type": "paragraph",
-      "text": "O salário-paternidade, benefício novo da Previdência Social. Para o empregado, a empresa paga a remuneração integral proporcional e é reembolsada conforme regulamentação ainda pendente de detalhamento."
+      "text": "O salário-paternidade, benefício novo da Previdência Social regulamentado pelo Decreto nº 13.213/2026. Para o empregado, a empresa paga a remuneração integral proporcional e deduz/reembolsa nas condições da Receita Federal; para MEI, autônomo, doméstico e facultativo, a Previdência paga direto."
     },
     {
       "type": "heading",
@@ -1818,7 +1818,25 @@ export const noticiasBlogPosts: BlogPost[] = [
     },
     {
       "type": "heading",
+      "text": "MEI e autônomo pai recebem salário-paternidade?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim. Contribuinte individual — incluindo MEI —, doméstico, avulso, segurado especial, facultativo e desempregado com qualidade de segurado têm direito, sem carência. O pedido abre em 1º de janeiro de 2027 no Meu INSS ou pelo telefone 135, com certidão de nascimento, termo de adoção ou guarda judicial, e exige afastamento da atividade remunerada no período."
+    },
+    {
+      "type": "heading",
       "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "INSS (gov.br) — Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027 (23/12/2026)",
+      "href": "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027"
+    },
+    {
+      "type": "source",
+      "label": "Decreto nº 13.213, de 23 de dezembro de 2026 — regulamenta o salário-paternidade (Presidência da República)",
+      "href": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm"
     },
     {
       "type": "source",
@@ -3321,12 +3339,12 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "das-mei-2027-novo-valor-salario-minimo-1743",
     category: "Notas Fiscais",
-    title: "DAS do MEI em 2027: guia sobe R$ 7,10 com salário mínimo de R$ 1.743 e R$ 1 de IBS/CBS",
-    seoTitle: "DAS MEI 2027: novo valor R$ 89,15 a R$ 94,15 | EmitaGo",
+    title: "DAS do MEI sobe pra R$ 94,15 em 2027: decreto do mínimo de R$ 1.743 saiu e a guia nova vence 20/02",
+    seoTitle: "DAS MEI 2027 sobe: R$ 89,15 a R$ 94,15, vence 20/02 | EmitaGo",
     excerpt:
-      "Com o salário mínimo de R$ 1.743 confirmado para 2027, o DAS do MEI passa a R$ 89,15 no comércio, R$ 93,15 em serviços e R$ 94,15 nas atividades mistas — já com R$ 1 fixo de CBS e IBS. Veja a conta e quando a guia nova vence.",
+      "O Decreto nº 13.219/2026 oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027: o DAS do MEI sobe R$ 7,10, para R$ 89,15 no comércio, R$ 93,15 em serviços e R$ 94,15 nas atividades mistas, já com R$ 1 de CBS/IBS. A primeira guia nova vence em 20 de fevereiro — não pague pelo valor antigo.",
     date: "19 Dec 2026",
-    updatedAt: "19 Dec 2026",
+    updatedAt: "24 Dec 2026",
     readMin: 5,
     image: "/images/blog/das-mei-2027-novo-valor.svg",
     imageWidth: 1200,
@@ -3336,7 +3354,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "O MEI já pode fechar a conta da guia mensal de 2027. O governo confirmou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027 — R$ 122 acima dos R$ 1.621 atuais — e o valor foi fixado no Orçamento de 2027 aprovado pelo Congresso em 18 de dezembro. Como a contribuição previdenciária do MEI é 5% do salário mínimo, ela sobe de R$ 81,05 para R$ 87,15. Somando o R$ 1 fixo de CBS e IBS que a reforma tributária coloca dentro do DAS a partir de 2027, a guia aumenta R$ 7,10 por mês em todas as atividades.",
+        text: "Agora é oficial, sem estimativa: o Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União, fixou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027 — R$ 122 acima dos R$ 1.621 atuais, com valor diário de R$ 58,10 e hora de R$ 8,30 na jornada de 42 horas (divisor 210). Como a contribuição previdenciária do MEI é 5% do salário mínimo, ela sobe de R$ 81,05 para R$ 87,15. Somando o R$ 1 fixo de CBS e IBS que a reforma tributária coloca dentro do DAS a partir de 2027, a guia aumenta R$ 7,10 por mês em todas as atividades.",
       },
       {
         type: "heading",
@@ -3365,7 +3383,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "O DAS vence no dia 20 do mês seguinte ao da competência. Por isso, a guia de dezembro de 2026, que vence em 20 de janeiro de 2027, ainda sai pelo valor antigo. A primeira guia com o valor novo é a da competência de janeiro de 2027, com vencimento em 20 de fevereiro de 2027. Um cuidado: até a publicação desta matéria, o decreto presidencial que oficializa o salário mínimo ainda era aguardado para antes do Natal — confira o valor exato no PGMEI, o programa oficial que gera a guia, antes de pagar. O passo a passo completo está no guia [DAS MEI 2027: quanto vai pagar e como calcular](https://www.emitago.com.br/blog/das-mei-2027-valor-contribuicao).",
+        text: "O DAS vence no dia 20 do mês seguinte ao da competência. Por isso, a guia de dezembro de 2026, que vence em 20 de janeiro de 2027, ainda sai pelo valor antigo. A primeira guia com o valor novo é a da competência de janeiro de 2027, com vencimento em 20 de fevereiro de 2027. Confira o valor gerado no PGMEI, o programa oficial que emite a guia, antes de pagar — boleto fora do PGMEI é golpe conhecido. O passo a passo completo está no guia [DAS MEI 2027: quanto vai pagar e como calcular](https://www.emitago.com.br/blog/das-mei-2027-valor-contribuicao).",
       },
       {
         type: "heading",
@@ -3410,11 +3428,16 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "O salário mínimo de R$ 1.743 foi confirmado pelo Ministério do Planejamento e Orçamento e fixado no Orçamento de 2027 aprovado pelo Congresso; o decreto presidencial que oficializa o piso era aguardado para antes do Natal. Antes de pagar, confira o valor gerado no PGMEI oficial.",
+        text: "Sim. O Decreto nº 13.219/2026, publicado no DOU extra de 23 de dezembro de 2026, fixou R$ 1.743 mensais, R$ 58,10 por dia e R$ 8,30 por hora (divisor 210) a partir de 1º de janeiro de 2027. Antes de pagar, confira o valor gerado no PGMEI oficial.",
       },
       {
         type: "heading",
         text: "Fontes",
+      },
+      {
+        type: "source",
+        label: "Decreto nº 13.219, de 23 de dezembro de 2026 — salário mínimo de R$ 1.743 a partir de 01/01/2027 (Planalto/DOU extra)",
+        href: "http://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm",
       },
       {
         type: "source",
