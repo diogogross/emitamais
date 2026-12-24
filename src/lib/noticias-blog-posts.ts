@@ -4,6 +4,235 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027",
+  "category": "Reforma Tributária",
+  "title": "Nota fiscal do aluguel começa em 1º de janeiro de 2027: quem loca imóvel precisa emitir NFS-e, mesmo com a CBS adiada para março",
+  "seoTitle": "Nota fiscal do aluguel em 2027: quem emite NFS-e | EmitaGo",
+  "excerpt": "O adiamento da cobrança da CBS e do IBS para 1º de março de 2027 não mudou o cronograma da NFS-e das locações: a obrigatoriedade começa em 1º de janeiro. Pessoa física só entra com 4 ou mais imóveis e receita de aluguel acima do limite legal; empresa locadora e administradora precisam se preparar agora.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 6,
+  "image": "/images/blog/nota-fiscal-aluguel-locacao-nfs-e-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Nota fiscal do aluguel: NFS-e das locações obrigatória a partir de 1º de janeiro de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem loca imóvel como empresa — e a imobiliária que administra aluguel de terceiros — tem uma data que não andou junto com o adiamento da reforma: 1º de janeiro de 2027. É quando começa a obrigatoriedade de emitir a Nota Fiscal de Serviços Eletrônica (NFS-e) do padrão nacional nas locações de bens móveis e imóveis, cessões onerosas e arrendamentos, pelo cronograma do Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026, que alterou o Ato Conjunto nº 4/2026. O acordo homologado pelo ministro Dias Toffoli no STF adiou a cobrança plena da CBS e do IBS para 1º de março de 2027, como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria), mas não alterou expressamente esse cronograma da nota. Até 23 de dezembro, nenhuma norma nova tinha empurrado a NFS-e da locação para março — trate 1º de janeiro como data valendo e acompanhe eventual ajuste oficial."
+    },
+    {
+      "type": "quote",
+      "text": "Cobrança da CBS/IBS: 1º de março de 2027. NFS-e da locação: 1º de janeiro de 2027. São cronogramas diferentes."
+    },
+    {
+      "type": "heading",
+      "text": "Quem é obrigado a emitir a nota do aluguel"
+    },
+    {
+      "type": "paragraph",
+      "text": "A obrigação alcança quem é contribuinte do IBS e da CBS no regime regular. Pessoa jurídica que loca imóvel — inclusive holding imobiliária e empresa do Simples Nacional, cuja NFS-e entra no cronograma de janeiro — emite a nota de cada aluguel. Já o locador pessoa física só vira contribuinte quando cumpre os dois requisitos juntos do artigo 251 da Lei Complementar nº 214/2025: ter locado mais de três imóveis distintos (4 ou mais) e ter receita anual de locação acima de R$ 240 mil, valor atualizado mensalmente pelo IPCA. Para o enquadramento em 2027, conta o ano de 2026. Quem tem de 1 a 3 imóveis, ou receita abaixo do limite, segue fora da CBS e do IBS e continua só no Imposto de Renda. A pessoa física que se enquadrar precisará de inscrição no CNPJ como identificador fiscal para emitir — isso não a transforma em empresa."
+    },
+    {
+      "type": "heading",
+      "text": "A nota sai na data do pagamento, não do vencimento"
+    },
+    {
+      "type": "paragraph",
+      "text": "O Ato Conjunto RFB/CGIBS nº 12, publicado em 14 de dezembro de 2026, detalhou como a nota da locação funciona: em regra, a Declaração de Prestação de Serviços (DPS) que gera a NFS-e é transmitida na data de cada pagamento. Aluguel pago adiantado, atrasado ou parcelado gera nota vinculada ao pagamento efetivo, não ao vencimento do contrato. Para a administradora, isso exige amarrar o sistema de cobrança ao fiscal: valor recebido, repasse ao proprietário e nota emitida precisam bater. IPTU, encargos do imóvel e despesa condominial suportados pelo locatário e comprovados não integram a base de cálculo no regime regular — mas precisam estar individualizados na cobrança, senão o locador recolhe a maior ou exclui valor indevido."
+    },
+    {
+      "type": "heading",
+      "text": "Imobiliária emite pelo proprietário, mas a responsabilidade é do locador"
+    },
+    {
+      "type": "paragraph",
+      "text": "A emissão é responsabilidade do locador, mesmo quando a administradora executa. O Portal Nacional da NFS-e já permite emitir por terceiros com procuração eletrônica, então a imobiliária pode emitir em nome do proprietário com procuração válida para os serviços da NFS-e. O cuidado é separar os poderes: autorizar administrar, receber e repassar não é autorizar decidir regime tributário pelo dono do imóvel. Em contrato antigo, a primeira nota pode formalizar uma opção irretratável — decisão que precisa ser do locador, com o contador dele."
+    },
+    {
+      "type": "heading",
+      "text": "Contrato antigo: regime opcional de 3,65% ou regime regular?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para contratos por prazo determinado celebrados até 16 de janeiro de 2025, o artigo 487 da LC 214/2025 permite optar pelo recolhimento conjunto de IBS e CBS a 3,65% da receita bruta recebida, observados requisitos documentais. Nesse regime não há aproveitamento de créditos das despesas do imóvel nem redutor social, e exige-se escrituração segregada. No regime regular, a locação tem redução de 70% nas alíquotas e o locador pode usar créditos de despesas como manutenção e administração, nas condições da lei. Qual sai mais barato depende do contrato, das despesas e do prazo restante — compare antes da primeira emissão, porque a opção manifestada na nota é irretratável para aquele contrato. E atenção: cláusula antiga que joga IPTU e encargos no locatário não autoriza, por si só, repassar IBS e CBS; repasse se renegocia."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nesta semana"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Liste os locadores: empresa emite; pessoa física só com 4 ou mais imóveis e receita de aluguel de 2026 acima do limite legal atualizado.",
+        "Deixe procuração eletrônica da NFS-e pronta para cada proprietário que a administradora representa.",
+        "Ajuste a cobrança para emitir a DPS na data de cada pagamento, individualizando aluguel, IPTU, condomínio e taxa de administração.",
+        "Contrato anterior a 16/01/2025: simule regime opcional de 3,65% contra o regular antes da primeira nota.",
+        "Para emitir NFS-e e os demais documentos com suporte humano das 07h às 00h, o plano da EmitaGo é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade — veja os [planos](https://www.emitago.com.br/planos) e a solução de [NFS-e](https://www.emitago.com.br/solucoes/nfse)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O adiamento da CBS para março adiou também a nota do aluguel?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não expressamente. A decisão do STF adiou a cobrança plena para 1º de março de 2027, mas o cronograma da NFS-e das locações segue em 1º de janeiro de 2027 pelos Atos Conjuntos nº 4 e nº 7/2026. Se Receita e CGIBS publicarem ajuste, atualizaremos esta matéria."
+    },
+    {
+      "type": "heading",
+      "text": "Tenho 2 imóveis alugados. Preciso emitir nota em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não pela regra da pessoa física: é preciso ter 4 ou mais imóveis locados e receita anual de aluguel acima do limite legal (R$ 240 mil atualizados pelo IPCA), os dois juntos. Abaixo disso, segue só o Imposto de Renda."
+    },
+    {
+      "type": "heading",
+      "text": "A imobiliária pode emitir a NFS-e pelo proprietário?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pode executar a emissão com procuração eletrônica válida no Portal Nacional da NFS-e. A responsabilidade fiscal continua sendo do locador, e decisão de regime tributário não deve ser delegada sem autorização expressa."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Machado Meyer — Ato Conjunto RFB/CGIBS 7/26 adia prazos dos documentos fiscais com IBS e CBS (locações em 01/01/2027)",
+      "href": "https://www.machadomeyer.com.br/inteligencia-juridica/tributario/ato-conjunto-rfb-cgibs-7-26-adia-prazos-de-obrigatoriedade-dos-documentos-fiscais-com-ibs-e-cbs"
+    },
+    {
+      "type": "source",
+      "label": "ConJur, 22/12/2026 — Reforma tributária: como preparar contratos e gestão das locações (Atos 7 e 12/2026, art. 251 e regime de 3,65%)",
+      "href": "https://conjur.com.br/conjur-pdf/2007168/"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal/gov.br, 07/12/2026 — Nota fiscal de serviço nacional ganha novo modelo com regras da reforma tributária",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+    }
+  ]
+},
+{
+  "slug": "compensacao-cbs-outros-tributos-vedada-parecer-cosit-23-2026",
+  "category": "Reforma Tributária",
+  "title": "CBS não compensa com outro tributo: Receita veda compensação cruzada e declaração é considerada não declarada",
+  "seoTitle": "Compensação da CBS vedada: Parecer Cosit 23/2026 | EmitaGo",
+  "excerpt": "O Parecer Cosit nº 23/2026, publicado em 16/12, conclui que débito de CBS só se compensa com crédito da própria CBS — e crédito de CBS não quita outro tributo federal, nem de ofício, nem com crédito judicial. Exceções são poucas e estão na LC 214/2025.",
+  "date": "23 Dec 2026",
+  "updatedAt": "23 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/compensacao-cbs-vedada-parecer-cosit-23.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Compensação cruzada da CBS vedada pelo Parecer Cosit 23/2026 da Receita Federal",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Empresa acostumada a usar crédito de um tributo federal para quitar débito de outro precisa rever o plano para a CBS. No Parecer Cosit nº 23, de 28 de outubro de 2026, publicado no Boletim de Serviço da Receita Federal em 16 de dezembro, a Coordenação-Geral de Tributação concluiu que a CBS tem sistema próprio e fechado de compensação na Lei Complementar nº 214/2025: débito de CBS só se extingue, por compensação, com crédito da própria CBS, e crédito de CBS só serve para débito da própria CBS. As regras gerais dos artigos 73 e 74 da Lei nº 9.430/1996 não se aplicam à nova contribuição."
+    },
+    {
+      "type": "quote",
+      "text": "Débito de CBS × crédito de outro tributo: vedado. Crédito de CBS × débito de outro tributo: vedado. Nem de ofício, nem com crédito judicial."
+    },
+    {
+      "type": "heading",
+      "text": "O que o parecer decidiu, ponto a ponto"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Débito de CBS só compensa com crédito da própria CBS (art. 27 da LC 214/2025); crédito de IRPJ, PIS, Cofins ou outro tributo federal não quita CBS.",
+        "Crédito de CBS deve extinguir débito da própria CBS (arts. 45 e 53); não compensa débito de outro tributo administrado pela Receita.",
+        "Declaração de compensação apresentada nessas hipóteses é considerada não declarada — ou seja, não produz efeito e o débito continua em aberto.",
+        "Não há compensação de ofício: a Receita não retém restituição ou ressarcimento de CBS para quitar débito de outro tributo, nem o inverso.",
+        "Crédito reconhecido em decisão judicial segue a natureza do tributo: indébito judicial de PIS/Cofins não vira crédito para pagar CBS."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "As exceções que a lei mantém"
+    },
+    {
+      "type": "paragraph",
+      "text": "A vedação não apaga as exceções expressas da LC 214/2025. A principal para quem está na transição: o saldo de créditos escriturais de PIS/Pasep e Cofins não usado até a extinção das contribuições pode compensar a CBS, na forma do artigo 378, inciso III — é o caminho do Pedido de Utilização de Crédito (PUC) no PER/DCOMP que detalhamos em [créditos de PIS e Cofins para compensar a CBS](https://www.emitago.com.br/blog/creditos-pis-cofins-compensar-cbs-puc-perdcomp). Repare na diferença: crédito escritural de PIS/Cofins entra pelo PUC; indébito judicial dessas contribuições, não. Também há hipóteses específicas, como crédito presumido de CBS do regime automotivo e valores de CBS recolhidos em 2026, o ano de testes, tratados via declaração de compensação nas condições da lei."
+    },
+    {
+      "type": "heading",
+      "text": "Efeito no caixa: ressarcimento não fica retido, mas crédito não atravessa"
+    },
+    {
+      "type": "paragraph",
+      "text": "O lado bom do sistema fechado é que, na leitura da Cosit, o ressarcimento de CBS não será retido de ofício para pagar débito de outro tributo — o dinheiro volta para a empresa nas regras da LC 214/2025. O lado que exige planejamento é o contrário: crédito acumulado em outro tributo não resolve a guia da CBS quando a cobrança começar, em 1º de março de 2027 pelo acordo homologado no STF, como mostramos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Quem contava com compensação cruzada para o primeiro ano precisa refazer a projeção de caixa e separar o que é crédito escritural de PIS/Cofins (aproveitável via PUC) do que é indébito judicial (não aproveitável contra a CBS)."
+    },
+    {
+      "type": "heading",
+      "text": "O que o contador deve conferir agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Mapeie os créditos federais da empresa por natureza: escritural de PIS/Cofins, indébito judicial e crédito da própria CBS têm destinos diferentes.",
+        "Não protocole declaração de compensação cruzada envolvendo CBS: ela será considerada não declarada e o débito segue cobrável.",
+        "Prepare o saldo escritural de PIS/Cofins de 31/12/2026 para o PUC, vinculado à EFD-Contribuições.",
+        "Reprojete o caixa de março de 2027 sem contar com crédito de outro tributo para pagar a CBS.",
+        "Para emitir as notas com os campos da reforma e suporte humano das 07h às 00h, o plano da EmitaGo é R$ 60 por CNPJ/mês, pré-pago e sem fidelidade — veja os [planos](https://www.emitago.com.br/planos) e a página [para contadores](https://www.emitago.com.br/para-contadores), com parceria white-label de R$ 40 por CNPJ acima de 5."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Posso usar crédito de PIS/Cofins para pagar a CBS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Só o crédito escritural remanescente, pelo Pedido de Utilização de Crédito previsto no art. 378, III, da LC 214/2025. Indébito de PIS/Cofins reconhecido em decisão judicial não compensa débito de CBS, segundo o Parecer Cosit nº 23/2026."
+    },
+    {
+      "type": "heading",
+      "text": "A Receita pode compensar de ofício meu ressarcimento de CBS com outro débito?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não, na conclusão do parecer: não há compensação de ofício entre CBS e outros tributos, em nenhum dos dois sentidos."
+    },
+    {
+      "type": "heading",
+      "text": "O parecer obriga o contribuinte?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Parecer da Cosit orienta a interpretação da Receita e subsidia a regulamentação; especialistas ouvidos pela imprensa ressaltam que ele não tem, por si só, força normativa sobre o contribuinte. Na prática, é o entendimento que a Receita aplicará — planeje por ele e discuta o caso concreto com seu contador."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal — Parecer Cosit nº 23, de 28/10/2026, publicado no Boletim de Serviço de 16/12/2026",
+      "href": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=155173"
+    },
+    {
+      "type": "source",
+      "label": "ConJur, 17/12/2026 — Receita veda uso de créditos judiciais de PIS e Cofins para quitar CBS",
+      "href": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/"
+    }
+  ]
+},
+{
   "slug": "simples-nacional-resolucao-cgsn-199-ajuste-apuracao-ibs-cbs-2027",
   "category": "Simples Nacional",
   "title": "Simples Nacional: Resolução CGSN 199 manda ajustar a apuração de IBS e CBS quando a nota vier com dado errado",
