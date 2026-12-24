@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
+      <news:title>Nota fiscal do aluguel foi adiada para 1º de março de 2027: quem loca imóvel emite NFS-e a partir de março</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
+      <news:title>Receita confirma: nota com CBS de 10,4% e IBS de 0,1% em janeiro, cobrança só em 1º de março de 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/nfse-retroativa-pode-emitir-nota-do-mes-passado</loc>
     <news:news>
       <news:publication>
@@ -9,17 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
       <news:title>NFS-e retroativa: pode emitir nota do mês passado?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Nota fiscal do aluguel começa em 1º de janeiro de 2027: quem loca imóvel precisa emitir NFS-e, mesmo com a CBS adiada para março</news:title>
     </news:news>
   </url>
   <url>
@@ -108,105 +119,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
       <news:title>Crédito de PIS e Cofins não se perde na CBS: Receita cria o PUC no PER/DCOMP para compensar o saldo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nfe-referenciando-nfce-rejeicao-679</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>NF-e referenciando NFC-e: rejeição 679 desde 14/12</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Obrigações acessórias de fim de ano: DCTFWeb, DeCripto e DME vencem em 30/12 e DOI em 31/12</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/credito-presumido-cbs-ibs-produtor-rural-transportador-autonomo-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Crédito presumido de CBS e IBS em 2027: produtor rural até 4,36% e carreteiro autônomo 4,48%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/lote-residual-restituicao-irpf-dezembro-2026-consulta-pagamento-30</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Lote residual do IR de dezembro: consulta liberada hoje para 141.594 contribuintes, pagamento em 30/12</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Crédito de CBS sobre o estoque: Simples híbrido tem direito a 9,25% — e o inventário de 31/12 é a prova</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/opcao-simei-2027-4-a-29-janeiro-pendencias-regularizar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Quer começar 2027 como MEI? Opção pelo Simei vai de 4 a 29 de janeiro — e pendência não regularizada barra o enquadramento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/produtor-rural-sc-nova-senha-sat-nfp-e-dezembro-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Produtor rural de SC: nova senha do SAT já é exigida para emitir NFP-e — veja como atualizar sem travar a venda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Perdão de dívida do MEI será automático para 4 milhões: PGFN manda conferir o código 1573 e aguardar até 10 de janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00-03:00</news:publication_date>
-      <news:title>Dino pede destaque no STF, mas CBS e IBS seguem adiados para 1º de março de 2027</news:title>
     </news:news>
   </url>
 </urlset>
