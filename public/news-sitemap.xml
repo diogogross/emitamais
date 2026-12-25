@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/sair-mei-virar-me-2027-prazo-31-dezembro-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:26:00-03:00</news:publication_date>
+      <news:title>MEI que quer virar ME em 2027 tem só até 31/12: pedir em janeiro trava a saída até 2028</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/nf-e-cbs-09-104-nt-2025002-v162-ate-28-fevereiro-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:26:00-03:00</news:publication_date>
+      <news:title>NF-e com CBS de 0,9% ou 10,4% até 28/02/2027: NT nova evita rejeição, mas destaque certo é 10,4% em janeiro</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/retencao-465-nota-fiscal-2027-in-rfb-2356-ir-csll</loc>
     <news:news>
       <news:publication>
