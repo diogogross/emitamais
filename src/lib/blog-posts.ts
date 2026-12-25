@@ -4575,11 +4575,11 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "contra-nota-produtor-rural-rs-como-emitir",
     "category": "Notas Fiscais",
-    "title": "Contra nota de produtor rural no RS: quem emite e como fazer",
-    "seoTitle": "Contra nota no RS: quem emite, quando é obrigatória e como fazer | EmitaGo",
-    "excerpt": "Comprador ou produtor: quem emite a contra nota no RS em 2026? Veja diferimento de ICMS, prazos e o passo a passo para não travar a compra.",
+    "title": "Contra nota no RS: referência errada gera Rejeição 682 — quem emite?",
+    "seoTitle": "Contra nota RS: quem emite e como evitar a Rejeição 682 | EmitaGo",
+    "excerpt": "Quem emite a contra nota no RS é o comprador, não o produtor. Veja quando ela é obrigatória, o diferimento de ICMS e o erro de referência que gera a Rejeição 682 e trava a entrada da mercadoria.",
     "date": "26 Nov 2026",
-    "updatedAt": "26 Nov 2026",
+    "updatedAt": "25 Dec 2026",
     "readMin": 8,
     "image": "/images/blog/contra-nota-produtor-rural-rs.svg",
     "imageWidth": 1200,
@@ -4588,7 +4588,7 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "No Rio Grande do Sul, a contra nota (nota fiscal relativa à entrada) é emitida, em regra, pelo estabelecimento comprador quando adquire produção de produtor rural em operação com diferimento do ICMS. Portanto, normalmente não é o produtor rural que emite a contra nota: ela documenta a entrada da mercadoria no comprador."
+        "text": "No Rio Grande do Sul, a contra nota (nota fiscal relativa à entrada) é emitida, em regra, pelo estabelecimento comprador quando adquire produção de produtor rural em operação com diferimento do ICMS. Portanto, normalmente não é o produtor rural que emite a contra nota: ela documenta a entrada da mercadoria no comprador. E atenção ao erro que trava a emissão: referenciar a nota do produtor pelo campo errado gera a Rejeição 682 (veja abaixo). Se a sua empresa compra produção rural, o [emissor de NF-e da EmitaGo](https://www.emitago.com.br/solucoes/nfe) emite a nota de entrada por R$ 60/CNPJ/mês — veja os [planos](https://www.emitago.com.br/planos)."
       },
       {
         "type": "heading",

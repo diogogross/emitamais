@@ -4,12 +4,12 @@ export const nfseBlogPosts: BlogPost[] = [
   {
     slug: "iss-retido-na-nfse-quem-paga",
     category: "Notas Fiscais",
-    title: "ISS retido na NFS-e: quem paga e como não pagar 2 vezes",
-    seoTitle: "ISS retido na NFS-e: quem paga e como não pagar 2 vezes | EmitaGo",
+    title: "ISS retido na NFS-e: cliente descontou? Não pague 2 vezes no DAS",
+    seoTitle: "ISS retido na NFS-e: quem paga e como não pagar 2x no DAS | EmitaGo",
     excerpt:
       "Quem paga o ISS retido na nota fiscal de serviço? Veja quando o tomador retém, qual alíquota a ME/EPP do Simples informa na NFS-e, por que o MEI não sofre retenção e como não pagar o ISS duas vezes no DAS.",
     date: "16 Dec 2026",
-    updatedAt: "16 Dec 2026",
+    updatedAt: "25 Dec 2026",
     readMin: 7,
     image: "/images/blog/nfse-nacional-simples.svg",
     imageWidth: 1200,
@@ -19,7 +19,7 @@ export const nfseBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "“Quem paga o ISS retido na nota fiscal de serviço?” é uma das perguntas que mais aparecem no Google — e a confusão é compreensível: o cliente desconta um valor do seu pagamento, diz que é o ISS, e você fica sem saber se ainda deve o imposto no DAS. A resposta curta: na retenção, quem recolhe o ISS à prefeitura é o tomador (o cliente), que desconta o imposto do valor que paga a você. Mas isso só vale quando a lei manda reter — não é o cliente quem decide. Este guia mostra quando há retenção, qual alíquota a empresa do Simples Nacional informa na NFS-e, por que o MEI não sofre retenção de ISS e o erro que faz muita gente pagar o imposto duas vezes.",
+        text: "“Quem paga o ISS retido na nota fiscal de serviço?” é uma das perguntas que mais aparecem no Google — e a confusão é compreensível: o cliente desconta um valor do seu pagamento, diz que é o ISS, e você fica sem saber se ainda deve o imposto no DAS. A resposta curta: na retenção, quem recolhe o ISS à prefeitura é o tomador (o cliente), que desconta o imposto do valor que paga a você. Mas isso só vale quando a lei manda reter — não é o cliente quem decide. Este guia mostra quando há retenção, qual alíquota a empresa do Simples Nacional informa na NFS-e, por que o MEI não sofre retenção de ISS e o erro que faz muita gente pagar o imposto duas vezes. Para emitir NFS-e com a retenção certa, conheça o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse), R$ 60/CNPJ/mês nos [planos](https://www.emitago.com.br/planos).",
       },
       { type: "quote", text: "ISS retido não é desconto comercial: é o cliente recolhendo o seu ISS à prefeitura. Se a nota e o DAS não contarem essa história direito, você paga o mesmo imposto duas vezes." },
       { type: "heading", text: "Quem paga o ISS da nota fiscal: a regra geral" },
