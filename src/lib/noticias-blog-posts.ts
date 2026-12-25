@@ -4,6 +4,220 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "sair-mei-virar-me-2027-prazo-31-dezembro-2026",
+  "category": "MEI",
+  "title": "MEI que quer virar ME em 2027 tem só até 31/12: pedir em janeiro trava a saída até 2028",
+  "seoTitle": "Sair do MEI em 2027: prazo 31/12 ou só 2028 | EmitaGo",
+  "excerpt": "A exceção de janeiro acabou: pela LC 227/2026 e pela Resolução CGSN 190/2026, o desenquadramento do MEI por opção só vale em 1º de janeiro do ano seguinte ao pedido. Quem quer começar 2027 como microempresa precisa comunicar até 31 de dezembro de 2026.",
+  "date": "24 Dec 2026",
+  "updatedAt": "24 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/sair-mei-virar-me-2027-prazo-31-dezembro.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "MEI que quer virar microempresa em 2027 com prazo até 31 de dezembro de 2026 para pedir a saída",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem é MEI e planeja crescer em 2027 — contratar, ter sócio, prestar serviço fora da lista ou simplesmente sair do valor fixo mensal — tem uma data que não dá para empurrar: 31 de dezembro de 2026. É até esse dia que a comunicação de desenquadramento por opção precisa ser feita no Portal do Simples Nacional para produzir efeito em 1º de janeiro de 2027. Deixar para janeiro, como muita gente fazia até agora, muda tudo: a partir de 2027 a exceção de janeiro deixa de existir e o pedido feito em qualquer mês de 2027, inclusive janeiro, só vale em 1º de janeiro de 2028. Um ano inteiro preso ao regime que a empresa já decidiu deixar."
+    },
+    {
+      "type": "quote",
+      "text": "Até 31/12/2026: saída vale em 01/01/2027. Em janeiro de 2027: só vale em 01/01/2028."
+    },
+    {
+      "type": "heading",
+      "text": "O que mudou na regra"
+    },
+    {
+      "type": "paragraph",
+      "text": "Até 2026, o desenquadramento por opção comunicado em janeiro produzia efeito desde 1º de janeiro do mesmo ano; comunicado de fevereiro a dezembro, valia no ano seguinte. A Lei Complementar nº 227/2026, no art. 169, deu nova redação ao art. 18-A, § 7º, I, da Lei Complementar nº 123/2006, com efeitos a partir de 1º de janeiro de 2027 pelo art. 182: a comunicação por opção é feita até 31 de dezembro e produz efeitos a partir de 1º de janeiro do ano-calendário subsequente. A Resolução CGSN nº 190/2026 ajustou o art. 115 da Resolução CGSN nº 140/2018 no mesmo sentido. Na prática, a leitura conjunta é direta: para sair já em janeiro de 2027, o pedido tem que entrar ainda em dezembro de 2026."
+    },
+    {
+      "type": "heading",
+      "text": "Quem precisa correr — e quem não deve mexer"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Precisa decidir até 31/12: MEI sem impedimento que quer virar microempresa em 2027 por escolha, por exemplo para preparar sociedade, ampliar equipe ou reorganizar a tributação com o contador.",
+        "Não é esse o caminho: quem já estourou o limite de receita ou caiu em vedação (atividade não permitida, sócio, participação em outra empresa) tem comunicação obrigatória com prazo e efeito próprios — não use a opção para mascarar o fato, informe o motivo real.",
+        "Quem faturou acima de R$ 81 mil em 2026 tem regra de transição própria, com o teto novo de R$ 110 mil em 2027: veja quem volta automático e quem pede de 4 a 29 de janeiro em [MEI desenquadrado em 2026 pode voltar em janeiro de 2027](https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027).",
+        "Quem está bem no MEI não precisa fazer nada: o teto sobe para R$ 110 mil em 2027 e a guia nova já foi confirmada, como mostramos em [DAS do MEI sobe pra R$ 94,15 em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que acontece depois do pedido"
+    },
+    {
+      "type": "paragraph",
+      "text": "Desenquadrar do Simei não fecha a empresa nem troca o CNPJ: sai o recolhimento fixo do MEI e a empresa passa a apurar pelas regras gerais do Simples Nacional como microempresa, se permanecer optante — o desenquadramento do Simei, por si só, não tira a empresa do Simples. Isso muda a rotina de janeiro: PGDAS-D mensal sobre o faturamento, obrigações acessórias e emissão de nota no novo enquadramento. Por isso a decisão não é só clicar: antes de confirmar, confira com o contador a data de efeito que o sistema mostra, porque páginas de serviço ainda podem descrever a regra antiga de janeiro. Guarde o comprovante da comunicação."
+    },
+    {
+      "type": "heading",
+      "text": "Como pedir até 31 de dezembro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Entrar no Portal do Simples Nacional, nos serviços do Simei, em Comunicação de Desenquadramento do Simei (também pelo e-CAC, com a conta gov.br).",
+        "Acessar com CNPJ, CPF do titular e código de acesso, ou certificado digital.",
+        "Escolher o motivo por opção do contribuinte, conferir a data de efeito calculada — para valer em 2027, ela tem que apontar 1º de janeiro de 2027 — e só então confirmar.",
+        "Guardar o comprovante e alinhar com o contador a virada: DAS de dezembro do MEI vence em 20 de janeiro de 2027 e a apuração nova começa em janeiro.",
+        "Para emitir NF-e, NFC-e e NFS-e já como microempresa, o EmitaGo custa R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e as [soluções para empresas](https://www.emitago.com.br/solucoes/nfe)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Se eu pedir a saída do MEI em janeiro de 2027, quando ela vale?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pela regra nova da LC 227/2026, só em 1º de janeiro de 2028. A exceção que fazia o pedido de janeiro valer no mesmo ano deixa de existir a partir de 2027."
+    },
+    {
+      "type": "heading",
+      "text": "Pedir até 31/12/2026 me tira do MEI já em dezembro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Comunicado em dezembro de 2026, o desenquadramento por opção produz efeito em 1º de janeiro de 2027. Dezembro segue como MEI, com o DAS de dezembro vencendo em 20 de janeiro de 2027."
+    },
+    {
+      "type": "heading",
+      "text": "Sair do MEI me tira do Simples Nacional?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não automaticamente. O desenquadramento é do Simei, o sistema de valor fixo do MEI. A empresa continua no Simples Nacional como microempresa se permanecer optante e cumprir os requisitos."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Lei Complementar nº 227, de 13 de janeiro de 2026 (arts. 169 e 182) — LexML",
+      "href": "https://www.lexml.gov.br/urn/urn:lex:br:federal:lei.complementar:2026;227"
+    },
+    {
+      "type": "source",
+      "label": "Desenquadramento do MEI por opção: prazo e como pedir (LC 227/2026 e Resolução CGSN 190/2026)",
+      "href": "https://audcontcontabilidade.com.br/blog/desenquadramento-do-mei-por-opcao/"
+    }
+  ]
+},
+{
+  "slug": "nf-e-cbs-09-104-nt-2025002-v162-ate-28-fevereiro-2027",
+  "category": "Reforma Tributária",
+  "title": "NF-e com CBS de 0,9% ou 10,4% até 28/02/2027: NT nova evita rejeição, mas destaque certo é 10,4% em janeiro",
+  "seoTitle": "NF-e CBS 0,9% ou 10,4% até 28/02/2027: NT 1.62 | EmitaGo",
+  "excerpt": "A NT 2025.002 v1.62, de 23/12/2026, manda a SEFAZ aceitar em produção as alíquotas de teste de 2026 ou as de 2027 até 28 de fevereiro. Aceitar não é orientar: a Receita manda destacar CBS de 10,4% e IBS de 0,1% a partir de 1º de janeiro, sem cobrança até março.",
+  "date": "24 Dec 2026",
+  "updatedAt": "24 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/nf-e-cbs-09-104-nt-2025002-v162.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "NF-e e NFC-e aceitando CBS de 0,9% ou 10,4% até 28 de fevereiro de 2027 pela NT 2025.002 v1.62",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem emite NF-e e NFC-e ganhou um respiro técnico na véspera do Natal — e uma armadilha de interpretação junto. Em 23 de dezembro de 2026, o portal DF-e da SVRS publicou a Nota Técnica 2025.002-RTC versão 1.62, com ajustes em seis regras de validação por causa da prorrogação da Reforma Tributária para 1º de março de 2027. A versão vale de imediato, em homologação e em produção: até 28 de fevereiro de 2027, o ambiente de produção continua aceitando tanto as alíquotas de IBS e CBS definidas para 2026 quanto as de 2027. Isso evita rejeição de quem ainda não virou a chave do sistema. Mas aceitar não significa que tanto faz: no comunicado conjunto de 23 de dezembro, Receita Federal e Comitê Gestor do IBS orientam que, a partir de 1º de janeiro de 2027, o destaque nas notas use as alíquotas reais, CBS de 10,4% e IBS de 0,1%, com os redutores de cada caso — em teste, sem cobrança até 28 de fevereiro."
+    },
+    {
+      "type": "quote",
+      "text": "SEFAZ aceita 0,9% ou 10,4% até 28/02/2027. A orientação da Receita para janeiro é destacar 10,4% de CBS e 0,1% de IBS."
+    },
+    {
+      "type": "heading",
+      "text": "O que a NT 2025.002 v1.62 mudou"
+    },
+    {
+      "type": "list",
+      "items": [
+        "IBS estadual: aceita 0,1% (2026) ou 0,05% (2027) em nota emitida até 28/02/2027 — regra UB18-10, rejeição 1026.",
+        "IBS municipal: aceita 0% (2026) ou 0,05% (2027) até 28/02/2027 — regra UB37-10, rejeição 1036.",
+        "CBS: aceita 0,9% (2026) ou 10,40% (2027) até 28/02/2027 — regra UB56-20, rejeição 1037.",
+        "Nota de débito de pagamento antecipado (tipo 06): a exceção que permite informar PIS e Cofins passa a valer para emissão até 28/02/2027 — regra B25-80.",
+        "CBS monofásica de combustíveis: grupo ad rem exigido e ad valorem recusado só em produção a partir de 01/03/2027 — regras UB95a-20 e UB100-10.",
+        "Na mesma leva, a NT 2026.011 v1.01 ajustou o evento 211122, de crédito de CBS na devolução, para o corte de março de 2027."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Teste continua teste: nada de cobrar do cliente"
+    },
+    {
+      "type": "paragraph",
+      "text": "A própria NT registra que o período até 28 de fevereiro de 2027 continua exclusivamente para testes e validação dos sistemas, sem tributação efetiva: os valores de IBS e CBS destacados não devem compor o valor a pagar nem ser cobrados ou repassados ao adquirente. A cobrança definitiva e improrrogável de CBS, IBS e Imposto Seletivo começa em 1º de março de 2027, e até 28 de fevereiro seguem PIS, Cofins, IPI e IOF-Seguros nas regras atuais, como detalhamos em [Receita confirma: nota com CBS de 10,4% e IBS de 0,1% em janeiro, cobrança só em março](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Quem está no Simples Nacional puro segue sem destaque de CBS e IBS nesse período, conforme o comunicado conjunto."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer antes da primeira nota de janeiro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confirmar com o fornecedor do emissor se ele já aplica a v1.62 e, principalmente, qual alíquota ele vai destacar em janeiro: a meta é CBS de 10,4% e IBS de 0,1% com redutores, não o 0,9% de 2026 só porque a SEFAZ aceita.",
+        "Testar em homologação as rejeições 1026, 1036 e 1037 com os produtos e serviços reais da empresa, incluindo devolução e pagamento antecipado.",
+        "Travar preço e total da nota: destaque de teste não entra no valor a pagar do cliente em janeiro e fevereiro.",
+        "Deixar março no radar: em 01/03/2027 acaba a tolerância das duas alíquotas e começa a cobrança — sistema que ficar no percentual de 2026 vai rejeitar ou destacar errado.",
+        "No EmitaGo, NF-e e NFC-e saem por R$ 60/CNPJ/mês, pré-pago, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e as [soluções de NF-e](https://www.emitago.com.br/solucoes/nfe) e [NFC-e](https://www.emitago.com.br/solucoes/nfce)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Posso continuar destacando CBS de 0,9% em janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A SEFAZ aceita até 28/02/2027 pela NT 2025.002 v1.62, sem rejeição. Mas a orientação oficial da Receita e do CGIBS é destacar as alíquotas reais a partir de 1º de janeiro: CBS de 10,4% e IBS de 0,1%, com redutores. Use a tolerância como margem de erro, não como padrão."
+    },
+    {
+      "type": "heading",
+      "text": "Vou pagar CBS e IBS sobre as notas de janeiro e fevereiro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Até 28/02/2027 o destaque é só teste, sem incidência nem recolhimento. PIS, Cofins, IPI e IOF-Seguros seguem valendo nesses dois meses e a cobrança nova começa em 1º de março de 2027."
+    },
+    {
+      "type": "heading",
+      "text": "A NT nova muda o leiaute da NF-e?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A v1.62 altera seis regras de validação, sem novo leiaute, e a implantação é imediata em homologação e produção."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal (gov.br) — Comunicado conjunto RFB/CGIBS sobre o adiamento da Reforma Tributária (23/12/2026)",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+    },
+    {
+      "type": "source",
+      "label": "NT 2025.002 v1.62: validação de IBS e CBS até 28/02/2027 (portal DF-e da SVRS, 23/12/2026)",
+      "href": "https://migrate.info/blog/brasil/nt-2025-002-v1-62-aliquotas-ibs-cbs-ate-fevereiro"
+    }
+  ]
+},
+{
   "slug": "retencao-465-nota-fiscal-2027-in-rfb-2356-ir-csll",
   "category": "Empresas",
   "title": "Retenção de 4,65% na nota vai cair pra 1% em 2027: quem descontar errado no pagamento de janeiro acerta a diferença depois",
