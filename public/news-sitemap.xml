@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/preco-de-gondola-nf-e-nfc-e-nt-2026012-rejeicao-5-abril-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:26:00-03:00</news:publication_date>
+      <news:title>NF-e e NFC-e sem preço de gôndola serão rejeitadas em 05/04/2027: NT 2026.012 cria 37 rejeições novas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/sair-mei-virar-me-2027-prazo-31-dezembro-2026</loc>
     <news:news>
       <news:publication>
@@ -86,105 +97,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
       <news:title>Receita confirma: nota com CBS de 10,4% e IBS de 0,1% em janeiro, cobrança só em 1º de março de 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nfse-retroativa-pode-emitir-nota-do-mes-passado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>NFS-e retroativa: pode emitir nota do mês passado?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/compensacao-cbs-outros-tributos-vedada-parecer-cosit-23-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>CBS não compensa com outro tributo: Receita veda compensação cruzada e declaração é considerada não declarada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/simples-nacional-resolucao-cgsn-199-ajuste-apuracao-ibs-cbs-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Simples Nacional: Resolução CGSN 199 manda ajustar a apuração de IBS e CBS quando a nota vier com dado errado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/renegociacao-dividas-rurais-lei-15577-prazo-16-abril-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Dívida rural: renegociação com até 10 anos e juros de 5% a 12% pode ser contratada até 16 de abril de 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/imposto-seletivo-nf-e-nfc-e-nt-2026-013-rejeicao-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Imposto Seletivo na NF-e e na NFC-e: novos campos em fevereiro e rejeição a partir de 15 de março de 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/atos-conjuntos-19-a-23-cbs-ibs-importacao-imoveis-carro-pcd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Atos Conjuntos 19 a 23 da CBS e do IBS: importação, imóveis, carro para PcD e seguros ganham regra detalhada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/api-gratuita-pgdas-d-2027-contador</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>API gratuita do PGDAS-D em 2027: o que faz, quem pode usar e como o contador se prepara</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/dirbi-2027-211-beneficios-cbs-entrega-20-marco</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Dirbi em 2027 passa a 211 benefícios e inclui a CBS: primeira entrega nova vence em 20 de março</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/creditos-pis-cofins-compensar-cbs-puc-perdcomp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Crédito de PIS e Cofins não se perde na CBS: Receita cria o PUC no PER/DCOMP para compensar o saldo</news:title>
     </news:news>
   </url>
 </urlset>

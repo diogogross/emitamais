@@ -11,6 +11,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/sefaz-nao-encontra-nota",
+      "destination": "/blog/sefaz-fora-do-ar-o-que-fazer",
+      "permanent": true
+    },
+    {
       "source": "/blog/sefaz-nota-fiscal-eletronica",
       "destination": "/blog/sefaz-fora-do-ar-o-que-fazer",
       "permanent": true
