@@ -4,6 +4,115 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "preco-de-gondola-nf-e-nfc-e-nt-2026012-rejeicao-5-abril-2027",
+  "category": "Notas Fiscais",
+  "title": "NF-e e NFC-e sem preço de gôndola serão rejeitadas em 05/04/2027: NT 2026.012 cria 37 rejeições novas",
+  "seoTitle": "Preço de gôndola na NF-e: rejeição em 05/04/2027 | EmitaGo",
+  "excerpt": "A NT 2026.012, publicada no Portal Nacional da NF-e em 23/12/2026, cria o valor final de cada item com IBS, CBS e Imposto Seletivo. Campo opcional em 15/03/2027, obrigatório em 05/04/2027: sem ele, a nota volta com a rejeição 1369.",
+  "date": "25 Dec 2026",
+  "updatedAt": "25 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/preco-de-gondola-nf-e-nt-2026012.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "NF-e e NFC-e com preço de gôndola obrigatório a partir de 5 de abril de 2027 pela NT 2026.012",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem emite NF-e ou NFC-e ganhou mais um campo para cobrar do sistema emissor — e com data para travar a venda. A Nota Técnica 2026.012, versão 1.00, publicada no Portal Nacional da NF-e em 23 de dezembro de 2026, cria o valor final do produto, o chamado preço de gôndola: o preço do item já com os tributos embutidos, somados o IBS, a CBS e o Imposto Seletivo da operação. Os campos entram em produção, ainda opcionais, em 15 de março de 2027. A partir de 5 de abril de 2027, item sem valor final rejeita a nota inteira, com a rejeição 1369."
+    },
+    {
+      "type": "quote",
+      "text": "15/03/2027: campo opcional em produção. 05/04/2027: sem preço de gôndola, NF-e e NFC-e rejeitadas (1369)."
+    },
+    {
+      "type": "heading",
+      "text": "O que muda em cada item da nota"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoje o item mostra o valor bruto (vProd), com os tributos que já formam o preço, como o ICMS, mas sem IBS, CBS e Imposto Seletivo. Com a NT 2026.012, cada item passa a ter três níveis de preço: o líquido, sem tributo nenhum (criado pela NT 2026.008); o bruto, que já existe; e o final, novo, nos campos vUnComFinal (unitário) e vProdFinal (total do item). Desconto, frete, seguro e outras despesas também ganham versão líquida e final, e os totais da nota ganham os somatórios correspondentes. Nada disso troca os campos atuais: vProd, vDesc, vFrete, vSeg e vOutro continuam como estão, e a base de cálculo não muda."
+    },
+    {
+      "type": "heading",
+      "text": "Quem é atingido — inclusive Simples e MEI"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Toda empresa que emite NF-e (modelo 55) ou NFC-e (modelo 65), de qualquer regime: a regra de obrigatoriedade não traz exceção por regime nem por finalidade da nota.",
+        "Simples Nacional sem opção pelo regime regular e MEI: o valor final é igual ao vProd, sem somar IBS e CBS de novo — mas o campo precisa ir preenchido do mesmo jeito a partir de 05/04/2027.",
+        "Regime normal e Simples híbrido: valor final é o vProd mais o IBS, a CBS e o Imposto Seletivo destacados na operação.",
+        "Fora da conta do preço de gôndola: IPI, ICMS-ST e FCP-ST, que são cobrados por fora do preço, não entram no valor final."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "As 37 rejeições novas e o calendário"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NT cria 37 regras de validação, rejeições 1369 a 1405, para os modelos 55 e 65. Cinco cobram o preenchimento a partir de 5 de abril de 2027: a 1369, do valor final do produto, e as 1372 a 1375, do valor final de frete, seguro, desconto e outras despesas quando o campo original é maior que zero. As demais conferem a consistência dos valores informados. O calendário é: testes dos campos a partir de 25 de janeiro de 2027, produção opcional em 15 de março de 2027 e obrigatoriedade em 5 de abril de 2027. É mais um prazo da reforma que não anda junto com o adiamento da cobrança para março: como mostramos em [NF-e com CBS de 0,9% ou 10,4% até 28/02/2027](https://www.emitago.com.br/blog/nf-e-cbs-09-104-nt-2025002-v162-ate-28-fevereiro-2027), o destaque em teste continua, e o leiaute segue mudando."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pergunte ao seu emissor, ainda em janeiro, se a NT 2026.012 já está no cronograma: campo novo em item e total não é ajuste de última hora.",
+        "Se o sistema é próprio ou de terceiro sem suporte, o risco é concreto: em 05/04/2027 a nota simplesmente não autoriza.",
+        "Confira o cadastro de produtos: o valor final nasce do preço de venda, então preço desatualizado vira divergência entre etiqueta, nota e XML.",
+        "Quem quer sair dessa corrida de nota técnica pode emitir NF-e e NFC-e na [EmitaGo](https://www.emitago.com.br/solucoes/nfe) por R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O preço de gôndola muda o imposto a pagar?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. É campo de informação no XML: mostra o preço final com IBS, CBS e Imposto Seletivo, sem alterar base de cálculo nem os campos atuais da nota."
+    },
+    {
+      "type": "heading",
+      "text": "MEI e Simples precisam preencher?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, a partir de 5 de abril de 2027. Para MEI e Simples sem regime regular, o valor final repete o vProd, sem somar IBS e CBS outra vez."
+    },
+    {
+      "type": "heading",
+      "text": "Quando o campo vira obrigatório?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Testes em 25/01/2027, produção opcional em 15/03/2027 e obrigatoriedade em 05/04/2027, com rejeição 1369 para item sem valor final."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NF-e — Nota Técnica 2026.012 v1.00, Valor Final do Produto (Preço de Gôndola), publicada em 23/12/2026",
+      "href": "https://www.projetoacbr.com.br/forum/topic/96907-publicada-nota-t%C3%A9cnica-criando-os-campos-do-valor-final-do-produto-o-pre%C3%A7o-de-g%C3%B4ndola-na-nf-e-e-nfc-e-nt-2026012-v100/"
+    },
+    {
+      "type": "source",
+      "label": "Migrate, 24/12/2026 — NT 2026.012 da NF-e: valor final do produto e prazos",
+      "href": "https://migrate.info/blog/brasil/nt-2026-012-valor-final-produto-nfe-nfce"
+    }
+  ]
+},
+{
   "slug": "sair-mei-virar-me-2027-prazo-31-dezembro-2026",
   "category": "MEI",
   "title": "MEI que quer virar ME em 2027 tem só até 31/12: pedir em janeiro trava a saída até 2028",
