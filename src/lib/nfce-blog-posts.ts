@@ -117,12 +117,12 @@ export const nfceBlogPosts: BlogPost[] = [
   {
     slug: "como-cancelar-nfce-prazo-30-minutos",
     category: "Notas Fiscais",
-    title: "Como cancelar NFC-e: prazo de 30 minutos",
-    seoTitle: "Como cancelar NFC-e: prazo de 30 minutos | EmitaGo",
+    title: "Cancelar NFC-e: passou de 30 minutos, a SEFAZ recusa (rejeição 501)",
+    seoTitle: "Cancelar NFC-e: 30 minutos ou rejeição 501 | EmitaGo",
     excerpt:
-      "A NFC-e só pode ser cancelada em até 30 minutos após a autorização, e apenas se a mercadoria não saiu da loja. Veja o passo a passo, a exceção de 168 horas e o que fazer quando o prazo já passou.",
+      "Errou a NFC-e? Você tem 30 minutos da autorização — e só com a mercadoria ainda na loja. Depois, a SEFAZ recusa com a rejeição 501. Veja o passo a passo, a exceção de 168 horas e a saída quando o prazo estourou.",
     date: "15 Dec 2026",
-    updatedAt: "15 Dec 2026",
+    updatedAt: "26 Dec 2026",
     readMin: 7,
     image: "/images/blog/ibs-cbs-nfce-varejo.svg",
     imageWidth: 1200,
@@ -132,7 +132,7 @@ export const nfceBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "Errou um item, o cliente desistiu na fila ou a venda saiu em duplicidade: dá para cancelar a NFC-e? Dá, mas o relógio é curto. Pela regra nacional do Ajuste SINIEF 19/2016 (cláusula décima quinta), o emitente pode solicitar o cancelamento da NFC-e modelo 65 em prazo não superior a 30 minutos, contados do momento em que foi concedida a Autorização de Uso — e somente se a mercadoria ainda não saiu do estabelecimento. Cada estado pode reduzir esse prazo, nunca ampliar a regra geral. Passou dos 30 minutos, o cancelamento comum é recusado pela SEFAZ, em geral com a rejeição 501 (prazo de cancelamento superior ao previsto na legislação). Este guia mostra como cancelar dentro do prazo, a exceção de 168 horas para nota duplicada em contingência e os caminhos quando o prazo já estourou.",
+        text: "Errou um item, o cliente desistiu na fila ou a venda saiu em duplicidade: dá para cancelar a NFC-e? Dá, mas o relógio é curto. Pela regra nacional do Ajuste SINIEF 19/2016 (cláusula décima quinta), o emitente pode solicitar o cancelamento da NFC-e modelo 65 em prazo não superior a 30 minutos, contados do momento em que foi concedida a Autorização de Uso — e somente se a mercadoria ainda não saiu do estabelecimento. Cada estado pode reduzir esse prazo, nunca ampliar a regra geral. Passou dos 30 minutos, o cancelamento comum é recusado pela SEFAZ, em geral com a rejeição 501 (prazo de cancelamento superior ao previsto na legislação). Este guia mostra como cancelar dentro do prazo, a exceção de 168 horas para nota duplicada em contingência e os caminhos quando o prazo já estourou. No caixa, velocidade é o que salva: veja o [emissor de NFC-e da EmitaGo](https://www.emitago.com.br/solucoes/nfce) — [R$ 60,00 por CNPJ/mês](https://www.emitago.com.br/planos), pré-pago, sem fidelidade.",
       },
       { type: "quote", text: "Na NFC-e, cancelar é decisão de minutos: 30 minutos da autorização e mercadoria ainda na loja. Depois disso, o caminho muda de nome — devolução, estorno ou denúncia espontânea." },
       { type: "heading", text: "Qual o prazo para cancelar uma NFC-e?" },
