@@ -50,11 +50,11 @@ export const blogPosts: BlogPost[] = [
 {
   "slug": "como-cancelar-nfse-prazo-e-substituicao",
   "category": "Notas Fiscais",
-  "title": "Como cancelar NFS-e: prazo, motivos e substituição",
-  "seoTitle": "Como cancelar NFS-e: prazo, motivos e substituição | EmitaGo",
-  "excerpt": "Como cancelar NFS-e emitida errada: veja o prazo por município, os motivos aceitos e quando substituir em vez de cancelar, para MEI e Simples Nacional.",
+  "title": "Cancelar NFS-e: passou do prazo da prefeitura, a nota errada vira imposto",
+  "seoTitle": "Cancelar NFS-e: passou do prazo, vira imposto | EmitaGo",
+  "excerpt": "NFS-e errada ou duplicada? Cancele antes do prazo da prefeitura — depois vira análise fiscal e a nota continua contando na receita e no DAS. Motivos 1, 2 e 9 e quando substituir.",
   "date": "09 Dec 2026",
-  "updatedAt": "16 Dec 2026",
+  "updatedAt": "26 Dec 2026",
   "readMin": 7,
   "image": "/images/blog/nfse-nacional-simples.svg",
   "imageWidth": 1200,
@@ -64,7 +64,7 @@ export const blogPosts: BlogPost[] = [
   "content": [
     {
       "type": "paragraph",
-      "text": "Emitiu a NFS-e com o valor errado, em duplicidade, ou o serviço acabou não acontecendo? “Como cancelar NFS-e” é uma das dúvidas mais frequentes de quem presta serviço — e a resposta tem um detalhe que pega muita gente de surpresa: não existe um prazo único para todo o Brasil. O cancelamento é um evento registrado na nota já autorizada, feito pelo prestador no Emissor Nacional, dentro do prazo que o município definiu. Este guia explica quem pode cancelar, até quando, os motivos aceitos e quando a saída é substituir a nota em vez de cancelar."
+      "text": "Emitiu a NFS-e com o valor errado, em duplicidade, ou o serviço acabou não acontecendo? “Como cancelar NFS-e” é uma das dúvidas mais frequentes de quem presta serviço — e a resposta tem um detalhe que pega muita gente de surpresa: não existe um prazo único para todo o Brasil. O cancelamento é um evento registrado na nota já autorizada, feito pelo prestador no Emissor Nacional, dentro do prazo que o município definiu. Este guia explica quem pode cancelar, até quando, os motivos aceitos e quando a saída é substituir a nota em vez de cancelar. Para emitir e cancelar NFS-e sem depender do portal, veja o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse) — [R$ 60,00 por CNPJ/mês](https://www.emitago.com.br/planos), pré-pago, sem fidelidade."
     },
     {
       "type": "heading",
