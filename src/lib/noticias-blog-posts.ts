@@ -4,6 +4,109 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "pepc-40-pontos-prazo-31-dezembro-2026-contador",
+  "category": "Contabilidade",
+  "title": "Faltam 4 dias: contador obrigado ao PEPC que não fechar 40 pontos até 31/12 pode perder o CNAI ou o CNPC",
+  "seoTitle": "PEPC 40 pontos até 31/12/2026: risco CNAI/CNPC | EmitaGo",
+  "excerpt": "O prazo do PEPC fecha em 31 de dezembro de 2026: são 40 pontos no ano, e capacitação concluída depois não conta para 2026. Quem descumpre pode ter baixa no CNAI ou no CNPC. A Plataforma EduCont do CFC/CRCs tem 41 aulas gratuitas que somam mais de 70 pontos.",
+  "date": "27 Dec 2026",
+  "updatedAt": "27 Dec 2026",
+  "readMin": 4,
+  "image": "/images/blog/pepc-40-pontos-31-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "PEPC com 40 pontos obrigatórios e prazo final em 31 de dezembro de 2026 para contador",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Contador que está no Programa de Educação Profissional Continuada, o PEPC, tem uma conta simples e um prazo que não perdoa: fechar 40 pontos até 31 de dezembro de 2026. O Conselho Federal de Contabilidade avisa que capacitação finalizada ou realizada depois dessa data não gera pontuação para o exercício de 2026. Ou seja, curso começado em dezembro e concluído em janeiro não salva o ano que fechou. A regra está na Norma Brasileira de Contabilidade NBC PG 12 (R5)."
+    },
+    {
+      "type": "quote",
+      "text": "31/12/2026: 40 pontos do PEPC fechados. Depois disso, o curso conta para outro ano — e o descumprimento pode gerar baixa no CNAI ou no CNPC."
+    },
+    {
+      "type": "heading",
+      "text": "Quem é obrigado — nem todo contador está na lista"
+    },
+    {
+      "type": "paragraph",
+      "text": "O PEPC não alcança todo profissional com CRC ativo. A NBC PG 12 (R5) lista cinco grupos: profissionais com registro ativo no Cadastro Nacional de Auditores Independentes, o CNAI, inscritos até 31 de dezembro de 2024, com ou sem aprovação no Exame de Qualificação Técnica, exercendo ou não auditoria; profissionais com registro ativo no Cadastro Nacional de Peritos Contábeis, o CNPC, inscritos até a mesma data; sócios, responsáveis técnicos e quem exerce direção ou gerência técnica em firma de auditoria registrada na CVM; quem exerce auditoria independente como sócio, responsável técnico ou em cargo de direção ou gerência técnica de firma de auditoria ou de organização contábil com auditoria prevista no objeto social; e responsáveis técnicos ou chefias na elaboração das demonstrações contábeis de empresas reguladas pela CVM, Banco Central, Susep ou Previc, de sociedades de grande porte da Lei nº 11.638/2007 e de entidades sem fins lucrativos nos limites dessa lei. Se você não está em nenhum desses grupos, a meta de 40 pontos não é a sua obrigação — mas conferir a lista evita susto."
+    },
+    {
+      "type": "heading",
+      "text": "O que acontece se não fechar os 40 pontos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Segundo o CFC, o descumprimento do programa gera baixa no CNAI, conforme a Resolução CFC nº 1.495, e baixa no CNPC, conforme a Resolução CFC nº 1.502. Não é multa que se paga e segue: é perder o cadastro que habilita o profissional naquelas funções. Por isso o prazo de 31/12 pesa mais que o calendário de cursos: ponto que falta no dia 1º de janeiro não se completa com capacitação de janeiro para o exercício anterior."
+    },
+    {
+      "type": "heading",
+      "text": "Onde fechar os pontos de graça ainda em dezembro"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Plataforma EduCont do Sistema CFC/CRCs: o CFC informa 41 aulas gratuitas que proporcionam mais de 70 pontos no PEPC, com certificado, em áreas como Contabilidade Pública, Eleitoral, Imobiliária e de Construtoras e Reforma Tributária do Consumo. O acesso é aberto à classe contábil; no primeiro acesso, crie a conta na plataforma.",
+        "Confira antes a pontuação já registrada no Sistema EPC, para não fazer curso a mais nem de menos: o CFC disponibiliza o Tutorial para Acesso e Utilização do Sistema EPC, com consulta de pontuação, prestação de contas e cadastro de atividades.",
+        "Guarde os certificados e conclua as atividades até 31/12/2026: é a data de conclusão, não a de inscrição, que decide se o ponto entra em 2026."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Para o escritório: o prazo cai na pior semana do ano"
+    },
+    {
+      "type": "paragraph",
+      "text": "O fechamento do PEPC cai na mesma semana das obrigações de fim de ano dos clientes, como DCTFWeb, DeCripto e DME em 30/12 e DOI em 31/12, que detalhamos em [Obrigações acessórias de fim de ano](https://www.emitago.com.br/blog/obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro). Quem acumula cliente e cadastro de auditor ou perito precisa separar as horas agora, não no dia 31. E para tirar a emissão de nota da lista de urgências do escritório, a parceria da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) é white-label, com a marca do escritório, a R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade e com suporte humano das 07h às 00h. Para o cliente final, o plano é R$ 60/CNPJ/mês, pré-pago. Veja os [planos](https://www.emitago.com.br/planos)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Todo contador precisa dos 40 pontos do PEPC?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A obrigação é dos cinco grupos listados na NBC PG 12 (R5), ligados a CNAI, CNPC, firma de auditoria registrada na CVM, auditoria independente e responsabilidade por demonstrações de empresas reguladas ou de grande porte."
+    },
+    {
+      "type": "heading",
+      "text": "Curso concluído em janeiro conta para 2026?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O CFC avisa que capacitações finalizadas ou realizadas após 31 de dezembro de 2026 não geram pontuação para o exercício de 2026."
+    },
+    {
+      "type": "heading",
+      "text": "Dá para fechar os pontos sem pagar curso?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dá, pela Plataforma EduCont do Sistema CFC/CRCs: são 41 aulas gratuitas que somam mais de 70 pontos, segundo o CFC, desde que concluídas até 31/12/2026 e aceitas na sua pontuação."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "CFC — Capacitações da Plataforma EduCont do Sistema CFC/CRCs geram mais de 70 pontos para o PEPC (prazo de 31/12/2026, 41 aulas gratuitas, públicos obrigados)",
+      "href": "https://cfc.org.br/noticias/capacitacoes-da-plataforma-educont-do-sistema-cfc-crcs-geram-mais-de-70-pontos-para-o-pepc/"
+    },
+    {
+      "type": "source",
+      "label": "CRCMG/CFC, 30/11/2026 — Não perca o prazo: profissionais têm até 31 de dezembro para completar 40 pontos no PEPC (baixa CNAI Resolução CFC nº 1.495 e CNPC nº 1.502)",
+      "href": "https://crcmg.org.br/noticias/nao-perca-o-prazo-profissionais-tem-ate-31-de-dezembro-para-completar-40-pontos-no-pepc/"
+    }
+  ]
+},
+{
   "slug": "transacao-tributaria-receita-desconto-50-prazo-30-dezembro-2026",
   "category": "Impostos",
   "title": "Faltam 3 dias: MEI e pequena empresa podem cortar até 50% da dívida em discussão na Receita — prazo fecha 30/12 às 20h59",

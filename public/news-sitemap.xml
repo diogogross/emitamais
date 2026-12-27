@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/pepc-40-pontos-prazo-31-dezembro-2026-contador</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:26:00-03:00</news:publication_date>
+      <news:title>Faltam 4 dias: contador obrigado ao PEPC que não fechar 40 pontos até 31/12 pode perder o CNAI ou o CNPC</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/transacao-tributaria-receita-desconto-50-prazo-30-dezembro-2026</loc>
     <news:news>
       <news:publication>
