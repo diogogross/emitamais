@@ -20,6 +20,8 @@ export const sefazStatusBlogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Quando uma nota fiscal não transmite, aparece uma mensagem de erro ou o sistema fica aguardando resposta, é comum pensar que a SEFAZ está fora do ar. Mas nem toda falha de emissão significa uma indisponibilidade do órgão autorizador. O problema também pode estar na internet, no certificado digital, nos dados fiscais, no próprio emissor ou em um serviço específico. Se a sua emissão trava toda semana, veja os [planos do EmitaGo](https://www.emitago.com.br/planos): NF-e, NFC-e e NFS-e ilimitadas por R$ 60,00/CNPJ/mês, suporte humano das 07h às 00h."
       },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["SEFAZ instável às 10h: confira status, aguarde autorização da nota já enviada e só reemita se não houver protocolo — duplicar gera nota em dobro.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         type: "paragraph",
         text: "Antes de tentar transmitir várias vezes, vale identificar a origem da falha. Isso evita retrabalho e reduz o risco de repetir uma solicitação que já foi recebida pelo ambiente autorizador. Neste guia, veja onde consultar a disponibilidade oficial e quais cuidados tomar quando não consegue emitir NF-e, NFC-e ou CT-e."

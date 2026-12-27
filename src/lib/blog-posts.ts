@@ -65,6 +65,8 @@ export const blogPosts: BlogPost[] = [
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "“Certificado digital A1 como instalar” é a consulta de certificado que mais aparece para a EmitaGo no Google — e a dor é conhecida: a empresa compra o certificado, recebe um arquivo .pfx, mas a nota continua sem sair. Na maioria dos casos não é defeito do certificado: ele foi instalado no lugar errado, no usuário errado do Windows, ou só no computador quando o emissor que assina a nota fica na nuvem. Neste passo a passo você instala o A1 no Windows, no Mac e direto no sistema emissor, confere onde ele ficou e testa se está funcionando — antes de travar a próxima venda." },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["A1 instalado só no PC não emite na nuvem: instale/importe no emissor, teste a senha e confira a validade antes da primeira nota.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       { type: "heading", text: "Antes de instalar: arquivo .pfx e senha na mão" },
       { type: "paragraph", text: "O certificado A1 é um arquivo (extensão .pfx ou .p12) protegido por senha, válido por 12 meses. Para instalar, você precisa de duas coisas: o arquivo original baixado na emissão e a senha criada naquele momento. Guarde os dois separados: o arquivo pode ficar numa pasta de backup, a senha num gerenciador de senhas — nunca no nome da pasta nem junto do arquivo." },
       { type: "paragraph", text: "Atenção a um ponto que pega muita gente: a senha do A1 não pode ser recuperada nem redefinida pela certificadora. Pelas regras da ICP-Brasil, a Autoridade Certificadora não mantém cópia da sua chave privada nem das suas senhas. Se você perdeu a senha e não tem o certificado instalado em nenhum computador, o caminho é emitir um certificado novo. Por isso, instalar certo e guardar backup hoje evita pagar outro certificado amanhã." },
@@ -132,6 +134,8 @@ export const blogPosts: BlogPost[] = [
       "type": "paragraph",
       "text": "Emitiu a NFS-e com o valor errado, em duplicidade, ou o serviço acabou não acontecendo? “Como cancelar NFS-e” é uma das dúvidas mais frequentes de quem presta serviço — e a resposta tem um detalhe que pega muita gente de surpresa: não existe um prazo único para todo o Brasil. O cancelamento é um evento registrado na nota já autorizada, feito pelo prestador no Emissor Nacional, dentro do prazo que o município definiu. Este guia explica quem pode cancelar, até quando, os motivos aceitos e quando a saída é substituir a nota em vez de cancelar. Para emitir e cancelar NFS-e sem depender do portal, veja o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse) — [R$ 60,00 por CNPJ/mês](https://www.emitago.com.br/planos), pré-pago, sem fidelidade."
     },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["NFS-e com valor errado dentro do prazo da prefeitura: cancele ou substitua pelo portal; fora do prazo, processo administrativo.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
     {
       "type": "heading",
       "text": "O que é o cancelamento da NFS-e"
@@ -280,6 +284,8 @@ export const blogPosts: BlogPost[] = [
       "type": "paragraph",
       "text": "A consulta por DANFE simplificado é uma das mais frequentes sobre NF-e no Google: quem vende fora do estabelecimento, emite etiqueta de remessa ou atende no balcão quer saber se pode usar a versão reduzida do documento auxiliar — e em que situações ela é válida. A resposta curta é que o DANFE simplificado existe há anos, mas só vale nas hipóteses previstas na legislação: fora delas, o papel não acoberta a mercadoria. Em 2026, ele ganhou ainda uma variação nova, o Tipo 2, e um novo leiaute ligado à Reforma Tributária. Este guia explica cada caso. Para emitir NF-e com DANFE e XML organizados, veja o [sistema de emissão de NF-e](https://www.emitago.com.br/solucoes/nfe) e os [planos de R$ 60/CNPJ/mês](https://www.emitago.com.br/planos)."
     },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["Entrega com DANFE simplificado fora das hipóteses permitidas não acoberta a carga: confira o tipo antes de liberar o caminhão.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
     {
       "type": "heading",
       "text": "O que é o DANFE simplificado"
@@ -2678,6 +2684,8 @@ export const blogPosts: BlogPost[] = [
         type: "paragraph",
         text: "A NFC-e (Nota Fiscal de Consumidor Eletrônica, modelo 65) é o documento fiscal digital das vendas de mercadorias no varejo ao consumidor — e em São Paulo ela é obrigatória desde 1º de janeiro de 2026, substituindo o CF-e-SAT. O emissor transmite os dados à SEFAZ; após a autorização, o consumidor recebe o DANFE NFC-e, que pode ser consultado pelo QR Code conforme o leiaute vigente. Para vender no balcão sem travar o caixa, veja o [sistema de emissão de NFC-e](https://www.emitago.com.br/solucoes/nfce) e os [planos de R$ 60/CNPJ/mês](https://www.emitago.com.br/planos)."
       },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["Loja vendeu no caixa: NFC-e modelo 65 autorizada, QR Code no cupom e CSC válido; sem internet, contingência e transmissão posterior.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         type: "heading",
         text: "NFC-e, NF-e e NFS-e: qual a diferença?"
@@ -2918,6 +2926,8 @@ export const blogPosts: BlogPost[] = [
         type: "paragraph",
         text: "O certificado digital é a identidade eletrônica que comprova, com validade jurídica, quem assina cada documento. Ele é obrigatório para emitir NFe, NFCe, CTe, MDFe, transmitir eSocial, acessar o e-CAC e assinar contratos digitais.",
       },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["A1 fica em arquivo e emite de qualquer lugar; A3 fica no token/cartão. Para emissor em nuvem, o A1 é o caminho prático.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         type: "heading",
         text: "A1: arquivo digital",
@@ -3145,6 +3155,8 @@ export const blogPosts: BlogPost[] = [
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A Reforma Tributária do Consumo cria a CBS, de competência federal, e o IBS, compartilhado por estados e municípios. A transição não acontece de uma só vez: as regras tributárias, os leiautes dos documentos fiscais e as datas de obrigatoriedade têm cronogramas próprios. Por isso, empresas não devem tratar 2026 e 2027 como uma única virada nem presumir que todos os documentos seguem a mesma data." },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["Em 2027 CBS/IBS entram em teste e cobrança gradual: confira destaque na nota e alíquota vigente antes de precificar.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       { type: "heading", text: "O que muda nos documentos fiscais?" },
       { type: "paragraph", text: "Os documentos eletrônicos passam a receber informações relacionadas aos novos tributos conforme os leiautes e as operações abrangidas pelo cronograma oficial. A Receita Federal e o Comitê Gestor do IBS publicaram datas específicas para NF-e, NFC-e, CT-e, CT-e OS, MDF-e e NFS-e. O marco indicado para cada documento deve ser lido junto com a operação abrangida e a versão técnica aplicável." },
       { type: "heading", text: "Principais marcos do cronograma oficial" },
@@ -3478,6 +3490,8 @@ export const blogPosts: BlogPost[] = [
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "O MEI que presta serviços deve observar as regras específicas da Nota Fiscal de Serviço eletrônica (NFS-e). Desde 1º de setembro de 2023, a emissão de NFS-e pelo MEI ocorre no padrão nacional. A obrigação de emitir depende também de quem recebe o serviço: para tomador pessoa jurídica, a nota é obrigatória; para pessoa física, em regra, é facultativa, salvo quando solicitada pelo consumidor." },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["MEI prestou serviço: emita a NFS-e no padrão nacional com tomador, serviço e valor corretos e guarde o XML.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       { type: "heading", text: "Quando o MEI precisa emitir NFS-e?" },
       { type: "paragraph", text: "Quando o tomador do serviço é uma empresa ou outra pessoa jurídica, o MEI deve emitir a NFS-e. Quando o tomador é pessoa física, a emissão é facultativa, salvo solicitação do consumidor. Essa orientação trata de prestação de serviços: operações com mercadorias seguem regras próprias de documentos fiscais e de competência estadual." },
       { type: "heading", text: "Como emitir NFS-e MEI pelo gov.br: passo a passo" },
@@ -3518,6 +3532,8 @@ export const blogPosts: BlogPost[] = [
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "As regras de emissão fiscal do MEI receberam novidades para 2027. Para operações com empresas (pessoas jurídicas), a emissão do documento fiscal continua obrigatória conforme a natureza da operação. Para vendas de produtos e serviços a consumidor final pessoa física, o Decreto nº 13.140/2026 prevê que a DASN-SIMEI poderá ser utilizada como documento fiscal eletrônico, observadas as deliberações do Comitê Gestor do Simples Nacional e a regulamentação operacional aplicável. Antes de usar a declaração no lugar de outro documento em uma operação específica, confira as orientações oficiais vigentes. Isso não elimina a necessidade de registrar corretamente a receita nem substitui obrigações em operações com empresas." },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["MEI vendeu para pessoa física em 2027: emita o documento fiscal da venda e guarde o XML para a DASN.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       { type: "heading", text: "Quando a nota é obrigatória para o MEI?" },
       { type: "list", items: [
         "Serviço prestado para pessoa jurídica: emissão obrigatória de NFS-e.",
@@ -3805,6 +3821,8 @@ export const blogPosts: BlogPost[] = [
         "type": "paragraph",
         "text": "A legislação atualizada para 2027 amplia a capacidade de contratação do Microempreendedor Individual. A Lei Complementar nº 238/2026 permite que o MEI tenha até dois empregados registrados, em vez do limite anterior de um, a partir de 1º de janeiro de 2027."
       },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["MEI com 1 funcionário quer contratar o segundo em 2027: confira a regra vigente e o custo de folha antes de registrar.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         "type": "heading",
         "text": "Quantos funcionários o MEI poderá contratar?"
@@ -4657,6 +4675,8 @@ export const blogPosts: BlogPost[] = [
         "type": "paragraph",
         "text": "No Rio Grande do Sul, a contra nota (nota fiscal relativa à entrada) é emitida, em regra, pelo estabelecimento comprador quando adquire produção de produtor rural em operação com diferimento do ICMS. Portanto, normalmente não é o produtor rural que emite a contra nota: ela documenta a entrada da mercadoria no comprador. E atenção ao erro que trava a emissão: referenciar a nota do produtor pelo campo errado gera a Rejeição 682 (veja abaixo). Se a sua empresa compra produção rural, o [emissor de NF-e da EmitaGo](https://www.emitago.com.br/solucoes/nfe) emite a nota de entrada por R$ 60/CNPJ/mês — veja os [planos](https://www.emitago.com.br/planos)."
       },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["Produtor vendeu R$ 10.000: confira dados do produtor, produto, quantidade e valor antes de autorizar a contra-nota; divergência trava o crédito.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         "type": "heading",
         "text": "Quando a contra nota é necessária?"
