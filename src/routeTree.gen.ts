@@ -41,6 +41,7 @@ import { Route as FerramentasConsultaCfopRouteImport } from './routes/ferramenta
 import { Route as FerramentasConsultaCnpjRouteImport } from './routes/ferramentas.consulta-cnpj'
 import { Route as FerramentasConsultaCodigosRouteImport } from './routes/ferramentas.consulta-codigos'
 import { Route as FerramentasGeradorQrCodePixRouteImport } from './routes/ferramentas.gerador-qr-code-pix'
+import { Route as FerramentasConversorXmlPdfRouteImport } from './routes/ferramentas.conversor-xml-pdf'
 import { Route as FerramentasLeitorXmlNfeRouteImport } from './routes/ferramentas.leitor-xml-nfe'
 import { Route as FerramentasMultaCancelamentoNotaRouteImport } from './routes/ferramentas.multa-cancelamento-nota'
 import { Route as FerramentasReciboOrdemServicoRouteImport } from './routes/ferramentas.recibo-ordem-servico'
@@ -217,6 +218,11 @@ const FerramentasGeradorQrCodePixRoute =
     path: '/ferramentas/gerador-qr-code-pix',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FerramentasConversorXmlPdfRoute = FerramentasConversorXmlPdfRouteImport.update({
+  id: '/ferramentas/conversor-xml-pdf',
+  path: '/ferramentas/conversor-xml-pdf',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FerramentasLeitorXmlNfeRoute = FerramentasLeitorXmlNfeRouteImport.update({
   id: '/ferramentas/leitor-xml-nfe',
   path: '/ferramentas/leitor-xml-nfe',
@@ -293,6 +299,7 @@ export interface FileRoutesByFullPath {
   '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/gerador-qr-code-pix': typeof FerramentasGeradorQrCodePixRoute
+  '/ferramentas/conversor-xml-pdf': typeof FerramentasConversorXmlPdfRoute
   '/ferramentas/leitor-xml-nfe': typeof FerramentasLeitorXmlNfeRoute
   '/ferramentas/multa-cancelamento-nota': typeof FerramentasMultaCancelamentoNotaRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
@@ -335,6 +342,7 @@ export interface FileRoutesByTo {
   '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/gerador-qr-code-pix': typeof FerramentasGeradorQrCodePixRoute
+  '/ferramentas/conversor-xml-pdf': typeof FerramentasConversorXmlPdfRoute
   '/ferramentas/leitor-xml-nfe': typeof FerramentasLeitorXmlNfeRoute
   '/ferramentas/multa-cancelamento-nota': typeof FerramentasMultaCancelamentoNotaRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
@@ -378,6 +386,7 @@ export interface FileRoutesById {
   '/ferramentas/consulta-cnpj': typeof FerramentasConsultaCnpjRoute
   '/ferramentas/consulta-codigos': typeof FerramentasConsultaCodigosRoute
   '/ferramentas/gerador-qr-code-pix': typeof FerramentasGeradorQrCodePixRoute
+  '/ferramentas/conversor-xml-pdf': typeof FerramentasConversorXmlPdfRoute
   '/ferramentas/leitor-xml-nfe': typeof FerramentasLeitorXmlNfeRoute
   '/ferramentas/multa-cancelamento-nota': typeof FerramentasMultaCancelamentoNotaRoute
   '/ferramentas/recibo-ordem-servico': typeof FerramentasReciboOrdemServicoRoute
@@ -422,6 +431,7 @@ export interface FileRouteTypes {
     | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/gerador-qr-code-pix'
+    | '/ferramentas/conversor-xml-pdf'
     | '/ferramentas/leitor-xml-nfe'
     | '/ferramentas/multa-cancelamento-nota'
     | '/ferramentas/recibo-ordem-servico'
@@ -464,6 +474,7 @@ export interface FileRouteTypes {
     | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/gerador-qr-code-pix'
+    | '/ferramentas/conversor-xml-pdf'
     | '/ferramentas/leitor-xml-nfe'
     | '/ferramentas/multa-cancelamento-nota'
     | '/ferramentas/recibo-ordem-servico'
@@ -506,6 +517,7 @@ export interface FileRouteTypes {
     | '/ferramentas/consulta-cnpj'
     | '/ferramentas/consulta-codigos'
     | '/ferramentas/gerador-qr-code-pix'
+    | '/ferramentas/conversor-xml-pdf'
     | '/ferramentas/leitor-xml-nfe'
     | '/ferramentas/multa-cancelamento-nota'
     | '/ferramentas/recibo-ordem-servico'
@@ -546,6 +558,7 @@ export interface RootRouteChildren {
   FerramentasConsultaCnpjRoute: typeof FerramentasConsultaCnpjRoute
   FerramentasConsultaCodigosRoute: typeof FerramentasConsultaCodigosRoute
   FerramentasGeradorQrCodePixRoute: typeof FerramentasGeradorQrCodePixRoute
+  FerramentasConversorXmlPdfRoute: typeof FerramentasConversorXmlPdfRoute
   FerramentasLeitorXmlNfeRoute: typeof FerramentasLeitorXmlNfeRoute
   FerramentasMultaCancelamentoNotaRoute: typeof FerramentasMultaCancelamentoNotaRoute
   FerramentasReciboOrdemServicoRoute: typeof FerramentasReciboOrdemServicoRoute
@@ -784,6 +797,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FerramentasGeradorQrCodePixRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ferramentas/conversor-xml-pdf': {
+      id: '/ferramentas/conversor-xml-pdf'
+      path: '/ferramentas/conversor-xml-pdf'
+      fullPath: '/ferramentas/conversor-xml-pdf'
+      preLoaderRoute: typeof FerramentasConversorXmlPdfRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ferramentas/leitor-xml-nfe': {
       id: '/ferramentas/leitor-xml-nfe'
       path: '/ferramentas/leitor-xml-nfe'
@@ -876,6 +896,7 @@ const rootRouteChildren: RootRouteChildren = {
   FerramentasConsultaCnpjRoute: FerramentasConsultaCnpjRoute,
   FerramentasConsultaCodigosRoute: FerramentasConsultaCodigosRoute,
   FerramentasGeradorQrCodePixRoute: FerramentasGeradorQrCodePixRoute,
+  FerramentasConversorXmlPdfRoute: FerramentasConversorXmlPdfRoute,
   FerramentasLeitorXmlNfeRoute: FerramentasLeitorXmlNfeRoute,
   FerramentasMultaCancelamentoNotaRoute: FerramentasMultaCancelamentoNotaRoute,
   FerramentasReciboOrdemServicoRoute: FerramentasReciboOrdemServicoRoute,

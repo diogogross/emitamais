@@ -36,6 +36,7 @@ const GRUPOS = [
       { nome: "Consulta de códigos fiscais", to: "/ferramentas/consulta-codigos", desc: "NBS, NCM, LC 116, cIndOp e cClassTrib com busca." },
       { nome: "Consulta de CFOP", to: "/ferramentas/consulta-cfop", desc: "Tabela de CFOP com busca por código ou operação." },
       { nome: "Validador de chave de acesso", to: "/ferramentas/validador-chave-acesso", desc: "Confira os 44 dígitos da NF-e, NFC-e e CT-e." },
+      { nome: "Conversor XML para PDF", to: "/ferramentas/conversor-xml-pdf", desc: "DANFE, DANFSe, DACTE e DAMDFE oficiais, imagem para PDF e juntar PDFs." },
       { nome: "Leitor de XML da NF-e", to: "/ferramentas/leitor-xml-nfe", desc: "Abra o XML e veja a nota organizada." },
     ],
   },
