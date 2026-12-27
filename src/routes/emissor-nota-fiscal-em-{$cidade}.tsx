@@ -74,7 +74,7 @@ export const Route = createFileRoute("/emissor-nota-fiscal-em-{$cidade}")({
         { name: "description", content: description },
         {
           name: "robots",
-          content: "index, follow, max-image-preview:large, max-snippet:-1",
+          content: "noindex, follow",
         },
         { property: "og:locale", content: "pt_BR" },
         { property: "og:site_name", content: "EmitaGo" },

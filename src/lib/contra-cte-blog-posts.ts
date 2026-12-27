@@ -118,6 +118,8 @@ export const contraCteBlogPosts: BlogPost[] = [
     author: "Equipe EmitaGo",
     content: [
       { type: "paragraph", text: "A pergunta “quando emitir Contra CT-e?” costuma surgir quando uma transportadora recebe um frete de outra empresa e vai executar o transporte — e errar o tipo de documento aqui significa CT-e errado para corrigir depois. Antes de transmitir qualquer documento, identifique a relação contratual, o percurso que será executado e a regra fiscal da unidade federada: no RS, na subcontratação total, a subcontratada pode até ser dispensada de emitir. Para emitir CT-e e MDF-e sem travar a operação, conheça o [emissor de CT-e da EmitaGo](https://www.emitago.com.br/solucoes/cte), R$ 60/CNPJ/mês nos [planos](https://www.emitago.com.br/planos)." },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["CT-e com valor maior que o combinado: contra-CT-e corrige a diferença dentro do prazo, sem cancelar o documento original.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       { type: "heading", text: "Primeiro, confirme se é subcontratação total" },
       { type: "paragraph", text: "Na subcontratação descrita pela Receita Estadual do RS, a transportadora A assume perante o cliente o percurso completo e contrata B, na origem, para executar todo o trajeto. A emite CT-e normal da prestação contratada. B é a subcontratada. Se B executa apenas parte do percurso contratado, a operação pode ser redespacho, que tem tipo de serviço próprio." },
       { type: "heading", text: "Checklist antes da emissão" },

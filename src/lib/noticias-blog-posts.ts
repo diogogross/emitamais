@@ -1578,6 +1578,8 @@ export const noticiasBlogPosts: BlogPost[] = [
       "type": "paragraph",
       "text": "Quem fecha o mês de dezenas de clientes do Simples Nacional conhece a maratona: abrir o portal, apurar cliente por cliente, transmitir a declaração, baixar o DAS, conferir o recibo — e repetir tudo no mês seguinte. A Receita Federal anunciou a saída oficial dessa rotina manual. Em 15 de dezembro de 2026, foi publicada no Receita Integra a documentação da API gratuita do PGDAS-D, que fica disponível a partir de 1º de fevereiro de 2027, já valendo para o período de apuração de janeiro de 2027. Em outras palavras: a declaração que você entrega em fevereiro, referente a janeiro, já pode nascer automatizada."
     },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["Contador com 20 clientes no Simples: a partir de 01/02/2027 a API do PGDAS-D permite transmitir e gerar DAS com procuração.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
     {
       "type": "quote",
       "text": "API gratuita do PGDAS-D: documentação publicada em 15/12/2026, liberação em 01/02/2027, primeira apuração atendida a de janeiro/2027. Credencial do contador + procuração do cliente."
@@ -4194,6 +4196,8 @@ export const noticiasBlogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Agora é oficial, sem estimativa: o Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União, fixou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027 — R$ 122 acima dos R$ 1.621 atuais, com valor diário de R$ 58,10 e hora de R$ 8,30 na jornada de 42 horas (divisor 210). Como a contribuição previdenciária do MEI é 5% do salário mínimo, ela sobe de R$ 81,05 para R$ 87,15. Somando o R$ 1 fixo de CBS e IBS que a reforma tributária coloca dentro do DAS a partir de 2027, a guia aumenta R$ 7,10 por mês em todas as atividades.",
       },
+      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
+      { type: "list", items: ["Com salário mínimo de R$ 1.743, o DAS-MEI de 2027 sobe: programe o débito e confira a guia no PGMEI todo mês.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         type: "heading",
         text: "Quanto fica o DAS do MEI em 2027, por atividade",
