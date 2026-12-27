@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/transacao-tributaria-receita-desconto-50-prazo-30-dezembro-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:26:00-03:00</news:publication_date>
+      <news:title>Faltam 3 dias: MEI e pequena empresa podem cortar até 50% da dívida em discussão na Receita — prazo fecha 30/12 às 20h59</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.emitago.com.br/blog/nfse-digi-plataformas-digitais-nt-011-2026-streaming</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:26:00-03:00</news:publication_date>
+      <news:title>Streaming e plataforma digital no alvo: NFS-e Digi promete acabar com a nota uma a uma, mas adesão ainda não abriu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/preco-de-gondola-nf-e-nfc-e-nt-2026012-rejeicao-5-abril-2027</loc>
     <news:news>
       <news:publication>
@@ -9,94 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T15:26:00-03:00</news:publication_date>
       <news:title>NF-e e NFC-e sem preço de gôndola serão rejeitadas em 05/04/2027: NT 2026.012 cria 37 rejeições novas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/sair-mei-virar-me-2027-prazo-31-dezembro-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T21:26:00-03:00</news:publication_date>
-      <news:title>MEI que quer virar ME em 2027 tem só até 31/12: pedir em janeiro trava a saída até 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nf-e-cbs-09-104-nt-2025002-v162-ate-28-fevereiro-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T21:26:00-03:00</news:publication_date>
-      <news:title>NF-e com CBS de 0,9% ou 10,4% até 28/02/2027: NT nova evita rejeição, mas destaque certo é 10,4% em janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/retencao-465-nota-fiscal-2027-in-rfb-2356-ir-csll</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:26:00-03:00</news:publication_date>
-      <news:title>Retenção de 4,65% na nota vai cair pra 1% em 2027: quem descontar errado no pagamento de janeiro acerta a diferença depois</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/certificado-a1-a3-cadeia-v10-emissao-ate-31-marco-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:26:00-03:00</news:publication_date>
-      <news:title>Certificado A1/A3 na cadeia V10 só pode ser emitido até 31/03/2027: prorrogação não salva certificado vencido</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:26:00-03:00</news:publication_date>
-      <news:title>DAS do MEI sobe pra R$ 94,15 em 2027: decreto do mínimo de R$ 1.743 saiu e a guia nova vence 20/02</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/licenca-paternidade-10-dias-2027-empresa-salario-paternidade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:26:00-03:00</news:publication_date>
-      <news:title>Licença-paternidade de 10 dias vale em 1º de janeiro: empresa paga, INSS reembolsa — e MEI pai também recebe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nota-fiscal-aluguel-locacao-imoveis-nfs-e-1-janeiro-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Nota fiscal do aluguel foi adiada para 1º de março de 2027: quem loca imóvel emite NFS-e a partir de março</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Receita confirma: nota com CBS de 10,4% e IBS de 0,1% em janeiro, cobrança só em 1º de março de 2027</news:title>
     </news:news>
   </url>
 </urlset>

@@ -4,6 +4,224 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "transacao-tributaria-receita-desconto-50-prazo-30-dezembro-2026",
+  "category": "Impostos",
+  "title": "Faltam 3 dias: MEI e pequena empresa podem cortar até 50% da dívida em discussão na Receita — prazo fecha 30/12 às 20h59",
+  "seoTitle": "Transação Receita até 30/12: desconto de até 50% | EmitaGo",
+  "excerpt": "Os Editais de Transação RFB nº 9 e nº 10/2026 fecham em 30 de dezembro de 2026. No pequeno valor, MEI, ME e EPP têm desconto de 30% a 50% sobre o total da dívida em discussão administrativa, em até 55 parcelas. Débito do Simples fica fora, salvo multa por obrigação acessória.",
+  "date": "27 Dec 2026",
+  "updatedAt": "27 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/transacao-tributaria-receita-30-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Transação tributária da Receita Federal com desconto de até 50% e prazo final em 30 de dezembro de 2026",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quem recebeu uma cobrança da Receita Federal, contestou e ainda espera julgamento tem uma janela curta para encerrar a briga com desconto: os Editais de Transação RFB nº 9 e nº 10, de 2026, aceitam adesão só até 30 de dezembro de 2026. A prorrogação foi publicada pela Receita Federal, e o relógio é diferente em cada edital: no nº 10, de pequeno valor, a adesão fecha às 20h59 de 30/12; no nº 9, do contencioso geral, às 23h59, sempre pelo horário de Brasília. Perder o horário não é detalhe burocrático: sem adesão no prazo, volta a valer a discussão normal, sem o desconto do edital."
+    },
+    {
+      "type": "quote",
+      "text": "30/12/2026: Edital 10 fecha às 20h59 e Edital 9 às 23h59. Desconto de até 50% no pequeno valor."
+    },
+    {
+      "type": "heading",
+      "text": "Quem entra no Edital 10, o do desconto de até 50%"
+    },
+    {
+      "type": "paragraph",
+      "text": "O Edital nº 10/2026 é o de pequeno valor: pessoa física, empresário individual, MEI, microempresa e empresa de pequeno porte com débito em contencioso administrativo fiscal de até 60 salários mínimos por processo — R$ 97.260 pelo salário mínimo de 2026, somando principal, multa de ofício e juros. O desconto incide sobre o valor total da dívida, incluindo o principal, e diminui conforme o número de parcelas: 50% em até 12 parcelas, 40% em até 24, 35% em até 36 e 30% em até 55. É o edital que mais interessa ao pequeno: não depende de classificação de capacidade de pagamento."
+    },
+    {
+      "type": "heading",
+      "text": "Quem entra no Edital 9, até R$ 50 milhões por processo"
+    },
+    {
+      "type": "paragraph",
+      "text": "O Edital nº 9/2026 atende pessoas físicas e jurídicas com débito em contencioso administrativo de até R$ 50 milhões por processo. Nele, o desconto depende da classificação da capacidade de pagamento do contribuinte, calculada no Portal Regularize, e é maior para crédito irrecuperável ou de difícil recuperação. A adesão é por processo digital no Portal de Serviços da Receita Federal, com o requerimento e o comprovante de capacidade de pagamento. Como a conta muda caso a caso, quem está nesse edital precisa simular antes de desistir da discussão: aderir encerra a controvérsia administrativa sobre aquele débito."
+    },
+    {
+      "type": "heading",
+      "text": "O que fica fora — e confunde muita gente"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Débito de tributo apurado no Simples Nacional não entra nos dois editais. A exceção é a multa por atraso no cumprimento de obrigação acessória, como entrega de declaração fora do prazo.",
+        "Dívida já inscrita em dívida ativa da União, na PGFN, não é destes editais: ela segue as transações da PGFN, como o [Desenrola MEI da PGFN até 29/01/2027](https://www.emitago.com.br/blog/desenrola-mei-pgfn-ate-29-janeiro-2027-divida-ativa-20-mil).",
+        "DAS do MEI em atraso também não se resolve aqui: o perdão do INSS e as condições de 2027 estão em [Perdão de dívida do MEI será automático](https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026).",
+        "Dívida com banco, loja ou prestador não é transação tributária: esse é o [Desenrola 3.0, ainda aguardando sanção](https://www.emitago.com.br/blog/desenrola-3-0-mei-dividas-ate-10-mil-sancao)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nos próximos 3 dias"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Separe os processos em discussão administrativa e confira, um a um, se o valor por processo cabe no Edital 10 (até 60 salários mínimos) ou no Edital 9 (até R$ 50 milhões).",
+        "No Edital 10, a adesão é pelo Portal de Serviços da Receita Federal, em Minhas Negociações de Dívidas; no Edital 9, por processo digital, com o comprovante de capacidade de pagamento do Regularize.",
+        "Não deixe para a noite de 30/12: o Edital 10 fecha às 20h59, e o acordo só se consolida com o pagamento da primeira prestação até o último dia útil do mês da adesão.",
+        "Regularizada a pendência, não volte a travar a operação por nota: na [EmitaGo](https://www.emitago.com.br/solucoes/sistema-notas-fiscais) a emissão de NF-e, NFC-e e NFS-e custa R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "MEI pode aderir à transação da Receita até 30/12?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pode, pelo Edital nº 10/2026, se tiver débito em contencioso administrativo de até 60 salários mínimos por processo. Débito do Simples, como DAS em atraso, fica fora, salvo multa por obrigação acessória."
+    },
+    {
+      "type": "heading",
+      "text": "O desconto de 50% vale para qualquer dívida?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Os 50% são do Edital 10, de pequeno valor, pagando em até 12 parcelas, sobre o total da dívida em discussão. Em mais parcelas o desconto cai para 40%, 35% ou 30%."
+    },
+    {
+      "type": "heading",
+      "text": "E se eu perder o prazo de 30 de dezembro?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A adesão aos Editais 9 e 10/2026 fecha em 30/12/2026, às 20h59 no Edital 10 e às 23h59 no Edital 9. Depois disso, o débito segue na discussão administrativa normal, sem as condições destes editais."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal, 03/11/2026 — prorrogação da adesão aos Editais de Transação RFB nº 9 e nº 10/2026 até 30 de dezembro de 2026",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro"
+    },
+    {
+      "type": "source",
+      "label": "Quality Contábil — transação tributária: adesão com até 50% de desconto até 30/12, condições dos Editais 9 e 10",
+      "href": "https://qualitycontabil.com/transacao-tributaria-contencioso-prazo-30-dezembro"
+    },
+    {
+      "type": "source",
+      "label": "Brandão Contabilidade, 24/12/2026 — transação tributária: adesão vai até 30/12/2026, horários dos editais",
+      "href": "https://brandaocontabilidade.cnt.br/2026/12/24/transacao-tributaria-30-de-dezembro/"
+    }
+  ]
+},
+{
+  "slug": "nfse-digi-plataformas-digitais-nt-011-2026-streaming",
+  "category": "Notas Fiscais",
+  "title": "Streaming e plataforma digital no alvo: NFS-e Digi promete acabar com a nota uma a uma, mas adesão ainda não abriu",
+  "seoTitle": "NFS-e Digi NT 011/2026: plataforma digital | EmitaGo",
+  "excerpt": "A Nota Técnica nº 011/2026 cria a NFS-e Digi para plataformas e serviços digitais de grande volume, com envio de várias operações em um único documento e validação individual. O leiaute inicial é preliminar, voltado a streaming, e as regras de adesão e credenciamento ainda não foram publicadas.",
+  "date": "27 Dec 2026",
+  "updatedAt": "27 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/nfse-digi-plataformas-digitais-nt-011.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "NFS-e Digi da Nota Técnica 011/2026 para plataformas digitais e serviços de streaming de grande volume",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Plataforma digital que vende milhares de assinaturas, cursos ou serviços por dia conhece a dor: emitir NFS-e uma a uma, operação por operação, não escala. É para esse modelo que a Secretaria-Executiva do Comitê Gestor da NFS-e de padrão nacional publicou, em 18 de dezembro de 2026, a Nota Técnica nº 011/2026, versão 1.00, com as diretrizes e a primeira versão do leiaute da NFS-e Digi, a Nota Fiscal de Serviço Eletrônica de Plataformas e Serviços Digitais. O aviso importante vem junto: o leiaute é preliminar, a adesão ainda não abriu e não há data de testes nem de produção publicada."
+    },
+    {
+      "type": "quote",
+      "text": "NFS-e Digi: várias operações em um documento só. Leiaute preliminar, adesão e credenciamento ainda sem regra publicada."
+    },
+    {
+      "type": "heading",
+      "text": "O que muda no envio das operações"
+    },
+    {
+      "type": "paragraph",
+      "text": "A NFS-e Digi usa a tecnologia de Reporte de Operação de Consumo, o ReOps, para transmissão contínua de grandes volumes: em vez de um documento por operação, a plataforma envia múltiplas operações em um único documento, preservando a identificação e o processamento individualizado de cada transação. Na prática, uma operação com inconsistência pode ser rejeitada sem derrubar as demais do mesmo envio. O padrão de transmissão é o Protocol Buffers, o Protobuf, escolhido por desempenho e menor volume de dados, com mecanismos de autenticação, integridade e rastreabilidade e compartilhamento estruturado das informações para IBS, CBS e, quando aplicável, ISSQN."
+    },
+    {
+      "type": "heading",
+      "text": "Quem é o alvo da primeira versão"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Plataformas digitais e prestadores de serviços digitais com grande volume de transações em ambiente eletrônico.",
+        "Na primeira versão do leiaute, o foco é o streaming e os serviços dos subitens 1.03, 1.05 e 1.09 da lista anexa à Lei Complementar nº 116/2003.",
+        "Outros segmentos de plataformas devem entrar nas evoluções do modelo, com participação dos setores, segundo o Comitê Gestor.",
+        "Quem emite NFS-e comum, em volume normal, não muda nada agora: a própria nota técnica diz que a NFS-e Digi não substitui a NFS-e convencional."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que ainda não existe — não prometa prazo ao cliente"
+    },
+    {
+      "type": "paragraph",
+      "text": "As regras definitivas de adesão, credenciamento de contribuintes e utilização do novo modelo ainda estão em avaliação conjunta pelo Comitê Gestor da NFS-e, pela Receita Federal e pelo Comitê Gestor do IBS. Também faltam publicar o cronograma de implantação, as orientações de integração e a abertura do ambiente de testes para contribuintes e desenvolvedoras. Ou seja: contador e plataforma que venderem hoje uma data de entrada da NFS-e Digi estarão inventando prazo que a norma não deu. O que existe é a NT 011/2026 e o anexo com o leiaute preliminar na documentação técnica do Portal Nacional da NFS-e, para estudo e preparação."
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer agora"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Plataforma ou streaming: baixe a NT 011/2026 e o leiaute preliminar e mapeie se suas operações caem nos subitens 1.03, 1.05 e 1.09.",
+        "Não pare a operação esperando a Digi: a NFS-e convencional continua valendo, inclusive para quem um dia aderir ao modelo novo em parte das operações.",
+        "Prestador de serviço comum, que emite nota para cliente final sem volume de plataforma, segue na NFS-e nacional: veja o que muda em 2027 em [MEI terá que emitir nota para pessoa física em 2027](https://www.emitago.com.br/blog/mei-nota-fiscal-pessoa-fisica-2027-obrigatoria-consolidada).",
+        "Para emitir NFS-e hoje sem depender de portal instável, a [EmitaGo](https://www.emitago.com.br/solucoes/nfse) custa R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "A NFS-e Digi substitui a NFS-e comum?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Segundo o Comitê Gestor, ela é uma alternativa tecnológica para modelos de negócio da economia digital com grande volume, sem objetivo de substituir a NFS-e convencional."
+    },
+    {
+      "type": "heading",
+      "text": "Já dá para aderir à NFS-e Digi?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ainda não. As regras de adesão, credenciamento e utilização estão em avaliação pelo CGNFS-e, Receita Federal e CGIBS, e o cronograma de testes e implantação ainda será publicado."
+    },
+    {
+      "type": "heading",
+      "text": "Quem entra primeiro no leiaute da NFS-e Digi?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A primeira versão foi feita para serviços digitais de streaming, especialmente os subitens 1.03, 1.05 e 1.09 da lista da Lei Complementar nº 116/2003, com caráter preliminar."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Portal Nacional da NFS-e, 18/12/2026 — Nota Técnica nº 011/2026 e o novo modelo NFS-e Digi para plataformas e serviços digitais",
+      "href": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais"
+    }
+  ]
+},
+{
   "slug": "preco-de-gondola-nf-e-nfc-e-nt-2026012-rejeicao-5-abril-2027",
   "category": "Notas Fiscais",
   "title": "NF-e e NFC-e sem preço de gôndola serão rejeitadas em 05/04/2027: NT 2026.012 cria 37 rejeições novas",
