@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/blog/das-mei-2027-como-pagar-guia",
+      "destination": "/blog/das-mei-2027-novo-valor-salario-minimo-1743",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sefaz-al-nfe-suspensao-inscricao-estadual-dezembro-2026",
+      "destination": "/blog/sefaz-fora-do-ar-o-que-fazer",
+      "permanent": true
+    },
+    {
       "source": "/blog/ciot-para-todos-2026",
       "destination": "/blog/ciot-para-todos-2026-o-que-mudou",
       "permanent": true
