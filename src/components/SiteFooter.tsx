@@ -79,6 +79,9 @@ export function SiteFooter() {
         <div className="md:col-span-3">
           <div className="text-xs uppercase tracking-widest text-white/80 font-semibold">Legal</div>
           <ul className="mt-4 space-y-2.5 text-sm text-white/70">
+            <li><a href="/sobre" className="hover:text-white transition">Sobre a EmitaGo</a></li>
+            <li><a href="/contato" className="hover:text-white transition">Contato</a></li>
+            <li><a href="/autor/diogo-gross" className="hover:text-white transition">Responsável editorial</a></li>
             <li><Link to="/termos" className="hover:text-white transition">Termos de uso</Link></li>
             <li><Link to="/privacidade" className="hover:text-white transition">Política de privacidade</Link></li>
             <li><Link to="/privacidade" className="hover:text-white transition">Cookies e LGPD</Link></li>
@@ -90,7 +93,7 @@ export function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-white/75">
           <div>© {new Date().getFullYear()} EmitaGo. Todos os direitos reservados.</div>
-          <div>Emissor fiscal online para empresas brasileiras.</div>
+          <div>Av. Dr. Álvaro Severo de Miranda, 1106, Annes, Passo Fundo/RS · contato@emitago.com.br</div>
         </div>
       </div>
     </footer>

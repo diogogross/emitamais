@@ -33,6 +33,10 @@ export function PortalAd({ slot }: { slot: "top" | "mid" }) {
     try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch { /* AdSense ainda carregando */ }
   }, [slotId]);
 
+  // Sem AdSense aprovado/configurado, não exibir espaço "Publicidade" vazio
+  // (correção AdSense 27/12/2026: inventário vazio pesa como baixo valor).
+  if (!CLIENT || !slotId) return null;
+
   return (
     <div className="my-6" aria-label="Publicidade">
       <p className="mb-1 text-center text-[10px] font-bold uppercase tracking-[.25em] text-slate-400">Publicidade</p>
