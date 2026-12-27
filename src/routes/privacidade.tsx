@@ -216,7 +216,7 @@ const sections = [
           <li>Revogação do consentimento.</li>
         </ul>
         <p className="mt-3">
-          Para exercer qualquer desses direitos, envie um pedido para o e-mail informado na seção de contato.
+          Para exercer qualquer desses direitos, envie um pedido para contato@emitago.com.br, aos cuidados do Encarregado de Dados (DPO).
         </p>
       </>
     ),
@@ -281,7 +281,8 @@ const sections = [
           entre em contato com nosso Encarregado pelo Tratamento de Dados Pessoais (DPO):
         </p>
         <div className="mt-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm">
-          <div><strong>Contato:</strong> pelos canais oficiais disponibilizados na plataforma EmitaGo.</div>
+          <div><strong>E-mail do DPO:</strong> <a href="mailto:contato@emitago.com.br" className="underline">contato@emitago.com.br</a></div>
+          <div className="mt-1"><strong>Endereço:</strong> Av. Dr. Álvaro Severo de Miranda, 1106, Annes, Passo Fundo/RS, CEP 99022-032</div>
           <div className="mt-1"><strong>Empresa:</strong> EmitaGo</div>
         </div>
         <p className="mt-3 text-sm text-muted-foreground">

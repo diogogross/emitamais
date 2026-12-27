@@ -19,6 +19,9 @@ import { Route as PgdasRouteImport } from './routes/pgdas'
 import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as TermosRouteImport } from './routes/termos'
+import { Route as SobreRouteImport } from './routes/sobre'
+import { Route as ContatoRouteImport } from './routes/contato'
+import { Route as AutorDiogoGrossRouteImport } from './routes/autor.diogo-gross'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as BlogCalculadorasRouteImport } from './routes/blog.calculadoras'
@@ -96,6 +99,21 @@ const PrivacidadeRoute = PrivacidadeRouteImport.update({
 const TermosRoute = TermosRouteImport.update({
   id: '/termos',
   path: '/termos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SobreRoute = SobreRouteImport.update({
+  id: '/sobre',
+  path: '/sobre',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContatoRoute = ContatoRouteImport.update({
+  id: '/contato',
+  path: '/contato',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AutorDiogoGrossRoute = AutorDiogoGrossRouteImport.update({
+  id: '/autor/diogo-gross',
+  path: '/autor/diogo-gross',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -255,6 +273,9 @@ export interface FileRoutesByFullPath {
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
+  '/autor/diogo-gross': typeof AutorDiogoGrossRoute
+  '/contato': typeof ContatoRoute
+  '/sobre': typeof SobreRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/calculadoras': typeof BlogCalculadorasRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
@@ -294,6 +315,9 @@ export interface FileRoutesByTo {
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
+  '/autor/diogo-gross': typeof AutorDiogoGrossRoute
+  '/contato': typeof ContatoRoute
+  '/sobre': typeof SobreRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/calculadoras': typeof BlogCalculadorasRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
@@ -334,6 +358,9 @@ export interface FileRoutesById {
   '/planos': typeof PlanosRoute
   '/privacidade': typeof PrivacidadeRoute
   '/termos': typeof TermosRoute
+  '/autor/diogo-gross': typeof AutorDiogoGrossRoute
+  '/contato': typeof ContatoRoute
+  '/sobre': typeof SobreRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/calculadoras': typeof BlogCalculadorasRoute
   '/blog/guias-oficiais': typeof BlogGuiasOficiaisRoute
@@ -375,6 +402,9 @@ export interface FileRouteTypes {
     | '/planos'
     | '/privacidade'
     | '/termos'
+    | '/autor/diogo-gross'
+    | '/contato'
+    | '/sobre'
     | '/blog/$slug'
     | '/blog/calculadoras'
     | '/blog/guias-oficiais'
@@ -414,6 +444,9 @@ export interface FileRouteTypes {
     | '/planos'
     | '/privacidade'
     | '/termos'
+    | '/autor/diogo-gross'
+    | '/contato'
+    | '/sobre'
     | '/blog/$slug'
     | '/blog/calculadoras'
     | '/blog/guias-oficiais'
@@ -453,6 +486,9 @@ export interface FileRouteTypes {
     | '/planos'
     | '/privacidade'
     | '/termos'
+    | '/autor/diogo-gross'
+    | '/contato'
+    | '/sobre'
     | '/blog/$slug'
     | '/blog/calculadoras'
     | '/blog/guias-oficiais'
@@ -592,6 +628,27 @@ declare module '@tanstack/react-router' {
       path: '/termos'
       fullPath: '/termos'
       preLoaderRoute: typeof TermosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/autor/diogo-gross': {
+      id: '/autor/diogo-gross'
+      path: '/autor/diogo-gross'
+      fullPath: '/autor/diogo-gross'
+      preLoaderRoute: typeof AutorDiogoGrossRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contato': {
+      id: '/contato'
+      path: '/contato'
+      fullPath: '/contato'
+      preLoaderRoute: typeof ContatoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sobre': {
+      id: '/sobre'
+      path: '/sobre'
+      fullPath: '/sobre'
+      preLoaderRoute: typeof SobreRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -798,6 +855,9 @@ const rootRouteChildren: RootRouteChildren = {
   PlanosRoute: PlanosRoute,
   PrivacidadeRoute: PrivacidadeRoute,
   TermosRoute: TermosRoute,
+  AutorDiogoGrossRoute: AutorDiogoGrossRoute,
+  ContatoRoute: ContatoRoute,
+  SobreRoute: SobreRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogCalculadorasRoute: BlogCalculadorasRoute,
   BlogGuiasOficiaisRoute: BlogGuiasOficiaisRoute,

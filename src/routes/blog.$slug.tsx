@@ -239,7 +239,7 @@ export const Route = createFileRoute("/blog/$slug")({
             author: {
               "@type": "Organization",
               name: post.author,
-              url: BASE_URL,
+              url: `${BASE_URL}/autor/diogo-gross`,
             },
             publisher: {
               "@type": "Organization",
@@ -388,7 +388,7 @@ function ArticlePage() {
         <p className="mt-5 text-lg text-muted-foreground">{post.excerpt}</p>
         <div className="mt-8 flex flex-wrap items-center gap-5 text-sm text-muted-foreground">
           <span className="inline-flex items-center gap-2">
-            <User className="w-4 h-4" /> {post.author}
+            <User className="w-4 h-4" /> <a href="/autor/diogo-gross" className="underline underline-offset-4 hover:opacity-80">{post.author}</a>
           </span>
           <span className="inline-flex items-center gap-2">
             <Calendar className="w-4 h-4" /> Publicado em {post.date}
