@@ -31,28 +31,28 @@ function ConversorMockup() {
   const d = DOCS[doc];
   const mover = (i: number, dir: number) => setArquivos((a) => { const n = [...a]; const j = i + dir; if (j < 0 || j >= n.length) return a; [n[i], n[j]] = [n[j], n[i]]; return n; });
   return (
-    <main className="mx-auto max-w-6xl px-4 py-10 text-slate-900">
+    <main className="min-h-screen bg-[#071633] px-4 py-10 text-white"><div className="mx-auto max-w-6xl">
       <p className="mb-3 inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-900">MOCKUP PARA APROVAÇÃO — ainda não converte de verdade</p>
-      <h1 className="text-4xl font-black tracking-tight">XML virou PDF. Sem instalar nada.</h1>
-      <p className="mt-3 max-w-2xl text-lg text-slate-600">Converta XML de NF-e, NFC-e, NFS-e, CT-e e MDF-e para PDF, imagem para PDF e junte vários PDFs — grátis, online e sem cadastro.</p>
-      <p className="mt-2 flex items-center gap-2 font-semibold text-emerald-700"><ShieldCheck className="h-5 w-5" /> Proposta: arquivo processado no seu navegador, sem upload para servidor.</p>
+      <h1 className="text-5xl font-black leading-[1.02] tracking-tight text-white md:text-7xl">XML virou <span className="text-[#22c55e]">PDF</span>.<br/>Sem instalar nada.</h1>
+      <p className="mt-5 max-w-2xl text-xl leading-relaxed text-[#dbeafe]">Converta XML de NF-e, NFC-e, NFS-e, CT-e e MDF-e para PDF, imagem para PDF e junte vários PDFs — grátis, online e sem cadastro.</p>
+      <p className="mt-3 flex items-center gap-2 text-lg font-bold text-[#4ade80]"><ShieldCheck className="h-5 w-5" /> Proposta: arquivo processado no seu navegador, sem upload para servidor.</p>
 
       <div className="mt-8 flex flex-wrap gap-2" role="tablist">
         {([["xml", FileCode2, "XML → PDF"], ["imagem", FileImage, "Imagem → PDF"], ["juntar", Files, "Juntar PDFs"]] as const).map(([id, Icon, label]) => (
-          <button key={id} onClick={() => setAba(id)} className={`flex items-center gap-2 rounded-full px-5 py-3 font-bold ${aba === id ? "bg-slate-900 text-white" : "bg-slate-100"}`}><Icon className="h-5 w-5" />{label}</button>
+          <button key={id} onClick={() => setAba(id)} className={`flex items-center gap-2 rounded-full px-5 py-3 font-bold ${aba === id ? "bg-[#22c55e] text-[#052e16] shadow-lg shadow-emerald-500/30" : "bg-white/10 text-white ring-1 ring-white/30 hover:bg-white/20"}`}><Icon className="h-5 w-5" />{label}</button>
         ))}
       </div>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
-        <section className="rounded-3xl border-2 border-dashed border-slate-300 p-6">
-          <button onClick={() => inputRef.current?.click()} className="flex w-full flex-col items-center gap-2 rounded-2xl bg-slate-50 py-10 font-bold hover:bg-emerald-50">
+        <section className="rounded-[2rem] bg-white p-6 text-[#0f172a] shadow-2xl shadow-black/40 ring-1 ring-white/20 md:p-8">
+          <button onClick={() => inputRef.current?.click()} className="flex w-full flex-col items-center gap-3 rounded-3xl border-2 border-dashed border-[#16a34a] bg-[#f0fdf4] px-4 py-12 text-xl font-black text-[#14532d] hover:bg-[#dcfce7]">
             <Upload className="h-10 w-10 text-emerald-600" /> Arraste os arquivos ou clique para escolher
-            <span className="text-sm font-normal text-slate-500">{aba === "xml" ? "XML de NF-e, NFC-e, NFS-e, CT-e ou MDF-e" : aba === "imagem" ? "JPG, PNG ou WEBP — várias de uma vez" : "Vários PDFs na ordem que você montar"}</span>
+            <span className="text-base font-semibold text-[#475569]">{aba === "xml" ? "XML de NF-e, NFC-e, NFS-e, CT-e ou MDF-e" : aba === "imagem" ? "JPG, PNG ou WEBP — várias de uma vez" : "Vários PDFs na ordem que você montar"}</span>
           </button>
           <input ref={inputRef} type="file" multiple className="hidden" onChange={(e) => setArquivos(Array.from(e.target.files ?? []).map((f) => f.name))} />
           <ul className="mt-4 space-y-2">
             {arquivos.map((nome, i) => (
-              <li key={`${nome}-${i}`} className="flex items-center gap-2 rounded-xl bg-slate-50 px-3 py-2">
+              <li key={`${nome}-${i}`} className="flex items-center gap-2 rounded-xl bg-[#f1f5f9] px-4 py-3 text-[#0f172a] ring-1 ring-[#e2e8f0]">
                 <span className="flex-1 truncate font-medium">{nome}</span>
                 <button aria-label="Subir" onClick={() => mover(i, -1)}><ArrowUp className="h-4 w-4" /></button>
                 <button aria-label="Descer" onClick={() => mover(i, 1)}><ArrowDown className="h-4 w-4" /></button>
@@ -63,16 +63,16 @@ function ConversorMockup() {
           {aba === "xml" && (
             <div className="mt-5">
               <p className="font-bold">Tipo de documento (prévia)</p>
-              <div className="mt-2 flex flex-wrap gap-2">{(Object.keys(DOCS) as DocTipo[]).map((t) => <button key={t} onClick={() => setDoc(t)} className={`rounded-full px-4 py-2 font-bold ${doc === t ? "bg-emerald-600 text-white" : "bg-slate-100"}`}>{t}</button>)}</div>
+              <div className="mt-2 flex flex-wrap gap-2">{(Object.keys(DOCS) as DocTipo[]).map((t) => <button key={t} onClick={() => setDoc(t)} className={`rounded-full px-4 py-2 font-bold ${doc === t ? "bg-[#071633] text-white" : "bg-[#e2e8f0] text-[#0f172a] hover:bg-[#cbd5e1]"}`}>{t}</button>)}</div>
               <p className="mt-4 rounded-xl bg-emerald-50 px-3 py-2 font-bold text-emerald-800">Layout oficial sempre: DANFE, DANFCe, DANFSe, DACTE e DAMDFE no modelo correto.</p>
             </div>
           )}
-          <button className="mt-6 w-full rounded-full bg-emerald-600 py-4 text-lg font-black text-white">Converter e baixar PDF grátis</button>
-          <p className="mt-2 text-center text-sm text-slate-500">No mockup o botão não converte — é só para aprovar a tela.</p>
+          <button className="mt-6 w-full rounded-full bg-[#16a34a] py-5 text-xl font-black text-white shadow-lg shadow-emerald-600/30 hover:bg-[#15803d]">Converter e baixar PDF grátis</button>
+          <p className="mt-3 text-center text-base font-semibold text-[#475569]">No mockup o botão não converte — é só para aprovar a tela.</p>
         </section>
 
-        <section aria-label="Prévia do PDF" className="rounded-3xl bg-slate-900 p-4">
-          <div className="mx-auto max-w-md rounded-lg bg-white p-6 shadow-xl">
+        <section aria-label="Prévia do PDF" className="rounded-[2rem] bg-white/10 p-4 ring-1 ring-white/25 backdrop-blur md:p-6"><p className="mb-4 text-center text-sm font-black uppercase tracking-[0.25em] text-[#93c5fd]">Prévia · layout oficial</p>
+          <div className="mx-auto max-w-md rounded-xl bg-white p-6 text-[#0f172a] shadow-2xl">
             <div className="flex items-start justify-between border-b-4 border-slate-900 pb-3">
               <div><p className="text-2xl font-black">{layout === "oficial" ? d.aux : `Resumo ${doc}`}</p><p className="text-sm text-slate-500">{doc} nº {d.numero}</p></div>
               <span className="rounded bg-emerald-100 px-2 py-1 text-xs font-black text-emerald-800">AUTORIZADA</span>
@@ -90,14 +90,14 @@ function ConversorMockup() {
         </section>
       </div>
 
-      <section className="mt-10 rounded-3xl bg-emerald-50 p-6">
-        <h2 className="text-2xl font-black">Emite nota todo mês?</h2>
-        <p className="mt-2">EmitaGo: R$ 60/CNPJ/mês até 5 CNPJs, documentos ilimitados no mês pago, sem fidelidade. Contador: parceria white-label R$ 40/CNPJ acima de 5. CIOT separado, R$ 1,50 por emissão. Certificado A1 R$ 129,90.</p>
+      <section className="mt-10 rounded-[2rem] bg-white p-8 text-[#0f172a] shadow-2xl">
+        <h2 className="text-3xl font-black text-[#071633]">Emite nota todo mês?</h2>
+        <p className="mt-3 text-lg leading-relaxed text-[#334155]">EmitaGo: R$ 60/CNPJ/mês até 5 CNPJs, documentos ilimitados no mês pago, sem fidelidade. Contador: parceria white-label R$ 40/CNPJ acima de 5. CIOT separado, R$ 1,50 por emissão. Certificado A1 R$ 129,90.</p>
         <div className="mt-4 flex flex-wrap gap-3">
           <a href={WHATSAPP_URL} className="flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-3 font-black text-white"><MessageCircle className="h-5 w-5" /> Testar no WhatsApp</a>
-          <Link to="/planos" className="rounded-full bg-white px-6 py-3 font-black">Ver planos</Link>
+          <Link to="/planos" className="rounded-full bg-[#071633] px-6 py-3 font-black text-white">Ver planos</Link>
         </div>
       </section>
-    </main>
+    </div></main>
   );
 }
