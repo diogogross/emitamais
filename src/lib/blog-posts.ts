@@ -264,11 +264,11 @@ export const blogPosts: BlogPost[] = [
 {
   "slug": "danfe-simplificado-o-que-e-quando-usar",
   "category": "Notas Fiscais",
-  "title": "DANFE simplificado: o que é e quando usar",
-  "seoTitle": "DANFE simplificado: o que é e quando usar | EmitaGo",
-  "excerpt": "O DANFE simplificado é a versão reduzida do documento auxiliar da NF-e. Veja quando ele pode ser usado, o que muda com o Tipo 2 e como consultar a nota pela chave de acesso.",
+  "title": "DANFE simplificado fora da regra não acoberta a carga: quando vale (e o Tipo 2 de 2026)",
+  "seoTitle": "DANFE simplificado fora da regra não acoberta a carga | EmitaGo",
+  "excerpt": "Usou DANFE simplificado fora das hipóteses da lei? O papel não acoberta a mercadoria. Veja quando vale, o Tipo 2 de 2026 e como consultar pela chave de acesso.",
   "date": "07 Dec 2026",
-  "updatedAt": "07 Dec 2026",
+  "updatedAt": "27 Dec 2026",
   "readMin": 7,
   "image": "/images/blog/nfe-danfe.svg",
   "imageWidth": 1600,
@@ -278,7 +278,7 @@ export const blogPosts: BlogPost[] = [
   "content": [
     {
       "type": "paragraph",
-      "text": "A consulta por DANFE simplificado é uma das mais frequentes sobre NF-e no Google: quem vende fora do estabelecimento, emite etiqueta de remessa ou atende no balcão quer saber se pode usar a versão reduzida do documento auxiliar — e em que situações ela é válida. A resposta curta é que o DANFE simplificado existe há anos, mas só vale nas hipóteses previstas na legislação. Em 2026, ele ganhou ainda uma variação nova, o Tipo 2, e um novo leiaute ligado à Reforma Tributária. Este guia explica cada caso."
+      "text": "A consulta por DANFE simplificado é uma das mais frequentes sobre NF-e no Google: quem vende fora do estabelecimento, emite etiqueta de remessa ou atende no balcão quer saber se pode usar a versão reduzida do documento auxiliar — e em que situações ela é válida. A resposta curta é que o DANFE simplificado existe há anos, mas só vale nas hipóteses previstas na legislação: fora delas, o papel não acoberta a mercadoria. Em 2026, ele ganhou ainda uma variação nova, o Tipo 2, e um novo leiaute ligado à Reforma Tributária. Este guia explica cada caso. Para emitir NF-e com DANFE e XML organizados, veja o [sistema de emissão de NF-e](https://www.emitago.com.br/solucoes/nfe) e os [planos de R$ 60/CNPJ/mês](https://www.emitago.com.br/planos)."
     },
     {
       "type": "heading",
@@ -2661,11 +2661,12 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "nfce-varejo",
     category: "Notas Fiscais",
-    title: "NFC-e modelo 65: emissor de cupom fiscal e PDV para o varejo",
+    title: "NFC-e varejo: caixa sem modelo 65 perde a venda — PDV, CSC e contingência",
+    seoTitle: "NFC-e varejo: caixa sem modelo 65 perde a venda | EmitaGo",
     excerpt:
-      "Entenda o que é NFC-e modelo 65, como escolher um emissor de cupom fiscal e preparar seu PDV, credenciamento, QR Code e contingência conforme a SEFAZ.",
+      "Varejo sem NFC-e modelo 65 trava no caixa: em SP ela é obrigatória desde 01/01/2026 no lugar do SAT. Veja PDV, CSC, QR Code e contingência sem perder venda.",
     date: "26 Nov 2026",
-    updatedAt: "26 Nov 2026",
+    updatedAt: "27 Dec 2026",
     readMin: 8,
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
     imageWidth: 1200,
@@ -2675,7 +2676,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "A NFC-e (Nota Fiscal de Consumidor Eletrônica, modelo 65) é um documento fiscal digital usado para registrar vendas de mercadorias no varejo ao consumidor. O emissor transmite os dados à SEFAZ; após a autorização, o consumidor recebe o DANFE NFC-e, que pode ser consultado pelo QR Code conforme o leiaute vigente."
+        text: "A NFC-e (Nota Fiscal de Consumidor Eletrônica, modelo 65) é o documento fiscal digital das vendas de mercadorias no varejo ao consumidor — e em São Paulo ela é obrigatória desde 1º de janeiro de 2026, substituindo o CF-e-SAT. O emissor transmite os dados à SEFAZ; após a autorização, o consumidor recebe o DANFE NFC-e, que pode ser consultado pelo QR Code conforme o leiaute vigente. Para vender no balcão sem travar o caixa, veja o [sistema de emissão de NFC-e](https://www.emitago.com.br/solucoes/nfce) e os [planos de R$ 60/CNPJ/mês](https://www.emitago.com.br/planos)."
       },
       {
         type: "heading",
