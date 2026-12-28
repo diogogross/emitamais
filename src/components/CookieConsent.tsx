@@ -21,16 +21,33 @@ function loadPrefs(): Prefs | null {
 
 // Diogo 17/12: qualquer decisão no banner de cookies (aceitar, recusar
 // ou fechar) dispara também o convite de inscrição do OneSignal.
+// Auditoria 28/12/2026: o convite não aparece no meio da primeira
+// leitura; espera engajamento (rolar 35% da página) ou 30s após a
+// decisão, o que vier primeiro, e dispara uma única vez.
+let oneSignalPromptArmed = false;
 function triggerOneSignalPrompt() {
-  if (typeof window === "undefined") return;
-  const w = window as unknown as { OneSignalDeferred?: Array<(os: any) => void> };
-  w.OneSignalDeferred = w.OneSignalDeferred || [];
-  w.OneSignalDeferred.push(async (OneSignal: any) => {
-    try {
-      if (OneSignal?.Notifications?.permission) return;
-      await OneSignal?.Slidedown?.promptPush?.();
-    } catch {}
-  });
+  if (typeof window === "undefined" || oneSignalPromptArmed) return;
+  oneSignalPromptArmed = true;
+  let fired = false;
+  const fire = () => {
+    if (fired) return;
+    fired = true;
+    window.removeEventListener("scroll", onScroll);
+    const w = window as unknown as { OneSignalDeferred?: Array<(os: any) => void> };
+    w.OneSignalDeferred = w.OneSignalDeferred || [];
+    w.OneSignalDeferred.push(async (OneSignal: any) => {
+      try {
+        if (OneSignal?.Notifications?.permission) return;
+        await OneSignal?.Slidedown?.promptPush?.();
+      } catch {}
+    });
+  };
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (max > 0 && window.scrollY / max >= 0.35) fire();
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.setTimeout(fire, 30000);
 }
 
 function savePrefs(p: Prefs) {

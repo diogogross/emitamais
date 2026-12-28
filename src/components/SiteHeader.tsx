@@ -42,7 +42,7 @@ export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-xl bg-background/40 border-b border-white/5 print:hidden">
+    <header className="sticky top-0 z-50 backdrop-blur-xl bg-background/95 shadow-[0_8px_30px_rgba(0,0,0,0.25)] border-b border-white/10 print:hidden">
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
         <Link to="/" className="flex items-center gap-2.5 font-display text-xl font-bold" aria-label="EmitaGo — início">
           <img src="/logo%20transparente%20letra%20braca.png" alt="EmitaGo" width={160} height={48} className="w-36 sm:w-40 h-12 object-contain drop-shadow-[0_4px_12px_rgba(59,130,246,0.5)]" />

@@ -78,7 +78,7 @@ export function PortalTicker() {
         @media (prefers-reduced-motion: reduce){.emitago-ticker-track{animation:none}}`}</style>
       <div className="mx-auto flex h-9 max-w-7xl items-center px-4 sm:px-6">
         <span className="mr-3 shrink-0 text-[11px] font-black uppercase tracking-widest text-emerald-700">Mercado</span>
-        <div className="relative min-w-0 flex-1 overflow-hidden">
+        <div className="relative min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_24px,black_calc(100%-24px),transparent)]">
           {data?.stocks.length ? (
             <div className="emitago-ticker-track flex w-max items-center">
               {[0, 1].map(copy => (

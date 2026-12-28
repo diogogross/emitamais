@@ -112,7 +112,7 @@ function GuiasOficiaisPage() {
           <Link to="/blog/painel" className="ml-auto shrink-0 rounded-full bg-emerald-500 px-4 py-2.5 text-sm font-black text-[#071b3a]">Entrar</Link>
         </div>
         <nav className="border-t border-white/15">
-          <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
+          <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-6 md:flex-wrap md:overflow-visible">
             <Link to="/blog" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Portal</Link>
             <Link to="/blog/servicos" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Serviços</Link>
             <Link to="/ferramentas" className="whitespace-nowrap px-3 py-3 text-sm font-bold text-white hover:bg-white/10">Ferramentas</Link>

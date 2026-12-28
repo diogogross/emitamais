@@ -185,7 +185,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                         acceptButton: "Quero receber",
                         cancelButton: "Agora não",
                       },
-                      delay: { pageViews: 1, timeDelay: 3 },
+                      // Auditoria 28/12/2026: convite só depois de
+                      // engajamento (2ª página + 60s), nunca cobrindo
+                      // o título no meio da primeira leitura.
+                      delay: { pageViews: 2, timeDelay: 60 },
                     },
                   ],
                 },

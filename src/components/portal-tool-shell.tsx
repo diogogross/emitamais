@@ -113,7 +113,7 @@ export function PortalToolShell({
           </Link>
         </div>
         <nav className="border-t border-white/15">
-          <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
+          <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-6 md:flex-wrap md:overflow-visible">
             {NAV.map((item) =>
               item.to === active ? (
                 <span key={item.to} className="whitespace-nowrap bg-white px-3 py-3 text-sm font-black text-[#071b3a]">
