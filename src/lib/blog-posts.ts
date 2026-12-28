@@ -427,11 +427,11 @@ export const blogPosts: BlogPost[] = [
 {
   "slug": "nfce-em-contingencia-o-que-fazer-sem-internet",
   "category": "Notas Fiscais",
-  "title": "NFC-e em contingência: o que fazer sem internet",
-  "seoTitle": "NFC-e em contingência: o que fazer sem internet | EmitaGo",
-  "excerpt": "A internet caiu ou a SEFAZ saiu do ar e a NFC-e não autoriza? Veja como funciona a emissão em contingência, o passo a passo no caixa e o prazo para transmitir as notas depois.",
+  "title": "Internet caiu no caixa? NFC-e em contingência tem prazo pra transmitir",
+  "seoTitle": "NFC-e em contingência: prazo pra transmitir ou vira problema | EmitaGo",
+  "excerpt": "Internet caiu ou SEFAZ fora do ar? Não pare o caixa nem venda sem nota: emita a NFC-e em contingência e transmita no prazo da sua UF — duplicar a venda vira problema fiscal.",
   "date": "08 Dec 2026",
-  "updatedAt": "08 Dec 2026",
+  "updatedAt": "28 Dec 2026",
   "readMin": 7,
   "image": "/images/blog/ibs-cbs-nfce-varejo.svg",
   "imageWidth": 1200,
@@ -441,7 +441,7 @@ export const blogPosts: BlogPost[] = [
   "content": [
     {
       "type": "paragraph",
-      "text": "A internet caiu no meio do expediente, a SEFAZ está fora do ar e a NFC-e não autoriza — o que fazer? Essa é uma das dúvidas mais comuns de quem vende no varejo, e também a dúvida por trás da consulta mais frequente do site no Google, “sefaz fora do ar”. A resposta é a emissão em contingência: um modo previsto na legislação para o caixa continuar vendendo quando a nota não pode ser autorizada na hora, com transmissão posterior à SEFAZ. Este guia explica quando usar, o passo a passo no balcão e o que conferir quando a conexão voltar."
+      "text": "A internet caiu no meio do expediente, a SEFAZ está fora do ar e a NFC-e não autoriza — o que fazer? Essa é uma das dúvidas mais comuns de quem vende no varejo, e também a dúvida por trás da consulta mais frequente do site no Google, “sefaz fora do ar”. A resposta é a emissão em contingência: um modo previsto na legislação para o caixa continuar vendendo quando a nota não pode ser autorizada na hora, com transmissão posterior à SEFAZ. Este guia explica quando usar, o passo a passo no balcão e o que conferir quando a conexão voltar. Para emitir NFC-e modelo 65 sem travar o caixa, veja a [solução de NFC-e](https://www.emitago.com.br/solucoes/nfce) e os [planos](https://www.emitago.com.br/planos) do EmitaGo, R$ 60,00/CNPJ/mês (R$ 40,00 acima de 5 CNPJs)."
     },
     {
       "type": "heading",
@@ -3806,11 +3806,11 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "mei-dois-funcionarios-2027",
     "category": "Notas Fiscais",
-    "title": "MEI pode contratar 2 funcionários em 2027? Entenda a regra",
-    "seoTitle": "MEI pode ter 2 funcionários em 2027? Regra e custo | EmitaGo",
-    "excerpt": "MEI pode contratar 2 funcionários a partir de 2027: veja o salário permitido, eSocial, FGTS e os erros que desenquadram o MEI. Confira a regra completa.",
+    "title": "2º funcionário do MEI só vale em 01/01/2027 — antes disso, não contrate",
+    "seoTitle": "MEI com 2 funcionários em 2027: vale só a partir de 01/01 | EmitaGo",
+    "excerpt": "A LC 238/2026 libera o 2º funcionário do MEI só a partir de 01/01/2027. Contratar antes segue o limite de 1: veja salário, eSocial e FGTS pra não errar na largada.",
     "date": "24 Nov 2026",
-    "updatedAt": "16 Dec 2026",
+    "updatedAt": "28 Dec 2026",
     "readMin": 6,
     "image": "/images/blog/mei-funcionarios-2027.svg",
     "imageWidth": 1200,
@@ -3819,7 +3819,7 @@ export const blogPosts: BlogPost[] = [
     "content": [
       {
         "type": "paragraph",
-        "text": "A legislação atualizada para 2027 amplia a capacidade de contratação do Microempreendedor Individual. A Lei Complementar nº 238/2026 permite que o MEI tenha até dois empregados registrados, em vez do limite anterior de um, a partir de 1º de janeiro de 2027."
+        "text": "Resposta direta: sim, o MEI poderá ter até dois empregados registrados — mas só a partir de 1º de janeiro de 2027, pela Lei Complementar nº 238/2026, em vez do limite anterior de um. Antes dessa data, vale o limite atual: não antecipe a contratação. Com a equipe crescendo, organize a emissão de notas nos [planos](https://www.emitago.com.br/planos) do EmitaGo, R$ 60,00/CNPJ/mês (R$ 40,00 acima de 5 CNPJs)."
       },
       { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
       { type: "list", items: ["MEI com 1 funcionário quer contratar o segundo em 2027: confira a regra vigente e o custo de folha antes de registrar.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
@@ -3867,7 +3867,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "paragraph",
-        "text": "Com mais pessoas na equipe, aumenta a importância de controlar vendas, serviços, documentos fiscais e custos. O EmitaGo oferece soluções online para emissão de documentos fiscais e organização da rotina de empresas. Consulte a equipe para confirmar quais recursos se encaixam no seu negócio e no seu enquadramento."
+        "text": "Com mais pessoas na equipe, aumenta a importância de controlar vendas, serviços, documentos fiscais e custos. O EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60,00/CNPJ/mês (R$ 40,00 acima de 5 CNPJs), sem fidelidade: veja os [planos](https://www.emitago.com.br/planos) e chame no WhatsApp para confirmar o recurso certo para o seu enquadramento."
       },
       {
         "type": "heading",
