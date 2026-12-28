@@ -4,6 +4,116 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "empresa-aberta-nao-entra-simples-nacional-janeiro-2027",
+  "category": "Simples Nacional",
+  "title": "Empresa aberta não entra no Simples em janeiro de 2027: só MEI e empresa nova têm prazo até 29/01",
+  "seoTitle": "Simples em janeiro de 2027? Empresa aberta ficou fora | EmitaGo",
+  "excerpt": "Quem deixou a opção pelo Simples Nacional para janeiro de 2027 perdeu a janela: empresa já aberta tinha de pedir de 01/09 a 15/10/2026. Em janeiro só restam o MEI, pelo Simei até 29/01/2027, e a empresa nova, na inscrição do CNPJ. Veja em qual grupo o seu cliente está e o que fazer agora.",
+  "date": "28 Dec 2026",
+  "updatedAt": "28 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/empresa-aberta-simples-janeiro-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Empresa aberta fora do Simples Nacional em janeiro de 2027, com prazo do MEI até 29 de janeiro",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Resposta direta: empresa que já estava aberta e fora do Simples Nacional não consegue entrar no regime em janeiro de 2027. A janela de opção para 2027 foi antecipada e fechou em 2026: pedido de 1º de setembro a 15 de outubro de 2026, regularização de pendências até 30 de outubro e cancelamento da solicitação até 20 de dezembro, tudo pela Resolução CGSN nº 194/2026, conforme a Receita Federal. Em janeiro de 2027 restam só dois caminhos: o MEI, que pede a opção pelo Simei até 29/01/2027, e a empresa nova, que faz a opção no próprio pedido de inscrição do CNPJ. Quem perdeu a janela passa 2027 no regime em que já está — e precisa planejar o ano assim, sem emitir nota como se fosse do Simples."
+    },
+    {
+      "type": "quote",
+      "text": "Janeiro de 2027 não reabre o Simples para empresa já aberta. MEI tem até 29/01 pelo Simei; empresa nova opta na abertura do CNPJ."
+    },
+    {
+      "type": "heading",
+      "text": "A tabela que separa quem ainda tem prazo de quem perdeu"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Empresa já aberta, fora do Simples, querendo entrar em 2027: prazo encerrado. O pedido era de 01/09 a 15/10/2026, com efeitos a partir de 01/01/2027; pendência impeditiva podia ser regularizada até 30/10/2026 e o cancelamento do pedido, até 20/12/2026 (Resolução CGSN nº 194/2026).",
+        "MEI querendo entrar ou voltar ao Simei: prazo aberto em janeiro de 2027, até 29/01/2027, último dia útil do mês. Detalhamos as pendências que barram o enquadramento em [Opção pelo Simei em 2027](https://www.emitago.com.br/blog/opcao-simei-2027-4-a-29-janeiro-pendencias-regularizar) e o retorno de quem desenquadrou em [MEI desenquadrado em 2026 pode voltar em janeiro de 2027](https://www.emitago.com.br/blog/mei-desenquadrado-2026-reenquadramento-janeiro-2027).",
+        "Empresa nova, em início de atividade: a opção é feita na inscrição do CNPJ, não no calendário geral. A Resolução CGSN nº 194/2026 exclui do calendário as empresas inscritas no CNPJ entre 16/10 e 31/12/2026, para fins da opção pelo Simples — ou seja, quem abriu no fim de 2026 não dependia da janela de outubro.",
+        "Empresa já optante pelo Simples querendo o regime regular de IBS e CBS (o híbrido) no 1º semestre de 2027: também encerrado. A opção era de 01/09 a 30/10/2026, com cancelamento até 20/12/2026. Quem não optou segue recolhendo IBS e CBS dentro do DAS, com a cobrança dos novos tributos começando em 01/03/2027."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Por que o prazo saiu de janeiro"
+    },
+    {
+      "type": "paragraph",
+      "text": "O calendário antigo — pedir em janeiro, com efeito no próprio ano — foi antecipado por causa da Reforma Tributária: a empresa precisava decidir, ainda em 2026, se estaria no Simples em 2027 e se recolheria IBS e CBS dentro do DAS ou pelo regime regular. O Comitê Gestor do Simples Nacional ajustou os prazos pela Resolução CGSN nº 194/2026, publicada no Diário Oficial de 28/09/2026, prorrogando o pedido de opção até 15/10/2026. A Secretaria da Fazenda de São Paulo resume a mudança sem rodeio: antes a opção era solicitada em janeiro; agora é solicitada em setembro/outubro do ano anterior, com efeitos a partir de janeiro seguinte — e nos próximos anos a janela tende a ser só de 01 a 30 de setembro. Quem montar o calendário do escritório com a regra antiga vai procurar em janeiro um prazo que fechou em outubro."
+    },
+    {
+      "type": "heading",
+      "text": "O que o contador faz agora, cliente a cliente"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Confira a consulta da opção de cada cliente que pediu entrada para 2027: deferida, indeferida ou cancelada. É essa consulta, e não a intenção do cliente, que define o regime de 01/01/2027. Quem entra no Simples em janeiro tem ainda o módulo Receitas Anteriores à Opção do PGDAS-D: dezembro de 2026 se informa até 20/01/2027.",
+        "Separe a carteira nos três grupos da tabela acima. Para o MEI, agende o pedido do Simei em janeiro, sem deixar para 29/01. Para a empresa nova, confira a opção no ato da inscrição do CNPJ — esquecer esse passo na abertura é o erro que não tem conserto em janeiro.",
+        "Para quem perdeu a janela, feche o planejamento de 2027 no regime atual (lucro presumido ou real, conforme o caso), ajuste a emissão de nota e a apuração para esse regime e já marque a próxima janela de opção, em setembro de 2027, para valer em 2028. Não emita documento como optante do Simples quem não teve a opção deferida.",
+        "Avise o cliente por escrito. A conversa 'em janeiro a gente entra no Simples' virou armadilha: sem o registro do aviso, o retrabalho e a diferença de imposto caem no colo do escritório."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contador: com a carteira separada, o próximo gargalo de janeiro é o PGDAS-D de quem está no Simples. A [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027 e recebe a lista de espera — sem pedir credencial. E para tirar a emissão de nota dos clientes da sua lista de urgências, a parceria white-label da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) custa R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade, com suporte humano das 07h às 00h. Empresa que emite por conta própria paga R$ 60/CNPJ/mês, pré-pago, nos [planos](https://www.emitago.com.br/planos) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Posso optar pelo Simples Nacional em janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se a empresa já estava aberta e fora do regime, não. O pedido para 2027 foi de 01/09 a 15/10/2026, pela Resolução CGSN nº 194/2026. Em janeiro só o MEI pede o Simei, até 29/01/2027, e a empresa nova opta na inscrição do CNPJ."
+    },
+    {
+      "type": "heading",
+      "text": "Perdi o prazo de outubro. Fico fora do Simples o ano todo de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sim, para a empresa já constituída: 2027 é apurado no regime atual e a próxima janela de opção é a de setembro de 2027, para efeitos em 2028. Por isso vale fechar o planejamento do ano já em janeiro, em vez de esperar uma prorrogação que a norma não prevê."
+    },
+    {
+      "type": "heading",
+      "text": "Abri o CNPJ em novembro de 2026. Também perdi?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não pelo calendário geral: a Resolução CGSN nº 194/2026 exclui desse calendário as empresas em início de atividade inscritas no CNPJ entre 16/10 e 31/12/2026, para fins da opção pelo Simples. Confira se a opção foi marcada na inscrição e qual é a situação na consulta da opção."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal, setembro/2026 — Simples Nacional 2027: entenda os novos prazos (opção 01/09 a 15/10/2026, pendências até 30/10, cancelamento até 20/12, regime regular IBS/CBS até 30/10)",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade"
+    },
+    {
+      "type": "source",
+      "label": "Resolução CGSN nº 194, de 25/09/2026 (DOU) — prazos de opção pelo Simples e pelo regime regular de IBS/CBS para 2027, exceção das empresas em início de atividade",
+      "href": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-194-de-25-de-setembro-de-2026-735097948"
+    },
+    {
+      "type": "source",
+      "label": "Secretaria da Fazenda de São Paulo — Opção pelo Simples Nacional: novo modelo para empresas já constituídas, antes em janeiro, agora em setembro/outubro do ano anterior",
+      "href": "https://portal.fazenda.sp.gov.br/servicos/simples/Paginas/Op%C3%A7%C3%A3o-do-Simples-Nacional.aspx"
+    }
+  ]
+},
+{
   "slug": "pepc-40-pontos-prazo-31-dezembro-2026-contador",
   "category": "Contabilidade",
   "title": "Faltam 4 dias: contador obrigado ao PEPC que não fechar 40 pontos até 31/12 pode perder o CNAI ou o CNPC",
@@ -1578,8 +1688,6 @@ export const noticiasBlogPosts: BlogPost[] = [
       "type": "paragraph",
       "text": "Quem fecha o mês de dezenas de clientes do Simples Nacional conhece a maratona: abrir o portal, apurar cliente por cliente, transmitir a declaração, baixar o DAS, conferir o recibo — e repetir tudo no mês seguinte. A Receita Federal anunciou a saída oficial dessa rotina manual. Em 15 de dezembro de 2026, foi publicada no Receita Integra a documentação da API gratuita do PGDAS-D, que fica disponível a partir de 1º de fevereiro de 2027, já valendo para o período de apuração de janeiro de 2027. Em outras palavras: a declaração que você entrega em fevereiro, referente a janeiro, já pode nascer automatizada."
     },
-      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
-      { type: "list", items: ["Contador com 20 clientes no Simples: a partir de 01/02/2027 a API do PGDAS-D permite transmitir e gerar DAS com procuração.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
     {
       "type": "quote",
       "text": "API gratuita do PGDAS-D: documentação publicada em 15/12/2026, liberação em 01/02/2027, primeira apuração atendida a de janeiro/2027. Credencial do contador + procuração do cliente."
@@ -4196,8 +4304,6 @@ export const noticiasBlogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Agora é oficial, sem estimativa: o Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União, fixou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027 — R$ 122 acima dos R$ 1.621 atuais, com valor diário de R$ 58,10 e hora de R$ 8,30 na jornada de 42 horas (divisor 210). Como a contribuição previdenciária do MEI é 5% do salário mínimo, ela sobe de R$ 81,05 para R$ 87,15. Somando o R$ 1 fixo de CBS e IBS que a reforma tributária coloca dentro do DAS a partir de 2027, a guia aumenta R$ 7,10 por mês em todas as atividades.",
       },
-      { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
-      { type: "list", items: ["Com salário mínimo de R$ 1.743, o DAS-MEI de 2027 sobe: programe o débito e confira a guia no PGMEI todo mês.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
       {
         type: "heading",
         text: "Quanto fica o DAS do MEI em 2027, por atividade",

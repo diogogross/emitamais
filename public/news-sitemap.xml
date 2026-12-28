@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/empresa-aberta-nao-entra-simples-nacional-janeiro-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:26:00-03:00</news:publication_date>
+      <news:title>Empresa aberta não entra no Simples em janeiro de 2027: só MEI e empresa nova têm prazo até 29/01</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/pepc-40-pontos-prazo-31-dezembro-2026-contador</loc>
     <news:news>
       <news:publication>
@@ -31,17 +42,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T03:26:00-03:00</news:publication_date>
       <news:title>Streaming e plataforma digital no alvo: NFS-e Digi promete acabar com a nota uma a uma, mas adesão ainda não abriu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/preco-de-gondola-nf-e-nfc-e-nt-2026012-rejeicao-5-abril-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T15:26:00-03:00</news:publication_date>
-      <news:title>NF-e e NFC-e sem preço de gôndola serão rejeitadas em 05/04/2027: NT 2026.012 cria 37 rejeições novas</news:title>
     </news:news>
   </url>
 </urlset>
