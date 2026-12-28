@@ -100,12 +100,12 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
   {
     slug: "nota-fiscal-de-devolucao-como-emitir",
     category: "Notas Fiscais",
-    title: "Nota fiscal de devolução: quando emitir e como fazer certo",
-    seoTitle: "Nota fiscal de devolução: como emitir | EmitaGo",
+    title: "Nota fiscal de devolução: erro aqui perde o ICMS",
+    seoTitle: "Nota fiscal de devolução: como emitir sem perder ICMS | EmitaGo",
     excerpt:
-      "Cliente devolveu a mercadoria ou você precisa devolver uma compra? Veja a diferença entre devolução e cancelamento, os CFOPs 1.202/5.202 e o passo a passo para emitir.",
+      "Cliente devolveu a mercadoria e a nota de venda já circulou? Cancelar não pode: emita a nota fiscal de devolução finalidade 4, CFOP 1.202/5.202, espelhando a nota original — ou o ICMS da venda fica perdido. Passo a passo completo.",
     date: "11 Dec 2026",
-    updatedAt: "11 Dec 2026",
+    updatedAt: "28 Dec 2026",
     readMin: 8,
     image: "/images/blog/nfe-danfe.svg",
     imageWidth: 1200,
@@ -115,7 +115,7 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "A mercadoria voltou: cliente desistiu, produto chegou com defeito, quantidade errada, compra que não serviu. Quando a nota de venda já foi emitida e a mercadoria já circulou, não dá para simplesmente cancelar — o caminho fiscal é a nota fiscal de devolução, que anula os efeitos da operação original e devolve o imposto destacado. Neste guia você vê a diferença entre devolução e cancelamento, quem emite em cada situação, os CFOPs certos e o passo a passo. Se a mercadoria saiu sem ser venda, o tema é outro: veja o guia de [nota fiscal de remessa](https://www.emitago.com.br/blog/nota-fiscal-de-remessa-como-emitir).",
+        text: "A mercadoria voltou e a nota de venda já circulou? Não cancele: o caminho é a nota fiscal de devolução, finalidade 4, referenciando a chave da nota original e espelhando itens, valores e impostos — é ela que anula a operação e recupera o ICMS destacado. Cliente desistiu, produto com defeito, quantidade errada, compra que não serviu: neste guia você vê a diferença entre devolução e cancelamento, quem emite em cada situação, os CFOPs 1.202/2.202 e 5.202/6.202 e o passo a passo. Se a mercadoria saiu sem ser venda, o tema é outro: veja o guia de [nota fiscal de remessa](https://www.emitago.com.br/blog/nota-fiscal-de-remessa-como-emitir). Se o cliente nem aceitou receber, veja [recusa de mercadoria na entrega](https://www.emitago.com.br/blog/recusa-de-mercadoria-na-entrega-nfe-2027). Para emitir sem erro, conheça a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe) do EmitaGo por R$ 60,00 por CNPJ/mês (R$ 40,00 acima de 5 CNPJs): veja os [planos](https://www.emitago.com.br/planos) ou chame no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20nota%20fiscal%20de%20devolu%C3%A7%C3%A3o%20no%20EmitaGo.).",
       },
       { type: "quote", text: "Cancelamento apaga uma nota que não deveria existir. Devolução desfaz uma operação que aconteceu — e recupera o imposto dela." },
       { type: "heading", text: "Devolução não é cancelamento" },
@@ -129,7 +129,7 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
         items: [
           "Devolução de venda: o cliente devolve para a sua empresa. Se o cliente emite nota, ele emite a devolução; se é pessoa física ou não emite, a sua empresa emite uma nota de entrada de devolução, documentando o retorno da mercadoria.",
           "Devolução de compra: a sua empresa devolve para o fornecedor. Você emite uma NF-e de saída de devolução, referenciando a nota de compra original.",
-          "Recusa no ato da entrega: se o cliente recusa a mercadoria na porta, sem aceitá-la, a mercadoria retorna com a própria nota de venda, acompanhada da declaração de recusa — não se emite devolução, porque a entrega nunca aconteceu. Confirme o procedimento com a contabilidade, pois há regras estaduais específicas.",
+          "Recusa no ato da entrega: se o cliente recusa a mercadoria na porta, sem aceitá-la, não é devolução finalidade 4 — a entrega nunca aconteceu. A partir de 01/01/2027 o retorno usa nota de crédito tipo 03 ou 06, ou nota de débito tipo 09 na recusa parcial de contribuinte do ICMS (Ajuste SINIEF 49/2025). Veja o guia de [recusa de mercadoria na entrega](https://www.emitago.com.br/blog/recusa-de-mercadoria-na-entrega-nfe-2027).",
         ],
       },
       { type: "heading", text: "CFOP da devolução: 1.202, 2.202, 5.202 e 6.202" },
@@ -178,7 +178,7 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
       { type: "heading", text: "Devolução no EmitaGo" },
       {
         type: "paragraph",
-        text: "No EmitaGo, a nota de devolução sai a partir da nota original, com finalidade, CFOP e referência certos, em segundos — no computador, no celular ou na maquininha. E o mesmo sistema cuida de toda a sua emissão: NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT, a partir de R$ 60 por CNPJ/mês, sem fidelidade e com suporte humano das 7h à meia-noite. Conheça os [planos](https://www.emitago.com.br/planos) e emita sem dor de cabeça.",
+        text: "No EmitaGo, a nota de devolução sai a partir da nota original, com finalidade, CFOP e referência certos, em segundos — no computador, no celular ou na maquininha. E o mesmo sistema cuida de toda a sua emissão: NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT, a partir de R$ 60 por CNPJ/mês, sem fidelidade e com suporte humano das 7h à meia-noite. Conheça a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20nota%20fiscal%20de%20devolu%C3%A7%C3%A3o%20no%20EmitaGo.) para emitir sem dor de cabeça.",
       },
     ],
   },
@@ -446,4 +446,111 @@ export const nfeOperacoesBlogPosts: BlogPost[] = [
       },
     ],
   },
-];
+  {
+    slug: "recusa-de-mercadoria-na-entrega-nfe-2027",
+    category: "Notas Fiscais",
+    title: "Recusou a mercadoria? Nova NF-e obrigatória em 2027",
+    seoTitle: "Recusa de mercadoria na entrega: NF-e em 2027 | EmitaGo",
+    excerpt:
+      "Cliente recusou a mercadoria na entrega ou não foi localizado? A partir de 01/01/2027 o retorno exige NF-e de crédito tipo 03 ou 06 — ou débito tipo 09. Veja quem emite em cada caso, sem cancelar a nota original.",
+    date: "28 Dec 2026",
+    updatedAt: "28 Dec 2026",
+    readMin: 7,
+    image: "/images/blog/nfe-danfe.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração de DANFE da NF-e de retorno por recusa de mercadoria na entrega",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "O caminhão voltou com a carga: o cliente recusou a mercadoria na porta ou simplesmente não foi localizado na tentativa de entrega. E agora — cancela a NF-e de venda, emite devolução ou não emite nada? A resposta muda em 01/01/2027: o procedimento do Ajuste SINIEF 49/2025, que já produz efeitos desde 03/08/2026, passa a ser obrigatório para os contribuintes. Na recusa total ou na não localização, quem vendeu emite NF-e de entrada com finalidade 5 (nota de crédito), tipo 03. Na recusa parcial, depende de quem comprou: se não é contribuinte do ICMS, quem vendeu emite nota de crédito tipo 06; se é contribuinte, o próprio comprador emite NF-e de saída com finalidade 6 (nota de débito), tipo 09. Cancelar a nota original não é o caminho: a mercadoria circulou. Neste guia você vê os três cenários, os campos que a norma já define e os eventos que acompanham o retorno. Se o cliente aceitou a mercadoria e só depois devolveu, o caso é outro: veja o guia de [nota fiscal de devolução](https://www.emitago.com.br/blog/nota-fiscal-de-devolucao-como-emitir). E se o seu emissor atual não tem nota de crédito e de débito, conheça a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe) do EmitaGo, por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs): veja os [planos](https://www.emitago.com.br/planos) ou chame no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20NF-e%20de%20retorno%20por%20recusa%20no%20EmitaGo.).",
+      },
+      { type: "quote", text: "Recusa na entrega não é devolução nem cancelamento: a partir de 01/01/2027, o retorno tem nota própria — crédito 03, crédito 06 ou débito 09, conforme o caso." },
+      { type: "heading", text: "Recusa, devolução e cancelamento: três coisas diferentes" },
+      {
+        type: "list",
+        items: [
+          "Cancelamento: só antes da circulação da mercadoria e, em regra, em até 24 horas da autorização. Se a carga saiu e voltou recusada, a operação existiu — a nota original não pode ser cancelada.",
+          "Devolução (finalidade 4): o cliente recebeu a mercadoria, aceitou a entrega e depois devolveu — defeito, desistência, quantidade errada. É a nota que espelha a venda original.",
+          "Recusa na entrega: o cliente não aceitou receber, total ou parcialmente, ou não foi localizado. O retorno é documentado pelas notas de crédito e de débito do Ajuste SINIEF 49/2025, criadas para os ajustes de IBS e CBS e adaptadas ao ICMS.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A confusão entre os três é o erro mais comum — e o mais caro: cancelar nota de mercadoria que circulou, ou emitir devolução finalidade 4 para uma recusa, deixa estoque, imposto e documento sem bater. A regra da recusa mudou duas vezes em 2026: o Ajuste SINIEF 8/2026 unificou o procedimento no remetente, e o Ajuste SINIEF 34/2026, publicado em 14/09/2026, restabeleceu a distinção entre destinatário contribuinte e não contribuinte do ICMS na recusa parcial. O tipo 09 da nota de débito entrou no leiaute em produção em 14/12/2026, pela Nota Técnica 2025.002 v1.60. Ou seja: quem configurou o sistema no meio do ano precisa conferir de novo antes de janeiro.",
+      },
+      { type: "heading", text: "Quem emite a nota em cada cenário" },
+      {
+        type: "list",
+        items: [
+          "Recusa total ou destinatário não localizado: quem vendeu (remetente da NF-e original) emite NF-e de entrada para anular toda a operação — finalidade 5, nota de crédito tipo 03 (retorno por recusa total na entrega ou por não localização do destinatário).",
+          "Recusa parcial de quem não é contribuinte do ICMS (consumidor final, por exemplo): quem vendeu emite NF-e de entrada só dos itens recusados — finalidade 5, nota de crédito tipo 06 (retorno por recusa parcial na entrega).",
+          "Recusa parcial de contribuinte do ICMS: quem comprou (destinatário da nota original) emite NF-e de saída dos itens recusados — finalidade 6, nota de débito tipo 09 (retorno por recusa parcial na entrega). Aqui muda até quem assina a nota: não é o vendedor.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A SEFAZ-SP confirmou esse desenho na Resposta à Consulta Tributária 33716/2026: na recusa total, o remetente emite a NF-e de entrada com as adaptações técnicas do Ajuste SINIEF 49/2025; na parcial, o procedimento muda conforme o destinatário seja ou não contribuinte do ICMS, e a observância é obrigatória a partir de 01/01/2027. Para quem vende para empresa contribuinte, isso significa alinhar o processo com o cliente e com a transportadora antes da primeira recusa de janeiro — a nota do retorno parcial não sai mais da sua mão.",
+      },
+      { type: "heading", text: "Os campos que a norma já define" },
+      {
+        type: "list",
+        items: [
+          "Finalidade e tipo: finNFe 5 com tpNFCredito 03 (recusa total/não localização) ou 06 (parcial de não contribuinte); finNFe 6 com tpNFDebito 09 (parcial de contribuinte).",
+          "Natureza da operação: \"Retorno por Recusa ou não localização\" nas notas de crédito 03 e 06; \"Retorno por Recusa Parcial\" na nota de débito 09. Copie o texto como a norma define.",
+          "Referência à nota original: na recusa total, a chave de acesso da NF-e de saída vai no campo de NF-e referenciada; na parcial, os itens recusados são referenciados item a item, no grupo de documento referenciado.",
+          "Itens: somente o que foi recusado ou não entregue, com os dados da nota original — é isso que anula a operação na medida certa, sem sobra.",
+          "Destinatário da nota de crédito: o mesmo destinatário da NF-e de saída original, mesmo sendo uma nota de entrada de quem vendeu.",
+          "ICMS: destaque quando houver, para desfazer o débito da venda na parte que voltou. O CFOP do item nas notas de crédito 03 e 06 é de devolução de mercadoria (ou 1.949/2.949, conforme a validação da SEFAZ) — confirme o código da sua operação com o contador.",
+        ],
+      },
+      { type: "heading", text: "Os eventos que acompanham o retorno" },
+      {
+        type: "paragraph",
+        text: "A nota nova não anda sozinha. Na recusa total ou na não localização, o destinatário da NF-e original registra o evento \"Operação não Realizada\" ou \"Desconhecimento da Operação\", conforme o caso, e o responsável pelo transporte registra o evento \"Insucesso na Entrega\" da NF-e (ou do CT-e, quando houver conhecimento de transporte). É esse conjunto — nota de retorno mais eventos — que conta a história completa para o fisco: vendeu, tentou entregar, não entregou, voltou. Sem os eventos, a operação original continua parecendo uma venda comum no sistema da SEFAZ.",
+      },
+      { type: "heading", text: "Passo a passo quando a carga voltar recusada" },
+      {
+        type: "list",
+        items: [
+          "Não cancele a NF-e original: a mercadoria circulou e o cancelamento não se aplica.",
+          "Classifique o caso: recusa total, não localização ou recusa parcial — e, se parcial, confira se o destinatário é contribuinte do ICMS.",
+          "Emita (ou cobre do cliente, na parcial de contribuinte) a nota certa: crédito 03, crédito 06 ou débito 09, referenciando a chave e os itens da nota original.",
+          "Confira natureza da operação, destinatário e destaque do ICMS antes de transmitir — são os campos que a norma define e a SEFAZ valida.",
+          "Registre os eventos: operação não realizada ou desconhecimento pelo destinatário, insucesso na entrega pelo transportador.",
+          "Baixe o estoque e o financeiro só com a nota de retorno autorizada em mãos — é ela o lastro do crédito e da entrada da mercadoria.",
+        ],
+      },
+      { type: "heading", text: "Perguntas frequentes" },
+      {
+        type: "paragraph",
+        text: "Posso só anotar a recusa no verso do DANFE e pronto? Esse era o procedimento antigo, somado à nota de entrada de quem vendeu. Com o Ajuste SINIEF 49/2025 obrigatório a partir de 01/01/2027, o retorno passa a usar as finalidades 5 e 6 com os tipos 03, 06 e 09, além dos eventos eletrônicos. A anotação do motivo continua útil como prova comercial, mas não substitui a nota.",
+      },
+      {
+        type: "paragraph",
+        text: "E se a venda foi para consumidor final e ele recusou tudo? É recusa total: quem vendeu emite a nota de crédito tipo 03, de entrada, referenciando a nota original — que pode ser até uma NFC-e do próprio emitente, na mesma UF, conforme a validação do leiaute. Consumidor não emite nota de retorno.",
+      },
+      {
+        type: "paragraph",
+        text: "Meu emissor não mostra nota de crédito tipo 06 nem débito tipo 09. E agora? Os tipos são novos no leiaute (o 09 entrou em produção em 14/12/2026) e nem todo sistema já liberou todos. Antes de janeiro, teste a emissão em homologação; se o sistema não tiver os tipos, é hora de trocar de emissor — a obrigação é sua, não do software.",
+      },
+      { type: "heading", text: "Retorno por recusa no EmitaGo" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NF-e sai com finalidade, tipo, natureza da operação e referência certos em segundos — no computador, no celular ou na maquininha, junto com NFC-e, NFS-e, CT-e, MDF-e e CIOT no mesmo sistema, por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h. Contador com vários clientes entra na parceria white-label, com painel multi-CNPJ e a logo do escritório. Conheça a [solução de NF-e](https://www.emitago.com.br/solucoes/nfe), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20NF-e%20de%20retorno%20por%20recusa%20no%20EmitaGo.) para entrar em 2027 emitindo do jeito que a norma pede.",
+      },
+      { type: "heading", text: "Fontes oficiais para conferir" },
+      {
+        type: "source",
+        label: "Receita Estadual do RS — Destinatário não localizado ou recusa da entrega: o que fazer (Ajuste SINIEF 49/2025, cláusula quinta)",
+        href: "https://atendimento.receita.rs.gov.br/nao-foi-possivel-localizar-o-destinatario-ou-ele-recusou-a-entrega-da-mercadoria-o-que-devo-fazer-nesta-situacao",
+      },
+      {
+        type: "source",
+        label: "SEFAZ-SP — Resposta à Consulta Tributária 33716/2026 (recusa total e parcial, obrigatoriedade em 01/01/2027)",
+        href: "https://legislacao.fazenda.sp.gov.br/Paginas/RC33716_2026.aspx",
+      },
+    ],
+  },
+]
