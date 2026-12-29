@@ -4,6 +4,115 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "agenda-tributaria-janeiro-2027-das-dia-20-simei-29",
+  "category": "Agenda tributária",
+  "title": "Janeiro de 2027 cobra dezembro: DAS e folha vencem dia 20 e o Simei fecha dia 29 — agenda oficial saiu",
+  "seoTitle": "Agenda tributária janeiro 2027: DAS dia 20, Simei dia 29 | EmitaGo",
+  "excerpt": "A Receita divulgou a Agenda Tributária de janeiro de 2027 (ADE Corat nº 185/2026): quase tudo que vence no mês é de dezembro de 2026. DAS do Simples e do MEI, PGDAS-D e folha no dia 20; PIS e Cofins no dia 25; DCTFWeb, IRPJ/CSLL e o fim da opção pelo Simei no dia 29. Sem guia de CBS em janeiro: a cobrança só começa em 01/03/2027.",
+  "date": "29 Dec 2026",
+  "updatedAt": "29 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/agenda-tributaria-janeiro-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Agenda tributária de janeiro de 2027 com DAS no dia 20 e opção pelo Simei até 29 de janeiro",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Resposta direta: a Agenda Tributária de janeiro de 2027 foi divulgada pela Receita Federal pelo Ato Declaratório Executivo Corat nº 185/2026, e o mês cobra dezembro de 2026, não janeiro. O dia mais pesado é 20/01/2027 (quarta-feira): DAS do Simples Nacional e do MEI da competência dezembro, transmissão do PGDAS-D, INSS e IRRF da folha e FGTS Digital. Antes, em 15/01, fecham eSocial e EFD-Reinf de dezembro. PIS e Cofins de dezembro vencem em 25/01. E 29/01/2027 (sexta-feira, último dia útil, porque 31/01 cai no domingo) concentra DCTFWeb de dezembro, IRPJ e CSLL do 4º trimestre/estimativa e o fim do prazo de opção pelo Simei. Guia de CBS em janeiro não existe: a cobrança de CBS, IBS e Imposto Seletivo só começa em 01/03/2027, com PIS e Cofins valendo até 28/02/2027."
+    },
+    {
+      "type": "quote",
+      "text": "Janeiro de 2027 em 4 datas: 15/01 folha e Reinf, 20/01 DAS e PGDAS-D, 25/01 PIS e Cofins, 29/01 DCTFWeb e fim do Simei."
+    },
+    {
+      "type": "heading",
+      "text": "A tabela do contador: o que vence em cada data"
+    },
+    {
+      "type": "list",
+      "items": [
+        "15/01/2027 (sexta-feira): fechamento da folha de dezembro/2026 no eSocial e EFD-Reinf de dezembro, para quem tem empregados ou retenções a informar. É esse fechamento que alimenta as guias do dia 20 — atrasar aqui trava a folha inteira.",
+        "20/01/2027 (quarta-feira): DAS do Simples Nacional e DAS do MEI, competência dezembro/2026, com a transmissão do PGDAS-D do mesmo mês; INSS e IRRF da folha de dezembro (incluindo a 2ª parcela do 13º) e FGTS Digital de dezembro. Quem entrou no Simples em 01/01/2027 tem entrega extra no mesmo dia: informar dezembro/2026 no módulo Receitas Anteriores à Opção do PGDAS-D. A Dirbi de novembro/2026 também vence em 20/01.",
+        "25/01/2027 (segunda-feira): PIS e Cofins da competência dezembro/2026, para lucro presumido e lucro real. É a prova prática do adiamento: em janeiro ainda se paga PIS e Cofins, não CBS.",
+        "29/01/2027 (sexta-feira): DCTFWeb de dezembro/2026, IRPJ e CSLL do 4º trimestre de 2026 ou da estimativa mensal, carnê-leão de dezembro, parcelas de parcelamento e o último dia para pedir a opção pelo Simei (MEI) para 2027, com todas as pendências regularizadas até essa data."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Três armadilhas que a agenda de janeiro esconde"
+    },
+    {
+      "type": "list",
+      "items": [
+        "O DAS de 20/01 é de dezembro/2026, ainda pelas regras e valores de 2026. Para o MEI, o DAS com o salário mínimo novo de R$ 1.743 só aparece na guia da competência janeiro/2027, vencendo em fevereiro — detalhamos os valores em [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743).",
+        "29/01 NÃO é prazo de opção pelo Simples Nacional para empresa já aberta. Em janeiro só o MEI pede o Simei; a empresa já constituída que perdeu a janela de setembro/outubro de 2026 ficou fora do Simples em 2027, como mostramos em [Empresa aberta não entra no Simples em janeiro de 2027](https://www.emitago.com.br/blog/empresa-aberta-nao-entra-simples-nacional-janeiro-2027). Quem montar o calendário com 'opção pelo Simples até 29/01' vai prometer ao cliente um prazo que não existe.",
+        "Janeiro não tem recolhimento de CBS nem de IBS. O destaque de CBS de 10,4% e IBS de 0,1% na nota em janeiro e fevereiro é em teste, sem cobrança, e PIS/Cofins seguem até 28/02/2027 — veja [Receita confirma: nota com CBS de 10,4% e IBS de 0,1% em janeiro](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "O que fazer nesta semana, antes do recesso acabar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Separe a carteira por data: clientes com folha (15 e 20/01), Simples e MEI (20/01), presumido/real (25 e 29/01) e quem vai pedir o Simei (até 29/01, sem deixar para o último dia).",
+        "Para quem entra no Simples em 01/01/2027, já deixe o módulo Receitas Anteriores à Opção pronto: dezembro/2026 se informa até 20/01/2027, junto com o PGDAS-D.",
+        "Avise o cliente do caixa de janeiro agora: dezembro costuma ser o mês de maior faturamento e tem folha com 13º, então o dia 20 concentra DAS, INSS, IRRF e FGTS sobre a base mais alta do ano.",
+        "Confira cada vencimento no Anexo Único do ADE Corat nº 185/2026 na página da Receita: feriado local e regra específica de cada obrigação podem deslocar uma data pontual."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contador: janeiro é o mês em que o PGDAS-D de cada cliente do Simples volta para a sua mesa. A [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027, para transmitir declaração e gerar o DAS em lote, e recebe a lista de espera — sem pedir credencial. E para a emissão de nota dos clientes não virar urgência junto com a agenda, a parceria white-label da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) custa R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade, com suporte humano das 07h às 00h. Empresa que emite por conta própria paga R$ 60/CNPJ/mês, pré-pago, nos [planos](https://www.emitago.com.br/planos) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Quando vence o DAS de janeiro de 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "O DAS que vence em 20/01/2027 é o da competência dezembro/2026, tanto do Simples Nacional quanto do MEI, junto com a transmissão do PGDAS-D. O DAS da competência janeiro/2027 vence em fevereiro."
+    },
+    {
+      "type": "heading",
+      "text": "Até quando posso optar pelo Simei em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Até 29/01/2027, último dia útil de janeiro, com todas as pendências regularizadas até essa data. Esse prazo é só do MEI: empresa já aberta não opta pelo Simples Nacional em janeiro."
+    },
+    {
+      "type": "heading",
+      "text": "Em janeiro de 2027 já pago CBS no lugar de PIS e Cofins?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. PIS e Cofins de dezembro/2026 vencem em 25/01/2027 e os tributos atuais valem até 28/02/2027. A cobrança de CBS, IBS e Imposto Seletivo começa em 01/03/2027; em janeiro e fevereiro o destaque na nota é em teste, sem recolhimento."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal, dezembro/2026 — Ato Declaratório Executivo Corat nº 185/2026: divulga a Agenda Tributária do mês de janeiro de 2027 (Anexo Único com as datas por obrigação)",
+      "href": "https://normas.receita.fazenda.gov.br/sijut2consulta/anexoOutros.action?idArquivoBinario=63618"
+    },
+    {
+      "type": "source",
+      "label": "Ministério da Fazenda, 23/12/2026 — Comunicado conjunto Receita Federal e Comitê Gestor do IBS: cobrança de CBS, IBS e Imposto Seletivo só em 01/03/2027, PIS/Cofins até 28/02/2027, destaque em teste de 10,4% e 0,1%",
+      "href": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    }
+  ]
+},
+{
   "slug": "empresa-aberta-nao-entra-simples-nacional-janeiro-2027",
   "category": "Simples Nacional",
   "title": "Empresa aberta não entra no Simples em janeiro de 2027: só MEI e empresa nova têm prazo até 29/01",
