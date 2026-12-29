@@ -2,6 +2,113 @@ import type { BlogPost } from "./blog-posts";
 
 export const nfceBlogPosts: BlogPost[] = [
   {
+    slug: "inutilizar-numeracao-nfce-prazo-10-janeiro-2027",
+    category: "Notas Fiscais",
+    title: "Inutilizar NFC-e: prazo 10/01/2027 ou vira contingência",
+    seoTitle: "Inutilizar NFC-e: prazo 10/01/2027 | EmitaGo",
+    excerpt:
+      "Pulou número na NFC-e em dezembro? Inutilize até 10/01/2027: a partir do dia 11, a quebra vira documento em contingência não transmitido. Em AC, BA e SP o pedido acabou — veja a exceção e o passo a passo.",
+    date: "29 Dec 2026",
+    updatedAt: "29 Dec 2026",
+    readMin: 7,
+    image: "/images/blog/ibs-cbs-nfce-varejo.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre NFC-e no varejo e fechamento de numeração no caixa",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "Resposta direta: se a sequência da NFC-e pulou um número em dezembro de 2026, peça a inutilização desse número até 10 de janeiro de 2027 — é o prazo da cláusula décima sexta do Ajuste SINIEF 19/2016, que institui a NFC-e modelo 65. Não deixe para depois: constatada a quebra a partir do 11º dia do mês seguinte sem a inutilização, a numeração do intervalo é tratada como documento emitido em contingência e não transmitido. A exceção nova: no Acre, na Bahia e em São Paulo o pedido de inutilização deixou de se aplicar desde 1º de novembro de 2026 (Ajuste SINIEF 38/2026). Para fechar o mês sem buraco na numeração, veja o [sistema de emissão de NFC-e](https://www.emitago.com.br/solucoes/nfce) e os [planos de R$ 60,00/CNPJ/mês](https://www.emitago.com.br/planos) — ou chame no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20NFC-e%20no%20caixa%20sem%20travar%20a%20numera%C3%A7%C3%A3o.) e a gente confere com você.",
+      },
+      { type: "quote", text: "Número pulado em dezembro tem data para resolver: até 10/01/2027. No dia 11, o buraco na sequência vira contingência não transmitida — menos em AC, BA e SP, onde o pedido acabou." },
+      { type: "heading", text: "O que é inutilizar a numeração da NFC-e" },
+      {
+        type: "paragraph",
+        text: "A numeração da NFC-e é sequencial, por estabelecimento e por série. Quando um número é pulado — o caixa travou, a venda foi desfeita antes da autorização, o sistema trocou de série ou um teste consumiu o número — aquele número nunca virou nota, mas a sequência ficou com um buraco. Inutilizar é avisar oficialmente à SEFAZ, pelo Pedido de Inutilização de Número da NFC-e assinado com certificado digital ICP-Brasil do CNPJ, que aqueles números não foram e não serão usados. Quando a SEFAZ homologa, devolve o protocolo da inutilização (status 102, inutilização de número homologado), que deve ficar guardado com o fechamento do mês e ser enviado à contabilidade.",
+      },
+      { type: "heading", text: "Prazo: números de dezembro vencem em 10/01/2027" },
+      {
+        type: "list",
+        items: [
+          "Regra geral (Ajuste SINIEF 19/2016, cláusula décima sexta): pedir a inutilização até o décimo dia do mês subsequente à quebra de sequência. Número pulado em dezembro de 2026: até 10 de janeiro de 2027.",
+          "Consequência do atraso: a partir do 11º dia do mês seguinte, quebra de sequência sem inutilização é tratada como documento emitido em contingência e não transmitido — ou seja, para o fisco, parece venda feita sem nota transmitida, e a regularização fica bem mais trabalhosa.",
+          "O pedido informa ano, CNPJ, modelo 65, série, número inicial e final da faixa e uma justificativa (de 15 a 255 caracteres). Se algum número da faixa já foi utilizado, o pedido inteiro é recusado (rejeição 241) — confira a faixa antes de enviar.",
+          "Não espere o dia 10: gere o relatório de numeração de dezembro no dia 31 ou na primeira manhã útil de janeiro, identifique os intervalos faltando e o motivo de cada um (rejeição, queda do sistema, teste, troca de série).",
+        ],
+      },
+      { type: "heading", text: "AC, BA e SP: o pedido acabou e volta rejeição 998" },
+      {
+        type: "paragraph",
+        text: "A mudança mais recente pega quem tem loja ou filial em três estados: o Ajuste SINIEF 38/2026 acrescentou o § 6º à cláusula décima sexta do Ajuste SINIEF 19/2016 e afastou o pedido de inutilização de NFC-e no Acre, na Bahia e em São Paulo, com efeitos desde 1º de novembro de 2026. Na parte técnica, a Nota Técnica 2023.002, versão 1.02, desativou o serviço nesses estados: desde 11 de novembro de 2026, o pedido enviado para AC, BA ou SP volta com a rejeição 998 (serviço desativado) ou erro de acesso. Se a sua loja é de um desses estados e o sistema disparar inutilização automática no fechamento, o erro não é da sua operação — é a regra nova: não peça a inutilização, siga a sequência a partir do número seguinte e mantenha a escrituração com a numeração efetivamente utilizada. Nos demais estados, nada mudou: a inutilização continua exigida até o dia 10 do mês seguinte.",
+      },
+      { type: "heading", text: "O que NÃO se inutiliza: rejeitada, autorizada e contingência" },
+      {
+        type: "list",
+        items: [
+          "NFC-e rejeitada pela SEFAZ não queima o número: corrija o erro e reenvie com o mesmo número. Inutilizar número de nota rejeitada que ainda pode ser corrigida cria buraco à toa.",
+          "NFC-e autorizada não se inutiliza: se a venda não aconteceu e a mercadoria ainda está na loja, o caminho é o cancelamento em até 30 minutos da autorização — veja [como cancelar NFC-e: prazo de 30 minutos](https://www.emitago.com.br/blog/como-cancelar-nfce-prazo-30-minutos).",
+          "NFC-e emitida em contingência off-line precisa ser transmitida, em regra até o primeiro dia útil seguinte, e não inutilizada — o roteiro está em [NFC-e em contingência: o que fazer sem internet](https://www.emitago.com.br/blog/nfce-em-contingencia-o-que-fazer-sem-internet). Só vira caso de inutilização o número que nunca virou documento.",
+          "Troca de sistema no meio do mês: o emissor novo continua a mesma série do número seguinte ao último autorizado, ou abre outra série combinada com o contador. Recomeçar a numeração do zero na mesma série gera duplicidade e rejeição.",
+        ],
+      },
+      { type: "heading", text: "Passo a passo do fechamento de dezembro" },
+      {
+        type: "list",
+        items: [
+          "1. Gere o relatório de NFC-e de dezembro por série e procure intervalos faltando na sequência.",
+          "2. Para cada intervalo, descubra o motivo: nota rejeitada e corrigida (número reaproveitado), contingência transmitida, teste, queda de energia ou de sistema.",
+          "3. Se a loja é de AC, BA ou SP: não peça inutilização (rejeição 998 desde 11/11/2026); registre os intervalos e avise a contabilidade.",
+          "4. Nos demais estados: peça a inutilização de cada faixa não utilizada até 10/01/2027, com justificativa real e certificado digital válido.",
+          "5. Guarde o protocolo de homologação (status 102) de cada pedido junto ao fechamento e envie a lista para a contabilidade antes da escrituração.",
+          "6. Se algum pedido voltar com rejeição 241, algum número da faixa já foi usado: revise o intervalo número a número em vez de repetir o mesmo pedido.",
+        ],
+      },
+      { type: "heading", text: "Perguntas frequentes sobre inutilização de NFC-e" },
+      { type: "heading", text: "Qual o prazo para inutilizar número de NFC-e pulado em dezembro?" },
+      {
+        type: "paragraph",
+        text: "Até 10 de janeiro de 2027, pela regra do décimo dia do mês subsequente (Ajuste SINIEF 19/2016, cláusula décima sexta). A partir do dia 11, a quebra sem inutilização é tratada como documento em contingência não transmitido. A exceção é AC, BA e SP, onde o pedido não se aplica desde 01/11/2026.",
+      },
+      { type: "heading", text: "Minha loja é de São Paulo e o sistema deu rejeição 998. E agora?" },
+      {
+        type: "paragraph",
+        text: "É o comportamento esperado desde 11/11/2026: a SEFAZ de SP (e as de AC e BA) desativou o serviço de inutilização pela NT 2023.002 v1.02, na esteira do Ajuste SINIEF 38/2026. Não tente de novo nem trate como erro da loja: siga a numeração a partir do número seguinte, escriture o que foi efetivamente emitido e peça ao suporte do emissor para desligar a inutilização automática nessas filiais.",
+      },
+      { type: "heading", text: "Nota rejeitada precisa inutilizar o número?" },
+      {
+        type: "paragraph",
+        text: "Não. Nota rejeitada não foi autorizada e não consome o número: corrija o dado apontado na rejeição e reenvie. Inutilização é só para número que nunca virou documento e não será usado.",
+      },
+      { type: "heading", text: "Posso inutilizar uma NFC-e já autorizada?" },
+      {
+        type: "paragraph",
+        text: "Não. Documento autorizado se cancela (em regra, até 30 minutos da autorização e sem saída da mercadoria) ou se regulariza pelos caminhos de devolução/estorno quando o prazo passou. Inutilizar faixa com número já utilizado volta com a rejeição 241.",
+      },
+      { type: "heading", text: "Fechar dezembro sem buraco na numeração" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NFC-e sai no computador, celular ou maquininha Smart POS, com a numeração controlada por série e o cancelamento dentro do prazo na própria nota — e o mesmo sistema emite NF-e, NFS-e, CT-e, MDF-e e CIOT por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs, na parceria white-label para contadores e assessorias), pré-pago, sem fidelidade e com suporte humano das 07h às 00h. Conheça a [solução de NFC-e](https://www.emitago.com.br/solucoes/nfce), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20NFC-e%20no%20caixa%20sem%20travar%20a%20numera%C3%A7%C3%A3o.) para entrar em janeiro com o caixa em ordem.",
+      },
+      { type: "heading", text: "Fontes para conferir" },
+      {
+        type: "source",
+        label: "CONFAZ — Ajuste SINIEF 19/2016 (NFC-e modelo 65), cláusulas décima primeira e décima sexta, texto consolidado",
+        href: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2016/AJ_019_16",
+      },
+      {
+        type: "source",
+        label: "CONFAZ — Ajustes SINIEF 38/2026 e 40/2026: pedido de inutilização não se aplica a AC, BA e SP desde 01/11/2026 (Despacho 42/2026)",
+        href: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2026",
+      },
+      {
+        type: "source",
+        label: "Portal da Nota Fiscal Eletrônica — NT 2023.002 v1.02: desativação do serviço de inutilização em AC, BA e SP (rejeição 998)",
+        href: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=",
+      },
+    ],
+  },
+  {
     slug: "nfe-referenciando-nfce-rejeicao-679",
     category: "Notas Fiscais",
     title: "NF-e referenciando NFC-e: rejeição 679 desde 14/12",
