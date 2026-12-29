@@ -164,6 +164,11 @@
       "source": "/blog/csc-nfce-como-obter",
       "destination": "/blog/nfce-varejo",
       "permanent": true
+    },
+    {
+      "source": "/blog/sistema-emissao-nota-fiscal-mei",
+      "destination": "/blog/nfse-mei-2027-como-emitir",
+      "permanent": true
     }
   ]
 }
