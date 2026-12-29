@@ -144,6 +144,26 @@
       "source": "/blog/ibs-cbs-transicao-2026-2027-o-que-muda",
       "destination": "/blog/reforma-tributaria-cbs-ibs",
       "permanent": true
+    },
+    {
+      "source": "/blog/nfce-rejeicao-679-ncm-inexistente",
+      "destination": "/blog/rejeicao-nfe-como-identificar-e-corrigir",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nfce-2027-ibs-cbs-novas-regras",
+      "destination": "/blog/ibs-cbs-nfce-varejo-pdv-2027",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nfce-rejeicao-999-erro-nao-catalogado",
+      "destination": "/blog/rejeicao-nfe-como-identificar-e-corrigir",
+      "permanent": true
+    },
+    {
+      "source": "/blog/csc-nfce-como-obter",
+      "destination": "/blog/nfce-varejo",
+      "permanent": true
     }
   ]
 }
