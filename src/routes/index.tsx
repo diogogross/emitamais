@@ -1182,10 +1182,10 @@ function HeroNova() {
             <h1 className="font-display text-[2rem] font-extrabold leading-[1.08]">
               Emita nota fiscal<br />sem complicação.
             </h1>
-            <p className="mt-3 text-base text-[#33506f]">No computador, no celular e na maquininha.</p>
             <div aria-hidden="true" className="mt-3 h-1 w-12 rounded bg-[#16a34a]" />
           </div>
         </div>
+        <p className="px-5 pt-4 text-center text-sm font-bold text-[#0b2a52]">No computador, no celular e na maquininha.</p>
         <div className="flex items-center gap-5 px-5 py-5">
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-[#16a34a] px-6 py-3.5 font-bold text-white">
             Começar agora <ArrowRight className="w-4 h-4" />
