@@ -60,7 +60,7 @@ import docNfse from "@/assets/docs/nfse.jpg";
 import docCte from "@/assets/docs/cte.jpg";
 import docMdfe from "@/assets/docs/mdfe.jpg";
 import docNfpe from "@/assets/docs/nfpe.jpg";
-import { heroMockup, heroMockupMobile } from "@/assets/hero-mockup-images";
+import { heroMockup, heroMockupVertical } from "@/assets/hero-mockup-images";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -1166,18 +1166,27 @@ const HERO_DOCS = ["NF-e", "NFC-e", "NFS-e", "CT-e", "CT-e OS", "MDF-e", "NFP-e"
 function HeroNova() {
   return (
     <section className="relative overflow-hidden bg-white text-[#0b2a52]">
-      {/* Texto legível no mobile (a imagem entra logo abaixo, sem corte da pessoa) */}
-      <div className="md:hidden px-5 pt-8 pb-5">
-        <h1 className="font-display text-[2rem] font-extrabold leading-[1.08]">
-          Emita nota fiscal<br />sem complicação.
-        </h1>
-        <p className="mt-3 text-base text-[#33506f]">No computador, no celular e na maquininha.</p>
-        <ul aria-label="Documentos que o EmitaGo emite" className="mt-4 flex flex-wrap gap-1.5">
-          {HERO_DOCS.map((d) => (
-            <li key={d} className="rounded-full bg-[#eef4fb] ring-1 ring-[#0b3d91]/15 px-2.5 py-1 text-[11px] font-bold text-[#0b3d91]">{d}</li>
-          ))}
-        </ul>
-        <div className="mt-6 flex items-center gap-5">
+      {/* Hero vertical SÓ no mobile (v3 aprovada pelo Diogo em 29/12/2026):
+          imagem vertical com a palavra EmitaGo inteira atrás da moça,
+          título sobreposto no topo branco e CTA + preço abaixo.
+          Desktop abaixo permanece idêntico ao aprovado. */}
+      <div className="md:hidden">
+        <div className="relative">
+          <img
+            src={heroMockupVertical}
+            alt="Empresária sorrindo para a câmera e mostrando a maquininha com o PDV EmitaGo aberto, ao lado de notebook e celular com o emissor, em frente à marca EmitaGo gigante"
+            width={1080} height={1122} fetchPriority="high" decoding="async"
+            className="block w-full h-auto"
+          />
+          <div className="absolute inset-x-0 top-0 px-5 pt-7">
+            <h1 className="font-display text-[2rem] font-extrabold leading-[1.08]">
+              Emita nota fiscal<br />sem complicação.
+            </h1>
+            <p className="mt-3 text-base text-[#33506f]">No computador, no celular e na maquininha.</p>
+            <div aria-hidden="true" className="mt-3 h-1 w-12 rounded bg-[#16a34a]" />
+          </div>
+        </div>
+        <div className="flex items-center gap-5 px-5 py-5">
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-[#16a34a] px-6 py-3.5 font-bold text-white">
             Começar agora <ArrowRight className="w-4 h-4" />
           </a>
@@ -1189,9 +1198,8 @@ function HeroNova() {
         </div>
       </div>
       <h1 className="sr-only">Emita nota fiscal sem complicação. No computador, no celular e na maquininha. NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e, NFP-e, CIOT e Contra-CTE por R$ 60/CNPJ/mês.</h1>
-      <div className="relative">
+      <div className="relative hidden md:block">
         <picture>
-          <source media="(max-width: 767px)" srcSet={heroMockupMobile} />
           <img
             src={heroMockup}
             alt="Empresária sorrindo para a câmera e mostrando a maquininha com o PDV EmitaGo aberto, ao lado de notebook e celular com o emissor, em frente à marca EmitaGo gigante"
