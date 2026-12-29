@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/agenda-tributaria-janeiro-2027-das-dia-20-simei-29</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:26:00-03:00</news:publication_date>
+      <news:title>Janeiro de 2027 cobra dezembro: DAS e folha vencem dia 20 e o Simei fecha dia 29 — agenda oficial saiu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/empresa-aberta-nao-entra-simples-nacional-janeiro-2027</loc>
     <news:news>
       <news:publication>
@@ -20,28 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T09:26:00-03:00</news:publication_date>
       <news:title>Faltam 4 dias: contador obrigado ao PEPC que não fechar 40 pontos até 31/12 pode perder o CNAI ou o CNPC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/transacao-tributaria-receita-desconto-50-prazo-30-dezembro-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:26:00-03:00</news:publication_date>
-      <news:title>Faltam 3 dias: MEI e pequena empresa podem cortar até 50% da dívida em discussão na Receita — prazo fecha 30/12 às 20h59</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/nfse-digi-plataformas-digitais-nt-011-2026-streaming</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:26:00-03:00</news:publication_date>
-      <news:title>Streaming e plataforma digital no alvo: NFS-e Digi promete acabar com a nota uma a uma, mas adesão ainda não abriu</news:title>
     </news:news>
   </url>
 </urlset>
