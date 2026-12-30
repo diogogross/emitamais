@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.emitago.com.br/blog/pgfn-boleto-vence-30-dezembro-2026-31-nao-emite-guia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>EmitaGo Notícias Fiscais</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:26:00-03:00</news:publication_date>
+      <news:title>Boleto da PGFN vence em 30/12, não em 31/12: sem guia nova, sem parcelamento e sem adesão no último dia do ano</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.emitago.com.br/blog/agenda-tributaria-janeiro-2027-das-dia-20-simei-29</loc>
     <news:news>
       <news:publication>
@@ -20,17 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T09:26:00-03:00</news:publication_date>
       <news:title>Empresa aberta não entra no Simples em janeiro de 2027: só MEI e empresa nova têm prazo até 29/01</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.emitago.com.br/blog/pepc-40-pontos-prazo-31-dezembro-2026-contador</loc>
-    <news:news>
-      <news:publication>
-        <news:name>EmitaGo Notícias Fiscais</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:26:00-03:00</news:publication_date>
-      <news:title>Faltam 4 dias: contador obrigado ao PEPC que não fechar 40 pontos até 31/12 pode perder o CNAI ou o CNPC</news:title>
     </news:news>
   </url>
 </urlset>

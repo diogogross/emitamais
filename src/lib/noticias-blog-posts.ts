@@ -4,6 +4,136 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "pgfn-boleto-vence-30-dezembro-2026-31-nao-emite-guia",
+  "category": "Dívida ativa e prazos",
+  "title": "Boleto da PGFN vence em 30/12, não em 31/12: sem guia nova, sem parcelamento e sem adesão no último dia do ano",
+  "seoTitle": "PGFN: boleto vence 30/12/2026 e 31/12 não emite guia | EmitaGo",
+  "excerpt": "A PGFN alertou em 28/12/2026: as guias de arrecadação vencem em 30/12/2026, último dia de atendimento bancário do ano. Em 31/12/2026 não haverá adesão a editais, formalização de parcelamentos nem emissão de novas guias, e as unidades da PGFN funcionam só até as 13h. Vale para DARF, DAS, DAE e GPS — mas o DAS mensal de dezembro é outra conta e vence em 20/01/2027.",
+  "date": "30 Dec 2026",
+  "updatedAt": "30 Dec 2026",
+  "readMin": 5,
+  "image": "/images/blog/pgfn-boleto-vence-30-dezembro-2026.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Boleto da PGFN com vencimento em 30 de dezembro de 2026 e aviso de que 31 de dezembro não emite guia nova",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Resposta direta: quem tem guia de arrecadação da PGFN para pagar no fim de 2026 não pode deixar para 31/12/2026. A Procuradoria-Geral da Fazenda Nacional (PGFN) publicou em 28/12/2026 que o pagamento deve ser feito até 30/12/2026 (quarta-feira), porque essa é a data de vencimento dos documentos de arrecadação e o último dia de atendimento ao público nas agências e de operações bancárias do ano. Em 31/12/2026 (quinta-feira) não haverá adesão a editais, formalização de parcelamentos nem emissão de novas guias, e as unidades da PGFN funcionam apenas até as 13h, com atendimento conforme a rotina de cada unidade. A orientação oficial é emitir DARF, DAS, DAE e GPS com antecedência e conferir a data de vencimento de cada boleto antes de pagar."
+    },
+    {
+      "type": "quote",
+      "text": "30/12/2026 é o vencimento. 31/12/2026 não emite guia, não fecha parcelamento e não aceita adesão a edital da PGFN."
+    },
+    {
+      "type": "heading",
+      "text": "30/12 contra 31/12: o que dá e o que não dá para fazer"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pagar guia de arrecadação com vencimento no fim do ano: em 30/12/2026, dentro do prazo. Em 31/12/2026, já fora da data indicada pela PGFN.",
+        "Emitir uma guia nova da PGFN: a PGFN orienta emitir com antecedência; em 31/12/2026 não haverá emissão de novas guias. Quem descobrir um valor errado no último dia não consegue gerar a guia corrigida nesse canal.",
+        "Aderir a edital de desconto ou formalizar parcelamento da dívida ativa: em 31/12/2026 não haverá adesão nem formalização. A decisão de negociar precisa estar fechada antes da virada do ano.",
+        "Atendimento presencial na PGFN: em 31/12/2026 as unidades funcionam só até as 13h, e o atendimento ao público segue a rotina específica de cada unidade dentro desse limite — não conte com a tarde do último dia para resolver pendência."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Empresa que emite nota e não quer travar a operação enquanto resolve guia e dívida: a [EmitaGo](https://www.emitago.com.br/planos) custa R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Dúvida rápida sobre emissão em 2027, chama no [WhatsApp](https://wa.me/5554991193146)."
+    },
+    {
+      "type": "heading",
+      "text": "Quais guias entram no alerta: DARF, DAS, DAE e GPS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "DARF (Documento de Arrecadação de Receitas Federais): recolhimentos federais, incluindo parcelas e guias ligadas a negociações, conforme a data impressa no documento.",
+        "DAS (Documento de Arrecadação do Simples Nacional): atenção para não confundir as duas contas. A parcela de parcelamento ou guia com vencimento no fim de dezembro entra no alerta de 30/12/2026; já o DAS mensal da competência dezembro/2026, do Simples e do MEI, vence em 20/01/2027, como mostramos na [agenda tributária de janeiro de 2027](https://www.emitago.com.br/blog/agenda-tributaria-janeiro-2027-das-dia-20-simei-29).",
+        "DAE (Documento de Arrecadação do eSocial): recolhimentos ligados ao eSocial com a data de vencimento indicada na guia.",
+        "GPS (Guia da Previdência Social): contribuições previdenciárias nas situações em que a GPS é o documento aplicável."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Três confusões que custam caro nesta semana"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Achar que conta de consumo e tributo seguem a mesma regra. O alerta da PGFN é sobre documentos de arrecadação: o vencimento indicado é 30/12/2026, e 31/12/2026 não serve para emitir guia nova nem fechar acordo. Não transfira para o boleto da dívida ativa a lógica de pagar no próximo dia útil sem conferir a data e a regra do documento.",
+        "Misturar o prazo da PGFN com o da transação da Receita. São frentes diferentes: a [transação tributária da Receita com desconto de até 50%](https://www.emitago.com.br/blog/transacao-tributaria-receita-desconto-50-prazo-30-dezembro-2026) também fecha em 30/12/2026 para os editais indicados na matéria. Quem tem débito em discussão administrativa e débito inscrito em dívida ativa precisa olhar os dois calendários, não um só.",
+        "Esquecer as entregas eletrônicas de 30/12 e 31/12 achando que o ano acabou. DCTFWeb, DeCripto e DME de novembro/2026 vencem em 30/12/2026 e a DOI em 31/12/2026, como detalhamos nas [obrigações acessórias de fim de dezembro](https://www.emitago.com.br/blog/obrigacoes-acessorias-fim-dezembro-2026-dctfweb-30-dezembro). E empresa com sócio pessoa jurídica tem o [e-BEF até 31/12/2026](https://www.emitago.com.br/blog/e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega), com risco de suspensão do CNPJ e multa de R$ 500 a R$ 1.500 por mês para quem é obrigado e não entrega."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "MEI com dívida antiga: pague a parcela certa, não a dívida que será perdoada"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para o MEI, o cuidado é outro: antes de pagar ou negociar qualquer valor antigo, confira se a dívida é a contribuição ao INSS do DAS vencida até 13/10/2026, que entra no perdão automático a partir de 2027, sem pedido e sem taxa — o passo a passo está em [perdão de dívida do MEI](https://www.emitago.com.br/blog/perdao-divida-mei-inss-prazo-31-dezembro-2026). Parcela de acordo já formalizado, com vencimento em 30/12/2026, é conta diferente e entra no alerta da PGFN. E quem ainda não negociou a dívida ativa tem outra data no calendário: o [Desenrola MEI da PGFN](https://www.emitago.com.br/blog/desenrola-mei-pgfn-ate-29-janeiro-2027-divida-ativa-20-mil) aceita adesão até 29/01/2027, para dívida ativa de até R$ 20 mil com desconto de até 70% nas condições do edital — mas a adesão não acontece em 31/12/2026."
+    },
+    {
+      "type": "heading",
+      "text": "Checklist do contador para 30/12/2026"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Liste por cliente toda guia com vencimento em 30/12/2026: DARF, DAS de parcelamento, DAE e GPS. Separe do DAS mensal de dezembro/2026, que vence em 20/01/2027, para o cliente não pagar a conta errada nem achar que já pagou tudo.",
+        "Confira valor, competência, código e data de cada guia ainda em 30/12/2026: em 31/12/2026 a PGFN não emite guia nova para corrigir erro.",
+        "Feche adesões e formalizações de parcelamento antes de 31/12/2026 e guarde o comprovante de cada pagamento e de cada acordo.",
+        "Avise o cliente por escrito que 31/12/2026 não é dia de resolver dívida ativa: unidade da PGFN só até as 13h, sem adesão, sem parcelamento e sem guia nova.",
+        "Para quem ficar para janeiro, já deixe a data seguinte na agenda: editais de desconto da dívida ativa com adesão até 29/01/2027, nas condições de cada edital, e DAS de dezembro/2026 em 20/01/2027."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contador: janeiro concentra PGDAS-D de dezembro, DAS do dia 20 e a reta final dos editais de dívida ativa. A [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027 para transmitir declaração e gerar o DAS em lote, com lista de espera e sem pedir credencial. Para a emissão de nota dos clientes não virar urgência junto com a agenda, a parceria white-label da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) custa R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade, com suporte humano das 07h às 00h. Empresa que emite por conta própria paga R$ 60/CNPJ/mês, pré-pago, nos [planos](https://www.emitago.com.br/planos) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Boleto da PGFN pode ser pago em 31/12/2026?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A PGFN indica o pagamento até 30/12/2026, data de vencimento dos documentos de arrecadação e último dia de operações bancárias do ano. Em 31/12/2026 não haverá adesão a editais, formalização de parcelamentos nem emissão de novas guias."
+    },
+    {
+      "type": "heading",
+      "text": "O DAS mensal do MEI e do Simples também vence em 30/12/2026?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não confunda: o DAS mensal da competência dezembro/2026 vence em 20/01/2027. O alerta de 30/12/2026 vale para as guias de arrecadação com vencimento no fim do ano, como parcelas de parcelamento e demais documentos com essa data, incluindo DARF, DAS, DAE e GPS conforme o caso."
+    },
+    {
+      "type": "heading",
+      "text": "Perdi 30/12/2026. Ainda dá para negociar a dívida ativa com desconto?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A parcela vencida precisa ser regularizada conforme as regras do acordo, e 31/12/2026 não serve para aderir nem formalizar. Para quem ainda não negociou, os editais de desconto da dívida ativa seguem com adesão até 29/01/2027 nas condições de cada edital — o caso do MEI está detalhado na matéria do Desenrola MEI da PGFN linkada acima."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "PGFN, 28/12/2026 — Atenção ao vencimento dos boletos na última semana do ano: pagamento até 30/12/2026; em 31/12/2026 sem adesão a editais, sem formalização de parcelamentos e sem emissão de novas guias; unidades até as 13h",
+      "href": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atencao-ao-vencimento-dos-boletos-na-ultima-semana-do-ano"
+    }
+  ]
+},
+{
   "slug": "agenda-tributaria-janeiro-2027-das-dia-20-simei-29",
   "category": "Agenda tributária",
   "title": "Janeiro de 2027 cobra dezembro: DAS e folha vencem dia 20 e o Simei fecha dia 29 — agenda oficial saiu",
