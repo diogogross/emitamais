@@ -3126,11 +3126,11 @@ export const noticiasBlogPosts: BlogPost[] = [
 {
   "slug": "e-bef-beneficiarios-finais-prazo-31-dezembro-2026-quem-entrega",
   "category": "Notas Fiscais",
-  "title": "e-BEF até 31 de dezembro: empresa com sócio pessoa jurídica precisa informar beneficiário final à Receita",
-  "seoTitle": "e-BEF 2026: prazo 31/12, quem entrega e multa | EmitaGo",
-  "excerpt": "O e-BEF, formulário de beneficiários finais da Receita Federal, vence em 31 de dezembro de 2026 para quem já está obrigado: S.A. fechada e limitada com pessoa jurídica no quadro de sócios, qualquer que seja o faturamento. MEI, empresário individual e SLU ficam fora. Não entregar pode suspender o CNPJ e gerar multa.",
+  "title": "e-BEF vence amanhã (31/12): quem não entregar trava o CNPJ",
+  "seoTitle": "e-BEF vence 31/12/2026: CNPJ suspenso e multa | EmitaGo",
+  "excerpt": "O e-BEF vence amanhã, 31/12/2026, para S.A. fechada e limitada com sócio pessoa jurídica. Não entregar suspende o CNPJ — trava nota, banco e certidão — e gera multa de R$ 500 a R$ 1.500 por mês. MEI, empresário individual e SLU ficam fora: confira hoje se a sua empresa entrega.",
   "date": "21 Dec 2026",
-  "updatedAt": "21 Dec 2026",
+  "updatedAt": "30 Dec 2026",
   "readMin": 5,
   "image": "/images/blog/e-bef-beneficiarios-finais-31-dezembro-2026.svg",
   "imageWidth": 1600,
@@ -3140,7 +3140,7 @@ export const noticiasBlogPosts: BlogPost[] = [
   "content": [
     {
       "type": "paragraph",
-      "text": "Faltam 10 dias para um prazo que muita empresa ainda nem conhece: o e-BEF, o Formulário Digital de Beneficiários Finais da Receita Federal, precisa ser entregue ou confirmado até 31 de dezembro de 2026 por quem já está obrigado neste ano. A obrigação foi criada pela Instrução Normativa RFB nº 2.290/2025, que alterou a norma do CNPJ (IN RFB nº 2.119/2022), e vale desde 1º de janeiro de 2026. Não é imposto novo nem guia para pagar: é a Receita querendo saber quais pessoas físicas estão, em última instância, por trás da empresa."
+      "text": "Resposta direta: o e-BEF vence amanhã, 31 de dezembro de 2026. O Formulário Digital de Beneficiários Finais da Receita Federal precisa ser entregue ou confirmado até essa data por quem já está obrigado neste ano — S.A. fechada e limitada/simples com pessoa jurídica no quadro de sócios. Quem não entregar pode ter o CNPJ suspenso, o que trava emissão de nota, conta bancária e certidões, além de multa de R$ 500 ou R$ 1.500 por mês de atraso. A obrigação foi criada pela Instrução Normativa RFB nº 2.290/2025, que alterou a norma do CNPJ (IN RFB nº 2.119/2022), e vale desde 1º de janeiro de 2026. Não é imposto novo nem guia para pagar: é a Receita querendo saber quais pessoas físicas estão, em última instância, por trás da empresa. Contador: o outro gargalo de janeiro é o PGDAS-D — a [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027 e recebe a lista de espera."
     },
     {
       "type": "quote",
@@ -3196,19 +3196,19 @@ export const noticiasBlogPosts: BlogPost[] = [
     },
     {
       "type": "heading",
-      "text": "O que fazer nesta semana"
+      "text": "O que fazer hoje, véspera do prazo"
     },
     {
       "type": "list",
       "items": [
         "Contador: rode a carteira e marque quem tem pessoa jurídica no QSA ou é S.A. fechada — esses são os obrigados de 2026.",
         "Empresa: se você tem uma holding ou outra empresa como sócia, mesmo pequena, pergunte ao contador se o e-BEF já foi entregue neste ano.",
-        "Não espere 31/12: a assinatura gov.br de cada beneficiário é a etapa que mais demora."
+        "Não deixe para amanhã, 31/12: a assinatura gov.br prata ou ouro de cada beneficiário final é a etapa que mais demora — comece por ela hoje."
       ]
     },
     {
       "type": "paragraph",
-      "text": "Enquanto o cadastro fica em dia, a emissão continua: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Veja os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe). Para o outro prazo de 31/12, leia também o [portal da Reforma Tributária fora do ar até 31 de dezembro](https://www.emitago.com.br/blog/portal-tributacao-consumo-indisponivel-31-dezembro-2026-ibs-cbs)."
+      "text": "Enquanto o cadastro fica em dia, a emissão continua: o EmitaGo emite NF-e, NFC-e e NFS-e por R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h — veja os [planos](https://www.emitago.com.br/planos) e a página de [NF-e](https://www.emitago.com.br/solucoes/nfe), ou chama no [WhatsApp](https://wa.me/5554991193146) para começar. Contador com vários clientes: a parceria white-label custa R$ 40/CNPJ acima de 5 CNPJs e a [página do PGDAS-D gratuito](https://www.emitago.com.br/pgdas) recebe a lista de espera da API de fevereiro. Para o outro prazo de 31/12, leia também o [portal da Reforma Tributária fora do ar até 31 de dezembro](https://www.emitago.com.br/blog/portal-tributacao-consumo-indisponivel-31-dezembro-2026-ibs-cbs)."
     },
     {
       "type": "heading",
@@ -5057,12 +5057,12 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "mei-desenquadrado-2026-reenquadramento-janeiro-2027",
     category: "Notas Fiscais",
-    title: "MEI desenquadrado em 2026 pode voltar em janeiro de 2027: veja quem precisa pedir",
-    seoTitle: "MEI desenquadrado: como voltar em janeiro de 2027 | EmitaGo",
+    title: "MEI desenquadrado: quem não pedir até 29/01/2027 fica fora",
+    seoTitle: "MEI desenquadrado 2026: voltar até 29/01/2027 | EmitaGo",
     excerpt:
-      "A Receita Federal orientou os MEI desenquadrados por excesso de receita de até R$ 110 mil: parte volta automaticamente em 1º de janeiro e parte precisa pedir de 4 a 29 de janeiro de 2027.",
+      "MEI desenquadrado por excesso de até R$ 97.200 volta automático em 01/01/2027. Quem faturou até R$ 110 mil precisa pedir de 4 a 29/01/2027 no Portal do Simples: sem pedido no prazo, não volta ao Simei. Veja em qual faixa você está.",
     date: "19 Dec 2026",
-    updatedAt: "19 Dec 2026",
+    updatedAt: "30 Dec 2026",
     readMin: 5,
     image: "/images/blog/mei-limite-2027.svg",
     imageWidth: 1200,
@@ -5072,7 +5072,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "Quem foi desenquadrado do MEI em 2026 por estourar o limite de faturamento ganhou um caminho de volta. Em orientação publicada em 18 de dezembro de 2026, a Secretaria-Executiva do Comitê Gestor do Simples Nacional informou que os sistemas de opção foram adaptados para permitir o reenquadramento no SIMEI, conforme a Lei Complementar nº 238/2026 — a mesma que elevou o teto do MEI para R$ 110 mil em 2027. O detalhe que decide tudo é o tamanho do excesso: em um grupo a volta é automática; no outro, quem não pedir no prazo fica de fora.",
+        text: "Resposta direta: MEI desenquadrado em 2026 por excesso de receita até R$ 97.200 volta automático em 1º de janeiro de 2027; quem faturou entre R$ 97.200,01 e R$ 110 mil só volta se pedir de 4 a 29 de janeiro de 2027 — perdeu a janela, fica fora do Simei. Quem foi desenquadrado do MEI em 2026 por estourar o limite de faturamento ganhou um caminho de volta. Em orientação publicada em 18 de dezembro de 2026, a Secretaria-Executiva do Comitê Gestor do Simples Nacional informou que os sistemas de opção foram adaptados para permitir o reenquadramento no SIMEI, conforme a Lei Complementar nº 238/2026 — a mesma que elevou o teto do MEI para R$ 110 mil em 2027. O detalhe que decide tudo é o tamanho do excesso: em um grupo a volta é automática; no outro, quem não pedir no prazo fica de fora.",
       },
       {
         type: "heading",
@@ -5126,7 +5126,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Precisa emitir NF-e ou NFS-e como MEI sem travar no portal? O EmitaGo emite por R$ 60/CNPJ/mês, sem fidelidade, com suporte humano das 07h às 00h. Conheça os [planos](https://www.emitago.com.br/planos) e a página de [NFS-e](https://www.emitago.com.br/solucoes/nfse).",
+        text: "Precisa emitir NF-e ou NFS-e como MEI sem travar no portal? O EmitaGo emite por R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Conheça os [planos](https://www.emitago.com.br/planos), a página [para MEI](https://www.emitago.com.br/para-mei) e a de [NFS-e](https://www.emitago.com.br/solucoes/nfse) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar. Contador com vários clientes MEI: a parceria white-label custa R$ 40/CNPJ acima de 5 CNPJs.",
       },
       {
         type: "heading",
