@@ -4,12 +4,12 @@ export const nfseBlogPosts: BlogPost[] = [
   {
     slug: "iss-retido-na-nfse-quem-paga",
     category: "Notas Fiscais",
-    title: "ISS retido na NFS-e: cliente descontou? Não pague 2 vezes no DAS",
-    seoTitle: "ISS retido na NFS-e: quem paga e como não pagar 2x no DAS | EmitaGo",
+    title: "ISS retido na NFS-e: não pague 2 vezes no DAS de janeiro",
+    seoTitle: "ISS retido na NFS-e: quem paga sem pagar 2x no DAS | EmitaGo",
     excerpt:
-      "Quem paga o ISS retido na nota fiscal de serviço? Veja quando o tomador retém, qual alíquota a ME/EPP do Simples informa na NFS-e, por que o MEI não sofre retenção e como não pagar o ISS duas vezes no DAS.",
+      "Cliente descontou ISS da sua NFS-e de dezembro? Quem paga é o tomador que reteve — mas, se a retenção não estiver certa na nota, o DAS de janeiro cobra de novo. Veja a alíquota do Simples, o caso do MEI e como não pagar 2 vezes.",
     date: "16 Dec 2026",
-    updatedAt: "25 Dec 2026",
+    updatedAt: "30 Dec 2026",
     readMin: 7,
     image: "/images/blog/nfse-nacional-simples.svg",
     imageWidth: 1200,
@@ -19,7 +19,7 @@ export const nfseBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "“Quem paga o ISS retido na nota fiscal de serviço?” é uma das perguntas que mais aparecem no Google — e a confusão é compreensível: o cliente desconta um valor do seu pagamento, diz que é o ISS, e você fica sem saber se ainda deve o imposto no DAS. A resposta curta: na retenção, quem recolhe o ISS à prefeitura é o tomador (o cliente), que desconta o imposto do valor que paga a você. Mas isso só vale quando a lei manda reter — não é o cliente quem decide. Este guia mostra quando há retenção, qual alíquota a empresa do Simples Nacional informa na NFS-e, por que o MEI não sofre retenção de ISS e o erro que faz muita gente pagar o imposto duas vezes. Para emitir NFS-e com a retenção certa, conheça o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse), R$ 60/CNPJ/mês nos [planos](https://www.emitago.com.br/planos).",
+        text: "Resposta direta: quem paga o ISS retido é o tomador que descontou o imposto do seu pagamento — ele recolhe à prefeitura. O perigo é a retenção sair errada ou não sair na NFS-e: aí o DAS cobra o mesmo ISS de novo. Errou a nota de dezembro? Não existe carta de correção na NFS-e: veja [como corrigir antes de 2027](https://www.emitago.com.br/blog/carta-de-correcao-nfse-nao-existe-substituicao). “Quem paga o ISS retido na nota fiscal de serviço?” é uma das perguntas que mais aparecem no Google — e a confusão é compreensível: o cliente desconta um valor do seu pagamento, diz que é o ISS, e você fica sem saber se ainda deve o imposto no DAS. A resposta curta: na retenção, quem recolhe o ISS à prefeitura é o tomador (o cliente), que desconta o imposto do valor que paga a você. Mas isso só vale quando a lei manda reter — não é o cliente quem decide. Este guia mostra quando há retenção, qual alíquota a empresa do Simples Nacional informa na NFS-e, por que o MEI não sofre retenção de ISS e o erro que faz muita gente pagar o imposto duas vezes. Para emitir NFS-e com a retenção certa, conheça o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse), R$ 60/CNPJ/mês nos [planos](https://www.emitago.com.br/planos).",
       },
       { type: "heading", text: "Exemplo prático (revisão editorial EmitaGo)" },
       { type: "list", items: ["Serviço de R$ 1.000 com ISS retido de 5%: cliente retém R$ 50 e prestador recebe R$ 950, com a retenção destacada na NFS-e.", "Confira na fonte oficial citada nesta matéria antes de decidir: prazo e regra mudam por estado, município e regime.", "Guarde XML, protocolo e comprovante: é o que prova a operação em fiscalização."] },
@@ -266,6 +266,115 @@ export const nfseBlogPosts: BlogPost[] = [
         type: "source",
         label: "Receita Federal — NFS-e Nacional obrigatória para ME e EPP do Simples a partir de 1º de novembro de 2026 (Resolução CGSN nº 191/2026)",
         href: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026/",
+      },
+    ],
+  },
+{
+    slug: "carta-de-correcao-nfse-nao-existe-substituicao",
+    category: "Notas Fiscais",
+    title: "Carta de correção NFS-e não existe: corrija antes de 2027",
+    seoTitle: "Carta de correção NFS-e: não existe, substitua a nota | EmitaGo",
+    excerpt:
+      "Errou a NFS-e de dezembro e procurou carta de correção? No padrão nacional ela não existe: a nota só muda por substituição ou cancelamento. Veja o que cada caminho corrige, as travas por regime e o prazo da prefeitura antes da virada para 2027.",
+    date: "30 Dec 2026",
+    readMin: 6,
+    image: "/images/blog/nfse-nacional-simples.svg",
+    imageWidth: 1200,
+    imageHeight: 675,
+    imageAlt: "Ilustração sobre NFS-e nacional e correção de nota de serviço por substituição",
+    author: "Equipe EmitaGo",
+    content: [
+      {
+        type: "paragraph",
+        text: "Resposta direta: não existe carta de correção (CC-e) na NFS-e de padrão nacional. A Resolução CGNFS-e nº 3/2023, art. 7º, é curta e definitiva: a NFS-e emitida não pode ser alterada, ressalvadas as hipóteses de cancelamento ou substituição — e nem o cancelamento nem a substituição podem ser desfeitos depois de processados. Se a nota de dezembro saiu com erro, o caminho é substituir (serviço prestado, dado errado) ou cancelar e emitir outra (serviço não prestado, duplicidade ou campo que a substituição não deixa mudar). Não deixe para janeiro: o prazo é o que a sua prefeitura parametrizou no sistema nacional, e nota errada virando o ano vira imposto errado no DAS ou na guia. Para emitir a NFS-e certa de primeira, conheça o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse), R$ 60,00/CNPJ/mês nos [planos](https://www.emitago.com.br/planos) — ou chame no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20errei%20uma%20NFS-e%20e%20quero%20corrigir%20sem%20travar.) que a gente confere o seu caso.",
+      },
+      { type: "heading", text: "Por que a CC-e da NF-e não vale para a nota de serviço" },
+      {
+        type: "paragraph",
+        text: "A carta de correção nasceu na NF-e de mercadoria (modelo 55): o Ajuste SINIEF 07/05 permite sanar erros que não mudam valor, imposto, remetente ou destinatário com um evento transmitido à SEFAZ. Muita gente tenta o mesmo botão na NFS-e e não encontra — porque ele não existe. No padrão nacional de serviço, os eventos ligados à nota são cancelamento, cancelamento por substituição, análise fiscal e manifestações do tomador; nenhum deles registra correção de campo mantendo a mesma nota. Prefeituras com sistema próprio já tiveram CC-e municipal no passado, mas isso não se aplica à NFS-e nacional que MEI e empresas do Simples usam hoje. Regra prática: errou, não procure carta — decida entre substituir e cancelar.",
+      },
+      { type: "heading", text: "Substituir ou cancelar: a pergunta que decide" },
+      {
+        type: "list",
+        items: [
+          "Serviço prestado e dado errado (descrição, código de serviço, retenção): substitua. Você envia uma nova declaração (DPS) apontando para a chave da nota antiga; o sistema cancela a original por substituição e gera a nota nova vinculada a ela.",
+          "Serviço não prestado, nota duplicada ou emitida por engano: cancele, com motivo e justificativa, e não emita outra no lugar.",
+          "Cliente errado, valor errado no Simples ou competência errada: a substituição não deixa mudar esses campos (veja as travas abaixo) — cancele a original e emita uma nota nova para o tomador certo, com a competência certa.",
+          "Cliente rejeitou a nota no sistema: a rejeição sozinha não cancela nada. Substitua pelo motivo de rejeição do tomador ou cancele, conforme o caso.",
+        ],
+      },
+      { type: "heading", text: "O que a substituição não deixa mudar (travas por regime)" },
+      {
+        type: "paragraph",
+        text: "A substituição não é uma edição livre: as regras do sistema nacional travam campos conforme o regime do prestador. Para MEI e ME/EPP do Simples Nacional, a nota substituta não pode mudar a identificação do tomador já informado, a data de competência nem o valor do serviço. Para empresa fora do Simples, não pode mudar a competência, o subitem da lista de serviços, o código complementar municipal nem o local da prestação. Em qualquer regime, não dá para trocar o tomador nem incluir um tomador que faltava na nota original. Caiu numa dessas travas? Não force: cancele e emita outra nota, dentro do prazo da prefeitura. O passo a passo completo de prazos e motivos está no nosso guia de [como cancelar NFS-e](https://www.emitago.com.br/blog/como-cancelar-nfse-prazo-e-substituicao).",
+      },
+      { type: "heading", text: "Motivos oficiais da substituição" },
+      {
+        type: "paragraph",
+        text: "O motivo da substituição é um código oficial, não texto livre. São seis: 01 desenquadramento do Simples Nacional; 02 enquadramento no Simples Nacional; 03 inclusão retroativa de imunidade ou isenção; 04 exclusão retroativa de imunidade ou isenção; 05 rejeição da nota pelo tomador ou intermediário; 99 outros — é o que cobre o erro comum do dia a dia, como descrição ou código errado. Escolher o motivo certo importa porque ele fica registrado no evento que cancela a nota original e é o que o cliente e o contador veem na consulta.",
+      },
+      { type: "heading", text: "Prazo: é da prefeitura, e dezembro não espera" },
+      {
+        type: "paragraph",
+        text: "Não há um prazo único no país para cancelar ou substituir: cada município parametriza o seu no sistema nacional (quando o município não define, vale o teto padrão de 730 dias das perguntas frequentes oficiais). Na prática, muitas prefeituras bloqueiam o botão bem antes, e passado o prazo o caminho vira solicitação de análise fiscal ou processo na prefeitura — lento justamente na virada do ano, com o DAS de dezembro vencendo em janeiro. Se a nota errada é de dezembro, corrija ainda em dezembro: a competência fica no mês certo, o imposto não entra errado na apuração e o cliente recebe o DANFSe novo antes de fechar o mês dele. Erro de retenção é o caso clássico: veja também [quem paga o ISS retido na NFS-e](https://www.emitago.com.br/blog/iss-retido-na-nfse-quem-paga) para não pagar o imposto duas vezes.",
+      },
+      {
+        type: "quote",
+        text: "Na NFS-e nacional não há carta de correção nem botão de editar: ou substitui, ou cancela e emite outra. Quem descobre isso em janeiro, com o prazo da prefeitura vencido, troca um clique por um processo.",
+      },
+      { type: "heading", text: "Passo a passo para corrigir a NFS-e errada" },
+      {
+        type: "list",
+        items: [
+          "Decida o caminho: serviço prestado com erro corrigível por substituição, ou cancelamento + nota nova.",
+          "No Emissor Nacional (ou no seu sistema), abra as NFS-e emitidas, localize a nota pela chave, número ou cliente e escolha Substituir ou Cancelar no menu da nota.",
+          "Na substituição, confira os dados recarregados, corrija só o que a regra do seu regime permite, escolha o motivo oficial (99 para erro comum) e emita: a original é cancelada por substituição automaticamente.",
+          "No cancelamento, informe motivo e justificativa claros; depois emita a nota nova com tomador, competência e valor certos, se o serviço aconteceu.",
+          "Envie ao cliente o DANFSe e o XML da nota nova e avise o contador: é isso que tira a nota errada da contabilidade dos dois lados.",
+          "Confira o status final na consulta da nota — é o dado oficial, não a tela de emissão.",
+        ],
+      },
+      { type: "heading", text: "Perguntas frequentes sobre carta de correção e NFS-e" },
+      { type: "heading", text: "Existe carta de correção para NFS-e?" },
+      {
+        type: "paragraph",
+        text: "No padrão nacional, não. A Resolução CGNFS-e nº 3/2023 (art. 7º) só permite cancelar ou substituir a NFS-e emitida. Carta de correção é instrumento da NF-e de mercadoria e de alguns sistemas municipais antigos.",
+      },
+      { type: "heading", text: "Errei o valor da NFS-e. Substituo ou cancelo?" },
+      {
+        type: "paragraph",
+        text: "Depende do regime. MEI e empresa do Simples não podem mudar o valor na substituição: cancele e emita outra com o valor certo. Fora do Simples, o valor pode ser corrigido na nota substituta, respeitadas as outras travas.",
+      },
+      { type: "heading", text: "Errei o cliente (tomador) da nota. Dá para substituir?" },
+      {
+        type: "paragraph",
+        text: "Não. A identificação do tomador não muda na substituição, nem dá para incluir um tomador que faltava. Cancele a nota e emita outra para o cliente certo, dentro do prazo da prefeitura.",
+      },
+      { type: "heading", text: "Posso desfazer um cancelamento ou uma substituição?" },
+      {
+        type: "paragraph",
+        text: "Não. O parágrafo único do art. 7º da Resolução CGNFS-e nº 3/2023 veda reverter cancelamento ou substituição depois de processados. Por isso confira tomador, competência e valor antes de confirmar — e antes de emitir.",
+      },
+      { type: "heading", text: "Corrija e emita sem retrabalho no EmitaGo" },
+      {
+        type: "paragraph",
+        text: "No EmitaGo, a NFS-e sai no padrão nacional com tomador e serviço salvos, para o erro não se repetir nota após nota — e o mesmo sistema emite NF-e, NFC-e, CT-e, MDF-e e CIOT por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs, na parceria white-label para contadores e assessorias), pré-pago, sem fidelidade e com suporte humano das 07h às 00h. A gente cadastra sua empresa e você só emite. Conheça a [solução de NFS-e](https://www.emitago.com.br/solucoes/nfse), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20errei%20uma%20NFS-e%20e%20quero%20corrigir%20sem%20travar.) para entrar em 2027 com as notas de dezembro em ordem. Contador com vários clientes emitindo: a parceria white-label põe o painel com a sua logo a R$ 40,00/CNPJ acima de 5.",
+      },
+      { type: "heading", text: "Fontes oficiais para conferir" },
+      {
+        type: "source",
+        label: "Gov.br NFS-e — Resolução CGNFS-e nº 3, de 30/08/2023: NFS-e emitida não pode ser alterada, só cancelada ou substituída (art. 7º)",
+        href: "https://www.gov.br/nfse/pt-br/biblioteca/portarias-e-resolucoes-cgnfs-e/resolucaocgnfsen330082023.pdf",
+      },
+      {
+        type: "source",
+        label: "Gov.br NFS-e — Perguntas Frequentes: substituição, motivos oficiais, travas por regime e prazo do município",
+        href: "https://www.gov.br/nfse/pt-br/perguntas-frequentes",
+      },
+      {
+        type: "source",
+        label: "Prefeitura de Nova Odessa/SP — Perguntas e Respostas NFS-e: não existe carta de correção, correção é por cancelamento e substituição",
+        href: "https://novaodessa.sp.gov.br/perguntas-e-respostas-nfs-e",
       },
     ],
   },
