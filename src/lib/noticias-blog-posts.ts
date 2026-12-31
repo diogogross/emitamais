@@ -4,6 +4,137 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "simples-nacional-cgsn-200-janeiro-fevereiro-2027-regime-caixa-acaba",
+  "category": "Simples Nacional e prazos",
+  "title": "Simples sem IBS/CBS até 28/02/2027, mas regime de caixa acaba em 31/12: venda não recebida entra no DAS de 20/01",
+  "seoTitle": "Simples: CGSN 200 adia IBS/CBS até 28/02/2027, regime de caixa acaba 31/12 | EmitaGo",
+  "excerpt": "A Receita confirmou em 30/12/2026 a Resolução CGSN nº 200/2026: em janeiro e fevereiro de 2027 o Simples Nacional segue calculando pelas tabelas de 2026, sem cobrança de IBS e CBS. Mas o fim do regime de caixa não foi adiado: quem vendia a prazo passa a tributar a receita auferida, e o que foi vendido até 31/12/2026 e não recebido entra na apuração de dezembro, com DAS vencendo em 20/01/2027.",
+  "date": "31 Dec 2026",
+  "updatedAt": "31 Dec 2026",
+  "readMin": 6,
+  "image": "/images/blog/simples-nacional-cgsn-200-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Simples Nacional sem IBS e CBS até 28 de fevereiro de 2027, com fim do regime de caixa em 31 de dezembro de 2026",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Resposta direta: o Simples Nacional ganhou dois meses de respiro, mas não ganhou adiamento para tudo. A Receita Federal publicou em 30/12/2026 que o Comitê Gestor do Simples Nacional aprovou, em 28/12/2026 e por unanimidade, a Resolução CGSN nº 200/2026. Com ela, em janeiro e fevereiro de 2027 as empresas do Simples continuam calculando e recolhendo pelas tabelas de tributação utilizadas em 2026, sem a cobrança do IBS e da CBS, que ficou para 01/03/2027. O ponto que pega no caixa é o outro: o fim do regime de caixa foi mantido. A partir de 01/01/2027 a tributação considera a receita auferida, independentemente de recebimento — e, pela regra de transição, o que foi vendido até 31/12/2026 e ainda não foi recebido entra na apuração de dezembro de 2026, cujo DAS vence em 20/01/2027."
+    },
+    {
+      "type": "quote",
+      "text": "Até 28/02/2027: DAS pelas tabelas de 2026, sem IBS/CBS. Em 31/12/2026: acaba o regime de caixa — venda não recebida entra na conta de dezembro."
+    },
+    {
+      "type": "heading",
+      "text": "O que foi adiado para 01/03/2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A cobrança do IBS e da CBS no Simples e as regras de aproveitamento de créditos dos dois tributos.",
+        "A ampliação do conceito de receita bruta prevista para a transição.",
+        "As mudanças nos períodos de referência da receita bruta acumulada e da folha de salários dos últimos 12 meses — ou seja, em janeiro e fevereiro de 2027 o cálculo segue a janela que valia em 2026.",
+        "As novas regras de segregação das receitas ligadas ao IBS e à CBS.",
+        "As alterações relacionadas à tributação do IPI, do PIS/Pasep e da Cofins."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Na prática, a Resolução CGSN nº 200/2026 suspende, de 01/01/2027 a 28/02/2027, os dispositivos das Resoluções CGSN nº 186, 190, 196 e 199, todas de 2026, que mudavam a tributação por causa da cobrança do IBS e da CBS, garantindo a continuidade da sistemática vigente em 31/12/2026, inclusive o enquadramento das receitas nos Anexos I a V da Resolução CGSN nº 140/2018, a apuração, o recolhimento e a repartição. É a aplicação, dentro do Simples, do acordo homologado pelo STF em 21/12/2026 que passou a cobrança dos novos tributos para 01/03/2027 — o histórico está em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Empresa que emite nota e não quer travar a operação na virada: a [EmitaGo](https://www.emitago.com.br/planos) custa R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Dúvida rápida sobre emissão em janeiro de 2027, chama no [WhatsApp](https://wa.me/5554991193146)."
+    },
+    {
+      "type": "heading",
+      "text": "O que NÃO foi adiado: o fim do regime de caixa"
+    },
+    {
+      "type": "paragraph",
+      "text": "A própria Receita fez o alerta em 30/12/2026: nem todas as mudanças de janeiro de 2027 foram suspensas. Permanecem mantidos o fim do regime de caixa, a opção pelo Simples Nacional realizada em 2026 com efeitos a partir de 01/01/2027 e o sublimite único de R$ 3,6 milhões para recolher ICMS e ISS pelo Simples. Quem optou pelo regime regular de IBS e CBS também não precisa fazer nova opção: a escolha continua válida, mas os efeitos tributários começam em 01/03/2027."
+    },
+    {
+      "type": "heading",
+      "text": "Exemplo: vendeu parcelado em dezembro, recebe em 2027"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine uma empresa do Simples que usava o regime de caixa em 2026 e vendeu R$ 30.000 em dezembro de 2026, recebendo R$ 10.000 no ato e deixando R$ 20.000 para receber em janeiro e fevereiro de 2027. Pela regra de transição, esses R$ 20.000 ainda não recebidos em 31/12/2026, de operação realizada até essa data, entram na apuração de dezembro de 2026. O DAS dessa competência vence em 20/01/2027 — antes de o dinheiro das parcelas entrar. Quando o cliente pagar em 2027, o recebimento não é tributado de novo: o imposto foi antecipado, não duplicado. O erro caro é apurar dezembro só pelos R$ 10.000 recebidos e descobrir a diferença depois, com a guia já vencida."
+    },
+    {
+      "type": "heading",
+      "text": "E o MEI: a guia de janeiro muda?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Resolução CGSN nº 200/2026 e o comunicado da Receita de 30/12/2026 tratam das empresas do Simples Nacional e não citam o MEI de forma expressa. Por isso, antes de pagar a guia de janeiro de 2027, confira o valor gerado no PGMEI: o INSS do DAS sobe com o salário mínimo de R$ 1.743, e a parcela de R$ 1 de IBS/CBS que calculamos para 2027 depende de como a suspensão será aplicada à guia do MEI em janeiro e fevereiro. Os valores e a conta completa estão em [DAS do MEI em 2027](https://www.emitago.com.br/blog/das-mei-2027-novo-valor-salario-minimo-1743). Não pague por valor de matéria antiga sem conferir a guia oficial do mês."
+    },
+    {
+      "type": "heading",
+      "text": "Checklist do contador para fechar 31/12/2026"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Separe a carteira em dois grupos: quem apurava pelo regime de caixa em 2026 e quem já apurava pela receita auferida. Só o primeiro grupo tem a transição de dezembro para fazer.",
+        "Para cada cliente do regime de caixa, levante em 31/12/2026 tudo o que foi vendido ou prestado até essa data e não foi recebido, parcela a parcela, e inclua na apuração de dezembro de 2026. Guarde a lista: é ela que prova que o recebimento de 2027 não entra de novo.",
+        "Avise o cliente por escrito que o DAS de dezembro de 2026, com vencimento em 20/01/2027, pode vir maior que o normal — e que isso é antecipação, não aumento de alíquota. A data está na [agenda tributária de janeiro de 2027](https://www.emitago.com.br/blog/agenda-tributaria-janeiro-2027-das-dia-20-simei-29).",
+        "Em janeiro e fevereiro de 2027, apure pelas tabelas de 2026, sem destacar cobrança de IBS/CBS no DAS do Simples puro, e não refaça a opção de quem escolheu o regime regular: ela segue válida com efeitos em 01/03/2027.",
+        "Deixe fevereiro de 2027 marcado para revisar preço, sistema emissor e segregação de receitas antes de 01/03/2027, quando a suspensão termina. Quem emite nota para cliente do Simples precisa estar pronto nessa data, não em janeiro."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contador: janeiro concentra PGDAS-D de dezembro, DAS do dia 20 e a conferência de quem saiu do regime de caixa. A [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027 para transmitir declaração e gerar o DAS em lote, com lista de espera e sem pedir credencial. Para a emissão de nota dos clientes acompanhar a virada sem urgência, a parceria white-label da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) custa R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade, com suporte humano das 07h às 00h. Empresa que emite por conta própria paga R$ 60/CNPJ/mês, pré-pago, nos [planos](https://www.emitago.com.br/planos) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O DAS de janeiro e fevereiro de 2027 já vem com IBS e CBS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não para a empresa do Simples: pela Resolução CGSN nº 200/2026, em janeiro e fevereiro de 2027 o cálculo e o recolhimento seguem as tabelas utilizadas em 2026, e a cobrança do IBS e da CBS ficou para 01/03/2027."
+    },
+    {
+      "type": "heading",
+      "text": "Quem estava no regime de caixa precisa fazer o quê em 31/12/2026?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Levantar os valores de operações realizadas até 31/12/2026 e ainda não recebidos e incluí-los na apuração de dezembro de 2026. O DAS dessa competência vence em 20/01/2027, e o recebimento posterior não gera nova tributação sobre o mesmo valor."
+    },
+    {
+      "type": "heading",
+      "text": "Quem optou pelo regime regular de IBS e CBS perdeu a opção?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. A Receita confirmou em 30/12/2026 que não é preciso fazer nova opção: a escolha realizada em 2026 permanece válida, com efeitos tributários a partir de 01/03/2027."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal, 30/12/2026 — Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027 (Resolução CGSN nº 200/2026 aprovada em 28/12/2026; tabelas de 2026 em janeiro e fevereiro de 2027; fim do regime de caixa mantido; sublimite único de R$ 3,6 milhões)",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
+    },
+    {
+      "type": "source",
+      "label": "Resolução CGSN nº 200/2026 — suspensão de 01/01/2027 a 28/02/2027 dos dispositivos das Resoluções CGSN nº 186, 190, 196 e 199/2026 ligados à cobrança do IBS e da CBS, sem alcançar a extinção do regime de caixa",
+      "href": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155520"
+    }
+  ]
+},
+{
   "slug": "pgfn-boleto-vence-30-dezembro-2026-31-nao-emite-guia",
   "category": "Dívida ativa e prazos",
   "title": "Boleto da PGFN vence em 30/12, não em 31/12: sem guia nova, sem parcelamento e sem adesão no último dia do ano",
