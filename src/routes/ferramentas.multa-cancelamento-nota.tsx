@@ -33,9 +33,9 @@ const WHATSAPP_URL =
   "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20simulei%20a%20multa%20de%20cancelamento%20de%20nota%20no%20site%20e%20quero%20conhecer%20o%20EmitaGo.";
 
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/multa-cancelamento-nota";
-const PAGE_TITLE = "Multa por cancelar nota fiscal em 2027: simulador | EmitaGo";
+const PAGE_TITLE = "Cancelar nota em 2027: multa de 66% — simule antes | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Simule grátis a multa por cancelar nota fiscal em 2027: 66% após o fato gerador e 33% após o prazo, sobre o tributo de referência. Veja os prazos de cancelamento de NF-e, NFC-e, CT-e e NFS-e.";
+  "Cancelou depois que a mercadoria circulou ou o serviço foi prestado? Em 2027 a multa é de 66% do tributo de referência (33% após o prazo). Simule grátis e confira o prazo da sua NF-e, NFC-e, CT-e ou NFS-e antes de cancelar.";
 
 const FAQ = [
   {
