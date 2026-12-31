@@ -155,12 +155,12 @@ export const nfseBlogPosts: BlogPost[] = [
   {
     slug: "nfse-retroativa-pode-emitir-nota-do-mes-passado",
     category: "Notas Fiscais",
-    title: "NFS-e retroativa: pode emitir nota do mês passado?",
-    seoTitle: "NFS-e retroativa: pode emitir nota do mês passado? | EmitaGo",
+    title: "NFS-e do mês passado: competência errada bagunça o imposto de 2 meses",
+    seoTitle: "NFS-e retroativa: nota do mês passado sem bagunçar o imposto | EmitaGo",
     excerpt:
-      "Pode emitir NFS-e retroativa do serviço do mês passado? Sim: a competência é a data do serviço e a emissão é hoje. Veja os limites E0015, E0016 e E0018, o que muda no imposto e o passo a passo.",
+      "Esqueceu a NFS-e do mês passado? Dá pra emitir hoje com a competência no dia do serviço — mas data errada desloca o imposto e pode virar autuação. Veja os limites E0015, E0016 e E0018 antes de emitir.",
     date: "23 Dec 2026",
-    updatedAt: "23 Dec 2026",
+    updatedAt: "31 Dec 2026",
     readMin: 7,
     image: "/images/blog/nfse-nacional-simples.svg",
     imageWidth: 1200,
@@ -170,7 +170,7 @@ export const nfseBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "“Posso emitir hoje a nota fiscal de serviço do mês passado?” Pode — e o nome disso é NFS-e retroativa. O truque está em entender que a nota de serviço tem duas datas: a data de emissão, que é sempre o dia e a hora em que a nota é gerada, e a data de competência, que é o dia em que o serviço foi prestado. Na nota atrasada, você emite hoje e informa a competência no passado. Não existe nota com data de emissão retroativa: o que retroage é a competência. Este guia mostra até onde dá para retroagir, o que os erros E0015, E0016 e E0018 querem dizer, o que acontece com o imposto do mês do serviço e como emitir sem transformar o atraso em problema maior — inclusive na virada de dezembro para janeiro.",
+        text: "Resposta direta: pode emitir hoje a NFS-e do serviço do mês passado, com a competência no dia em que o serviço foi prestado — o que não existe é data de emissão retroativa. Errou a competência, o imposto cai no mês errado. Para emitir sem travar, conheça o [emissor de NFS-e da EmitaGo](https://www.emitago.com.br/solucoes/nfse), R$ 60,00/CNPJ/mês nos [planos](https://www.emitago.com.br/planos) (R$ 40,00 acima de 5 CNPJs), ou chame no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20preciso%20emitir%20NFS-e%20retroativa%20e%20quero%20ajuda.). “Posso emitir hoje a nota fiscal de serviço do mês passado?” Pode — e o nome disso é NFS-e retroativa. O truque está em entender que a nota de serviço tem duas datas: a data de emissão, que é sempre o dia e a hora em que a nota é gerada, e a data de competência, que é o dia em que o serviço foi prestado. Na nota atrasada, você emite hoje e informa a competência no passado. Não existe nota com data de emissão retroativa: o que retroage é a competência. Este guia mostra até onde dá para retroagir, o que os erros E0015, E0016 e E0018 querem dizer, o que acontece com o imposto do mês do serviço e como emitir sem transformar o atraso em problema maior — inclusive na virada de dezembro para janeiro.",
       },
       { type: "quote", text: "NFS-e retroativa não é nota com data falsa: é nota emitida hoje, com a competência no dia verdadeiro do serviço. Quem muda a data para a nota passar bagunça o imposto de dois meses." },
       { type: "heading", text: "Data de competência x data de emissão: qual é qual" },
