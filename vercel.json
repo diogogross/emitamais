@@ -169,6 +169,21 @@
       "source": "/blog/sistema-emissao-nota-fiscal-mei",
       "destination": "/blog/nfse-mei-2027-como-emitir",
       "permanent": true
+    },
+    {
+      "source": "/blog/como-emitir-cte-transportadora",
+      "destination": "/blog/como-emitir-cte-transportadora-passo-a-passo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-emitir-cte-os",
+      "destination": "/blog/como-emitir-cte-os-fretamento-passo-a-passo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-cancelar-cte",
+      "destination": "/blog/como-cancelar-cte-prazo-168-horas",
+      "permanent": true
     }
   ]
 }
