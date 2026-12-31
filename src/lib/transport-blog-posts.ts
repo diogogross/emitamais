@@ -5,6 +5,77 @@ import cteTransporteImage from "../assets/blog/cte-transporte.jpg";
 // Conteúdo editorial focado nas dúvidas que cresceram após a ampliação das regras do CIOT em 2026.
 export const transportBlogPosts: BlogPost[] = [
   {
+    slug: "carta-de-correcao-cte-o-que-pode-corrigir",
+    category: "Transporte",
+    title: "Carta de correção CT-e: 1 clique e o cancelamento morre",
+    seoTitle: "Carta de correção CT-e: 1 clique e o cancelamento morre | EmitaGo",
+    excerpt: "Errou um campo do CT-e? A carta de correção resolve o erro simples, mas depois dela o CT-e nunca mais cancela (rejeição 523). Veja o que pode corrigir, o que é proibido e a ordem certa antes das 168h.",
+    date: "31 Dec 2026",
+    updatedAt: "31 Dec 2026",
+    readMin: 7,
+    image: cteTransporteImage,
+    imageWidth: 1200,
+    imageHeight: 800,
+    imageAlt: "Caminhão de transporte de cargas em rodovia, carta de correção do CT-e",
+    author: "Equipe EmitaGo",
+    content: [
+      { type: "paragraph", text: "“O que pode ser corrigido na carta de correção do CT-e?” e “posso corrigir o valor do frete ou o tomador?” são as perguntas de quem autorizou o conhecimento, viu o erro e quer resolver sem refazer a viagem no papel. A resposta curta: a Carta de Correção Eletrônica (CC-e) corrige erro de preenchimento que não muda valor, imposto, as partes nem a data — observação errada, endereço de entrega digitado torto, dado complementar esquecido. Valor do frete, tomador trocado e data errada ela não corrige, por proibição expressa da norma. E tem a trava que pega muita transportadora: depois que a CC-e é emitida, aquele CT-e não pode mais ser cancelado, nem dentro das 168 horas — o pedido volta com a rejeição 523. Ou seja: corrija por reflexo um erro que exigia cancelar e você fecha a única porta que ainda estava aberta. Se você emite CT-e todo dia e quer esse evento no mesmo fluxo da emissão, conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte) do EmitaGo por R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20CT-e%20e%20carta%20de%20corre%C3%A7%C3%A3o%20no%20EmitaGo.) — o CIOT, quando a operação exige, sai pelo módulo próprio a R$ 1,50 por emissão, separado do plano." },
+      { type: "quote", text: "Carta de correção corrige o campo, mas mata o cancelamento. Decida primeiro se o caso é de cancelar — o prazo de 168 horas corre, o da carta não." },
+      { type: "heading", text: "O que é a carta de correção do CT-e" },
+      { type: "paragraph", text: "A CC-e é um evento vinculado ao CT-e já autorizado, previsto na cláusula décima sexta do Ajuste SINIEF nº 09/2007: depois da Autorização de Uso, o emitente pode sanar erros em campos específicos do CT-e por meio de Carta de Correção Eletrônica transmitida à administração tributária da sua unidade federada. Ela não gera um CT-e novo, não muda o número nem a chave de acesso e não apaga o documento original: a correção fica registrada junto à chave, campo a campo — no leiaute do evento (código 110110, Manual de Orientação do Contribuinte do CT-e, versão 4.00), cada correção informa o grupo alterado, o campo alterado e o valor correto. Quem consulta o CT-e vê o original e a carta ao lado. Por isso a carta só existe para CT-e autorizado: documento cancelado ou denegado não recebe correção, porque não há prestação válida para corrigir." },
+      { type: "heading", text: "O que a carta de correção NÃO pode corrigir" },
+      { type: "paragraph", text: "O limite está no art. 58-B do Convênio SINIEF nº 06/89, que disciplina a carta de correção nos documentos de transporte. O erro não pode estar relacionado com três grupos:" },
+      { type: "list", items: [
+        "As variáveis que determinam o valor do imposto: base de cálculo, alíquota, diferença de preço, quantidade e valor da prestação. Traduzindo para a rotina: valor do frete errado, pedágio esquecido no total, ICMS calculado sobre base errada — nada disso cabe na carta.",
+        "Dados cadastrais que impliquem mudança do emitente, do tomador, do remetente ou do destinatário. Trocar o CNPJ de quem paga o frete, por exemplo, é trocar o tomador: proibido na CC-e, mesmo que tenha sido “só um dígito”.",
+        "A data de emissão ou de saída. CT-e autorizado com data errada não se acerta por carta de correção."
+      ]},
+      { type: "paragraph", text: "Se o seu erro cai em um desses três grupos, emitir a carta não resolve e ainda cria a trava do cancelamento. O caminho muda conforme o erro — cancelar, complementar ou substituir — e está detalhado mais abaixo, com os prazos de 168 horas e de 45/60 dias." },
+      { type: "heading", text: "O que pode corrigir: exemplos da rotina da transportadora" },
+      { type: "paragraph", text: "Fora das três vedações, a carta serve para o erro de preenchimento que não altera imposto, partes nem data. Os casos mais comuns:" },
+      { type: "list", items: [
+        "Observações e dados complementares: número do pedido, referência interna, instrução de entrega ou informação adicional digitada errada ou esquecida.",
+        "Endereço de entrega ou de coleta com erro de digitação — rua, número, bairro, CEP — desde que continue sendo o mesmo destinatário ou remetente, no mesmo município. Se o endereço certo é de outro estabelecimento, com outro CNPJ, já é troca de parte e a carta não serve.",
+        "Erro de grafia em nome ou razão social de remetente, destinatário ou tomador, sem trocar a pessoa ou a empresa. Corrigir a grafia pode; trocar quem é, não.",
+        "Descrição da carga com erro de digitação ou detalhe faltando, sem mudar quantidade, peso que determine valor, nem a natureza do que foi transportado.",
+        "CFOP e natureza da prestação apenas quando a troca não muda o imposto nem o crédito de quem toma o serviço — esse é campo de fronteira: antes de corrigir CFOP por carta, confirme com o contador, porque CFOP que muda tributação cai na primeira vedação do art. 58-B."
+      ]},
+      { type: "paragraph", text: "Repare no padrão: a carta conserta como o dado foi escrito, nunca quanto custa, quem paga ou quando aconteceu. Se a correção muda qualquer uma dessas três coisas, ela está fora da CC-e." },
+      { type: "heading", text: "Qual é o prazo da carta de correção do CT-e?" },
+      { type: "paragraph", text: "A norma nacional do CT-e não fixa prazo para a CC-e: a cláusula décima sexta do Ajuste SINIEF nº 09/2007 não traz limite de dias, diferente do cancelamento, que tem as 168 horas. Não confunda com os 720 horas (30 dias) que aparecem em textos sobre a carta de correção da NF-e — para o CT-e, esse número não está na regra nacional. O que existe é limite de quantidade: a sequência do evento vai de 1 a 20, ou seja, o mesmo CT-e aceita até 20 cartas de correção; acima disso, o pedido volta com a rejeição 636, prevista no MOC 4.00. Como cada unidade federada pode ter procedimentos próprios de comprovação do erro, confirme na SEFAZ do seu domicílio fiscal se há exigência local antes de deixar a correção para depois — e, na prática, corrija assim que o erro aparecer: documento errado circulando é o que trava faturamento e gera discussão com o tomador." },
+      { type: "heading", text: "A trava: depois da carta, o CT-e nunca mais cancela" },
+      { type: "paragraph", text: "Este é o ponto que mais custa caro. O § 7º da cláusula décima quarta do Ajuste SINIEF nº 09/2007 é direto: caso tenha sido emitida Carta de Correção Eletrônica relativa a determinado CT-e, este não poderá ser cancelado. Não importa se ainda faltam dias para as 168 horas ou se a viagem nem começou: o pedido de cancelamento volta com a rejeição 523 (“existe carta de correção”). É a trava mais cara das que barram o cancelamento porque é a única que a própria equipe cria sem perceber — o operador vê um dado errado, emite a CC-e por reflexo para “resolver rápido” e só depois descobre que o erro era de valor ou de tomador, caso de cancelar e reemitir. A ordem certa é a contrária do instinto: primeiro decida se o caso é de cancelamento, porque ele tem prazo curto; a carta, sem prazo nacional, pode esperar essa decisão. O passo a passo completo do cancelamento está no guia [como cancelar CT-e: 168h ou o erro trava a viagem](https://www.emitago.com.br/blog/como-cancelar-cte-prazo-168-horas)." },
+      { type: "heading", text: "Como emitir a carta de correção passo a passo" },
+      { type: "list", items: [
+        "Confirme que o CT-e está autorizado e que o erro não cai nas três vedações do art. 58-B: valor/imposto, troca de emitente, tomador, remetente ou destinatário, e data de emissão ou saída.",
+        "Decida antes se o caso não é de cancelamento: se o documento não devia existir e ainda está dentro das 168 horas sem a prestação iniciada, cancele — depois da carta, essa opção some.",
+        "No emissor, localize o CT-e pela chave de acesso e escolha a carta de correção (evento 110110), informando para cada correção o grupo, o campo e o valor correto. Junte todas as correções conhecidas em uma carta só, em vez de gastar sequências à toa.",
+        "Transmita assinado com o certificado digital da empresa e guarde o protocolo de homologação do evento junto ao XML do CT-e.",
+        "Avise tomador, remetente e destinatário da correção e, se a carga ainda vai sair com manifesto, confira se o MDF-e vinculado continua coerente com o CT-e corrigido — manifesto esquecido ou divergente é outra trava conhecida da operação."
+      ]},
+      { type: "heading", text: "Erro que a carta não resolve: qual saída usar" },
+      { type: "list", items: [
+        "Documento que não devia existir, duplicidade ou viagem que não vai acontecer, transporte não iniciado: cancele em até 168 horas da autorização. Passou disso, o pedido volta com a rejeição 220.",
+        "Valor cobrado a menos: CT-e complementar, referenciando o original, só com a diferença.",
+        "Valor cobrado a mais ou tomador informado errado, com a prestação realizada: o tomador registra o evento de prestação de serviço em desacordo em até 45 dias da autorização e a transportadora emite um único CT-e de substituição em até 60 dias (cláusulas décima sétima e décima sétima-A do Ajuste SINIEF nº 09/2007). Sem o evento do tomador, não há substituto — e o substituto, uma vez autorizado, também não pode ser cancelado.",
+        "Erro de data de emissão ou saída: a carta não corrige e a substituição trata de valor e tomador; é caso para avaliar com o contador e a SEFAZ da UF antes de qualquer evento, em vez de tentar a CC-e e travar o cancelamento."
+      ]},
+      { type: "heading", text: "Perguntas frequentes sobre carta de correção de CT-e" },
+      { type: "heading", text: "Posso corrigir o tomador do CT-e com carta de correção?" },
+      { type: "paragraph", text: "Não. Trocar o tomador — inclusive corrigir um CNPJ digitado errado — é mudança de parte, vedada pelo art. 58-B, II, do Convênio SINIEF nº 06/89. Se ainda está dentro das 168 horas e o transporte não começou, cancele e reemita; se a prestação já aconteceu, o caminho é o desacordo de quem constou como tomador em 45 dias e o CT-e de substituição em 60 dias." },
+      { type: "heading", text: "Posso corrigir o valor do frete na carta de correção?" },
+      { type: "paragraph", text: "Não. Valor da prestação, base de cálculo e alíquota são variáveis do imposto e estão fora da CC-e. Cobrou a menos, emita CT-e complementar; cobrou a mais, o caminho é desacordo do tomador em 45 dias e substituição em 60 dias." },
+      { type: "heading", text: "Quantas cartas de correção um CT-e aceita?" },
+      { type: "paragraph", text: "Até 20. A sequência do evento de carta de correção vai de 1 a 20 no MOC 4.00 do CT-e; a vigésima primeira volta com a rejeição 636. Por isso vale juntar todas as correções conhecidas em uma carta só." },
+      { type: "heading", text: "Emiti a carta de correção e agora quero cancelar o CT-e. Dá?" },
+      { type: "paragraph", text: "Não dá. Havendo CC-e para o CT-e, o cancelamento é vedado pelo § 7º da cláusula décima quarta do Ajuste SINIEF nº 09/2007 e o pedido volta com a rejeição 523, mesmo dentro das 168 horas. Restam as saídas de complementar ou substituir, conforme o erro." },
+      { type: "heading", text: "A carta de correção vale para o CT-e OS modelo 67?" },
+      { type: "paragraph", text: "Vale: o evento de carta de correção (110110) está previsto no MOC para os documentos do projeto CT-e, incluindo o CT-e OS do fretamento de passageiros, com as mesmas vedações — nada de valor, troca de partes ou data. Para emitir o documento do zero, veja [como emitir CT-e OS no fretamento, passo a passo](https://www.emitago.com.br/blog/como-emitir-cte-os-fretamento-passo-a-passo)." },
+      { type: "paragraph", text: "Fontes oficiais consultadas em 31/12/2026: Ajuste SINIEF nº 09/2007, cláusulas décima quarta (§ 7º), décima sexta, décima sétima e décima sétima-A (CONFAZ); Convênio SINIEF nº 06/89, art. 58-B; Manual de Orientação do Contribuinte do CT-e, versão 4.00, evento de carta de correção 110110 e rejeições 523 e 636 (Portal do CT-e)." },
+      { type: "paragraph", text: "No EmitaGo, sua transportadora emite CT-e, CT-e OS e MDF-e de forma ilimitada no mês ativo do CNPJ, com os eventos de cancelamento e carta de correção no mesmo fluxo — e o CIOT pelo módulo próprio, a R$ 1,50 por emissão, separado do plano. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade e com suporte humano das 07h às 00h: a gente cadastra sua empresa, você confere os dados fiscais e já emite. É contador ou assessoria com clientes transportadores? A parceria white-label sai a R$ 40,00 por CNPJ acima de 5 CNPJs, com painel multi-CNPJ e a sua logo. Conheça o [emissor de CT-e](https://www.emitago.com.br/solucoes/cte), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20quero%20emitir%20CT-e%20e%20carta%20de%20corre%C3%A7%C3%A3o%20no%20EmitaGo.) para liberar seu acesso e tirar a dúvida da sua operação." }
+    ]
+  },
+  {
     slug: "prazo-pagamento-frete-30-dias-uteis-multa-10500",
     category: "Transporte",
     title: "Frete em 60 dias? Multa de R$ 10.500 desde novembro",
