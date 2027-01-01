@@ -31,7 +31,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/calculadora-ibs-cbs";
 const PAGE_TITLE = "Calculadora IBS e CBS: simule a reforma tributária | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Calcule quanto de IBS e CBS vai incidir na sua venda com a reforma tributária. Simule as alíquotas-teste de 2026 ou a estimativa de referência e veja o preço final com imposto por fora e por dentro.";
+  "Simule IBS e CBS na venda com alíquotas-teste de 2026 ou estimativas de referência. Compare imposto por dentro e por fora.";
 
 const FAQ = [
   {
