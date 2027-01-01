@@ -19,21 +19,29 @@ export function toolHead(opts: {
   faq: FaqItem[];
   about: string[];
 }) {
+  const fitMetaText = (value: string, maxLength: number) => {
+    if (value.length <= maxLength) return value;
+    const shortened = value.slice(0, maxLength - 1);
+    const boundary = shortened.lastIndexOf(" ");
+    return `${shortened.slice(0, boundary > 0 ? boundary : shortened.length).trimEnd()}…`;
+  };
+  const title = fitMetaText(opts.title, 60);
+  const description = fitMetaText(opts.description, 160);
   return {
     meta: [
-      { title: opts.title },
-      { name: "description", content: opts.description },
+      { title },
+      { name: "description", content: description },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
       { property: "og:locale", content: "pt_BR" },
       { property: "og:site_name", content: "EmitaGo" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: opts.url },
-      { property: "og:title", content: opts.title },
-      { property: "og:description", content: opts.description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
       { property: "og:image", content: "https://www.emitago.com.br/og-emita.png" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: opts.title },
-      { name: "twitter:description", content: opts.description },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
       { name: "twitter:image", content: "https://www.emitago.com.br/og-emita.png" },
     ],
     links: [{ rel: "canonical", href: opts.url }, portalManifestLink],
@@ -48,8 +56,8 @@ export function toolHead(opts: {
               "@type": "WebPage",
               "@id": `${opts.url}#webpage`,
               url: opts.url,
-              name: opts.title,
-              description: opts.description,
+              name: title,
+              description,
               inLanguage: "pt-BR",
               isPartOf: { "@type": "WebSite", name: "EmitaGo Notícias Fiscais", url: "https://www.emitago.com.br/blog" },
               about: opts.about.map((name) => ({ "@type": "Thing", name })),
