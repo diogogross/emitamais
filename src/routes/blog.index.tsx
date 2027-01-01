@@ -21,7 +21,7 @@ export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
       { title: "EmitaGo Notícias Fiscais | MEI, NF-e, NFS-e, CT-e e Reforma" },
-      { name: "description", content: "Portal de notícias fiscais para MEI, empresas, transportadores e contadores: NF-e, NFS-e, CT-e, MDF-e, CIOT, Reforma Tributária, guias oficiais do governo e comunidade." },
+      { name: "description", content: "Notícias e guias fiscais para MEI, empresas, transportadoras e contadores: NF-e, NFS-e, CT-e, MDF-e, CIOT e Reforma Tributária." },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:locale", content: "pt_BR" }, { property: "og:site_name", content: "EmitaGo" },
       { property: "og:type", content: "website" }, { property: "og:url", content: "https://www.emitago.com.br/blog" },
