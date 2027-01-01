@@ -33,7 +33,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/validador-chave-acesso";
 const PAGE_TITLE = "Validar chave de acesso NF-e grátis: 44 dígitos | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Valide a chave de acesso da NF-e, NFC-e, CT-e ou MDF-e grátis: confira o dígito verificador dos 44 dígitos e descubra UF, CNPJ do emitente, modelo, série, número e mês de emissão.";
+  "Valide a chave de acesso de NF-e, NFC-e, CT-e ou MDF-e e confira dígito, UF, CNPJ, modelo, série e número.";
 
 const FAQ = [
   {
