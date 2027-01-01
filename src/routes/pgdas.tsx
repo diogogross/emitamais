@@ -24,9 +24,9 @@ import {
 // a página — nada de token de tema em card branco (lição de 22/12).
 
 const PAGE_URL = "https://www.emitago.com.br/pgdas";
-const PAGE_TITLE = "PGDAS-D gratuito para contador: API da Receita em 2027 | EmitaGo";
+const PAGE_TITLE = "API PGDAS-D para contador: Receita 2027 | EmitaGo";
 const PAGE_DESCRIPTION =
-  "A Receita Federal liberou a documentação da API gratuita do PGDAS-D: a partir de 01/02/2027 o contador entrega a declaração do Simples, gera o DAS e consulta recibos pela sua credencial do Receita Integra. Entre na lista de espera e prepare o escritório.";
+  "Conheça a API gratuita do PGDAS-D: serviços para contadores, data de liberação e como preparar o escritório para 2027.";
 
 const FONTE_RECEITA =
   "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=3e681201-a3be-4164-8089-d48e0bbf0644";
