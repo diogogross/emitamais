@@ -11,9 +11,9 @@ import {
 import { PortalIndicadoresCharts } from "@/components/portal-indicadores-charts";
 
 const PAGE_URL = "https://www.emitago.com.br/blog/indicadores";
-const PAGE_TITLE = "Indicadores oficiais: Selic, IPCA, CDI e dólar PTAX hoje | EmitaGo";
+const PAGE_TITLE = "Indicadores oficiais: Selic, IPCA, CDI e dólar | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Selic, IPCA do mês e acumulado em 12 meses, CDI e dólar/euro PTAX direto do Banco Central, com gráficos interativos dos últimos 12 meses e fonte e hora da consulta.";
+  "Consulte Selic, IPCA, CDI e dólar/euro PTAX com dados do Banco Central, gráficos e data da última atualização.";
 
 const FAQ = [
   {
