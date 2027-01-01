@@ -27,7 +27,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/consulta-cfop";
 const PAGE_TITLE = "Consulta CFOP: tabela completa e significado | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Consulte o CFOP pelo código ou pela descrição: tabela CFOP com os códigos mais usados na NF-e, como 5102, 6102, 5202 e 5915, com o significado de cada um. Grátis e sem cadastro.";
+  "Consulte o CFOP pelo código ou descrição. Veja o significado de códigos usados na NF-e, como 5102, 6102, 5202 e 5915.";
 
 const FAQ = [
   {
