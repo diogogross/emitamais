@@ -4,6 +4,155 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "credito-cbs-estoque-28-fevereiro-2027-receita-perguntas-respostas",
+  "category": "Reforma tributária e prazos",
+  "title": "Crédito de 9,25% no estoque muda para 28/02/2027: quem contar só em 31/12 fica sem a prova que a Receita pediu",
+  "seoTitle": "Crédito CBS estoque 28/02/2027: 9,25% e prazo até 31/08 | EmitaGo",
+  "excerpt": "A Receita Federal divulgou em 31/12/2026 um novo Perguntas e Respostas da Reforma Tributária, versão de 30/12/2026, com nove questões sobre a troca do PIS/Cofins pela CBS. A que mexe no caixa: o crédito presumido sobre o estoque passa a olhar a posição de 28/02/2027, com apuração e apropriação até 31/08/2027 e uso em 12 parcelas. Mercadoria em trânsito e produto monofásico comprado de distribuidor também entram, cumpridas as condições.",
+  "date": "1 Jan 2027",
+  "updatedAt": "1 Jan 2027",
+  "readMin": 6,
+  "image": "/images/blog/credito-cbs-estoque-28-fevereiro-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Crédito presumido de CBS de 9,25 por cento sobre o estoque de 28 de fevereiro de 2027, com apropriação até 31 de agosto de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Resposta direta: guarde o inventário de 31/12/2026, mas programe outro para 28/02/2027. A Receita Federal divulgou em 31/12/2026 uma nova edição do Perguntas e Respostas sobre a Reforma Tributária do Consumo, versão de 30/12/2026, com nove questões sobre a transição do PIS/Pasep e da Cofins para a CBS. Como a cobrança da CBS foi adiada para 01/03/2027, a orientação da Receita desloca o crédito presumido sobre o estoque de abertura: o estoque que conta é o do encerramento de 28/02/2027, e o prazo para apurar e apropriar o crédito vai até 31/08/2027. O uso continua em 12 parcelas mensais iguais, a partir do mês seguinte ao da apropriação."
+    },
+    {
+      "type": "quote",
+      "text": "Estoque do crédito: 28/02/2027. Apropriação: até 31/08/2027. Uso: 12 parcelas mensais. Inventário de 31/12/2026 continua valendo para o balanço — não jogue fora."
+    },
+    {
+      "type": "heading",
+      "text": "Por que a data mudou se a lei não mudou"
+    },
+    {
+      "type": "paragraph",
+      "text": "O crédito presumido está no art. 381 da Lei Complementar nº 214/2025 e o texto da lei ainda fala em estoque existente em 01/01/2027 e em apuração até o último dia de junho de 2027. As datas novas são a leitura da Receita sobre o acordo homologado no STF em 21/12/2026, que passou a cobrança do IBS, da CBS e do Imposto Seletivo para 01/03/2027 e prorrogou o período de teste até 28/02/2027 — o histórico está em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria). Como o referendo do acordo ainda vai ao Plenário do STF, trate 28/02 e 31/08 como a orientação vigente da Receita e reconfirme antes de fechar a apuração."
+    },
+    {
+      "type": "heading",
+      "text": "Quem tem o crédito e quanto ele vale"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Quem estava no regime cumulativo de PIS/Cofins no fim de 2026 — o caso típico do Lucro Presumido — e tem mercadoria comprada sem crédito das contribuições.",
+        "Quem tem em estoque produto de tributação monofásica ou sujeito à substituição tributária das contribuições, nas hipóteses do art. 381.",
+        "Empresa do Simples Nacional que optou por apurar e recolher a CBS pelo regime regular: o Ato Declaratório Interpretativo RFB nº 10/2026 confirmou o direito ao crédito presumido do estoque para esse grupo, como explicamos em [crédito de CBS sobre o estoque no Simples híbrido](https://www.emitago.com.br/blog/credito-presumido-cbs-estoque-simples-hibrido-inventario-31-dezembro-2026). Quem recolhe tudo pelo DAS, sem regime regular de CBS, fica fora.",
+        "Só bens novos, adquiridos de pessoa jurídica ou importados, para revenda ou para uso na produção. Para bens adquiridos no País, o crédito é de 9,25% do valor do estoque elegível; nos importados, vale o PIS-Importação e a Cofins-Importação efetivamente pagos, sem o adicional."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Exemplo próprio: uma loja no Lucro Presumido chega a 28/02/2027 com R$ 400.000 em mercadorias elegíveis. O crédito presumido é de R$ 37.000 (9,25% de R$ 400.000). Se ela apropriar tudo em agosto de 2027, usa o crédito em 12 parcelas de cerca de R$ 3.083,33, de setembro de 2027 a agosto de 2028 — não é desconto imediato no DAS nem dinheiro em conta, é abatimento mensal na apuração da CBS. O exemplo da própria Receita segue a mesma conta: R$ 120.000 apropriados em agosto de 2027 viram 12 parcelas de R$ 10.000."
+    },
+    {
+      "type": "paragraph",
+      "text": "Empresa que emite nota e não quer travar a operação na virada: a [EmitaGo](https://www.emitago.com.br/planos) custa R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Dúvida rápida sobre emissão em janeiro de 2027, chama no [WhatsApp](https://wa.me/5554991193146)."
+    },
+    {
+      "type": "heading",
+      "text": "Produto monofásico comprado do distribuidor também entra"
+    },
+    {
+      "type": "paragraph",
+      "text": "A segunda questão resolve a dúvida de quem revende autopeças, pneus, medicamentos, perfumaria e higiene pessoal: nesses produtos o fabricante ou importador recolhe PIS/Cofins concentrado e a revenda sai com alíquota zero. O art. 381 nega crédito para compra com alíquota zero, e a loja que compra do distribuidor recebe a nota exatamente assim. A Receita respondeu que a alíquota zero da revenda é efeito da concentração do tributo na origem, não desoneração do produto — a carga paga pelo fabricante pode estar embutida no custo, venha a mercadoria da fábrica ou do atacadista. Cumpridos os demais requisitos, o crédito vale nos dois casos. A lista do artigo é fechada: não presuma que qualquer produto com alíquota zero na nota gera crédito."
+    },
+    {
+      "type": "heading",
+      "text": "Mercadoria em trânsito em 28/02/2027 entra no estoque"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A compra precisa estar efetivamente concretizada até 28/02/2027 — não basta intenção ou pedido sem fechamento.",
+        "A mercadoria precisa estar registrada na contabilidade do comprador, em conta de mercadorias em trânsito ou equivalente.",
+        "A aquisição precisa ter sido tributada pelo PIS/Pasep e pela Cofins, observada a resposta dos monofásicos acima.",
+        "Guarde memória de cálculo individualizada e os documentos fiscais da compra: é essa papelada que sustenta o crédito numa fiscalização."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "As outras respostas que mexem com o contador"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Créditos antigos de PIS/Cofins do regime não cumulativo não se perdem: seguem válidos pelo art. 378 da LC 214/2025, inclusive os reconhecidos em retificação da EFD-Contribuições dentro do prazo de cinco anos — mas retificar não reconhece o direito sozinho nem reabre prazo vencido, e a compensação com a CBS pede procedimento formal da Receita. O caminho do saldo está em [créditos de PIS e Cofins para compensar a CBS](https://www.emitago.com.br/blog/creditos-pis-cofins-compensar-cbs-puc-perdcomp).",
+        "Retenções de PIS/Cofins na fonte não deduzidas continuam restituíveis ou compensáveis com outros tributos federais, mesmo com a revogação da regra antiga a partir de 01/03/2027.",
+        "Lucro Presumido: a CBS destacada na nota não integra a receita bruta usada para calcular IRPJ e CSLL. Não confunda destaque de CBS com faturamento.",
+        "Produção rural: IBS e CBS destacados não entram na base da contribuição previdenciária sobre a comercialização nem do Senar.",
+        "Simples Nacional e regime de caixa: a edição trata das receitas ainda não recebidas no encerramento do regime de caixa, mas aqui há divergência para conferir antes de apurar — a norma publicada (Resolução CGSN nº 196/2026, mantida pela nº 200/2026) manda incluir na apuração de dezembro de 2026 o que foi vendido até 31/12/2026 e não recebido, com DAS vencendo em 20/01/2027, como detalhamos em [Simples sem IBS/CBS até 28/02/2027, mas regime de caixa acaba em 31/12](https://www.emitago.com.br/blog/simples-nacional-cgsn-200-janeiro-fevereiro-2027-regime-caixa-acaba). Não deixe de preparar a lista de 31/12/2026 nem de confirmar a apuração de dezembro enquanto a Receita não publicar correção expressa."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Checklist do contador até 28/02/2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Separe a carteira: Lucro Presumido com estoque, revenda de monofásicos e Simples híbrido têm crédito a mapear; Simples puro pelo DAS, não.",
+        "Mantenha o inventário de 31/12/2026 arquivado e agende a contagem de 28/02/2027 item a item, com relatório que separe cumulativo, monofásico e substituição tributária.",
+        "Avise o cliente que compra grande negociada para o fim de fevereiro só entra se estiver concretizada e registrada em mercadorias em trânsito até 28/02/2027.",
+        "Marque 31/08/2027 como prazo final de apuração e apropriação e simule as 12 parcelas no fluxo de caixa antes de prometer economia ao cliente.",
+        "Janeiro concentra PGDAS-D de dezembro e DAS do dia 20: a [agenda tributária de janeiro de 2027](https://www.emitago.com.br/blog/agenda-tributaria-janeiro-2027-das-dia-20-simei-29) traz as datas para não misturar o crédito de fevereiro com a guia de janeiro."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contador: a [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027 para transmitir declaração e gerar o DAS em lote, com lista de espera e sem pedir credencial. Para a emissão de nota dos clientes acompanhar a virada sem urgência, a parceria white-label da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) custa R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade, com suporte humano das 07h às 00h. Empresa que emite por conta própria paga R$ 60/CNPJ/mês, pré-pago, nos [planos](https://www.emitago.com.br/planos) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "O inventário de 31/12/2026 perdeu o valor?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Ele continua servindo ao balanço e como prova da posição de fim de ano. Para o crédito presumido de CBS, a orientação nova da Receita indica a posição de 28/02/2027 — por isso são dois inventários, não um substituindo o outro."
+    },
+    {
+      "type": "heading",
+      "text": "Empresa do Simples Nacional tem direito ao crédito do estoque?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Só a que optou por apurar e recolher a CBS pelo regime regular, conforme o Ato Declaratório Interpretativo RFB nº 10/2026. Quem recolhe tudo pelo DAS não está no regime regular da CBS e fica fora desse crédito."
+    },
+    {
+      "type": "heading",
+      "text": "Até quando posso apropriar o crédito?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pela orientação da Receita divulgada em 31/12/2026, apuração e apropriação até 31/08/2027, sobre o estoque de 28/02/2027, com uso em 12 parcelas mensais iguais a partir do mês seguinte ao da apropriação. A lei ainda cita junho de 2027, então reconfirme a data quando a apuração for fechada."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal, 31/12/2026 — novo Perguntas e Respostas sobre a transição da Reforma Tributária, versão de 30/12/2026, nove questões: crédito presumido sobre estoques, mercadorias em trânsito, créditos de PIS/Cofins, Simples Nacional, produção rural e Lucro Presumido",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
+    },
+    {
+      "type": "source",
+      "label": "Lei Complementar nº 214/2025, art. 381 — crédito presumido de CBS sobre o estoque, 9,25% para bens adquiridos no País, uso em 12 parcelas mensais",
+      "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    }
+  ]
+},
+{
   "slug": "simples-nacional-cgsn-200-janeiro-fevereiro-2027-regime-caixa-acaba",
   "category": "Simples Nacional e prazos",
   "title": "Simples sem IBS/CBS até 28/02/2027, mas regime de caixa acaba em 31/12: venda não recebida entra no DAS de 20/01",
