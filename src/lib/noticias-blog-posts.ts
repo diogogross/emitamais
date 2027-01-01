@@ -4424,12 +4424,12 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "perdao-divida-mei-inss-prazo-31-dezembro-2026",
     category: "Notas Fiscais",
-    title: "Perdão de dívida do MEI será automático para 4 milhões: PGFN manda conferir o código 1573 e aguardar até 10 de janeiro",
-    seoTitle: "Perdão de dívida do MEI automático: código 1573 | EmitaGo",
+    title: "Perdão do MEI começou em 01/01: confira o código 1573 até 10/01 — atrasar o DAS cancela tudo",
+    seoTitle: "Perdão MEI começou: código 1573 até 10/01 | EmitaGo",
     excerpt:
-      "A PGFN confirmou em 22/12: o perdão da parte do INSS do DAS-MEI vencido até 13 de outubro de 2026 será automático e gratuito para cerca de 4 milhões de MEIs a partir de 1º de janeiro de 2027. Para saber se a sua dívida entra, confira o código de receita 1573 no Regularize — e só confira a baixa até 10 de janeiro.",
+      "O perdão da parte do INSS do DAS-MEI vencido até 13/10/2026 começou em 01/01/2027, automático e gratuito para cerca de 4 milhões de MEIs. Confira o código 1573 no Regularize e aguarde a baixa até 10/01 — e pague os DAS de janeiro a junho em dia, senão o perdão cai.",
     date: "20 Dec 2026",
-    updatedAt: "22 Dec 2026",
+    updatedAt: "01 Jan 2027",
     readMin: 5,
     image: "/images/blog/perdao-divida-mei-inss-2026.svg",
     imageWidth: 1200,
@@ -4439,7 +4439,7 @@ export const noticiasBlogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "O perdão da dívida do MEI é real, é automático — e tem uma tarefa com prazo. A Lei Complementar nº 238/2026, regulamentada pela Portaria Conjunta RFB/PGFN nº 740/2026, perdoa integralmente a contribuição previdenciária (a parte do INSS) dos DAS-MEI com vencimento até 13 de outubro de 2026, incluindo anos anteriores, juros, multas e encargos. O cancelamento começa em 1º de janeiro de 2027, sem pedido do contribuinte. O que depende do MEI é deixar a pendência registrada nos sistemas até 31 de dezembro de 2026: débito que não consta formalmente na Receita ou na Dívida Ativa não tem o que ser perdoado.",
+        text: "O perdão da dívida do MEI começou em 1º de janeiro de 2027: o cancelamento da parte do INSS é automático, sem pedido e sem taxa — confira o código 1573 no Regularize e aguarde a baixa até 10 de janeiro. Atenção à condição: atrasar qualquer DAS de janeiro a junho de 2027 pode cancelar o perdão e fazer a dívida voltar. Com o CNPJ limpo, emita nota por R$ 60/CNPJ/mês no [plano para MEI](https://www.emitago.com.br/para-mei), veja os [planos](https://www.emitago.com.br/planos) ou chame no [WhatsApp](https://wa.me/5554991193146). O perdão é real, é automático — e tem uma tarefa com prazo. A Lei Complementar nº 238/2026, regulamentada pela Portaria Conjunta RFB/PGFN nº 740/2026, perdoa integralmente a contribuição previdenciária (a parte do INSS) dos DAS-MEI com vencimento até 13 de outubro de 2026, incluindo anos anteriores, juros, multas e encargos. O cancelamento começa em 1º de janeiro de 2027, sem pedido do contribuinte. O que depende do MEI é deixar a pendência registrada nos sistemas até 31 de dezembro de 2026: débito que não consta formalmente na Receita ou na Dívida Ativa não tem o que ser perdoado.",
       },
       {
         type: "heading",
