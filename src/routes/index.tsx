@@ -1179,9 +1179,9 @@ function HeroNova() {
             className="block w-full h-auto"
           />
           <div className="absolute inset-x-0 top-0 px-5 pt-6">
-            <h1 className="font-display text-[1.65rem] font-extrabold leading-[1.08]">
+            <div className="font-display text-[1.65rem] font-extrabold leading-[1.08]">
               Emita nota fiscal<br />sem complicação.
-            </h1>
+            </div>
             <div aria-hidden="true" className="mt-2.5 h-1 w-10 rounded bg-[#16a34a]" />
           </div>
           <p className="absolute inset-x-0 bottom-[4%] px-5 text-center text-[13px] font-bold text-[#0b2a52]">No computador, no celular e na maquininha.</p>
@@ -1197,7 +1197,6 @@ function HeroNova() {
           </div>
         </div>
       </div>
-      <h1 className="sr-only">Emita nota fiscal sem complicação. No computador, no celular e na maquininha. NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e, NFP-e, CIOT e Contra-CTE por R$ 60/CNPJ/mês.</h1>
       <div className="relative hidden md:block">
         <picture>
           <img
