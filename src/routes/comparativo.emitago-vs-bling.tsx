@@ -12,7 +12,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/comparativo/emitago-vs-bling";
 const PAGE_TITLE = "EmitaGo vs Bling: qual vale mais a pena? | EmitaGo";
 const PAGE_DESCRIPTION =
-  "EmitaGo e Bling Cobalto custam R$ 60/mês no plano de entrada. O EmitaGo emite NF-e, NFC-e, NFS-e, CT-e, MDF-e e CIOT e cobra por CNPJ, sem fidelidade. O Bling é um ERP completo com limite de pedidos. Compare e escolha.";
+  "EmitaGo e Bling partem de R$ 60/mês. Compare documentos fiscais, CT-e, MDF-e, CIOT, cobrança por CNPJ e limites do ERP.";
 
 const FAQ = [
   {

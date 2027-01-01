@@ -6,9 +6,9 @@ import { officialGuideGroups, officialGuides } from "@/lib/official-guides";
 import { PortalAd } from "@/components/portal-ad";
 
 const PAGE_URL = "https://www.emitago.com.br/blog/guias-oficiais";
-const PAGE_TITLE = "Guias e serviços oficiais: DAS do MEI, e-CAC e Portal do Empreendedor | EmitaGo";
+const PAGE_TITLE = "Guias oficiais: DAS do MEI, e-CAC e gov.br | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Links oficiais do governo sem golpe: emitir a guia DAS do MEI (PGMEI) e do Simples, e-CAC da Receita, Portal do Empreendedor, cartão CNPJ, Emissor Nacional NFS-e, eSocial e FGTS Digital.";
+  "Acesse links oficiais para DAS do MEI e do Simples, e-CAC, Portal do Empreendedor, CNPJ, NFS-e, eSocial e FGTS Digital.";
 
 const FAQ = [
   {

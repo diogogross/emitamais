@@ -27,7 +27,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/validador-cpf-cnpj";
 const PAGE_TITLE = "Validador de CPF e CNPJ online + gerador p/ teste | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Valide CPF e CNPJ online conferindo os dígitos verificadores, formate o número e gere CPF e CNPJ válidos para teste de sistema e formulário. Grátis, sem cadastro e sem consultar base nenhuma.";
+  "Valide CPF e CNPJ pelos dígitos verificadores e gere números para testes. Grátis, sem cadastro e sem consultar bases.";
 
 const FAQ = [
   {

@@ -34,7 +34,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/teto-mei";
 const PAGE_TITLE = "Teto do MEI 2027 é R$ 110 mil: calculadora | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Calcule grátis quanto falta para o teto do MEI: R$ 81 mil em 2026, R$ 110 mil em 2027 e R$ 140 mil em 2028. Veja a projeção do ano, o risco de desenquadramento e quanto pode faturar por mês.";
+  "Calcule quanto falta para o teto do MEI: R$ 81 mil em 2026, R$ 110 mil em 2027 e R$ 140 mil em 2028. Veja a projeção mensal.";
 
 const FAQ = [
   {

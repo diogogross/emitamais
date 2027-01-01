@@ -6,11 +6,11 @@ import { profissaoBlogPosts } from "@/lib/profissao-blog-posts";
 export const Route = createFileRoute("/blog/profissoes")({
   head: () => ({
     meta: [
-      { title: "Nota fiscal por profissão: psicólogo, dentista e mais | EmitaGo" },
+      { title: "Nota fiscal por profissão: quem precisa emitir | EmitaGo" },
       {
         name: "description",
         content:
-          "Sua profissão precisa emitir nota fiscal? Guias de NFS-e e NF-e para psicólogo, dentista, advogado, contador, personal trainer e dezenas de profissões. Emissor R$ 60/CNPJ/mês.",
+          "Veja se sua profissão precisa emitir NFS-e ou NF-e e como emitir: guias para psicólogos, dentistas, advogados e mais.",
       },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:type", content: "website" },

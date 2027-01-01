@@ -10,7 +10,7 @@ import { ArrowUpRight, Check, MessageCircle } from "lucide-react";
 const PAGE_URL = "https://www.emitago.com.br/ferramentas";
 const PAGE_TITLE = "Ferramentas fiscais gratuitas para MEI e empresas | EmitaGo";
 const PAGE_DESCRIPTION =
-  "16 ferramentas fiscais gratuitas e sem cadastro: rejeições SEFAZ, calculadoras de salário/férias/13º/preço, tabelas INSS/IRRF/Simples 2026, teto do MEI, consulta de CNPJ e CFOP e mais.";
+  "Use ferramentas fiscais grátis: rejeições SEFAZ, calculadoras, tabelas INSS/IRRF, teto MEI, consulta CNPJ e CFOP.";
 
 const WHATSAPP_FINAL =
   "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20usei%20as%20ferramentas%20gratuitas%20do%20site%20e%20quero%20emitir%20minhas%20notas%20com%20o%20EmitaGo.";

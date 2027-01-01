@@ -30,7 +30,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/leitor-xml-nfe";
 const PAGE_TITLE = "Ler XML da NF-e online: abrir e visualizar a nota | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Abra o XML da NF-e online e veja a nota organizada: emitente, destinatário, itens, valores e protocolo de autorização. Grátis, sem cadastro e sem enviar o arquivo para nenhum servidor.";
+  "Abra o XML da NF-e online e veja emitente, destinatário, itens, valores e protocolo. Grátis, sem cadastro e sem enviar o arquivo.";
 
 const FAQ = [
   {

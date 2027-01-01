@@ -74,7 +74,7 @@ export const Route = createFileRoute("/certificado-digital")({
       {
         name: "description",
         content:
-          "R$ 129,90 — certificado digital A1 online CPF ou CNPJ. Comprar ou renovar com emissão por videoconferência em minutos, 12 meses de validade. Para MEI, empresa e NF-e.",
+          "Certificado digital A1 para CPF ou CNPJ por R$ 129,90. Emissão online por videoconferência, com validade de 12 meses.",
       },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:locale", content: "pt_BR" },
