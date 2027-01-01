@@ -35,7 +35,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/consulta-cnpj";
 const PAGE_TITLE = "Consultar CNPJ e SINTEGRA grátis: inscrição estadual | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Consulta CNPJ e inscrição estadual tipo SINTEGRA, grátis e sem captcha: razão social, IE, endereço, contatos e situação na Receita. Valide até 50 CNPJs em lote por planilha ou PDF e exporte o resultado.";
+  "Consulte CNPJ e inscrição estadual: razão social, IE, endereço e situação cadastral. Valide até 50 CNPJs em lote grátis.";
 
 const FAQ = [
   {
