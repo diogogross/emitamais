@@ -174,22 +174,31 @@ export const Route = createFileRoute("/blog/$slug")({
     const publishedDate = toIsoDate(post.date);
     const modifiedDate = toIsoDate(post.updatedAt ?? post.date);
     const faq = extractFaq(post.content);
-    const seoTitle =
+    const fitMetaText = (value: string, maxLength: number) => {
+      if (value.length <= maxLength) return value;
+      const shortened = value.slice(0, maxLength - 1);
+      const boundary = shortened.lastIndexOf(" ");
+      return `${shortened.slice(0, boundary > 0 ? boundary : shortened.length).trimEnd()}…`;
+    };
+    const rawSeoTitle =
       post.seoTitle ??
       (post.title.length + " | EmitaGo".length <= 60
         ? `${post.title} | EmitaGo`
         : post.title);
+    const seoTitle = fitMetaText(rawSeoTitle, 60);
+    const socialTitle = fitMetaText(post.title, 60);
+    const metaDescription = fitMetaText(post.excerpt, 160);
     return {
       meta: [
         { title: seoTitle },
-        { name: "description", content: post.excerpt },
+        { name: "description", content: metaDescription },
         { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
         { name: "author", content: post.author },
         { name: "article:section", content: post.category },
         { property: "og:locale", content: "pt_BR" },
         { property: "og:site_name", content: "EmitaGo" },
-        { property: "og:title", content: post.title },
-        { property: "og:description", content: post.excerpt },
+        { property: "og:title", content: socialTitle },
+        { property: "og:description", content: metaDescription },
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
         { property: "og:image", content: image },
@@ -200,8 +209,8 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "article:modified_time", content: modifiedDate },
         { property: "article:author", content: post.author },
         { name: "twitter:card", content: "summary_large_image" },
-        { name: "twitter:title", content: post.title },
-        { name: "twitter:description", content: post.excerpt },
+        { name: "twitter:title", content: socialTitle },
+        { name: "twitter:description", content: metaDescription },
         { name: "twitter:image", content: image },
         { name: "twitter:image:alt", content: post.imageAlt ?? post.title },
       ],
