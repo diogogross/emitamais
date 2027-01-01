@@ -29,7 +29,7 @@ const WHATSAPP_URL =
 const PAGE_URL = "https://www.emitago.com.br/ferramentas/recibo-ordem-servico";
 const PAGE_TITLE = "Gerador de recibo e ordem de serviço grátis | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Gerador de recibo online e ordem de serviço grátis: crie seu recibo em PDF com valor por extenso ou um modelo de ordem de serviço completo, em segundos. Baixe e imprima quando quiser.";
+  "Gere recibo em PDF ou ordem de serviço grátis, com valor por extenso. Baixe e imprima sem cadastro.";
 
 const DISCLAIMER =
   "Este documento é um comprovante e não é um documento fiscal. Ele não substitui a nota fiscal (NF-e, NFC-e ou NFS-e).";
