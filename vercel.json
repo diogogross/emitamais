@@ -184,6 +184,21 @@
       "source": "/blog/como-cancelar-cte",
       "destination": "/blog/como-cancelar-cte-prazo-168-horas",
       "permanent": true
+    },
+    {
+      "source": "/blog/rejeicao-616-mdfe-encerrar-mdfe-anterior",
+      "destination": "/blog/mdfe-como-emitir-e-encerrar-manifesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-encerrar-mdfe-prazo-multas-rejeicoes",
+      "destination": "/blog/mdfe-como-emitir-e-encerrar-manifesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mdfe-como-emitir-manifesto-de-carga",
+      "destination": "/blog/mdfe-como-emitir-e-encerrar-manifesto",
+      "permanent": true
     }
   ]
 }
