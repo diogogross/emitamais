@@ -13,7 +13,7 @@ import {
 } from "@/lib/portal-supabase";
 
 const PAGE_URL = "https://www.emitago.com.br/blog/servicos";
-const PAGE_TITLE = "Encontrar contador e assessoria contábil | EmitaGo Notícias Fiscais";
+const PAGE_TITLE = "Encontrar contador e assessoria contábil | EmitaGo";
 const PAGE_DESCRIPTION =
   "Vitrine de contadores e assessorias da comunidade EmitaGo: busque por serviço, cidade e UF e peça contato sem expor seu telefone.";
 
