@@ -14,9 +14,9 @@ const WHATSAPP_URL =
   "https://wa.me/5554991193146?text=Ol%C3%A1%2C%20sou%20MEI%20e%20quero%20saber%20mais%20sobre%20o%20EmitaGo.";
 
 const PAGE_URL = "https://www.emitago.com.br/para-mei";
-const PAGE_TITLE = "Nota Fiscal para MEI a partir de R$ 60/mês | EmitaGo";
+const PAGE_TITLE = "MEI em 2027: nota até pra pessoa física por R$ 60/mês | EmitaGo";
 const PAGE_DESCRIPTION =
-  "Emissor de nota fiscal para MEI: NF-e e NFS-e online por R$ 60/CNPJ/mês. Pré-pago, sem fidelidade e sem taxa de implementação. Veja como emitir.";
+  "MEI: desde 01/01/2027 a dispensa caiu e a nota vai até pra pessoa física. NF-e e NFS-e online por R$ 60/CNPJ/mês, pré-pago e sem fidelidade. Emita sem travar.";
 
 const MEI_ARTICLE_SLUGS = [
   "nfse-mei-2027-como-emitir",
@@ -60,7 +60,7 @@ const FAQ = [
   {
     question: "O MEI precisa emitir nota para pessoa física?",
     answer:
-      "Em regra, a NFS-e é obrigatória quando o tomador é pessoa jurídica e dispensada para pessoa física, salvo quando solicitada. As regras variam conforme a atividade, o município e o padrão de emissão — confirme o seu caso com a contabilidade.",
+      "Desde 01/01/2027 a dispensa caiu: o MEI emite nota também para pessoa física, na forma consolidada prevista para 2027. As regras variam conforme a atividade, o município e o padrão de emissão — confirme o seu caso com a contabilidade.",
   },
   {
     question: "Preciso pagar nos meses em que não emitir notas?",

@@ -4,12 +4,12 @@ export const cnpjTecnicoBlogPosts: BlogPost[] = [
   {
     slug: "cnpj-tecnico-2027-medicos-advogados-autonomos-emitir-nota",
     category: "Notas Fiscais",
-    title: "CNPJ técnico 2027: médicos, advogados e autônomos vão emitir nota",
-    seoTitle: "CNPJ técnico 2027: médico, advogado e autônomo emitindo nota | EmitaGo",
+    title: "CNPJ técnico já vale: desde 01/01/2027 recibo não basta",
+    seoTitle: "CNPJ técnico já vale: desde 01/01/2027 recibo não basta | EmitaGo",
     excerpt:
-      "A partir de 01/01/2027, profissional liberal contribuinte do IBS/CBS terá CNPJ técnico e emitirá documento fiscal. Veja por profissão o que muda e como se preparar com certificado A1 e emissor.",
+      "Desde 01/01/2027, médico, advogado e autônomo contribuinte do IBS/CBS emite nota com CNPJ técnico — recibo sozinho não basta. Veja quem está dispensado até 2028 e como emitir sem travar.",
     date: "15 Dec 2026",
-    updatedAt: "15 Dec 2026",
+    updatedAt: "02 Jan 2027",
     readMin: 9,
     image: "/images/blog/checklist-reforma-2027.svg",
     imageWidth: 1200,
@@ -92,7 +92,7 @@ export const cnpjTecnicoBlogPosts: BlogPost[] = [
       { type: "heading", text: "Emitir nota com CNPJ técnico no EmitaGo" },
       {
         type: "paragraph",
-        text: "O EmitaGo é o emissor feito para quem não quer virar especialista em nota fiscal: a gente cadastra você, confere os dados fiscais e você só emite — NFS-e, NF-e e os demais documentos no computador, no celular ou na maquininha, em segundos. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade, com emissão ilimitada no mês pago e suporte humano das 07h às 00h, inclusive no fim de semana, quando o portal gratuito trava e não tem ninguém do outro lado. Conheça a [solução de NFS-e](https://www.emitago.com.br/solucoes/nfse), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20sou%20profissional%20liberal%20e%20quero%20emitir%20nota%20com%20CNPJ%20t%C3%A9cnico%20em%202027%20pelo%20EmitaGo.) para deixar seu cadastro pronto antes de janeiro.",
+        text: "O EmitaGo é o emissor feito para quem não quer virar especialista em nota fiscal: a gente cadastra você, confere os dados fiscais e você só emite — NFS-e, NF-e e os demais documentos no computador, no celular ou na maquininha, em segundos. O plano custa R$ 60,00 por CNPJ/mês (R$ 40,00 por CNPJ acima de 5 CNPJs), sem fidelidade, com emissão ilimitada no mês pago e suporte humano das 07h às 00h, inclusive no fim de semana, quando o portal gratuito trava e não tem ninguém do outro lado. Conheça a [solução de NFS-e](https://www.emitago.com.br/solucoes/nfse), veja os [planos](https://www.emitago.com.br/planos) e chame a equipe no [WhatsApp](https://wa.me/5554991193146?text=Ol%C3%A1%2C%20sou%20profissional%20liberal%20e%20quero%20emitir%20nota%20com%20CNPJ%20t%C3%A9cnico%20em%202027%20pelo%20EmitaGo.) para deixar seu cadastro pronto agora.",
       },
       {
         type: "paragraph",
