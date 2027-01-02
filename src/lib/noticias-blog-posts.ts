@@ -4,6 +4,128 @@ import type { BlogPost } from "./blog-posts";
 // Texto original, com fonte citada e linkada em cada matéria.
 export const noticiasBlogPosts: BlogPost[] = [
 {
+  "slug": "split-payment-opcional-b2b-2027-receita-cgibs-cbs-ibs-marco",
+  "category": "Reforma tributária e prazos",
+  "title": "Split payment não tira CBS/IBS do caixa em março de 2027: Receita confirma opcional e só entre empresas",
+  "seoTitle": "Split payment opcional B2B em 2027: CBS/IBS em março | EmitaGo",
+  "excerpt": "A Receita Federal e o CGIBS confirmaram em 30/12/2026: a primeira etapa do split payment será gradual, opcional e restrita a operações entre empresas, com bancos prontos só no segundo semestre de 2027. A cobrança da CBS e do IBS continua em 01/03/2027 — sem split, a empresa paga pelas outras modalidades e não perde o crédito.",
+  "date": "2 Jan 2027",
+  "updatedAt": "2 Jan 2027",
+  "readMin": 5,
+  "image": "/images/blog/split-payment-opcional-b2b-2027.svg",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "imageAlt": "Split payment opcional entre empresas em 2027, com cobrança de CBS e IBS a partir de 1 de março de 2027",
+  "author": "Equipe EmitaGo",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Resposta direta: ninguém é obrigado a receber com o imposto separado na hora em 01/03/2027. No Comunicado Conjunto de 30/12/2026, a Receita Federal e o Comitê Gestor do IBS (CGIBS) anunciaram que a primeira etapa do split payment será gradual a partir de 2027, com conclusão prevista para 2028, uso opcional e restrito às operações entre empresas (B2B). Venda para consumidor final pessoa física fica fora dessa etapa. A expectativa oficial é que as principais instituições financeiras estejam aptas a oferecer a funcionalidade só no segundo semestre de 2027."
+    },
+    {
+      "type": "quote",
+      "text": "Março de 2027: CBS e IBS começam a ser cobrados. Split payment: opcional, só B2B, bancos no 2º semestre de 2027. Crédito do comprador não depende do split."
+    },
+    {
+      "type": "heading",
+      "text": "O que é o split payment, sem juridiquês"
+    },
+    {
+      "type": "paragraph",
+      "text": "Previsto na Lei Complementar nº 214/2025, o split payment separa os valores de CBS e IBS no momento da liquidação financeira da operação e recolhe direto ao Fisco, em vez de o vendedor receber o total e pagar depois na apuração. Ele não cria tributo novo, não aumenta a carga e, segundo a Receita e o CGIBS, não terá taxa de utilização cobrada pelo governo: é só uma forma de recolhimento do que já é devido."
+    },
+    {
+      "type": "paragraph",
+      "text": "Exemplo próprio com as alíquotas de 2027: uma empresa vende R$ 10.000 para outra empresa. Com CBS de 10,4% (R$ 1.040) e IBS de 0,1% (R$ 10), o imposto da operação é R$ 1.050. Sem split payment, ela recebe os R$ 10.000 e recolhe na apuração. Com split payment, receberia R$ 8.950 e os R$ 1.050 iriam direto ao Fisco na liquidação. É essa diferença de caixa — receber líquido na hora ou receber bruto e pagar depois — que o contador precisa simular antes de o cliente optar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Empresa que emite nota e não quer travar a operação na virada: a [EmitaGo](https://www.emitago.com.br/planos) custa R$ 60/CNPJ/mês, pré-pago e sem fidelidade, com suporte humano das 07h às 00h. Dúvida rápida sobre emissão em 2027, chama no [WhatsApp](https://wa.me/5554991193146)."
+    },
+    {
+      "type": "heading",
+      "text": "O que o comunicado de 30/12/2026 definiu — e o que não definiu"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Definido: primeira etapa gradual a partir de 2027, conclusão prevista para 2028, uso opcional e só entre empresas. Consumidor final pessoa física não entra.",
+        "Definido: testes de integração entre prestadores de pagamento e a Plataforma Pública do split payment estão em andamento desde 15/10/2026, com expectativa de bancos aptos no segundo semestre de 2027 — expectativa, não data garantida por banco.",
+        "Definido: a implantação gradual não altera o início da cobrança da CBS e do IBS em 01/03/2027, como já explicamos em [CBS e IBS só começam em 1º de março de 2027](https://www.emitago.com.br/blog/stf-mantem-ibs-cbs-janeiro-2027-reforma-tributaria).",
+        "Não definido no comunicado: data em que o uso viraria obrigatório, regra por meio de pagamento e tratamento expresso do Simples Nacional. Não prometa ao cliente uma obrigatoriedade que a norma ainda não fixou."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sem split, como a empresa paga e como o comprador credita"
+    },
+    {
+      "type": "paragraph",
+      "text": "O split é apenas uma das cinco modalidades de extinção do débito do art. 27 da LC 214/2025. As demais continuam valendo durante a implantação gradual: compensação com créditos apropriados, pagamento pelo próprio contribuinte, recolhimento pelo adquirente (RAD) e pagamento por quem a legislação responsabilizar. E pelo art. 47, a extinção do débito por qualquer dessas modalidades permite ao adquirente do regime regular apropriar os créditos correspondentes, observados os requisitos legais. Traduzindo: o comprador não perde o crédito porque o vendedor não usou split payment."
+    },
+    {
+      "type": "heading",
+      "text": "Checklist do contador para janeiro e fevereiro de 2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Separe a carteira: quem vende B2B no regime regular é quem pode optar; quem vende só para pessoa física não entra na primeira etapa.",
+        "Simule o caixa dos clientes B2B com o exemplo acima: receber líquido na liquidação muda capital de giro, mesmo sem mudar o imposto devido.",
+        "Pergunte ao banco ou à credenciadora de cada cliente quando a funcionalidade será oferecida — a previsão oficial é o segundo semestre de 2027, sem data por instituição.",
+        "Não confunda os calendários: cobrança em 01/03/2027, split opcional ao longo de 2027. Janeiro concentra PGDAS-D de dezembro e DAS do dia 20, como está na [agenda tributária de janeiro de 2027](https://www.emitago.com.br/blog/agenda-tributaria-janeiro-2027-das-dia-20-simei-29).",
+        "Quem está no Simples segue apurando pelo DAS em janeiro e fevereiro, conforme a [Resolução CGSN 200](https://www.emitago.com.br/blog/simples-nacional-cgsn-200-janeiro-fevereiro-2027-regime-caixa-acaba); o comunicado do split não citou o Simples expressamente."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contador: a [página do PGDAS-D gratuito para contador](https://www.emitago.com.br/pgdas) explica a API oficial da Receita que libera em 01/02/2027 para transmitir declaração e gerar o DAS em lote, com lista de espera e sem pedir credencial. Para a emissão de nota dos clientes acompanhar a virada, a parceria white-label da [EmitaGo para contadores](https://www.emitago.com.br/para-contadores) custa R$ 40/CNPJ acima de 5 CNPJs, sem fidelidade, com suporte humano das 07h às 00h. Empresa que emite por conta própria paga R$ 60/CNPJ/mês, pré-pago, nos [planos](https://www.emitago.com.br/planos) — ou chama no [WhatsApp](https://wa.me/5554991193146) para começar."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "heading",
+      "text": "Split payment será obrigatório em 2027?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não na primeira etapa. Pelo Comunicado Conjunto RFB/CGIBS de 30/12/2026, o uso é opcional e restrito a operações entre empresas, com implantação gradual a partir de 2027 e conclusão prevista para 2028."
+    },
+    {
+      "type": "heading",
+      "text": "Se eu não usar split, perco o crédito de CBS/IBS da compra?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. Pelo art. 47 da LC 214/2025, a extinção do débito por qualquer modalidade do art. 27 — compensação, pagamento próprio ou recolhimento pelo adquirente, por exemplo — permite a apropriação dos créditos pelo adquirente do regime regular, observados os requisitos legais."
+    },
+    {
+      "type": "heading",
+      "text": "A cobrança de CBS e IBS atrasou de novo?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Não. O comunicado diz expressamente que a implantação gradual do split payment não altera o início da cobrança, previsto para 01/03/2027."
+    },
+    {
+      "type": "heading",
+      "text": "Fontes"
+    },
+    {
+      "type": "source",
+      "label": "Receita Federal e CGIBS, 30/12/2026 — Comunicado Conjunto: implementação gradual do split payment a partir de 2027, primeira etapa opcional e restrita a operações entre empresas, bancos no segundo semestre de 2027, cobrança de CBS/IBS mantida em 01/03/2027",
+      "href": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+    },
+    {
+      "type": "source",
+      "label": "Lei Complementar nº 214/2025, arts. 27 e 47 — modalidades de extinção do débito de IBS/CBS e apropriação de créditos pelo adquirente",
+      "href": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    }
+  ]
+},
+{
   "slug": "credito-cbs-estoque-28-fevereiro-2027-receita-perguntas-respostas",
   "category": "Reforma tributária e prazos",
   "title": "Crédito de 9,25% no estoque muda para 28/02/2027: quem contar só em 31/12 fica sem a prova que a Receita pediu",
@@ -4806,22 +4928,22 @@ export const noticiasBlogPosts: BlogPost[] = [
   {
     slug: "das-mei-2027-novo-valor-salario-minimo-1743",
     category: "Notas Fiscais",
-    title: "DAS do MEI sobe pra R$ 94,15 em 2027: decreto do mínimo de R$ 1.743 saiu e a guia nova vence 20/02",
-    seoTitle: "DAS MEI 2027 sobe: R$ 89,15 a R$ 94,15, vence 20/02 | EmitaGo",
+    title: "DAS do MEI em janeiro e fevereiro é R$ 88,15 a R$ 93,15: R$ 1 de CBS/IBS só entra em março de 2027",
+    seoTitle: "DAS MEI jan/fev 2027: R$ 88,15 a R$ 93,15, vence 22/02 | EmitaGo",
     excerpt:
-      "O Decreto nº 13.219/2026 oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027: o DAS do MEI sobe R$ 7,10, para R$ 89,15 no comércio, R$ 93,15 em serviços e R$ 94,15 nas atividades mistas, já com R$ 1 de CBS/IBS. A primeira guia nova vence em 20 de fevereiro — não pague pelo valor antigo.",
+      "Resposta direta: em janeiro e fevereiro de 2027 o DAS do MEI é R$ 88,15 no comércio, R$ 92,15 em serviços e R$ 93,15 nas atividades mistas, sem o R$ 1 de CBS/IBS. A Resolução CGSN nº 200/2026 suspendeu a cobrança dos novos tributos até 28/02/2027; o R$ 1 só entra na competência de março. A guia de janeiro vence em 22/02/2027.",
     date: "19 Dec 2026",
-    updatedAt: "24 Dec 2026",
+    updatedAt: "2 Jan 2027",
     readMin: 5,
     image: "/images/blog/das-mei-2027-novo-valor.svg",
     imageWidth: 1200,
     imageHeight: 675,
-    imageAlt: "Guia DAS do MEI em 2027 com os novos valores de R$ 89,15, R$ 93,15 e R$ 94,15",
+    imageAlt: "Guia DAS do MEI em janeiro e fevereiro de 2027 com valores de R$ 88,15, R$ 92,15 e R$ 93,15",
     author: "Equipe EmitaGo",
     content: [
       {
         type: "paragraph",
-        text: "Agora é oficial, sem estimativa: o Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União, fixou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027 — R$ 122 acima dos R$ 1.621 atuais, com valor diário de R$ 58,10 e hora de R$ 8,30 na jornada de 42 horas (divisor 210). Como a contribuição previdenciária do MEI é 5% do salário mínimo, ela sobe de R$ 81,05 para R$ 87,15. Somando o R$ 1 fixo de CBS e IBS que a reforma tributária coloca dentro do DAS a partir de 2027, a guia aumenta R$ 7,10 por mês em todas as atividades.",
+        text: "Atualização de 02/01/2027: a Resolução CGSN nº 200/2026 suspendeu, de 01/01 a 28/02/2027, a eficácia das regras de cobrança do IBS e da CBS no Simples Nacional, mantendo a sistemática vigente em 31/12/2026. Na prática, o R$ 1 fixo de CBS/IBS não entra no DAS do MEI de janeiro e fevereiro — ele só passa a valer na competência de março de 2027, quando a cobrança dos novos tributos começa. O que sobe já em janeiro é o INSS: o Decreto nº 13.219/2026 fixou o salário mínimo de R$ 1.743 a partir de 01/01/2027, e 5% dele são R$ 87,15, contra R$ 81,05 em 2026. Confira sempre o valor gerado no PGMEI para o seu CNPJ antes de pagar.",
       },
       {
         type: "heading",
@@ -4830,10 +4952,10 @@ export const noticiasBlogPosts: BlogPost[] = [
       {
         type: "list",
         items: [
-          "Comércio ou indústria (com ICMS de R$ 1): de R$ 82,05 para R$ 89,15 por mês.",
-          "Prestação de serviços (com ISS de R$ 5): de R$ 86,05 para R$ 93,15 por mês.",
-          "Comércio e serviços (ICMS + ISS): de R$ 87,05 para R$ 94,15 por mês.",
-          "A conta é a mesma para todo MEI comum: R$ 87,15 de INSS + R$ 1 de CBS/IBS + ICMS e/ou ISS conforme a atividade. O MEI caminhoneiro, que recolhe 12% do salário mínimo, segue regra própria e paga mais.",
+          "Comércio ou indústria (com ICMS de R$ 1): R$ 88,15 em janeiro e fevereiro de 2027; R$ 89,15 a partir da competência de março, com o R$ 1 de CBS/IBS.",
+          "Prestação de serviços (com ISS de R$ 5): R$ 92,15 em janeiro e fevereiro de 2027; R$ 93,15 a partir da competência de março.",
+          "Comércio e serviços (ICMS + ISS): R$ 93,15 em janeiro e fevereiro de 2027; R$ 94,15 a partir da competência de março.",
+          "A conta de janeiro e fevereiro é R$ 87,15 de INSS + ICMS e/ou ISS conforme a atividade, sem CBS/IBS. De março em diante soma o R$ 1 fixo de CBS/IBS. O MEI caminhoneiro, que recolhe 12% do salário mínimo, segue regra própria e paga mais.",
         ],
       },
       {
@@ -4850,7 +4972,7 @@ export const noticiasBlogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "O DAS vence no dia 20 do mês seguinte ao da competência. Por isso, a guia de dezembro de 2026, que vence em 20 de janeiro de 2027, ainda sai pelo valor antigo. A primeira guia com o valor novo é a da competência de janeiro de 2027, com vencimento em 20 de fevereiro de 2027. Confira o valor gerado no PGMEI, o programa oficial que emite a guia, antes de pagar — boleto fora do PGMEI é golpe conhecido. O passo a passo completo está no guia [DAS MEI 2027: quanto vai pagar e como calcular](https://www.emitago.com.br/blog/das-mei-2027-valor-contribuicao).",
+        text: "O DAS vence no dia 20 do mês seguinte ao da competência, passando ao próximo dia útil quando o dia 20 cai em fim de semana. A guia de dezembro de 2026 vence em 20/01/2027 ainda pelo valor antigo. A de janeiro de 2027, já com o INSS novo e sem o R$ 1 de CBS/IBS, vence em 22/02/2027, porque 20/02/2027 é sábado. A primeira guia com o R$ 1 é a da competência de março de 2027, vencendo em 20/04/2027. Confira o valor gerado no PGMEI, o programa oficial que emite a guia, antes de pagar — boleto fora do PGMEI é golpe conhecido. O passo a passo completo está no guia [DAS MEI 2027: quanto vai pagar e como calcular](https://www.emitago.com.br/blog/das-mei-2027-valor-contribuicao) e a suspensão está explicada em [Simples sem IBS/CBS até 28/02/2027](https://www.emitago.com.br/blog/simples-nacional-cgsn-200-janeiro-fevereiro-2027-regime-caixa-acaba).",
       },
       {
         type: "heading",
