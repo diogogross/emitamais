@@ -47,19 +47,12 @@ const heroProduto = "https://images.pexels.com/photos/4487383/pexels-photo-44873
 
 
 
-import womanPointing from "@/assets/hero-person.webp";
 import dashboardMock from "@/assets/dashboard-real.jpg";
 import dashboardList from "@/assets/dashboard-list.jpg";
 import emissaoOndeVende from "@/assets/emissao-onde-vende.webp";
 import dashEmpresa from "@/assets/screens/dash-empresa.png";
 import pdvScreen from "@/assets/screens/pdv.png";
 import nfeScreen from "@/assets/screens/nfe.png";
-import docNfe from "@/assets/docs/nfe.jpg";
-import docNfce from "@/assets/docs/nfce.jpg";
-import docNfse from "@/assets/docs/nfse.jpg";
-import docCte from "@/assets/docs/cte.jpg";
-import docMdfe from "@/assets/docs/mdfe.jpg";
-import docNfpe from "@/assets/docs/nfpe.jpg";
 import { heroMockup, heroMockupVertical } from "@/assets/hero-mockup-images";
 
 export const Route = createFileRoute("/")({
@@ -292,13 +285,13 @@ export const Route = createFileRoute("/")({
   component: Index,
 });;
 
-const docTypes = [
-  { name: "NFe", slug: "nfe", desc: "Nota Fiscal Eletrônica para venda de produtos, com envio direto à SEFAZ.", icon: FileText, image: docNfe },
-  { name: "NFCe", slug: "nfce", desc: "PDV online integrado — cupom fiscal eletrônico para o varejo.", icon: ShoppingCart, image: docNfce },
-  { name: "NFSe", slug: "nfse", desc: "Nota de serviço integrada a municípios brasileiros, conforme disponibilidade da integração.", icon: Briefcase, image: docNfse },
-  { name: "CTe / CTeOS + CIOT", slug: "cte", desc: "Conhecimento de transporte para cargas e operações de serviço, com CIOT integrado para operações de transporte rodoviário.", icon: Truck, image: docCte },
-  { name: "MDFe", slug: "mdfe", desc: "Manifesto eletrônico de documentos fiscais para o transporte.", icon: ClipboardList, image: docMdfe },
-  { name: "NFPe", slug: "nfpe", desc: "Nota fiscal do produtor rural, emissão simplificada e legalizada.", icon: Sprout, image: docNfpe },
+// Fotos reais Pexels (licença gratuita) por público, com degradê escuro sobre a imagem
+const cardProdutorRural = "https://images.pexels.com/photos/31226932/pexels-photo-31226932.jpeg?auto=compress&cs=tinysrgb&w=1280&q=70";
+const audienceCards = [
+  { badge: "Mais vendido", audience: "Comércio e varejo", docs: "NF-e + NFC-e no PDV", slug: "nfce", desc: "Vendeu, emitiu: cupom fiscal na maquininha, no celular ou no computador, sem travar a fila do caixa.", icon: Store, img: heroMaquininha, alt: "Atendimento em balcão de comércio com maquininha de cartão" },
+  { badge: "Mais vendido", audience: "Prestador de serviço", docs: "NFS-e sem portal travando", slug: "nfse", desc: "Nota de serviço integrada ao município, sem depender do emissor nacional lento na hora de faturar.", icon: Briefcase, img: heroServicos, alt: "Profissional prestando serviço em salão" },
+  { badge: "CT-e · MDF-e · CIOT", audience: "Transporte e guincho", docs: "CT-e, MDF-e e CIOT", slug: "cte", desc: "Documento da carga e do frete no mesmo lugar, do celular, mesmo sem NF-e da carga quando ela é dispensada. CIOT R$ 1,50 por emissão, separado.", icon: Truck, img: truckHero, alt: "Caminhão em rodovia" },
+  { badge: "Sem papelada", audience: "Produtor rural", docs: "NFP-e simplificada", slug: "nfpe", desc: "Nota do produtor rural legalizada e simples de emitir, sem papelada e sem ir até a cidade.", icon: Sprout, img: cardProdutorRural, alt: "Colheita de soja com colheitadeira e caminhão no Brasil" },
 ];
 
 
@@ -529,92 +522,147 @@ function Index() {
         </div>
       </div></section>
 
-      {/* DOCUMENTOS */}
+      {/* DOCUMENTOS — MOCKUP 02/01/2027: dor + preço + CTA + cards por público (aguardando aprovação do Diogo) */}
       <section id="documentos" className="section-dark section-connector w-full" data-reveal="scale"><div className="max-w-7xl mx-auto px-6 py-24">
         <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Documentos</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-accent mb-4">Para quem emite todo dia</div>
           <h2 className="font-display text-4xl md:text-5xl font-bold">
-            Sistema de notas fiscais para <span className="gradient-text">diferentes operações.</span>
+            Sua nota travou? Emite em segundos, <span className="gradient-text">com gente de verdade no suporte.</span>
           </h2>
           <p className="mt-4 text-muted-foreground text-lg">
-            Organize a emissão de NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e e NFP-e em uma plataforma online. Consulte a cobertura e as integrações disponíveis para cada operação.
+            NF-e, NFC-e, NFS-e, CT-e, CT-e OS, MDF-e, NFP-e e CIOT num sistema só, no computador, no celular e na maquininha. A EmitaGo cadastra sua empresa, você só emite.
           </p>
         </div>
 
-        <div className="mt-14 grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          {/* Person on the left */}
-          <div className="lg:col-span-5 relative order-2 lg:order-1">
-            <div className="relative mx-auto w-full max-w-md lg:max-w-none rounded-[2rem] overflow-hidden ring-1 ring-white/10 shadow-[0_30px_80px_-20px_rgba(120,60,255,0.5)]">
-              <img
-                src={womanPointing}
-                alt="Especialista do EmitaGo apresentando os tipos de documentos fiscais"
-                loading="lazy" decoding="async"
-                width={1280}
-                height={1280}
-                className="block w-full h-auto"
-              />
+        <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5 rounded-3xl ring-1 ring-white/10 bg-white/[0.04] p-6 md:p-8">
+          <div>
+            <div className="font-display text-4xl md:text-5xl font-bold text-white leading-none">R$ 60<span className="text-xl md:text-2xl text-white/70 font-semibold">/CNPJ/mês</span></div>
+            <div className="mt-2 text-sm text-white/75">Pré-pago, sem fidelidade, emissão ilimitada no mês pago.</div>
+          </div>
+          <ul className="space-y-2 text-sm text-white/85">
+            <li className="flex items-center gap-2"><Headphones className="w-4 h-4 text-accent" /> Suporte humano das 07h à meia-noite, sem robô</li>
+            <li className="flex items-center gap-2"><Check className="w-4 h-4 text-accent" /> 20 empresas ativas emitindo · 943 documentos emitidos</li>
+            <li className="flex items-center gap-2"><Check className="w-4 h-4 text-accent" /> Cadastro feito pela EmitaGo, você confere e emite</li>
+          </ul>
+          <div className="flex flex-wrap gap-3 lg:ml-auto">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#25d366] px-6 py-3.5 font-semibold text-[#06351c] hover:brightness-110 transition">
+              <MessageCircle className="w-5 h-5" /> Falar no WhatsApp
+            </a>
+            <a href="/planos" className="inline-flex items-center gap-2 rounded-full ring-1 ring-white/30 px-6 py-3.5 font-semibold text-white hover:bg-white/10 transition">
+              Ver planos <ArrowRight className="w-4 h-4" />
+            </a>
+          </div>
+        </div>
 
-              {/* corner tick marks */}
-              <div className="absolute top-4 left-4 w-6 h-6 border-l-2 border-t-2 border-white/40 rounded-tl-lg" />
-              <div className="absolute top-4 right-4 w-6 h-6 border-r-2 border-t-2 border-white/40 rounded-tr-lg" />
-              <div className="absolute bottom-4 left-4 w-6 h-6 border-l-2 border-b-2 border-white/40 rounded-bl-lg" />
-              <div className="absolute bottom-4 right-4 w-6 h-6 border-r-2 border-b-2 border-white/40 rounded-br-lg" />
-
-              {/* floating chip */}
-              <div className="hidden md:flex absolute top-6 left-6 items-center gap-2 rounded-full bg-white/10 backdrop-blur-md ring-1 ring-white/20 px-3.5 py-2 text-xs font-medium text-white animate-float shadow-lg">
-                <Sparkles className="w-3.5 h-3.5 text-primary-glow" /> Emissão em segundos
+        <div className="mt-12 grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          <div className="lg:col-span-4 relative order-2 lg:order-1">
+            {/* Padrão agência EmitaGo: cor chapada, tipografia gigante, dispositivos limpos, sem cara de IA */}
+            <div className="relative mx-auto w-full max-w-md lg:max-w-none h-full min-h-[560px] rounded-[2rem] overflow-hidden ring-1 ring-white/10 bg-[#0a1a3f]">
+              <div className="relative flex items-center justify-between px-6 pt-6">
+                <div className="font-display text-xl font-bold text-white">Emita<span className="text-[#22c55e]">Go</span></div>
+                <span className="rounded-full bg-white px-3 py-1 text-[11px] font-bold text-[#0a1a3f]">Suporte humano 07h–00h</span>
+              </div>
+              <div className="relative px-6 mt-4 font-display font-extrabold leading-[0.95] text-white text-[44px]">
+                PC.<br />Celular.<br /><span className="text-[#22c55e]">Maquininha.</span>
               </div>
 
-              <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/60 to-transparent pointer-events-none" />
-              <div className="absolute bottom-5 right-6 text-[10px] uppercase tracking-[0.3em] text-white/70">
-                Especialista EmitaGo
+              {/* Computador */}
+              <div className="absolute left-1/2 -translate-x-[58%] bottom-40 w-[92%] max-w-[340px]">
+                <div className="rounded-t-xl bg-[#111827] p-1.5 pb-0 ring-1 ring-white/25">
+                  <div className="rounded-t-lg bg-white overflow-hidden">
+                    <div className="flex items-center justify-between bg-[#0a1a3f] px-3 py-1.5">
+                      <span className="text-[10px] font-bold text-white">Emita<span className="text-[#22c55e]">Go</span></span>
+                      <span className="text-[9px] font-semibold text-white/80">Dashboard</span>
+                    </div>
+                    <div className="px-3 py-2.5">
+                      <div className="flex gap-1.5">
+                        {["NF-e", "NFS-e", "CT-e"].map((d) => (
+                          <span key={d} className="rounded-md bg-[#e8eefc] px-2 py-1 text-[9px] font-bold text-[#0a1a3f]">{d} ✓</span>
+                        ))}
+                      </div>
+                      <div className="mt-2.5 flex items-end gap-1 h-10" aria-hidden="true">
+                        {[35, 55, 42, 68, 52, 82, 64, 95].map((h, i) => (
+                          <span key={i} className={`flex-1 rounded-sm ${i === 7 ? "bg-[#22c55e]" : "bg-[#16306e]"}`} style={{ height: `${h}%` }} />
+                        ))}
+                      </div>
+                      <div className="mt-1.5 text-[9px] font-semibold text-slate-500">Emissões do mês · sem dado real</div>
+                    </div>
+                  </div>
+                </div>
+                <div className="mx-auto h-2 w-[112%] -ml-[6%] rounded-b-xl bg-[#1f2937] ring-1 ring-white/20" />
+              </div>
+
+              {/* Celular com tela real do PDV em homologação */}
+              <div className="absolute left-4 bottom-6 w-[34%] max-w-[140px] rounded-[1.4rem] bg-black p-1.5 ring-1 ring-white/30 shadow-[0_18px_40px_rgba(0,0,0,0.55)]">
+                <img src={pdvScreen} alt="Tela real do PDV EmitaGo em ambiente de homologação" loading="lazy" decoding="async" className="block w-full h-auto rounded-[1.05rem]" />
+              </div>
+
+              {/* Maquininha PDV */}
+              <div className="absolute right-4 bottom-6 w-[30%] max-w-[128px] rounded-[1.1rem] bg-[#f97316] p-2 pt-3 shadow-[0_18px_40px_rgba(0,0,0,0.55)] ring-1 ring-black/20">
+                <div className="mx-auto mb-2 h-1.5 w-3/5 rounded-full bg-black/35" aria-hidden="true" />
+                <div className="rounded-lg bg-white px-2 py-2.5 text-center">
+                  <div className="mx-auto grid place-items-center w-6 h-6 rounded-full bg-[#22c55e] text-white text-xs font-bold">✓</div>
+                  <div className="mt-1 text-[10px] font-extrabold text-slate-900 leading-tight">NFC-e<br />autorizada</div>
+                  <div className="text-[8px] font-semibold text-slate-500">direto na maquininha</div>
+                </div>
+                <div className="mt-2 grid grid-cols-3 gap-1" aria-hidden="true">
+                  {Array.from({ length: 9 }).map((_, i) => (
+                    <span key={i} className="h-1.5 rounded-full bg-black/30" />
+                  ))}
+                </div>
+              </div>
+
+              <div className="absolute right-4 top-[36%] rounded-xl bg-white px-3 py-2 shadow-lg">
+                <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-900"><span className="grid place-items-center w-4 h-4 rounded-full bg-[#22c55e] text-white text-[9px]">✓</span> NF-e autorizada</div>
+                <div className="text-[10px] text-slate-500">direto na SEFAZ</div>
+              </div>
+              <div className="absolute left-4 top-[47%] rounded-xl bg-white px-3 py-2 shadow-lg">
+                <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-900"><span className="grid place-items-center w-4 h-4 rounded-full bg-[#22c55e] text-white text-[9px]">✓</span> CT-e + MDF-e</div>
+                <div className="text-[10px] text-slate-500">CIOT R$ 1,50/emissão</div>
               </div>
             </div>
           </div>
 
-
-
-
-
-          {/* Cards on the right */}
-          <div className="lg:col-span-7 order-1 lg:order-2">
-            <div className="grid sm:grid-cols-2 gap-4">
-              {docTypes.map(({ name, desc, icon: Icon }, i) => (
-                <article
-                  key={name}
-                  className="group relative overflow-hidden rounded-2xl p-5 md:p-6 ring-1 ring-white/10 bg-white/[0.03] hover:ring-primary-glow/50 hover:-translate-y-1 hover:shadow-[0_20px_50px_-15px_rgba(120,60,255,0.35)] transition-all duration-300"
+          <div className="lg:col-span-8 order-1 lg:order-2">
+            {/* Mobile: cards empilham ao rolar (sticky stacking); desktop: grade 2x2 */}
+            <div className="flex flex-col gap-4 sm:grid sm:grid-cols-2 h-full">
+              {audienceCards.map(({ badge, audience, docs, slug, desc, icon: Icon, img, alt }, i) => (
+                <a
+                  key={slug}
+                  href={`/solucoes/${slug}`}
+                  style={{ top: `calc(84px + ${i * 16}px)`, zIndex: i + 1 }}
+                  className="group relative overflow-hidden rounded-2xl p-6 ring-1 ring-white/15 flex flex-col min-h-[340px] sm:min-h-[320px] max-sm:motion-safe:sticky max-sm:shadow-[0_-12px_40px_rgba(0,0,0,0.55)] bg-[#0a1a3f] sm:hover:ring-white/40 sm:hover:-translate-y-1 sm:transition-all sm:duration-300"
                 >
-                  <div
-                    className="pointer-events-none absolute -top-16 -right-16 w-40 h-40 rounded-full opacity-40 group-hover:opacity-70 transition-opacity blur-3xl"
-                    style={{ background: "var(--gradient-primary)" }}
-                  />
-                  <span className="absolute top-3 right-4 font-display text-4xl font-bold text-white/5 group-hover:text-white/10 transition-colors">
-                    0{i + 1}
-                  </span>
-                  <div className="relative">
-                    <div
-                      className="w-12 h-12 rounded-xl grid place-items-center mb-4 ring-1 ring-white/15 group-hover:scale-110 transition-transform"
-                      style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}
-                    >
-                      <Icon className="w-6 h-6 text-white" strokeWidth={1.75} />
+                  <img src={img} alt={alt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+                  {/* Degradê escuro: foto aparece no topo, texto branco legível embaixo */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#050d24]/[0.96] via-[#050d24]/70 via-45% to-[#050d24]/15" aria-hidden="true" />
+                  <div className="relative flex flex-col h-full">
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="w-11 h-11 rounded-xl grid place-items-center bg-white text-[#0a1a3f] shadow-lg">
+                        <Icon className="w-5 h-5" strokeWidth={2} />
+                      </div>
+                      <span className="shrink-0 rounded-full bg-[#22c55e] px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#052e16]">{badge}</span>
                     </div>
-                    <h3 className="font-display text-xl font-bold text-white leading-none">{name}</h3>
-                    <p className="mt-2 text-sm text-white/70 leading-relaxed line-clamp-3">{desc}</p>
+                    <div className="mt-auto pt-16">
+                      <div className="text-xs uppercase tracking-[0.2em] text-[#4ade80] font-bold">{audience}</div>
+                      <h3 className="mt-1.5 font-display text-2xl font-bold text-white leading-tight">{docs}</h3>
+                      <p className="mt-2 text-sm text-white/90 leading-relaxed">{desc}</p>
+                      <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-white group-hover:gap-2 transition-all">
+                        Ver como funciona <ArrowRight className="w-4 h-4 text-[#4ade80]" />
+                      </span>
+                    </div>
                   </div>
-                </article>
+                </a>
               ))}
             </div>
           </div>
         </div>
 
-
-
-
         <div className="mt-8 glass-card p-6 flex flex-wrap items-center gap-4 justify-between">
           <div className="text-sm text-muted-foreground">
-            <span className="text-foreground font-medium">Extras inclusos:</span> TEF, Multiempresas, IBPT automático, XML para contabilidade.
+            <span className="text-foreground font-medium">Extras inclusos:</span> TEF, multiempresas, IBPT automático, XML para a contabilidade. Contador? Parceria white-label R$ 40/CNPJ acima de 5.
           </div>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-primary-glow inline-flex items-center gap-1 hover:gap-2 transition-all">
+          <a href="/planos" className="text-sm font-medium text-primary-glow inline-flex items-center gap-1 hover:gap-2 transition-all">
             Ver planos <ArrowRight className="w-4 h-4" />
           </a>
         </div>
