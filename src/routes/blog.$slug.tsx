@@ -395,6 +395,7 @@ function ArticlePage() {
         </Link>
         <h1 className="font-display text-4xl md:text-6xl font-bold leading-[1.05]">{post.title}</h1>
         <p className="mt-5 text-lg text-muted-foreground">{post.excerpt}</p>
+        {TOP_CTAS[slug] && <TopArticleCta slug={slug} />}
         <div className="mt-8 flex flex-wrap items-center gap-5 text-sm text-muted-foreground">
           <span className="inline-flex items-center gap-2">
             <User className="w-4 h-4" /> <a href="/autor/diogo-gross" className="underline underline-offset-4 hover:opacity-80">{post.author}</a>
@@ -560,6 +561,107 @@ function ArticlePage() {
         </section>
       )}
     </div>
+  );
+}
+
+// CTA de topo (SEO→clique→conversa, 02/01/2027): resposta direta e botão de
+// WhatsApp visíveis sem rolar, só nas páginas de dor com maior impressão.
+// Mensagem pré-preenchida por dor para medir qual conteúdo vira conversa.
+const TOP_CTAS: Record<
+  string,
+  { answer: string; whatsappText: string; links: { href: string; label: string }[] }
+> = {
+  "sefaz-fora-do-ar-o-que-fazer": {
+    answer:
+      "Nota travada nem sempre é SEFAZ fora do ar: confira o painel oficial do autorizador, não reenvie sem consultar o protocolo e só use contingência se ela existir para o seu documento e UF. Duplicar a nota é o erro mais caro.",
+    whatsappText:
+      "Olá, minha nota travou e não sei se é a SEFAZ. Quero emitir com suporte humano no EmitaGo.",
+    links: [
+      { href: "/planos", label: "Ver planos" },
+      { href: "/solucoes/sistema-notas-fiscais", label: "Sistema de notas fiscais" },
+    ],
+  },
+  "contra-cte-o-que-e-quem-emite": {
+    answer:
+      "Contra-CT-e é o documento de quem contratou o transporte e precisa comprovar o serviço tomado; quem emite é o tomador, não a transportadora. Em 2027 ele entra na rotina de quem subcontrata frete.",
+    whatsappText: "Olá, preciso emitir contra-CT-e e quero conhecer o EmitaGo.",
+    links: [
+      { href: "/solucoes/cte", label: "Emitir CT-e e contra-CT-e" },
+      { href: "/planos", label: "Ver planos" },
+    ],
+  },
+  "contra-cte-quando-emitir-como-funciona": {
+    answer:
+      "Contra-CT-e é o documento de quem contratou o transporte e precisa comprovar o serviço tomado; quem emite é o tomador, não a transportadora. Em 2027 ele entra na rotina de quem subcontrata frete.",
+    whatsappText: "Olá, preciso emitir contra-CT-e e quero conhecer o EmitaGo.",
+    links: [
+      { href: "/solucoes/cte", label: "Emitir CT-e e contra-CT-e" },
+      { href: "/planos", label: "Ver planos" },
+    ],
+  },
+  "cte-normal-vs-contra-cte-diferenca": {
+    answer:
+      "Contra-CT-e é o documento de quem contratou o transporte e precisa comprovar o serviço tomado; quem emite é o tomador, não a transportadora. Em 2027 ele entra na rotina de quem subcontrata frete.",
+    whatsappText: "Olá, preciso emitir contra-CT-e e quero conhecer o EmitaGo.",
+    links: [
+      { href: "/solucoes/cte", label: "Emitir CT-e e contra-CT-e" },
+      { href: "/planos", label: "Ver planos" },
+    ],
+  },
+  "carta-de-correcao-cte-o-que-pode-corrigir": {
+    answer:
+      "Carta de correção de CT-e corrige erro de preenchimento que não muda valor, imposto, tomador nem data de emissão. Se o erro é nesses campos, o caminho é anular ou cancelar conforme o prazo, não corrigir.",
+    whatsappText: "Olá, errei um CT-e e quero emitir com suporte no EmitaGo.",
+    links: [
+      { href: "/solucoes/cte", label: "Emitir CT-e" },
+      { href: "/planos", label: "Ver planos" },
+    ],
+  },
+  "perdao-divida-mei-inss-prazo-31-dezembro-2026": {
+    answer:
+      "O perdão da dívida do MEI começou em 01/01/2027 e depende de manter o DAS em dia: atrasar a guia pode cancelar o benefício. Confira o código 1573 e os prazos antes de pagar qualquer valor antigo.",
+    whatsappText: "Olá, sou MEI e quero organizar minhas notas no EmitaGo.",
+    links: [
+      { href: "/para-mei", label: "EmitaGo para MEI" },
+      { href: "/planos", label: "Ver planos" },
+    ],
+  },
+};
+
+function TopArticleCta({ slug }: { slug: string }) {
+  const cta = TOP_CTAS[slug];
+  if (!cta) return null;
+  const whatsappUrl = `https://wa.me/5554991193146?text=${encodeURIComponent(cta.whatsappText)}`;
+  return (
+    <aside className="mt-8 overflow-hidden rounded-2xl bg-[#17152b] shadow-[0_16px_40px_-16px_rgba(23,21,43,0.6)]">
+      <div className="h-1.5 bg-[#E85A2C]" aria-hidden="true" />
+      <div className="p-6 md:p-8">
+        <p className="text-base md:text-lg leading-relaxed text-white">{cta.answer}</p>
+        <p className="mt-3 text-sm text-[#c3c9d8]">
+          No EmitaGo você emite com suporte humano das 07h à meia-noite, por
+          R$ 60/CNPJ/mês pré-pago, sem fidelidade.
+        </p>
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-[#E85A2C] px-6 py-3 text-sm font-semibold text-white hover:scale-[1.02] transition"
+          >
+            Falar no WhatsApp <ArrowUpRight className="w-4 h-4" />
+          </a>
+          {cta.links.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white hover:bg-white/10 transition"
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </div>
+    </aside>
   );
 }
 
