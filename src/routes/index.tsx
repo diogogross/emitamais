@@ -361,7 +361,8 @@ function Index() {
   }, []);
 
   return (
-    <div className="min-h-screen text-foreground overflow-x-hidden" style={{ background: "var(--gradient-hero)" }}>
+    <div className="min-h-screen text-foreground overflow-x-clip" style={{ background: "var(--gradient-hero)" }}>
+      {/* overflow-x-clip (não hidden): hidden cria contêiner de rolagem e quebra o sticky dos cards mobile */}
       {/* Scroll progress */}
       <div ref={progressRef} className="scroll-progress" aria-hidden="true" />
 
@@ -625,13 +626,13 @@ function Index() {
 
           <div className="lg:col-span-8 order-1 lg:order-2">
             {/* Mobile: cards empilham ao rolar (sticky stacking); desktop: grade 2x2 */}
-            <div className="flex flex-col gap-4 sm:grid sm:grid-cols-2 h-full">
+            <div className="flex flex-col gap-4 sm:grid sm:grid-cols-2 sm:h-full">
               {audienceCards.map(({ badge, audience, docs, slug, desc, icon: Icon, img, alt }, i) => (
                 <a
                   key={slug}
                   href={`/solucoes/${slug}`}
                   style={{ top: `calc(84px + ${i * 16}px)`, zIndex: i + 1 }}
-                  className="group relative overflow-hidden rounded-2xl p-6 ring-1 ring-white/15 flex flex-col min-h-[340px] sm:min-h-[320px] max-sm:motion-safe:sticky max-sm:shadow-[0_-12px_40px_rgba(0,0,0,0.55)] bg-[#0a1a3f] sm:hover:ring-white/40 sm:hover:-translate-y-1 sm:transition-all sm:duration-300"
+                  className="group overflow-hidden rounded-2xl p-6 ring-1 ring-white/15 flex flex-col min-h-[340px] sm:min-h-[320px] max-sm:motion-safe:sticky sm:relative max-sm:shadow-[0_-12px_40px_rgba(0,0,0,0.55)] bg-[#0a1a3f] sm:hover:ring-white/40 sm:hover:-translate-y-1 sm:transition-all sm:duration-300"
                 >
                   <img src={img} alt={alt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
                   {/* Degradê escuro: foto aparece no topo, texto branco legível embaixo */}
